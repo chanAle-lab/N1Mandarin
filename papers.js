@@ -2084,5 +2084,150 @@ window.PAPERS = [
         ]
       }
     ]
+  },
+
+  {
+    id: "hsk4-conjunctions",
+    no: "42",
+    title: "HSK 4 Conjunctions: 不仅……而且 & 即使……也",
+    zh: "关联词：不仅……而且 与 即使……也",
+    level: "HSK 4",
+    skill: "Grammar",
+    minutes: 25,
+    eyebrow: "Paper 42 · HSK 4 · Grammar",
+    summary: "Master progressive addition with 不仅……而且 (not only... but also) and hypothetical concession with 即使……也 (even if).",
+    sections: [
+      {
+        type: "match",
+        title: "Match each HSK 4 pattern to its rule",
+        instructions: "Write the letter of the matching grammar rule.",
+        items: [
+          { zh: "他不仅会写，而且说得流利", py: "Tā bùjǐn huì xiě, érqiě shuō de liúlì", a: "Same subject: Subject sits BEFORE 不仅" },
+          { zh: "不仅他去了，而且我也去了", py: "Bùjǐn tā qù le, érqiě wǒ yě qù le", a: "Different subjects: 不仅 sits BEFORE Subject 1" },
+          { zh: "即使下雨，我也去跑步", py: "Jíshǐ xiàyǔ, wǒ yě qù pǎobù", a: "Hypothetical 'even if': 即使 pairs strictly with 也" },
+          { zh: "虽然下雨，但是我还是去了", py: "Suīrán xiàyǔ, dànshì wǒ háishi qù le", a: "Real fact 'although': 虽然 pairs with 但是" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Complete with 不仅, 而且, 即使, or 也",
+        instructions: "Fill in the blank with the right conjunction.",
+        bank: ["不仅", "而且", "即使", "也"],
+        items: [
+          { zh: "这家餐厅的菜___味道好，___价格非常合理。", py: "Zhè jiā cāntīng de cài ___ wèidào hǎo, ___ jiàgé fēicháng hélǐ.", a: "不仅 / 而且" },
+          { zh: "___工作再忙，她每天___坚持看半小时书。", py: "___ gōngzuò zài máng, tā měitiān ___ jiānchí kàn bàn xiǎoshí shū.", a: "即使 / 也" },
+          { zh: "他___参加了比赛，___获得了第一名。", py: "Tā ___ cānjiā le bǐsài, ___ huòdé le dì-yī míng.", a: "不仅 / 而且" },
+          { zh: "___路很远，我们___要按时到达。", py: "___ lù hěn yuǎn, wǒmen ___ yào ànshí dàodá.", a: "即使 / 也" }
+        ]
+      },
+      {
+        type: "translate",
+        title: "Translate into Chinese",
+        instructions: "Use 不仅……而且 or 即使……也.",
+        items: [
+          { q: "She can not only play the piano, but also sings very well.", a: "她不仅会弹钢琴，而且唱得很好。 (Tā bùjǐn huì tán gāngqín, érqiě chàng de hěn hǎo.)" },
+          { q: "Even if the exam is difficult, I will not give up.", a: "即使考试很难，我也不会放弃。 (Jíshǐ kǎoshì hěn nán, wǒ yě bú huì fàngqì.)" },
+          { q: "This software is not only free, but also very easy to use.", a: "这个软件不仅免费，而且非常好用。 (Zhège ruǎnjiàn bùjǐn miǎnfèi, érqiě fēicháng hǎoyòng.)" }
+        ]
+      }
+    ]
+  },
+
+  {
+    id: "hsk4-conditionals",
+    no: "43",
+    title: "HSK 4 Conditionals & Emphasis: 无论……都 & 连……都",
+    zh: "句式：无论……都 与 连……都/也",
+    level: "HSK 4",
+    skill: "Grammar",
+    minutes: 25,
+    eyebrow: "Paper 43 · HSK 4 · Grammar",
+    summary: "Express unconditional results with 无论 / 不管……都 and emphasize extremes with 连……都 / 也.",
+    sections: [
+      {
+        type: "fill",
+        title: "Complete with 无论, 都, or 连",
+        instructions: "Fill in each blank using 无论, 都, or 连.",
+        bank: ["无论", "都", "连"],
+        items: [
+          { zh: "___发生什么事，我___会支持你。", py: "___ fāshēng shénme shì, wǒ ___ huì zhīchí nǐ.", a: "无论 / 都" },
+          { zh: "他忙得___午饭___没时间吃。", py: "Tā máng de ___ wǔfàn ___ méi shíjiān chī.", a: "连 / 都" },
+          { zh: "___天气好还是不好，我们___按计划出发。", py: "___ tiānqì hǎo háishi bù hǎo, wǒmen ___ àn jìhuà chūfā.", a: "无论 / 都" },
+          { zh: "小王___这么复杂的语法题___能做对。", py: "Xiǎo Wáng ___ zhème fùzá de yǔfǎtí ___ néng zuò duì.", a: "连 / 都" }
+        ]
+      },
+      {
+        type: "translate",
+        title: "Translate into Chinese",
+        instructions: "Use 无论……都 or 连……都/也.",
+        items: [
+          { q: "No matter where you go, remember to contact me.", a: "无论你去哪儿，都要记得联系我。 (Wúlùn nǐ qù nǎr, dōu yào jìde liánxì wǒ.)" },
+          { q: "He doesn't even know his own phone number!", a: "他连自己的电话号码都不知道！ (Tā lián zìjǐ de diànhuà hàomǎ dōu bù zhīdào!)" },
+          { q: "No matter how busy I am, I read the news every morning.", a: "无论多忙，我每天早上都看新闻。 (Wúlùn duō máng, wǒ měitiān zǎoshang dōu kàn xīnwén.)" }
+        ]
+      }
+    ]
+  },
+
+  {
+    id: "hsk4-reasoning",
+    no: "44",
+    title: "HSK 4 Reasoning & Contrast: 既然……就, 否则 & 然而",
+    zh: "逻辑连接：既然……就、否则、然而",
+    level: "HSK 4",
+    skill: "Grammar",
+    minutes: 25,
+    eyebrow: "Paper 44 · HSK 4 · Grammar",
+    summary: "Connect reasons, warnings, and contrasts naturally at the HSK 4 level using 既然……就, 否则 (otherwise), and 然而 (however).",
+    sections: [
+      {
+        type: "match",
+        title: "Match each connector to its meaning",
+        instructions: "Write the letter of the matching English meaning.",
+        items: [
+          { zh: "既然……就……", py: "jìrán... jiù...", a: "Since / Now that (known fact), then..." },
+          { zh: "否则", py: "fǒuzé", a: "Otherwise / If not (warning of alternative)" },
+          { zh: "然而", py: "rán'ér", a: "However / Yet (formal contrast)" },
+          { zh: "因此", py: "yīncǐ", a: "Therefore / For this reason" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Choose 既然, 就, 否则, or 然而",
+        instructions: "Fill in the blank with the best HSK 4 connector.",
+        bank: ["既然", "就", "否则", "然而"],
+        items: [
+          { zh: "___大家都同意这个方案，我们___开始准备吧。", py: "___ dàjiā dōu tóngyì zhège fāng'àn, wǒmen ___ kāishǐ zhǔnbèi ba.", a: "既然 / 就" },
+          { zh: "我们必须提前出发，___路上堵车会迟到。", py: "Wǒmen bìxū tíqián chūfā, ___ lùshang dǔchē huì chídào.", a: "否则" },
+          { zh: "他虽然学历不高，___工作经验非常丰富。", py: "Tā suīrán xuélì bù gāo, ___ gōngzuò jīngyàn fēicháng fēngfù.", a: "然而" },
+          { zh: "___你已经买了票，___不要浪费了。", py: "___ nǐ yǐjīng mǎi le piào, ___ búyào làngfèi le.", a: "既然 / 就" }
+        ]
+      }
+    ]
+  },
+
+  {
+    id: "hsk4-reading",
+    no: "45",
+    title: "HSK 4 Reading: Balance & Habits",
+    zh: "四级阅读：学习与生活的平衡",
+    level: "HSK 4",
+    skill: "Reading",
+    minutes: 20,
+    eyebrow: "Paper 45 · HSK 4 · Reading",
+    summary: "A short HSK 4 reading passage integrating Level 4 vocabulary (压力, 习惯, 放松, 积累, 效率) with comprehension questions.",
+    sections: [
+      {
+        type: "reading",
+        title: "Read the passage and answer the questions",
+        passage: "现在很多年轻人的工作和学习压力都很大。然而，每天只知道加班或熬夜，不仅容易感到疲劳，而且学习效率也会下降。其实，无论多忙，我们都应该学会合理安排时间。比如，每天抽出二十分钟去散步或者听听音乐，让心情放松一下。另外，学语言最重要的是每天坚持积累，哪怕只记五个生词，时间长了，效果也会非常明显。",
+        passagePy: "Xiànzài hěn duō niánqīngrén de gōngzuò hé xuéxí yālì dōu hěn dà. Rán'ér, měitiān zhǐ zhīdào jiābān huò áoyè, bùjǐn róngyì gǎndào píláo, érqiě xuéxí xiàolǜ yě huì xiàjiàng. Qíshí, wúlùn duō máng, wǒmen dōu yīnggāi xuéhuì hélǐ ānpái shíjiān. Bǐrú, měitiān chōuchū èrshí fēnzhōng qù sànbù huòzhě tīngting yīnyuè, ràng xīnqíng fàngsōng yíxià. Lìngwài, xué yǔyán zuì zhòngyào de shì měitiān jiānchí jīlěi, nǎpà zhǐ jì wǔ ge shēngcí, shíjiān cháng le, xiàoguǒ yě huì fēicháng míngxiǎn.",
+        items: [
+          { q: "According to the passage, what happens if you only work overtime or stay up late?", a: "不仅容易感到疲劳，而且学习效率也会下降。 (You easily feel tired and your learning efficiency drops.)" },
+          { q: "What two relaxing activities does the author suggest?", a: "散步或者听音乐。 (Taking a walk or listening to music for 20 minutes a day.)" },
+          { q: "What is the most important thing when learning a language?", a: "每天坚持积累。 (Sticking to daily accumulation, even just 5 new words a day.)" }
+        ]
+      }
+    ]
   }
 ];

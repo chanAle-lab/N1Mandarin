@@ -117,7 +117,7 @@
   /* ---------- Learn (home): a path for English speakers ---------- */
   const L = window.LEARN || { sounds: [], phrases: {}, characters: { types: [], rules: [] }, grammar: [], mistakes: [], idioms: [], quiz: [] };
   const IDIOM_CATS = ["All", "Wisdom & Perspective", "Learning & Perseverance", "Daily Life & Culture", "Strategy & Action"];
-  const learnState = { topic: Object.keys(L.phrases)[0], answers: {}, charDeck: null, charPos: 0, charStatus: {}, soundDeck: null, soundPos: 0, soundStatus: {}, grammarPy: true, gramDeck: null, gramPos: 0, gramStatus: {}, mistakesPy: true, fixDeck: null, fixPos: 0, fixStatus: {}, idiomCat: "All", idiomPy: true, idiomDeck: null, idiomPos: 0, idiomStatus: {}, quizPy: false, quizDeck: null, quizPos: 0, quizStatus: {}, sbIdx: 0, sbPicked: [], sbChecked: null, sbShuffled: null };
+  const learnState = { topic: Object.keys(L.phrases)[0], dlgIdx: 0, dlgPy: true, dlgEn: true, answers: {}, charDeck: null, charPos: 0, charStatus: {}, soundDeck: null, soundPos: 0, soundStatus: {}, grammarPy: true, gramDeck: null, gramPos: 0, gramStatus: {}, mistakesPy: true, fixDeck: null, fixPos: 0, fixStatus: {}, idiomCat: "All", idiomPy: true, idiomDeck: null, idiomPos: 0, idiomStatus: {}, quizPy: false, quizDeck: null, quizPos: 0, quizStatus: {}, sbIdx: 0, sbPicked: [], sbChecked: null, sbShuffled: null };
   if (store.learn && typeof store.learn === "object") {
     const sl = store.learn;
     ["answers", "charDeck", "charPos", "charStatus", "soundDeck", "soundPos", "soundStatus", "gramDeck", "gramPos", "gramStatus", "fixDeck", "fixPos", "fixStatus", "idiomCat", "idiomDeck", "idiomPos", "idiomStatus", "quizDeck", "quizPos", "quizStatus"].forEach((k) => {
@@ -353,7 +353,11 @@
           <h1>From English to Mandarin, one clear step at a time.</h1>
           <p class="hero-zh zh" lang="zh-Hans">从英语到中文，一步一步。</p>
           <p class="lede">Mandarin explained from an English speaker's point of view: the sounds English doesn't have, where the grammar works the other way round, and the mistakes English speakers make most. Tap any Chinese example to hear it.</p>
-          <div class="hero-ctas"><button class="btn" data-jump="phrases">Start learning</button><button class="btn ghost" data-jump="quiz">Take the quiz</button></div>
+          <div class="hero-ctas">
+            <button class="btn" data-jump="phrases">Start learning</button>
+            <button class="btn ghost" data-jump="quiz">Take the quiz</button>
+            <button class="btn ghost" data-daily-toggle>🔥 Daily Challenge (${(store.streak && store.streak.count) || 0}d)</button>
+          </div>
         </div>
         ${w ? `<aside class="wotd" aria-label="Word of the day">
           <p class="eyebrow">Word of the day · 每日一词</p>
@@ -364,6 +368,8 @@
           <p class="wotd-meta"><span>HSK ${w.lv}</span><span>${esc(w.pos.split(",")[0])}</span><button class="link" data-split="${esc(w.py)}">Hear each sound</button></p>
         </aside>` : ""}
       </section>
+
+      <section class="daily-panel no-print" data-daily-panel ${dailyState.open ? "" : "hidden"}>${dailyState.open ? dailyChallengeHtml() : ""}</section>
 
       <div class="path-wrap">
         <nav class="path" aria-label="Learning path">
@@ -390,6 +396,7 @@
           ${chipRow("Topic", Object.keys(L.phrases), learnState.topic, "data-topic")}
           ${speedRow()}
           <div class="flip-grid" data-flips>${phraseCards()}</div>
+          <div class="dlg-box${learnState.dlgPy ? "" : " hide-py"}${learnState.dlgEn ? "" : " hide-en"}" data-dialogues>${dialoguesHtml()}</div>
           ${further([`<a href="#/flashcards">Flashcards: all 2,000 HSK 1–4 words</a>`, paperLink("greetings"), paperLink("food-drink"), paperLink("directions")])}
         </div>
       </details>
@@ -601,6 +608,8 @@
       }
     }));
     wireFlips();
+    wireDialogues();
+    wireDailyChallenge();
     wireLiushu();
     wireGrammar();
     wireSounds();
@@ -608,6 +617,189 @@
     wireIdioms();
     wireQuiz();
     wireSentenceBuilder();
+  }
+
+  /* ---------- Interactive Mini-Dialogues (Section 01) ---------- */
+  function dialoguesHtml() {
+    const dlgs = L.dialogues || [];
+    if (!dlgs.length) return "";
+    const idx = ((learnState.dlgIdx % dlgs.length) + dlgs.length) % dlgs.length;
+    const d = dlgs[idx];
+    return `
+      <div class="dlg-head">
+        <h3>Mini-Dialogues <span class="zh">情景对话</span></h3>
+        <div class="chip-row" style="margin:0;">
+          <button type="button" class="chip" data-dlg-opt="py" aria-pressed="${learnState.dlgPy}">Pinyin</button>
+          <button type="button" class="chip" data-dlg-opt="en" aria-pressed="${learnState.dlgEn}">English</button>
+          ${canSpeak ? `<button type="button" class="btn small" data-dlg-play>${ICON_SOUND} Play conversation</button>` : ""}
+        </div>
+      </div>
+      <div class="chip-row" role="tablist" aria-label="Dialogue topic" style="margin:0;">
+        ${dlgs.map((x, i) => `<button type="button" class="chip" data-dlg-pick="${i}" aria-pressed="${i === idx}">${esc(x.title)} · ${esc(x.level)}</button>`).join("")}
+      </div>
+      <div class="dlg-lines">
+        ${d.lines.map(([spk, lineZh, linePy, lineEn]) => `
+          <div class="dlg-line">
+            <span class="dlg-speaker">${esc(spk)}</span>
+            <div class="dlg-text">
+              <button type="button" class="say-line dlg-zh" data-say="${esc(lineZh)}" title="Listen">${zh(lineZh)}</button>
+              <span class="py lat dlg-py">${esc(linePy)}</span>
+              <span class="dlg-en">${esc(lineEn)}</span>
+            </div>
+          </div>`).join("")}
+      </div>`;
+  }
+
+  function wireDialogues() {
+    const box = main.querySelector("[data-dialogues]");
+    if (!box) return;
+    const redraw = () => {
+      box.classList.toggle("hide-py", !learnState.dlgPy);
+      box.classList.toggle("hide-en", !learnState.dlgEn);
+      box.innerHTML = dialoguesHtml();
+      wireSpeak(box);
+      wireDialogues();
+    };
+    box.querySelectorAll("[data-dlg-pick]").forEach((b) => b.addEventListener("click", () => {
+      learnState.dlgIdx = +b.dataset.dlgPick;
+      redraw();
+    }));
+    box.querySelectorAll("[data-dlg-opt]").forEach((b) => b.addEventListener("click", () => {
+      if (b.dataset.dlgOpt === "py") learnState.dlgPy = !learnState.dlgPy;
+      else learnState.dlgEn = !learnState.dlgEn;
+      redraw();
+    }));
+    const playAll = box.querySelector("[data-dlg-play]");
+    if (playAll && canSpeak) {
+      playAll.addEventListener("click", () => {
+        const d = (L.dialogues || [])[learnState.dlgIdx];
+        if (!d) return;
+        speechSynthesis.cancel();
+        d.lines.forEach(([, lineZh]) => {
+          const clean = lineZh.replace(/\s*\([^)]*Credit:[^)]*\)/gi, "");
+          const u = new SpeechSynthesisUtterance(clean);
+          u.lang = "zh-CN"; u.rate = speechRate;
+          const v = speechSynthesis.getVoices().find((x) => /^zh(-|_)CN/i.test(x.lang)) || speechSynthesis.getVoices().find((x) => /^zh/i.test(x.lang));
+          if (v) u.voice = v;
+          speechSynthesis.speak(u);
+        });
+      });
+    }
+  }
+
+  /* ---------- Daily 10-Question Challenge & Streak ---------- */
+  const dailyState = { open: false, qs: null, pos: 0, answers: {}, date: "" };
+  function localDayStr(offsetDays = 0) {
+    const d = new Date(Date.now() + offsetDays * 86400000);
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+  function buildDailyQuestions() {
+    const today = localDayStr(0);
+    if (dailyState.qs && dailyState.date === today) return dailyState.qs;
+    // Prefer words not yet marked known, falling back to all HSK 1-4 words
+    const unlearned = WORDS.filter((w) => !known.has(w.id));
+    const pool = unlearned.length >= 20 ? unlearned : WORDS;
+    const picked = shuffled(pool, "daily-" + today).slice(0, 10);
+    const qs = picked.map((w, idx) => {
+      const mode = idx % 3; // 0: zh -> en, 1: en -> zh, 2: py -> zh
+      const distractors = shuffled(WORDS.filter((x) => x.id !== w.id && x.group === w.group), `d-${today}-${idx}`).slice(0, 3);
+      while (distractors.length < 3) distractors.push(WORDS[(idx * 17 + distractors.length) % WORDS.length]);
+      const opts = shuffled([w, ...distractors], `o-${today}-${idx}`);
+      const ok = opts.indexOf(w);
+      if (mode === 0) return { prompt: w.zh, sub: `HSK ${w.lv} · ${w.py}`, zhAudio: w.zh, opts: opts.map((x) => shortEn(x.en)), ok, ansText: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
+      if (mode === 1) return { prompt: `Which Chinese word means "${shortEn(w.en)}"?`, sub: `HSK ${w.lv}`, zhAudio: w.zh, opts: opts.map((x) => x.zh), ok, ansText: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
+      return { prompt: `Which word is pronounced "${w.py}"?`, sub: `HSK ${w.lv}`, zhAudio: w.zh, opts: opts.map((x) => x.zh), ok, ansText: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
+    });
+    dailyState.qs = qs; dailyState.date = today; dailyState.pos = 0; dailyState.answers = {};
+    return qs;
+  }
+  function recordDailyCompletion() {
+    const today = localDayStr(0);
+    const yesterday = localDayStr(-1);
+    const sk = store.streak || { count: 0, lastDate: "", best: 0 };
+    if (sk.lastDate !== today) {
+      sk.count = sk.lastDate === yesterday ? sk.count + 1 : 1;
+      sk.lastDate = today;
+      sk.best = Math.max(sk.best || 0, sk.count);
+      store.streak = sk;
+      store.save();
+    }
+  }
+  function dailyChallengeHtml() {
+    const qs = buildDailyQuestions();
+    const sk = store.streak || { count: 0, best: 0, lastDate: "" };
+    const done = Object.keys(dailyState.answers).length;
+    const right = qs.filter((q, i) => dailyState.answers[i] === q.ok).length;
+    if (dailyState.pos >= qs.length) {
+      recordDailyCompletion();
+      return `
+        <div class="daily-head">
+          <h3>Daily Challenge Complete! <span class="zh">今日挑战完成</span></h3>
+          <span class="daily-streak-pill">🔥 ${store.streak.count} day streak (Best: ${store.streak.best}d)</span>
+        </div>
+        <p style="margin:0;">You scored <b>${right} / ${qs.length}</b> on today's HSK 1–4 mixed challenge.</p>
+        <div style="display:flex;gap:var(--space-2);flex-wrap:wrap;">
+          <button type="button" class="btn small" data-daily-retry>Practice again</button>
+          <button type="button" class="btn small ghost" data-daily-close>Close</button>
+        </div>`;
+    }
+    const q = qs[dailyState.pos];
+    const a = dailyState.answers[dailyState.pos];
+    const answered = a !== undefined;
+    return `
+      <div class="daily-head">
+        <h3>Daily 10-Question Challenge <span class="zh">每日十题</span></h3>
+        <div style="display:flex;align-items:center;gap:var(--space-2);">
+          <span class="daily-streak-pill">🔥 ${sk.count}d streak</span>
+          <button type="button" class="icon-btn" data-daily-close aria-label="Close daily challenge">✕</button>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-size:var(--text-xs);color:var(--color-muted);">
+        <span class="mono">Question ${dailyState.pos + 1} / ${qs.length}</span>
+        <span class="mono">${right} / ${done} correct</span>
+      </div>
+      <div class="q-text" style="font-size:var(--text-lg);">
+        ${hasZh(q.prompt) && q.prompt.length <= 4 ? `<span class="zh" lang="zh-Hans" style="font-size:var(--text-2xl);">${esc(q.prompt)}</span>` : esc(q.prompt)}
+        <span class="muted small" style="margin-left:var(--space-2);font-weight:400;">(${esc(q.sub)})</span>
+        ${canSpeak ? `<button type="button" class="icon-btn" style="margin-left:var(--space-2);" data-say="${esc(q.zhAudio)}" title="Listen">${ICON_SOUND}</button>` : ""}
+      </div>
+      <div class="q-opts">
+        ${q.opts.map((o, j) => `<button type="button" class="q-opt${answered && j === q.ok ? " ok" : ""}${answered && j === a && a !== q.ok ? " no" : ""}" data-daily-opt="${j}" ${answered ? "disabled" : ""}><span class="q-letter">${LETTERS[j]}</span><span class="q-opt-body">${hasZh(o) ? `<span class="zh" lang="zh-Hans">${esc(o)}</span>` : esc(o)}</span></button>`).join("")}
+      </div>
+      ${answered ? `<p class="q-why" style="margin:0;"><b>${a === q.ok ? "Correct!" : "Not quite."}</b> ${esc(q.ansText)}</p>` : ""}
+      <div style="display:flex;justify-content:flex-end;gap:var(--space-2);">
+        ${answered ? `<button type="button" class="btn small" data-daily-next>${dailyState.pos + 1 < qs.length ? "Next →" : "Finish & Save Streak →"}</button>` : ""}
+      </div>`;
+  }
+  function wireDailyChallenge() {
+    const toggle = main.querySelector("[data-daily-toggle]");
+    const panel = main.querySelector("[data-daily-panel]");
+    if (!panel) return;
+    const redraw = () => {
+      panel.innerHTML = dailyChallengeHtml();
+      wireSpeak(panel);
+      wireDailyChallenge();
+      if (toggle) toggle.textContent = `🔥 Daily Challenge (${(store.streak && store.streak.count) || 0}d)`;
+    };
+    if (toggle && !toggle._wiredDaily) {
+      toggle._wiredDaily = true;
+      toggle.addEventListener("click", () => {
+        dailyState.open = !dailyState.open;
+        panel.hidden = !dailyState.open;
+        if (dailyState.open) { redraw(); panel.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+      });
+    }
+    panel.querySelectorAll("[data-daily-close]").forEach((b) => b.addEventListener("click", () => {
+      dailyState.open = false; panel.hidden = true;
+    }));
+    panel.querySelectorAll("[data-daily-opt]").forEach((b) => b.addEventListener("click", () => {
+      dailyState.answers[dailyState.pos] = +b.dataset.dailyOpt;
+      redraw();
+    }));
+    const nxt = panel.querySelector("[data-daily-next]");
+    if (nxt) nxt.addEventListener("click", () => { dailyState.pos++; redraw(); });
+    const rty = panel.querySelector("[data-daily-retry]");
+    if (rty) rty.addEventListener("click", () => { dailyState.pos = 0; dailyState.answers = {}; redraw(); });
   }
 
   function mistakesSectionHtml() {
@@ -1135,7 +1327,7 @@
       <section class="page-head">
         <p class="eyebrow">For teachers and self-study · 练习纸</p>
         <h1>Worksheets <span class="zh">练习纸</span></h1>
-        <p class="lede">${papers.length} printable papers that follow the learning path: pinyin and tones, everyday phrases, grammar points and character practice for HSK 1–3. Each one has an answer key and prints cleanly on A4. Need more? <a href="#/generate">Generate a new HSK paper</a>.</p>
+        <p class="lede">${papers.length} printable papers that follow the learning path: pinyin and tones, everyday phrases, grammar points, and character practice for HSK 1–4. Each one has an answer key and prints cleanly on A4. Need more? <a href="#/generate">Generate a new HSK paper</a>.</p>
       </section>
       <section id="library" class="library">
         <div class="library-head">
@@ -2310,6 +2502,11 @@
             <span class="hint">${esc(t.contour)} · ${esc(t.ex[2])}</span>
           </button>`).join("")}</div>
       </section>
+      <section class="py-section no-print" aria-labelledby="listen-h">
+        <h2 id="listen-h" class="py-h2">Listening &amp; Tone Trainer <span class="zh">听辨练习</span></h2>
+        <p class="muted">Train your ear on real HSK 1–4 words: distinguish Mandarin tones and tricky initial/final contrasts.</p>
+        <div class="listen-box" data-listen-box></div>
+      </section>
       <section class="py-section" aria-labelledby="ini-h">
         <div class="py-section-head">
           <h2 id="ini-h" class="py-h2">Initials <span class="zh">声母</span></h2>
@@ -2328,6 +2525,7 @@
         <p class="muted">Print a worksheet: <a href="#/paper/initials-finals">Initials & Finals</a> · <a href="#/paper/tricky-sounds">Tricky Sounds</a> · <a href="#/paper/tones">Pinyin & Tones</a></p>
       </section>`;
     wireSpeak(main);
+    initListenTrainer();
     const box = main.querySelector("[data-split]");
     const input = main.querySelector("[data-pyq]");
     const update = () => { pyState.q = input.value; box.innerHTML = splitHtml(pyState.q); wireSpeak(box); };
@@ -2366,6 +2564,104 @@
         }
       });
     });
+  }
+
+  /* ---------- Listening & Tone-Discrimination Trainer ---------- */
+  const listenState = { mode: "tones", q: null, picked: null, right: 0, total: 0 };
+  const TONE_NAMES = { 1: "1st (high)", 2: "2nd (rising)", 3: "3rd (dipping)", 4: "4th (falling)" };
+
+  function nextListenQuestion() {
+    const valid = WORDS.filter((w) => w.syl && (w.syl.length === 1 || w.syl.length === 2) && w.syl.every((s) => s.tone >= 1 && s.tone <= 4));
+    if (listenState.mode === "tones") {
+      const w = valid[Math.floor(Math.random() * valid.length)];
+      const ans = w.syl.map((s) => s.tone).join(" + ");
+      let opts;
+      if (w.syl.length === 1) {
+        opts = [1, 2, 3, 4].map((t) => ({ val: String(t), label: TONE_NAMES[t] }));
+      } else {
+        const set = new Set([ans]);
+        while (set.size < 4) {
+          const t1 = 1 + Math.floor(Math.random() * 4);
+          const t2 = 1 + Math.floor(Math.random() * 4);
+          set.add(`${t1} + ${t2}`);
+        }
+        opts = shuffleWith([...set], Math.random).map((v) => ({ val: v, label: `Tones ${v}` }));
+      }
+      listenState.q = { w, ans, opts, hint: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
+    } else {
+      const trapPool = valid.filter((w) => w.syl.some((s) => /^(zh|ch|sh|j|q|x|z|c|s)$/.test(s.ini) || /^ü/.test(s.fin)));
+      const w = (trapPool.length ? trapPool : valid)[Math.floor(Math.random() * (trapPool.length ? trapPool.length : valid.length))];
+      const plain = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+      const swapMap = { zh: ["z", "j"], ch: ["c", "q"], sh: ["s", "x"], j: ["zh", "z"], q: ["ch", "c"], x: ["sh", "s"], z: ["zh", "j"], c: ["ch", "q"], s: ["sh", "x"] };
+      const p0 = plain(w.py);
+      const set = new Set([p0]);
+      w.syl.forEach((s) => {
+        if (swapMap[s.ini]) {
+          swapMap[s.ini].forEach((alt) => {
+            set.add(p0.replace(s.ini, alt));
+          });
+        }
+      });
+      while (set.size < 4) {
+        const randW = (trapPool.length ? trapPool : valid)[Math.floor(Math.random() * (trapPool.length ? trapPool.length : valid.length))];
+        set.add(plain(randW.py));
+      }
+      const opts = shuffleWith([...set].slice(0, 4), Math.random).map((v) => ({ val: v, label: v }));
+      listenState.q = { w, ans: p0, opts, hint: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
+    }
+    listenState.picked = null;
+  }
+
+  function initListenTrainer() {
+    const box = main.querySelector("[data-listen-box]");
+    if (!box) return;
+    if (!listenState.q) nextListenQuestion();
+    const render = () => {
+      const q = listenState.q;
+      const answered = listenState.picked !== null;
+      const isOk = listenState.picked === q.ans;
+      box.innerHTML = `
+        <div class="listen-top">
+          <div class="chip-row" style="margin:0;">
+            <button type="button" class="chip" data-lmode="tones" aria-pressed="${listenState.mode === "tones"}">Tone patterns</button>
+            <button type="button" class="chip" data-lmode="traps" aria-pressed="${listenState.mode === "traps"}">Sound contrasts</button>
+          </div>
+          <span class="mono small muted">${listenState.right} / ${listenState.total} correct</span>
+        </div>
+        <div class="listen-play-row">
+          <button type="button" class="btn" data-lsay="${esc(q.w.zh)}">${ICON_SOUND} Play audio</button>
+          ${speedRow()}
+        </div>
+        <div class="listen-opts">
+          ${q.opts.map((o) => `<button type="button" class="listen-opt${answered && o.val === q.ans ? " ok" : ""}${answered && o.val === listenState.picked && !isOk ? " no" : ""}" data-lopt="${esc(o.val)}" ${answered ? "disabled" : ""}>${esc(o.label)}</button>`).join("")}
+        </div>
+        ${answered ? `<p class="q-why" style="margin:0;"><b>${isOk ? "Correct!" : "Not quite."}</b> ${esc(q.hint)}</p>` : ""}
+        <div style="display:flex;justify-content:flex-end;">
+          <button type="button" class="btn small ${answered ? "" : "ghost"}" data-lnext>${answered ? "Next word →" : "Skip →"}</button>
+        </div>`;
+      box.querySelector("[data-lsay]").addEventListener("click", (e) => speak(q.w.zh, e.currentTarget));
+      box.querySelectorAll("[data-rate]").forEach((b) => b.addEventListener("click", () => {
+        speechRate = +b.dataset.rate;
+        box.querySelectorAll("[data-rate]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.rate === b.dataset.rate));
+      }));
+      box.querySelectorAll("[data-lmode]").forEach((b) => b.addEventListener("click", () => {
+        listenState.mode = b.dataset.lmode;
+        nextListenQuestion();
+        render();
+      }));
+      box.querySelectorAll("[data-lopt]").forEach((b) => b.addEventListener("click", () => {
+        listenState.picked = b.dataset.lopt;
+        listenState.total++;
+        if (listenState.picked === q.ans) listenState.right++;
+        render();
+      }));
+      box.querySelector("[data-lnext]").addEventListener("click", () => {
+        nextListenQuestion();
+        render();
+        speak(listenState.q.w.zh);
+      });
+    };
+    render();
   }
 
   /* ---------- Chinese Character Writing Page ---------- */

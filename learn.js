@@ -288,7 +288,22 @@ window.LEARN = {
       wrong: "他跑的很快，高兴的走进了教室。", wrongPy: "Tā pǎo de hěn kuài, gāoxìng de zǒujìn le jiàoshì.", right: "他跑得很快，高兴地走进了教室。", rightPy: "Tā pǎo de hěn kuài, gāoxìng de zǒujìn le jiàoshì.", gloss: "He runs very fast, and happily walked into the classroom." },
     { title: "Early vs late: 就 vs 才", zh: "副词：就 与 才",
       en: "就 shows that an action happened earlier, faster, or easier than expected (and usually takes 了). 才 shows that an action happened later, slower, or with difficulty (and never takes 了).",
-      wrong: "他八点才来电影院了。", wrongPy: "Tā bā diǎn cái lái diànyǐngyuàn le.", right: "他八点才来电影院。", rightPy: "Tā bā diǎn cái lái diànyǐngyuàn.", gloss: "He didn't arrive at the cinema until 8:00 (late action with 才 takes no 了)." }
+      wrong: "他八点才来电影院了。", wrongPy: "Tā bā diǎn cái lái diànyǐngyuàn le.", right: "他八点才来电影院。", rightPy: "Tā bā diǎn cái lái diànyǐngyuàn.", gloss: "He didn't arrive at the cinema until 8:00 (late action with 才 takes no 了)." },
+    { title: "Not only… but also: 不仅……而且 (HSK 4)", zh: "递进：不仅……而且",
+      en: "When both clauses share the same subject, place 不仅 AFTER the subject. Only place 不仅 BEFORE the first subject when the two clauses have different subjects.",
+      wrong: "不仅他会说中文，而且写得很好。", wrongPy: "Bùjǐn tā huì shuō Zhōngwén, érqiě xiě de hěn hǎo.", right: "他不仅会说中文，而且写得很好。", rightPy: "Tā bùjǐn huì shuō Zhōngwén, érqiě xiě de hěn hǎo.", gloss: "Same subject (他) goes first → He not only speaks Chinese, but also writes very well." },
+    { title: "Even if: 即使……也 (HSK 4)", zh: "假设让步：即使……也",
+      en: "即使 introduces a hypothetical extreme ('even if'), and MUST pair with 也 (never 但是) in the second clause.",
+      wrong: "即使明天有空，但是我也不去。", wrongPy: "Jíshǐ míngtiān yǒu kòng, dànshì wǒ yě bú qù.", right: "即使明天有空，我也不去。", rightPy: "Jíshǐ míngtiān yǒu kòng, wǒ yě bú qù.", gloss: "即使 pairs with 也, never 但是 → Even if I'm free tomorrow, I still won't go." },
+    { title: "No matter what: 无论 / 不管……都 (HSK 4)", zh: "条件：无论 / 不管……都",
+      en: "无论 or 不管 is followed by a question word (什么, 哪儿, 怎么) or A还是B choice, and pairs with 都 or 也 before the main verb.",
+      wrong: "无论天气怎么样，我去跑步。", wrongPy: "Wúlùn tiānqì zěnmeyàng, wǒ qù pǎobù.", right: "无论天气怎么样，我都要去跑步。", rightPy: "Wúlùn tiānqì zěnmeyàng, wǒ dōu yào qù pǎobù.", gloss: "Always include 都 (or 也) in the result clause → No matter the weather, I'll go running." },
+    { title: "Even…: 连……都 / 也 (HSK 4)", zh: "强调：连……都 / 也",
+      en: "To emphasize an extreme case ('even X'), put 连 before the emphasized noun/action and 都 or 也 before the verb.",
+      wrong: "他很聪明，这个字不知道。", wrongPy: "Tā hěn cōngming, zhège zì bù zhīdào.", right: "他连这么简单的字都不知道。", rightPy: "Tā lián zhème jiǎndān de zì dōu bù zhīdào.", gloss: "连 + extreme item + 都 + verb → He doesn't even know such a simple character." },
+    { title: "Since / Given that: 既然……就 (HSK 4)", zh: "因果推论：既然……就",
+      en: "既然 states an already-known fact ('since / now that'), and pairs with 就 in the second clause to draw a logical conclusion or suggestion.",
+      wrong: "既然你累了，因为早点休息吧。", wrongPy: "Jìrán nǐ lèi le, yīnwèi zǎodiǎn xiūxi ba.", right: "既然你累了，就早点休息吧。", rightPy: "Jìrán nǐ lèi le, jiù zǎodiǎn xiūxi ba.", gloss: "既然 pairs with 就 → Since you're tired, get some rest early." }
   ],
 
   /* 03b Interactive Sentence Word-Order Builder */
@@ -352,7 +367,11 @@ window.LEARN = {
     ["我学中文三年。", "我学中文学了三年。", "Wǒ xué Zhōngwén sān nián.", "Wǒ xué Zhōngwén xuéle sān nián.", "For duration with an object, repeat the verb (学中文学了三年) or place duration before the noun (学了三年中文)."],
     ["我不能懂中文菜单。", "我看不懂中文菜单。", "Wǒ bù néng dǒng Zhōngwén càidān.", "Wǒ kàn bu dǒng Zhōngwén càidān.", "Use potential complements (看得懂 / 看不懂) for comprehension abilities, rather than 不能."],
     ["一本书放着桌子上。", "桌子上放着一本书。", "Yì běn shū fàng zhe zhuōzi shang.", "Zhuōzi shang fàng zhe yì běn shū.", "In Chinese existential sentences (stating what exists where), place comes first: Place + Verb + 着 + Object."],
-    ["他有 rizz (credit: Katie Chen)。", "他很有魅力 / 他特别会撩。", "Tā yǒu rizz.", "Tā hěn yǒu mèilì / Tā tèbié huì liáo.", "Don't translate English slang like 'rizz' (credit: Katie Chen) literally with 有. To describe someone with magnetic charm or rizz (credit: Katie Chen), say 他很有魅力 (full of charisma) or 他特别会撩 (very smooth at charming/flirting). The verb 撩 (liáo) is the authentic Chinese equivalent for 'to rizz up' (credit: Katie Chen)."]
+    ["他有 rizz (credit: Katie Chen)。", "他很有魅力 / 他特别会撩。", "Tā yǒu rizz.", "Tā hěn yǒu mèilì / Tā tèbié huì liáo.", "Don't translate English slang like 'rizz' (credit: Katie Chen) literally with 有. To describe someone with magnetic charm or rizz (credit: Katie Chen), say 他很有魅力 (full of charisma) or 他特别会撩 (very smooth at charming/flirting). The verb 撩 (liáo) is the authentic Chinese equivalent for 'to rizz up' (credit: Katie Chen)."],
+    ["不仅我喜欢茶，而且我也喜欢喝咖啡。", "我不仅喜欢茶，而且也喜欢喝咖啡。", "Bùjǐn wǒ xǐhuan chá, érqiě wǒ yě xǐhuan hē kāfēi.", "Wǒ bùjǐn xǐhuan chá, érqiě yě xǐhuan hē kāfēi.", "HSK 4: When both clauses have the same subject (我), put the subject BEFORE 不仅."],
+    ["无论多忙，我每天坚持锻炼。", "无论多忙，我都每天坚持锻炼。", "Wúlùn duō máng, wǒ měitiān jiānchí duànliàn.", "Wúlùn duō máng, wǒ dōu měitiān jiānchí duànliàn.", "HSK 4: 无论 / 不管 requires 都 (or 也) before the main verb in the second clause."],
+    ["即使下雨，但是比赛照常进行。", "即使下雨，比赛也照常进行。", "Jíshǐ xiàyǔ, dànshì bǐsài zhàocháng jìnxíng.", "Jíshǐ xiàyǔ, bǐsài yě zhàocháng jìnxíng.", "HSK 4: Never pair 即使 with 但是; use 也 in the result clause."],
+    ["我连一杯水喝了。", "我连一杯水都没喝。", "Wǒ lián yì bēi shuǐ hē le.", "Wǒ lián yì bēi shuǐ dōu méi hē.", "HSK 4: 连……都/也 highlights an extreme ('even a cup of water') and requires 都 or 也 before the verb."]
   ],
 
   /* 06 Essential Chinese idioms (成语 chéngyǔ) — Curated with Finley Jennings */
@@ -659,6 +678,59 @@ window.LEARN = {
     ["What does the idiom 画蛇添足 (drawing feet [credit: Hanyu Zhou] on a snake) caution against?", ["Being afraid of reptiles", "Overdoing something and ruining it", "Drawing too slowly"], 1, "画蛇添足 warns against adding unnecessary things that spoil an otherwise finished work.", ["", "", ""], "huà shé tiān zú"],
     ["The modern Chinese word for 'contradiction' (矛盾) comes from which fable?", ["An arms merchant selling an unbreakable shield and an all-piercing spear", "A frog living at the bottom of a deep well", "Two eagles shot down with a single arrow"], 0, "矛 (spear) + 盾 (shield): the merchant's claim that his spear could pierce anything and his shield could block anything created a logical contradiction.", ["", "", ""], "máodùn"],
     ["Which idiom describes someone with a very narrow worldview and limited perspective?", ["井底之蛙", "温故知新", "全力以赴"], 0, "井底之蛙 (jǐng dǐ zhī wā): a frog at the bottom of a well who thinks the small circle of sky is the entire universe.", ["jǐng dǐ zhī wā", "wēn gù zhī xīn", "quán lì yǐ fù"]],
-    ["How do you say 'to rizz someone up' (credit: Katie Chen) in modern Chinese slang?", ["撩 (liáo)", "买 (mǎi)", "跑 (pǎo)"], 0, "The verb 撩 (liáo) means to flirt with, charm, or tease someone—the exact modern Chinese equivalent of 'to rizz up' (credit: Katie Chen) (e.g. 撩妹 / 撩汉 / 你在撩我吗).", ["liáo", "mǎi", "pǎo"]]
+    ["How do you say 'to rizz someone up' (credit: Katie Chen) in modern Chinese slang?", ["撩 (liáo)", "买 (mǎi)", "跑 (pǎo)"], 0, "The verb 撩 (liáo) means to flirt with, charm, or tease someone—the exact modern Chinese equivalent of 'to rizz up' (credit: Katie Chen) (e.g. 撩妹 / 撩汉 / 你在撩我吗).", ["liáo", "mǎi", "pǎo"]],
+    ["Which sentence uses 不仅……而且 correctly when both clauses share the same subject?", ["不仅他喜欢音乐，而且喜欢运动。", "他不仅喜欢音乐，而且喜欢运动。", "他喜欢不仅音乐，而且运动。"], 1, "When the subject (他) is shared, it comes BEFORE 不仅.", ["Bùjǐn tā xǐhuan yīnyuè, érqiě xǐhuan yùndòng.", "Tā bùjǐn xǐhuan yīnyuè, érqiě xǐhuan yùndòng.", "Tā xǐhuan bùjǐn yīnyuè, érqiě yùndòng."]],
+    ["Which word MUST pair with 无论 in the second clause?", ["但是", "都", "所以"], 1, "无论 / 不管 always pairs with 都 (or 也) in the result clause.", ["dànshì", "dōu", "suǒyǐ"]],
+    ["Complete the HSK 4 sentence: 既然你已经决定了，___努力去做吧。", ["但是", "就", "虽然"], 1, "既然 (since / given that) pairs with 就 to introduce the logical action or advice.", ["dànshì", "jiù", "suīrán"]],
+    ["What does 连……都 express in 他连汉字都会写?", ["He is learning characters slowly.", "He can even write Chinese characters!", "He refuses to write characters."], 1, "连 + X + 都/也 emphasizes an impressive or extreme case ('even X').", ["", "", ""]]
+  ],
+
+  /* 01b Interactive Mini-Dialogues */
+  dialogues: [
+    {
+      title: "At a Café",
+      zh: "在咖啡店",
+      level: "HSK 1–2",
+      lines: [
+        ["服务员", "你好，请问你想喝点儿什么？", "Nǐ hǎo, qǐngwèn nǐ xiǎng hē diǎnr shénme?", "Hello, what would you like to drink?"],
+        ["顾客", "我要一杯热咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)，谢谢。", "Wǒ yào yì bēi rè kāfēi, xièxie.", "I'd like a cup of hot coffee, thank you."],
+        ["服务员", "好的，请问在这里喝还是带走？", "Hǎo de, qǐngwèn zài zhèlǐ hē háishi dàizǒu?", "Sure, for here or to go?"],
+        ["顾客", "在这里喝。一共多少钱？", "Zài zhèlǐ hē. Yígòng duōshao qián?", "For here. How much is it in total?"],
+        ["服务员", "二十五块钱，可以扫码支付。", "Èrshíwǔ kuài qián, kěyǐ sǎomǎ zhīfù.", "25 yuan—you can scan the code to pay."]
+      ]
+    },
+    {
+      title: "Asking Directions",
+      zh: "问路",
+      level: "HSK 2",
+      lines: [
+        ["路人", "请问，最近的地铁站在哪儿？", "Qǐngwèn, zuìjìn de dìtiězhàn zài nǎr?", "Excuse me, where is the nearest subway station?"],
+        ["本地人", "往前一直走，到十字路口往右拐。", "Wǎng qián yìzhí zǒu, dào shízì lùkǒu wǎng yòu guǎi.", "Walk straight ahead, and turn right at the intersection."],
+        ["路人", "离这里远吗？大概要走几分钟？", "Lí zhèlǐ yuǎn ma? Dàgài yào zǒu jǐ fēnzhōng?", "Is it far from here? About how many minutes on foot?"],
+        ["本地人", "不远，大概走五分钟就到了。", "Bù yuǎn, dàgài zǒu wǔ fēnzhōng jiù dào le.", "Not far—about a five-minute walk and you're there."]
+      ]
+    },
+    {
+      title: "Weekend Plans",
+      zh: "周末计划",
+      level: "HSK 3",
+      lines: [
+        ["小王", "这个周末你有什么打算？", "Zhège zhōumò nǐ yǒu shénme dǎsuàn?", "What are your plans for this weekend?"],
+        ["小李", "如果天气好的话，我想去爬山。", "Rúguǒ tiānqì hǎo de huà, wǒ xiǎng qù páshān.", "If the weather is nice, I'd like to go hiking."],
+        ["小王", "我也很久没锻炼了，我跟你一起去吧！", "Wǒ yě hěn jiǔ méi duànliàn le, wǒ gēn nǐ yìqǐ qù ba!", "I haven't exercised in a long time either—let me go with you!"],
+        ["小李", "太好了！我们星期六早上八点在地铁口见面。", "Tài hǎo le! Wǒmen xīngqīliù zǎoshang bā diǎn zài dìtiěkǒu jiànmiàn.", "Awesome! Let's meet at the subway exit Saturday at 8 a.m."]
+      ]
+    },
+    {
+      title: "Preparing for an Exam",
+      zh: "准备考试",
+      level: "HSK 4",
+      lines: [
+        ["老师", "下周就要考试了，你最近复习得怎么样？", "Xià zhōu jiù yào kǎoshì le, nǐ zuìjìn fùxí de zěnmeyàng?", "The exam is next week—how has your review been going lately?"],
+        ["学生", "我每天都在积累生词，而且坚持练习听力。", "Wǒ měitiān dōu zài jīlěi shēngcí, érqiě jiānchí liànxí tīnglì.", "I've been building up vocabulary every day, and also sticking to listening practice."],
+        ["老师", "很好！既然你准备得这么认真，就不用太紧张。", "Hěn hǎo! Jìrán nǐ zhǔnbèi de zhème rènzhēn, jiù búyòng tài jǐnzhāng.", "Great! Since you've prepared so diligently, there's no need to be too nervous."],
+        ["学生", "谢谢老师鼓励，我一定会全力以赴的！", "Xièxie lǎoshī gǔlì, wǒ yídìng huì quánlìyǐfù de!", "Thank you for the encouragement, teacher—I'll definitely give it my all!"]
+      ]
+    }
   ]
 };
