@@ -2470,7 +2470,7 @@
           </button>` : ""}`;
     }
     return `
-      <div class="slide-items-grid">
+      <div class="slide-items-grid${slide.items.length === 4 ? " is-2x2" : ""}">
         ${slide.items.map(([itemZh, itemPy, itemEn]) => `
           <button type="button" class="slide-item-btn" data-say="${esc(itemZh)}" title="Listen">
             <span class="slide-item-zh zh" lang="zh-Hans">${esc(itemZh)}</span>

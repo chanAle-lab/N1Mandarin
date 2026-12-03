@@ -1488,6 +1488,12 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
   grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
   gap: var(--space-4);
 }
+.slide-items-grid.is-2x2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 600px) {
+  .slide-items-grid.is-2x2 { grid-template-columns: 1fr; }
+}
 .slide-item-btn {
   display: grid;
   gap: 6px;
