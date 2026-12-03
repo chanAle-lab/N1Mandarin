@@ -16,12 +16,12 @@
     if (/number|classifier/.test(first)) return "Numbers & measures";
     return "Other";
   }
-  const LISTS = { 1: window.HSK1 || [], 2: window.HSK2 || [], 3: window.HSK3 || [], 4: window.HSK4 || [] };
+  const LISTS = { 1: window.HSK1 || [], 2: window.HSK2 || [], 3: window.HSK3 || [], 4: window.HSK4 || [], 5: window.HSK5 || [] };
   const WORDS = [];
   Object.entries(LISTS).forEach(([lv, list]) => list.forEach(([n, zh, py, pos, en]) =>
     WORDS.push({ id: `${lv}-${n}`, lv: +lv, n, zh, py, pos: pos || "phrase", en, group: groupOf(pos) })));
   // Level picker shared by the word list, flashcards and generator
-  const LEVELS = [["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["all", "HSK 1–4"]];
+  const LEVELS = [["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["all", "HSK 1–5"]];
   // "12" (HSK 1 + 2) is kept so generator links made before HSK 3 was added still rebuild the same paper
   const levelName = (l) => l === "12" ? "HSK 1 + 2" : (LEVELS.find((x) => x[0] === l) || LEVELS[0])[1];
   let level = "1";
@@ -1811,9 +1811,9 @@
     setActiveNav("words");
     main.innerHTML = `
       <section class="page-head">
-        <p class="eyebrow">New HSK 3.0 · Levels 1 to 4</p>
+        <p class="eyebrow">New HSK 3.0 · Levels 1 to 5</p>
         <h1>HSK word list <span class="zh">词汇表</span></h1>
-        <p class="lede">All 300 HSK 1, 200 HSK 2, 500 HSK 3 and 1,000 HSK 4 words. Search by characters, pinyin (tone marks optional) or English, or click any character to explore its compound words. Hide the pinyin or meanings to test yourself, then click a covered cell to check it.</p>
+        <p class="lede">All 300 HSK 1, 200 HSK 2, 500 HSK 3, 1,000 HSK 4 and 1,600 HSK 5 words. Search by characters, pinyin (tone marks optional) or English, or click any character to explore its compound words. Hide the pinyin or meanings to test yourself, then click a covered cell to check it.</p>
       </section>
       <div class="words-tools no-print">
         <div class="search-row">
@@ -2424,6 +2424,7 @@
     { id: "hsk2", label: "HSK 2" },
     { id: "hsk3", label: "HSK 3" },
     { id: "hsk4", label: "HSK 4" },
+    { id: "hsk5", label: "HSK 5" },
     { id: "extra", label: "Extras" }
   ];
   const slideState = { level: "hsk1", deckIdx: 0, slideIdx: 0, py: true, en: true, teacher: true, presenter: false, warmup: null };
@@ -2749,13 +2750,13 @@
       <h2>Marking</h2>
       <p>Switch on <b>Answer key</b> and print a second copy for yourself, or show it on the board. Matching letters are fixed, so the student copy and the key always line up.</p>
       <h2>HSK word list and flashcards</h2>
-      <p>The <a href="#/words">word list</a> has all 300 New HSK 3.0 Level 1 words, 200 Level 2 words, 500 Level 3 words and 1,000 Level 4 words. Use the Level buttons to switch between HSK 1, HSK 2, HSK 3, HSK 4 or all four. Hide pinyin or meanings to quiz yourself, press the speaker to hear a word, and tick words you know. <a href="#/flashcards">Flashcards</a> use the same "known" ticks, so you can focus on the words you're still learning.</p>
+      <p>The <a href="#/words">word list</a> has all 300 New HSK 3.0 Level 1 words, 200 Level 2 words, 500 Level 3 words, 1,000 Level 4 words and 1,600 Level 5 words. Use the Level buttons to switch between HSK 1, HSK 2, HSK 3, HSK 4, HSK 5 or all five. Hide pinyin or meanings to quiz yourself, press the speaker to hear a word, and tick words you know. <a href="#/flashcards">Flashcards</a> use the same "known" ticks, so you can focus on the words you're still learning.</p>
       <h2>Pinyin sounds</h2>
       <p>The <a href="#/pinyin">pinyin page</a> splits any syllable into its initial, final and tone, and explains spelling rules like y/w and the dropped dots on ü. Tap a sound in the charts to hear it and see HSK words that use it, or print the chart for the classroom wall.</p>
       <h2>Generating papers</h2>
-      <p>The <a href="#/generate">generator</a> picks words at random from the HSK 1, HSK 2, HSK 3 or HSK 4 list, or all four. Every paper has a code: type the same code with the same settings to rebuild the identical paper, or copy the page link to share it.</p>
+      <p>The <a href="#/generate">generator</a> picks words at random from the HSK 1, HSK 2, HSK 3, HSK 4 or HSK 5 list, or all five. Every paper has a code: type the same code with the same settings to rebuild the identical paper, or copy the page link to share it.</p>
       <h2>Adding worksheets</h2>
-      <p>Worksheet content lives in <code>papers.js</code> and the vocabulary in <code>hsk1.js</code>, <code>hsk2.js</code>, <code>hsk3.js</code> and <code>hsk4.js</code>. Copy an existing paper object, give it a new <code>id</code>, and use the section types <code>tone</code>, <code>match</code>, <code>fill</code>, <code>translate</code>, <code>grid</code> or <code>reading</code>.</p>
+      <p>Worksheet content lives in <code>papers.js</code> and the vocabulary in <code>hsk1.js</code>, <code>hsk2.js</code>, <code>hsk3.js</code>, <code>hsk4.js</code> and <code>hsk5.js</code>. Copy an existing paper object, give it a new <code>id</code>, and use the section types <code>tone</code>, <code>match</code>, <code>fill</code>, <code>translate</code>, <code>grid</code> or <code>reading</code>.</p>
       <h2>Contact</h2>
       <p>Have questions, feedback, or suggestions? Feel free to reach out via email: <a href="mailto:chang8alex8@gmail.com">chang8alex8@gmail.com</a>.</p>
       <p><a class="btn" href="#/papers">See the worksheets</a></p>
