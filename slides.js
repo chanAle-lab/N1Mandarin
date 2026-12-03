@@ -1262,6 +1262,286 @@ window.TEACHER_DECKS = [
     ]
   },
   {
+    id: "elf-02",
+    level: "elf",
+    no: "02",
+    title: "Hebrew-Aramaic Scriptures (39 Books)",
+    zh: "希伯来语及阿拉米语经卷",
+    homework: ["greetings"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Hebrew-Aramaic Scriptures",
+        zh: "圣经新世界译本 · 希伯来语及阿拉米语经卷",
+        tip: "Learn all 39 books of the Hebrew-Aramaic Scriptures in calm groups of 3–4, plus how to look up chapters and verses in class.",
+        teacher: "Tip: 章 (zhāng) = chapter, 节 (jié) = verse! E.g. 创世记 1章 1节.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Books 1–4: The Pentateuch",
+        zh: "摩西五经（一）",
+        tip: "记 (jì) means 'record / account'.",
+        teacher: "Have students tap and repeat each book name twice.",
+        items: [
+          ["创世记", "Chuàngshìjì", "Genesis"],
+          ["出埃及记", "Chū'āijíjì", "Exodus"],
+          ["利未记", "Lìwèijì", "Leviticus"],
+          ["民数记", "Mínshùjì", "Numbers"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 5–8: Law & Early History",
+        zh: "申命记与早期历史",
+        tip: "Notice how 记 (record) appears in all four titles.",
+        teacher: "Practice saying 请打开《约书亚记》 (Please open Joshua).",
+        items: [
+          ["申命记", "Shēnmìngjì", "Deuteronomy"],
+          ["约书亚记", "Yuēshūyàjì", "Joshua"],
+          ["士师记", "Shìshījì", "Judges"],
+          ["路得记", "Lùdéjì", "Ruth"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 9–12: Samuel & Kings",
+        zh: "撒母耳记与列王纪",
+        tip: "上 (shàng) = 1st / First; 下 (xià) = 2nd / Second!",
+        teacher: "Point out 上/下 for two-part Bible books.",
+        items: [
+          ["撒母耳记上", "Sāmǔ'ěrjì Shàng", "1 Samuel"],
+          ["撒母耳记下", "Sāmǔ'ěrjì Xià", "2 Samuel"],
+          ["列王纪上", "Lièwángjì Shàng", "1 Kings"],
+          ["列王纪下", "Lièwángjì Xià", "2 Kings"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 13–16: Chronicles, Ezra & Nehemiah",
+        zh: "历代志、以斯拉记与尼希米记",
+        tip: "Again, 上/下 marks 1 and 2 Chronicles!",
+        teacher: "Drill the pronunciation of 以斯拉记 (Yǐsīlājì).",
+        items: [
+          ["历代志上", "Lìdàizhì Shàng", "1 Chronicles"],
+          ["历代志下", "Lìdàizhì Xià", "2 Chronicles"],
+          ["以斯拉记", "Yǐsīlājì", "Ezra"],
+          ["尼希米记", "Níxīmǐjì", "Nehemiah"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 17–20: Esther, Job, Psalms & Proverbs",
+        zh: "诗歌与智慧书（一）",
+        tip: "诗篇 (Psalms) uses 篇 (piān, 'chapter/poem') instead of 章 when citing a Psalm!",
+        teacher: "Model: 诗篇 83篇 18节 (Psalm 83:18).",
+        items: [
+          ["以斯帖记", "Yǐsītiějì", "Esther"],
+          ["约伯记", "Yuēbójì", "Job"],
+          ["诗篇", "Shīpiān", "Psalms"],
+          ["箴言", "Zhēnyán", "Proverbs"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 21–24: Ecclesiastes, Song, Isaiah, Jeremiah",
+        zh: "智慧书与大先知书（一）",
+        tip: "书 (shū) means 'book', common in prophet books!",
+        teacher: "Practice: 以赛亚书 (Yǐsàiyàshū) and 耶利米书 (Yēlìmǐshū).",
+        items: [
+          ["传道书", "Chuándàoshū", "Ecclesiastes"],
+          ["雅歌", "Yǎgē", "Song of Solomon"],
+          ["以赛亚书", "Yǐsàiyàshū", "Isaiah"],
+          ["耶利米书", "Yēlìmǐshū", "Jeremiah"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 25–28: Lamentations, Ezekiel, Daniel, Hosea",
+        zh: "大先知书与何西阿书",
+        tip: "哀歌 (āigē) = 'songs of sorrow / lamentations'.",
+        teacher: "Ask: 你最喜欢《但以理书》里的哪个故事？",
+        items: [
+          ["耶利米哀歌", "Yēlìmǐ'āigē", "Lamentations"],
+          ["以西结书", "Yǐxījiéshū", "Ezekiel"],
+          ["但以理书", "Dànyǐlǐshū", "Daniel"],
+          ["何西阿书", "Héxī'āshū", "Hosea"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 29–32: Joel, Amos, Obadiah, Jonah",
+        zh: "小先知书（一）",
+        tip: "Short prophetic books—keep the tones crisp!",
+        teacher: "Have students read each name with Pinyin hidden.",
+        items: [
+          ["约珥书", "Yuē'ěrshū", "Joel"],
+          ["阿摩司书", "Āmósīshū", "Amos"],
+          ["俄巴底亚书", "Ébādǐyàshū", "Obadiah"],
+          ["约拿书", "Yuēnáshū", "Jonah"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 33–36: Micah, Nahum, Habakkuk, Zephaniah",
+        zh: "小先知书（二）",
+        tip: "弥迦书 (Míjiāshū) and 哈巴谷书 (Hābāgǔshū) are great tone practice.",
+        teacher: "Practice saying the 4 names smoothly in sequence.",
+        items: [
+          ["弥迦书", "Míjiāshū", "Micah"],
+          ["那鸿书", "Nàhóngshū", "Nahum"],
+          ["哈巴谷书", "Hābāgǔshū", "Habakkuk"],
+          ["西番雅书", "Xīfānyǎshū", "Zephaniah"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Books 37–39: Haggai, Zechariah, Malachi",
+        zh: "小先知书（三）",
+        tip: "The final three books of the Hebrew-Aramaic Scriptures!",
+        teacher: "Celebrate finishing all 39 Hebrew-Aramaic books.",
+        items: [
+          ["哈该书", "Hāgāishū", "Haggai"],
+          ["撒迦利亚书", "Sājiālìyàshū", "Zechariah"],
+          ["玛拉基书", "Mǎlājīshū", "Malachi"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency: Looking Up Scriptures",
+        zh: "阅读流利度：翻阅经文",
+        tip: "Pattern: [Book] 第 [X] 章第 [Y] 节 (Chapter X, Verse Y)!",
+        teacher: "Call out 2–3 random references and have students read them aloud.",
+        items: [
+          ["请打开圣经《创世记》第一章第一节。", "Qǐng dǎkāi Shèngjīng Chuàngshìjì dì-yī zhāng dì-yī jié.", "Please open the Bible to Genesis chapter 1, verse 1."],
+          ["我很喜欢《诗篇》第八十三篇第十八节。", "Wǒ hěn xǐhuan Shīpiān dì-bāshísān piān dì-shíbā jié.", "I really like Psalm 83, verse 18."],
+          ["我们今天一起读《箴言》第三章第五节。", "Wǒmen jīntiān yìqǐ dú Zhēnyán dì-sān zhāng dì-wǔ jié.", "Today let's read Proverbs chapter 3, verse 5 together."]
+        ]
+      }
+    ]
+  },
+  {
+    id: "elf-03",
+    level: "elf",
+    no: "03",
+    title: "Christian Greek Scriptures (27 Books)",
+    zh: "希腊语经卷",
+    homework: ["greetings"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Christian Greek Scriptures",
+        zh: "圣经新世界译本 · 希腊语经卷",
+        tip: "Learn all 27 books of the Christian Greek Scriptures in calm groups of 3–4, plus how to share a verse in conversation.",
+        teacher: "Note: 福音 (fúyīn) = 'Good News / Gospel'; 前书/后书 = 'First/Second Letter' (1 & 2).",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "The Four Gospels",
+        zh: "四福音书",
+        tip: "All four end in 福音 (Gospel / Good News)!",
+        teacher: "Ask: 这四卷福音书里，你最近在读哪一卷？",
+        items: [
+          ["马太福音", "Mǎtài Fúyīn", "Matthew"],
+          ["马可福音", "Mǎkě Fúyīn", "Mark"],
+          ["路加福音", "Lùjiā Fúyīn", "Luke"],
+          ["约翰福音", "Yuēhàn Fúyīn", "John"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Acts, Romans & Corinthians",
+        zh: "使徒行传与保罗书信（一）",
+        tip: "前书 (qiánshū) = 1st / Former letter; 后书 (hòushū) = 2nd / Latter letter.",
+        teacher: "Contrast 哥林多前书 (1 Cor) and 哥林多后书 (2 Cor).",
+        items: [
+          ["使徒行传", "Shǐtú Xíngzhuàn", "Acts"],
+          ["罗马书", "Luómǎshū", "Romans"],
+          ["哥林多前书", "Gēlínduō Qiánshū", "1 Corinthians"],
+          ["哥林多后书", "Gēlínduō Hòushū", "2 Corinthians"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Galatians to Colossians",
+        zh: "保罗书信（二）",
+        tip: "Four letters to early congregations—practice the rhythm!",
+        teacher: "Read each title slowly, then hide Pinyin.",
+        items: [
+          ["加拉太书", "Jiālātàishū", "Galatians"],
+          ["以弗所书", "Yǐfúsuǒshū", "Ephesians"],
+          ["腓立比书", "Féilìbǐshū", "Philippians"],
+          ["歌罗西书", "Gēluóxīshū", "Colossians"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Thessalonians & Timothy",
+        zh: "保罗书信（三）",
+        tip: "Again, 前书 = 1st and 后书 = 2nd!",
+        teacher: "Practice 帖撒罗尼迦前书 (Tiēsāluóníjiā Qiánshū) syllable by syllable.",
+        items: [
+          ["帖撒罗尼迦前书", "Tiēsāluóníjiā Qiánshū", "1 Thessalonians"],
+          ["帖撒罗尼迦后书", "Tiēsāluóníjiā Hòushū", "2 Thessalonians"],
+          ["提摩太前书", "Tímótài Qiánshū", "1 Timothy"],
+          ["提摩太后书", "Tímótài Hòushū", "2 Timothy"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Titus, Philemon, Hebrews & James",
+        zh: "提多书、腓利门书与雅各书",
+        tip: "希伯来书 = Hebrews; 雅各书 = James.",
+        teacher: "Have students pick one book and say 第几章.",
+        items: [
+          ["提多书", "Tíduōshū", "Titus"],
+          ["腓利门书", "Féilìménshū", "Philemon"],
+          ["希伯来书", "Xībóláishū", "Hebrews"],
+          ["雅各书", "Yǎgèshū", "James"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Peter & John's Letters",
+        zh: "彼得与约翰书信",
+        tip: "John's three letters use 一书, 二书, 三书 (1, 2, 3)!",
+        teacher: "Compare 前书/后书 (Peter) vs 一书/二书/三书 (John).",
+        items: [
+          ["彼得前书 / 彼得后书", "Bǐdé Qiánshū / Bǐdé Hòushū", "1 Peter / 2 Peter"],
+          ["约翰一书", "Yuēhàn Yīshū", "1 John"],
+          ["约翰二书", "Yuēhàn Èrshū", "2 John"],
+          ["约翰三书", "Yuēhàn Sānshū", "3 John"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Jude & Revelation",
+        zh: "犹大书与启示录",
+        tip: "启示录 (Qǐshìlù) = Revelation, the final book of the Bible!",
+        teacher: "Celebrate learning all 66 Bible books in Mandarin!",
+        items: [
+          ["犹大书", "Yóudàshū", "Jude"],
+          ["启示录", "Qǐshìlù", "Revelation"]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Sharing a Scripture",
+        zh: "情景对话：一起读经文",
+        tip: "Practice inviting someone to look up and read a favorite verse together!",
+        teacher: "Have pairs choose any Bible book they learned and practice this exchange.",
+        prompt: ["Your Turn", "请看《……》第……章第……节。", "Qǐng kàn... dì-... zhāng dì-... jié.", "Please look at [Book] chapter ..., verse ..."],
+        items: [
+          ["请问，你最喜欢圣经里的哪一卷书？", "Qǐngwèn, nǐ zuì xǐhuan Shèngjīng lǐ de nǎ yì juǎn shū?", "May I ask, which book of the Bible do you like most?", "A"],
+          ["我很喜欢《马太福音》和《启示录》。", "Wǒ hěn xǐhuan Mǎtài Fúyīn hé Qǐshìlù.", "I really like Matthew and Revelation.", "B"],
+          ["太好了！我们可以一起读《启示录》第二十一章第四节吗？", "Tài hǎo le! Wǒmen kěyǐ yìqǐ dú Qǐshìlù dì-èrshíyī zhāng dì-sì jié ma?", "Wonderful! Can we read Revelation chapter 21, verse 4 together?", "A"],
+          ["当然可以！请你先读吧。", "Dāngrán kěyǐ! Qǐng nǐ xiān dú ba.", "Of course! Please go ahead and read first.", "B"]
+        ]
+      }
+    ]
+  },
+  {
     id: "hsk2-01",
     level: "hsk2",
     no: "01",
