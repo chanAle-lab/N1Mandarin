@@ -117,7 +117,7 @@
   /* ---------- Learn (home): a path for English speakers ---------- */
   const L = window.LEARN || { sounds: [], phrases: {}, characters: { types: [], rules: [] }, grammar: [], mistakes: [], idioms: [], quiz: [] };
   const IDIOM_CATS = ["All", "Wisdom & Perspective", "Learning & Perseverance", "Daily Life & Culture", "Strategy & Action"];
-  const learnState = { topic: Object.keys(L.phrases)[0], dlgIdx: 0, dlgPy: true, dlgEn: true, answers: {}, charDeck: null, charPos: 0, charStatus: {}, soundDeck: null, soundPos: 0, soundStatus: {}, grammarPy: true, gramDeck: null, gramPos: 0, gramStatus: {}, mistakesPy: true, fixDeck: null, fixPos: 0, fixStatus: {}, idiomCat: "All", idiomPy: true, idiomDeck: null, idiomPos: 0, idiomStatus: {}, quizPy: false, quizDeck: null, quizPos: 0, quizStatus: {}, sbIdx: 0, sbPicked: [], sbChecked: null, sbShuffled: null };
+  const learnState = { topic: Object.keys(L.phrases)[0], dlgIdx: 0, dlgPy: true, dlgEn: true, wcIdx: 0, wcPy: true, answers: {}, charDeck: null, charPos: 0, charStatus: {}, soundDeck: null, soundPos: 0, soundStatus: {}, grammarPy: true, gramDeck: null, gramPos: 0, gramStatus: {}, mistakesPy: true, fixDeck: null, fixPos: 0, fixStatus: {}, idiomCat: "All", idiomPy: true, idiomDeck: null, idiomPos: 0, idiomStatus: {}, quizPy: false, quizDeck: null, quizPos: 0, quizStatus: {}, sbIdx: 0, sbPicked: [], sbChecked: null, sbShuffled: null };
   if (store.learn && typeof store.learn === "object") {
     const sl = store.learn;
     ["answers", "charDeck", "charPos", "charStatus", "soundDeck", "soundPos", "soundStatus", "gramDeck", "gramPos", "gramStatus", "fixDeck", "fixPos", "fixStatus", "idiomCat", "idiomDeck", "idiomPos", "idiomStatus", "quizDeck", "quizPos", "quizStatus"].forEach((k) => {
@@ -426,6 +426,7 @@
                 `).join("")}
               </div>
             </div>
+            <div class="wc-box${learnState.wcPy ? "" : " hide-py"}" data-wc>${wordCloudHtml()}</div>
           ` : ""}
           ${further([`<a href="#/write">Writing studio: Interactive Tian Zi Ge pad & stroke rules</a>`, paperLink("characters"), paperLink("characters-2"), paperLink("characters-hsk2"), paperLink("characters-hsk3"), paperLink("liushu")])}
         </div>
@@ -609,6 +610,7 @@
     }));
     wireFlips();
     wireDialogues();
+    wireWordClouds();
     wireDailyChallenge();
     wireLiushu();
     wireGrammar();
@@ -800,6 +802,67 @@
     if (nxt) nxt.addEventListener("click", () => { dailyState.pos++; redraw(); });
     const rty = panel.querySelector("[data-daily-retry]");
     if (rty) rty.addEventListener("click", () => { dailyState.pos = 0; dailyState.answers = {}; redraw(); });
+  }
+
+  /* ---------- Visual Root Word Clouds (Section 02) ---------- */
+  function wordCloudHtml() {
+    const clouds = L.wordClouds || [];
+    if (!clouds.length) return "";
+    const idx = ((learnState.wcIdx % clouds.length) + clouds.length) % clouds.length;
+    const wc = clouds[idx];
+    const totalMatches = WORDS.filter((w) => w.zh.includes(wc.root)).length;
+    const leftSpokes = wc.spokes.slice(0, 3);
+    const rightSpokes = wc.spokes.slice(3, 6);
+    const spokeBtn = ([zhW, pyW, enW]) => `
+      <button type="button" class="wc-spoke" data-say="${esc(zhW)}" title="Listen to ${esc(zhW)}">
+        <span class="wc-spoke-zh zh" lang="zh-Hans">${esc(zhW)}</span>
+        <span class="wc-py lat">${esc(pyW)}</span>
+        <span class="wc-spoke-en">${esc(enW)}</span>
+      </button>`;
+    return `
+      <div class="wc-head">
+        <div>
+          <h3>Root Word Clouds <span class="zh">汉字词云</span></h3>
+          <p class="muted small" style="margin:2px 0 0;">See how one root character branches into everyday words. Tap any bubble to hear it.</p>
+        </div>
+        <button type="button" class="chip" data-wc-py aria-pressed="${learnState.wcPy}">${learnState.wcPy ? "Hide Pinyin" : "Show Pinyin"}</button>
+      </div>
+      <div class="chip-row" role="tablist" aria-label="Word cloud root" style="margin:0;">
+        ${clouds.map((c, i) => `<button type="button" class="chip" data-wc-pick="${i}" aria-pressed="${i === idx}"><span class="zh" lang="zh-Hans">${esc(c.root)}</span> <span class="wc-py lat">${esc(c.py)}</span></button>`).join("")}
+      </div>
+      <p class="muted small" style="margin:0;">${esc(wc.note)}</p>
+      <div class="wc-stage">
+        <div class="wc-col">${leftSpokes.map(spokeBtn).join("")}</div>
+        <button type="button" class="wc-center" data-say="${esc(wc.root)}" title="Listen to ${esc(wc.root)}">
+          <span class="wc-center-zh zh" lang="zh-Hans">${esc(wc.root)}</span>
+          <span class="wc-py lat">${esc(wc.py)}</span>
+          <span class="wc-center-en">${esc(wc.en)}</span>
+        </button>
+        <div class="wc-col">${rightSpokes.map(spokeBtn).join("")}</div>
+      </div>
+      <div class="wc-foot">
+        <a class="link" href="#/words?q=${encodeURIComponent(wc.root)}">Explore all ${totalMatches} HSK 1–4 words with "${esc(wc.root)}" →</a>
+      </div>`;
+  }
+
+  function wireWordClouds() {
+    const box = main.querySelector("[data-wc]");
+    if (!box) return;
+    const redraw = () => {
+      box.classList.toggle("hide-py", !learnState.wcPy);
+      box.innerHTML = wordCloudHtml();
+      wireSpeak(box);
+      wireWordClouds();
+    };
+    box.querySelectorAll("[data-wc-pick]").forEach((b) => b.addEventListener("click", () => {
+      learnState.wcIdx = +b.dataset.wcPick;
+      redraw();
+    }));
+    const pyBtn = box.querySelector("[data-wc-py]");
+    if (pyBtn) pyBtn.addEventListener("click", () => {
+      learnState.wcPy = !learnState.wcPy;
+      redraw();
+    });
   }
 
   function mistakesSectionHtml() {

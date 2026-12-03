@@ -732,5 +732,93 @@ window.LEARN = {
         ["学生", "谢谢老师鼓励，我一定会全力以赴的！", "Xièxie lǎoshī gǔlì, wǒ yídìng huì quánlìyǐfù de!", "Thank you for the encouragement, teacher—I'll definitely give it my all!"]
       ]
     }
+  ],
+
+  /* 02b Visual Root Word Clouds (from classroom teaching slides) */
+  wordClouds: [
+    {
+      root: "打", py: "dǎ", en: "to hit / take action",
+      note: "None of these involve literally hitting something—they all carry the idea of sending force or action.",
+      spokes: [
+        ["打电话", "dǎ diànhuà", "make a phone call"],
+        ["打字", "dǎzì", "to type"],
+        ["打雷", "dǎléi", "thunder / storm"],
+        ["打针", "dǎzhēn", "get an injection"],
+        ["打印", "dǎyìn", "to print"],
+        ["打折", "dǎzhé", "give a discount"]
+      ]
+    },
+    {
+      root: "电", py: "diàn", en: "electricity",
+      note: "Once you know 电 means electricity, modern tech vocabulary clicks into place instantly.",
+      spokes: [
+        ["电脑", "diànnǎo", "computer (electric brain)"],
+        ["电视", "diànshì", "television (electric vision)"],
+        ["电影", "diànyǐng", "movie (electric shadow)"],
+        ["电影院", "diànyǐngyuàn", "cinema"],
+        ["电话", "diànhuà", "telephone (electric speech)"],
+        ["电动车", "diàndòngchē", "e-bike / EV"]
+      ]
+    },
+    {
+      root: "有", py: "yǒu", en: "have / there is",
+      note: "Combine 有 with measure or time words to express 'some', 'a bit', or 'something's up'.",
+      spokes: [
+        ["有的", "yǒude", "some (of them)"],
+        ["有些", "yǒuxiē", "some / a few"],
+        ["有点儿", "yǒudiǎnr", "a little bit (too...)"],
+        ["有事", "yǒushì", "something's up / busy"],
+        ["没有", "méiyǒu", "don't have / there isn't"],
+        ["有趣", "yǒuqù", "interesting / fun"]
+      ]
+    },
+    {
+      root: "这", py: "zhè", en: "this",
+      note: "Attach place, measure, or direction suffixes to point to anything nearby.",
+      spokes: [
+        ["这里", "zhèlǐ", "here"],
+        ["这儿", "zhèr", "here (colloquial)"],
+        ["这些", "zhèxiē", "these"],
+        ["这边", "zhèbiān", "this way / this side"],
+        ["这个", "zhège", "this one"],
+        ["这样", "zhèyàng", "this way / like this"]
+      ]
+    },
+    {
+      root: "那", py: "nà", en: "that",
+      note: "Mirror image of 这 (this): swap 这 for 那 to point to things further away.",
+      spokes: [
+        ["那里", "nàlǐ", "there"],
+        ["那儿", "nàr", "there (colloquial)"],
+        ["那些", "nàxiē", "those"],
+        ["那边", "nàbiān", "over there"],
+        ["那个", "nàge", "that one"],
+        ["那样", "nàyàng", "like that"]
+      ]
+    },
+    {
+      root: "下", py: "xià", en: "down / next / finish",
+      note: "下 covers downward motion (rain), finishing work/class, and coming next.",
+      spokes: [
+        ["下雨", "xiàyǔ", "to rain"],
+        ["下雪", "xiàxuě", "to snow"],
+        ["下班", "xiàbān", "get off work"],
+        ["下课", "xiàkè", "finish class"],
+        ["下午", "xiàwǔ", "afternoon"],
+        ["下面", "xiàmiàn", "below / underneath"]
+      ]
+    },
+    {
+      root: "天", py: "tiān", en: "day / sky / weather",
+      note: "On its own 天 means sky or day—and it powers all four seasons and weather words.",
+      spokes: [
+        ["今天", "jīntiān", "today"],
+        ["明天", "míngtiān", "tomorrow"],
+        ["春天", "chūntiān", "spring"],
+        ["夏天", "xiàtiān", "summer"],
+        ["秋天", "qiūtiān", "autumn"],
+        ["天气", "tiānqì", "weather"]
+      ]
+    }
   ]
 };
