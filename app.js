@@ -426,7 +426,6 @@
                 `).join("")}
               </div>
             </div>
-            <div class="wc-box${learnState.wcPy ? "" : " hide-py"}" data-wc>${wordCloudHtml()}</div>
           ` : ""}
           ${further([`<a href="#/write">Writing studio: Interactive Tian Zi Ge pad & stroke rules</a>`, paperLink("characters"), paperLink("characters-2"), paperLink("characters-hsk2"), paperLink("characters-hsk3"), paperLink("liushu")])}
         </div>
@@ -610,7 +609,6 @@
     }));
     wireFlips();
     wireDialogues();
-    wireWordClouds();
     wireDailyChallenge();
     wireLiushu();
     wireGrammar();
@@ -841,18 +839,18 @@
         <div class="wc-col">${rightSpokes.map(spokeBtn).join("")}</div>
       </div>
       <div class="wc-foot">
-        <a class="link" href="#/words?q=${encodeURIComponent(wc.root)}">Explore all ${totalMatches} HSK 1–4 words with "${esc(wc.root)}" →</a>
+        <button type="button" class="link" data-wc-filter="${esc(wc.root)}">Filter HSK 1–4 table to all ${totalMatches} words with "${esc(wc.root)}" →</button>
       </div>`;
   }
 
-  function wireWordClouds() {
+  function wireWordClouds(onFilterRoot) {
     const box = main.querySelector("[data-wc]");
     if (!box) return;
     const redraw = () => {
       box.classList.toggle("hide-py", !learnState.wcPy);
       box.innerHTML = wordCloudHtml();
       wireSpeak(box);
-      wireWordClouds();
+      wireWordClouds(onFilterRoot);
     };
     box.querySelectorAll("[data-wc-pick]").forEach((b) => b.addEventListener("click", () => {
       learnState.wcIdx = +b.dataset.wcPick;
@@ -863,6 +861,8 @@
       learnState.wcPy = !learnState.wcPy;
       redraw();
     });
+    const flt = box.querySelector("[data-wc-filter]");
+    if (flt && onFilterRoot) flt.addEventListener("click", () => onFilterRoot(flt.dataset.wcFilter));
   }
 
   function mistakesSectionHtml() {
@@ -1506,7 +1506,7 @@
   }
 
   /* ---------- Word list ---------- */
-  const wl = { q: "", group: "All", hidePy: false, hideEn: false, onlyLearning: false, drawOpen: false, drawStrokes: [], exploreChar: "" };
+  const wl = { q: "", group: "All", hidePy: false, hideEn: false, onlyLearning: false, drawOpen: false, drawStrokes: [], wcOpen: false, exploreChar: "" };
 
   /* ---------- Draw-to-lookup handwriting recognizer ---------- */
   let CHAR_TEMPLATES = null;
@@ -1819,6 +1819,7 @@
         <div class="search-row">
           <label class="search"><span class="sr">Search words</span><input type="search" placeholder="Search 爱, ai, love…" value="${esc(wl.q)}" data-wsearch /></label>
           <button class="btn small ghost draw-toggle-btn" type="button" data-draw-toggle aria-expanded="${wl.drawOpen}">✍ Draw character</button>
+          <button class="btn small ghost draw-toggle-btn" type="button" data-wc-toggle aria-expanded="${wl.wcOpen}">☁ Word clouds</button>
         </div>
         <div class="toggles">
           <label class="switch"><input type="checkbox" data-w="hidePy" ${wl.hidePy ? "checked" : ""}/> <span>Hide pinyin</span></label>
@@ -1848,6 +1849,7 @@
           </div>
         </div>
       </section>
+      <section class="wc-box no-print${learnState.wcPy ? "" : " hide-py"}" data-wc ${wl.wcOpen ? "" : "hidden"}>${wl.wcOpen ? wordCloudHtml() : ""}</section>
       <section class="char-explorer-panel no-print" data-char-explorer ${wl.exploreChar ? "" : "hidden"}>${wl.exploreChar ? charExplorerHtml(wl.exploreChar) : ""}</section>
       <div class="no-print">${levelRow("data-wlevel")}${chipRow("Type", GROUPS, wl.group, "data-group")}</div>
       <p class="count no-print" data-count></p>
@@ -2052,6 +2054,37 @@
       ensureCharTemplates();
       renderDrawPad();
       updateDrawMatches();
+    }
+
+    /* Word clouds toggle */
+    const wcToggle = main.querySelector("[data-wc-toggle]");
+    const wcPanel = main.querySelector("[data-wc]");
+    const filterByRoot = (ch) => {
+      wl.q = ch;
+      const searchInput = main.querySelector("[data-wsearch]");
+      if (searchInput) searchInput.value = ch;
+      if (!levelWords().some(wordMatches) && level !== "all") {
+        level = "all";
+        main.querySelectorAll("[data-wlevel]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.wlevel === "all"));
+      }
+      openExplorer(ch);
+      refresh();
+    };
+    if (wcToggle && wcPanel) {
+      wcToggle.addEventListener("click", () => {
+        wl.wcOpen = !wl.wcOpen;
+        wcPanel.hidden = !wl.wcOpen;
+        wcToggle.setAttribute("aria-expanded", String(wl.wcOpen));
+        if (wl.wcOpen) {
+          wcPanel.innerHTML = wordCloudHtml();
+          wireSpeak(wcPanel);
+          wireWordClouds(filterByRoot);
+        }
+      });
+      if (wl.wcOpen) {
+        wireSpeak(wcPanel);
+        wireWordClouds(filterByRoot);
+      }
     }
 
     wireRows(); updateCount();

@@ -1471,9 +1471,9 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
   flex-wrap: wrap;
 }
 
-/* Visual Root Word Clouds (Section 02) */
+/* Visual Root Word Clouds (HSK Words) */
 .wc-box {
-  margin-top: var(--space-8);
+  margin: 0 0 var(--space-5);
   background: var(--color-surface);
   border: 1px solid var(--color-line);
   border-radius: var(--radius);
@@ -1481,6 +1481,7 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
   display: grid;
   gap: var(--space-4);
 }
+.wc-box[hidden] { display: none; }
 .wc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); flex-wrap: wrap; }
 .wc-head h3 { font-size: var(--text-lg); font-weight: 700; margin: 0; }
 .wc-head h3 .zh { color: var(--color-accent); margin-left: var(--space-2); font-weight: 400; }
