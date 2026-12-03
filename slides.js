@@ -1260,5 +1260,862 @@ window.TEACHER_DECKS = [
         ]
       }
     ]
+  },
+  {
+    id: "hsk2-01",
+    level: "hsk2",
+    no: "01",
+    title: "Introductions, Family & Politeness",
+    zh: "自我介绍、家人与礼貌",
+    homework: ["greetings"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Stepping Up to HSK 2",
+        zh: "礼貌交流与家庭",
+        tip: "Today's goal: introduce yourself formally with surname, talk about extended family, and ask for help politely.",
+        teacher: "Remind students that HSK 2 builds conversational depth—encourage full sentences and natural reactions like 啊! and 不好意思.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Names & Introducing Yourself",
+        zh: "姓、姓名与介绍",
+        tip: "Use 姓 (xìng) for surname ('I am surnamed...') and 姓名 (xìngmíng) on forms for full name.",
+        teacher: "Model: 我姓张，我来介绍一下我自己。",
+        items: [
+          ["姓", "xìng", "surname / to be surnamed"],
+          ["姓名", "xìngmíng", "full name"],
+          ["介绍", "jièshào", "to introduce"],
+          ["自己", "zìjǐ", "oneself"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Extended Family",
+        zh: "爷爷、奶奶与夫妻",
+        tip: "爷爷 and 奶奶 are paternal grandparents; 丈夫 and 妻子 are husband and wife.",
+        teacher: "Have students share one fact about a family member using 姓 or 在.",
+        items: [
+          ["爷爷", "yéye", "grandfather"],
+          ["奶奶", "nǎinai", "grandmother"],
+          ["丈夫", "zhàngfu", "husband"],
+          ["妻子", "qīzi", "wife"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Kids & Polite Counter",
+        zh: "孩子与“位”",
+        tip: "位 (wèi) is the polite measure word for people: 这位先生 (this gentleman), 那位老师 (that teacher).",
+        teacher: "Contrast 个 (general) vs 位 (polite) for people.",
+        items: [
+          ["男孩儿", "nánháir", "boy"],
+          ["女孩儿", "nǚháir", "girl"],
+          ["小孩儿", "xiǎoháir", "little kid"],
+          ["位", "wèi", "measure word for people (polite)"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Polite Requests & Help",
+        zh: "请人帮忙",
+        tip: "不好意思 (bù hǎoyìsi) is softer than 对不起—perfect for 'Excuse me...' or 'Sorry to bother you'.",
+        teacher: "Contrast 帮 (help + person: 帮我) vs 帮忙 (help out, no object after 帮忙).",
+        items: [
+          ["不好意思", "bù hǎoyìsi", "excuse me / embarrassed"],
+          ["帮", "bāng", "to help (someone)"],
+          ["帮忙", "bāngmáng", "to help out"],
+          ["告诉", "gàosu", "to tell"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Celebrations & Reactions",
+        zh: "生日快乐与语气词",
+        tip: "啊 (a) adds warmth and natural emotion—don't be afraid to use it!",
+        teacher: "Practice singing or saying 生日快乐！ and reacting with 啊，真的吗？",
+        items: [
+          ["啊", "a", "ah, oh (particle)"],
+          ["快乐", "kuàilè", "happy / joyful"],
+          ["生日", "shēngrì", "birthday"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Read smoothly with natural pauses—hide Pinyin on the second pass!",
+        teacher: "Have students read aloud in chorus, then call on pairs.",
+        items: [
+          ["不好意思，请问这位老师姓什么？", "Bù hǎoyìsi, qǐngwèn zhè wèi lǎoshī xìng shénme?", "Excuse me, may I ask this teacher's surname?"],
+          ["今天是我奶奶的生日，我们祝她生日快乐！", "Jīntiān shì wǒ nǎinai de shēngrì, wǒmen zhù tā shēngrì kuàilè!", "Today is my grandma's birthday; we wish her a happy birthday!"],
+          ["请帮我告诉那个男孩儿，我自己回去。", "Qǐng bāng wǒ gàosu nàge nánháir, wǒ zìjǐ huíqù.", "Please help me tell that boy I'm going back myself."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Introducing Someone",
+        zh: "情景对话：介绍朋友",
+        tip: "Practice introducing a classmate to the rest of the table.",
+        teacher: "Put students in groups of 3 so A introduces B to C.",
+        prompt: ["Your Turn", "我来介绍一下，这位是……，他/她姓……", "Wǒ lái jièshào yíxià, zhè wèi shì..., tā xìng...", "Let me introduce—this is..., their surname is..."],
+        items: [
+          ["不好意思，请问您贵姓？", "Bù hǎoyìsi, qǐngwèn nín guìxìng?", "Excuse me, may I ask your surname?", "A"],
+          ["我姓王。我来介绍一下，这是我妻子。", "Wǒ xìng Wáng. Wǒ lái jièshào yíxià, zhè shì wǒ qīzi.", "My surname is Wang. Let me introduce—this is my wife.", "B"],
+          ["啊，王太太您好！明天是我爷爷的生日。", "À, Wáng tàitai nín hǎo! Míngtiān shì wǒ yéye de shēngrì.", "Oh, hello Mrs. Wang! Tomorrow is my grandpa's birthday.", "A"],
+          ["祝您爷爷生日快乐！需要帮忙就告诉我们。", "Zhù nín yéye shēngrì kuàilè! Xūyào bāngmáng jiù gàosu wǒmen.", "Happy birthday to your grandpa! Tell us if you need help.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk2-02",
+    level: "hsk2",
+    no: "02",
+    title: "Classroom, Study & Exams",
+    zh: "课堂、学习与考试",
+    homework: ["characters"],
+    slides: [
+      {
+        kind: "intro",
+        title: "In the Classroom",
+        zh: "课堂与考试",
+        tip: "Today's goal: talk about classes, school supplies, preparing for tests, and remembering new words.",
+        teacher: "Encourage students to actually use 懂 / 记得 / 忘了 during class!",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Class & School",
+        zh: "班级、教室与开学",
+        tip: "开学 (kāixué) literally means 'open school'—when the new term begins!",
+        teacher: "Ask: 你们班有多少名学生？",
+        items: [
+          ["班", "bān", "class / team"],
+          ["教室", "jiàoshì", "classroom"],
+          ["高中", "gāozhōng", "high school"],
+          ["开学", "kāixué", "school starts"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "School Supplies",
+        zh: "文具与词语",
+        tip: "Note: 本 (běn) is for books; 本子 (běnzi) is a notebook!",
+        teacher: "Hold up a pen, notebook, and bag to elicit 笔, 本子, 书包.",
+        items: [
+          ["笔", "bǐ", "pen"],
+          ["本子", "běnzi", "notebook"],
+          ["书包", "shūbāo", "backpack / schoolbag"],
+          ["词", "cí", "word / term"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Teaching & Starting",
+        zh: "教书与准备",
+        tip: "教 (jiāo, 1st tone) = to teach. 准备 (zhǔnbèi) = prepare or plan to.",
+        teacher: "Ask: 你们准备好上课了吗？",
+        items: [
+          ["教", "jiāo", "to teach"],
+          ["开始", "kāishǐ", "to start / beginning"],
+          ["准备", "zhǔnbèi", "to prepare"],
+          ["完", "wán", "to finish"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Exams & Questions",
+        zh: "考试与听懂",
+        tip: "考 (kǎo) is the verb 'take/give a test'; 考试 (kǎoshì) is 'exam'.",
+        teacher: "Ask after explaining: 这个题你们听懂了吗？",
+        items: [
+          ["考", "kǎo", "to test / take an exam"],
+          ["考试", "kǎoshì", "exam"],
+          ["题", "tí", "question / problem"],
+          ["懂", "dǒng", "to understand"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Memory & Accuracy",
+        zh: "记得、忘记与对错",
+        tip: "名 (míng) is a measure word for students/members: 三名学生.",
+        teacher: "Practice: 我记得这个词！ / 我忘了！ / 你写错了。",
+        items: [
+          ["记得", "jìde", "to remember"],
+          ["忘", "wàng", "to forget"],
+          ["错", "cuò", "wrong / mistaken"],
+          ["名", "míng", "measure word for people"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Notice 完 after a verb means 'finished doing': 写完, 考完.",
+        teacher: "Toggle Pinyin OFF for the second reading.",
+        items: [
+          ["开学了，我们班有二十名高中学生。", "Kāixué le, wǒmen bān yǒu èrshí míng gāozhōng xuésheng.", "School has started; our class has twenty high school students."],
+          ["老师教的新词我都记得，一个也没忘。", "Lǎoshī jiāo de xīn cí wǒ dōu jìde, yí ge yě méi wàng.", "I remember all the new words the teacher taught—didn't forget a single one."],
+          ["明天的考试我已经准备好了，这些题我都懂。", "Míngtiān de kǎoshì wǒ yǐjīng zhǔnbèi hǎo le, zhèxiē tí wǒ dōu dǒng.", "I'm ready for tomorrow's exam; I understand all these questions."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Before an Exam",
+        zh: "情景对话：准备考试",
+        tip: "Ask a partner how they prepare for tests and whether they finished studying.",
+        teacher: "Pairs ask each other: 你准备好了吗？你觉得难不难？",
+        prompt: ["Your Turn", "你准备好了吗？ / 这个题你懂吗？", "Nǐ zhǔnbèi hǎo le ma? / Zhège tí nǐ dǒng ma?", "Are you ready? / Do you understand this question?"],
+        items: [
+          ["书包里怎么没有本子和笔？", "Shūbāo lǐ zěnme méiyǒu běnzi hé bǐ?", "How come there's no notebook or pen in your bag?", "A"],
+          ["糟糕，我忘了！今天教室里有考试吗？", "Zāogāo, wǒ wàng le! Jīntiān jiàoshì lǐ yǒu kǎoshì ma?", "Oh no, I forgot! Is there an exam in the classroom today?", "B"],
+          ["有啊，十点开始考！不过别急，我有两支笔。", "Yǒu a, shí diǎn kāishǐ kǎo! Búguò bié jí, wǒ yǒu liǎng zhī bǐ.", "Yes, it starts at 10! Don't worry though, I have two pens.", "A"],
+          ["太谢谢你了！这几个题我写完了，应该没错。", "Tài xièxie nǐ le! Zhè jǐ ge tí wǒ xiě wán le, yīnggāi méi cuò.", "Thank you so much! I finished these questions—should be right.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk2-03",
+    level: "hsk2",
+    no: "03",
+    title: "Colors, Clothes & Hobbies",
+    zh: "颜色、衣服与爱好",
+    homework: ["food-drink"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Colors, Style & Free Time",
+        zh: "颜色、爱好与茶饮",
+        tip: "Today's goal: describe colors and personal items, share your hobbies, and order tea or coffee.",
+        teacher: "Colors + 色 (sè) are super easy to combine with clothes and objects!",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Colors",
+        zh: "颜色",
+        tip: "Put 的 after a color before a noun: 白色的衣服, 红色的包.",
+        teacher: "Point to items around the room and ask 这是什么颜色？",
+        items: [
+          ["颜色", "yánsè", "color"],
+          ["白色", "báisè", "white"],
+          ["黑色", "hēisè", "black"],
+          ["红色 / 绿色", "hóngsè / lǜsè", "red / green"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Things You Wear & Carry",
+        zh: "裤子、手表与包",
+        tip: "Watch the measure word for pants: 一条裤子!",
+        teacher: "Have students describe one thing they have with a color + item.",
+        items: [
+          ["裤子", "kùzi", "pants"],
+          ["手表", "shǒubiǎo", "wristwatch"],
+          ["包", "bāo", "bag / to wrap"],
+          ["长", "cháng", "long"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Hobbies & Joy",
+        zh: "爱好、画画与跳舞",
+        tip: "爱好 (àihào) can be a noun ('hobby') or a verb ('to be fond of').",
+        teacher: "Ask 3 students: 你的爱好是什么？",
+        items: [
+          ["爱好", "àihào", "hobby"],
+          ["画", "huà", "to draw / painting"],
+          ["跳舞", "tiàowǔ", "to dance"],
+          ["笑", "xiào", "to laugh / smile"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Cafe Drinks",
+        zh: "茶与咖啡",
+        tip: "In Chinese, black tea is literally 'red tea' (红茶) because of the color of the brew!",
+        teacher: "Poll the class: 咖啡, 奶茶, 红茶, or 绿茶?",
+        items: [
+          ["咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)", "kāfēi", "coffee"],
+          ["奶茶", "nǎichá", "milk tea"],
+          ["红茶", "hóngchá", "black tea"],
+          ["绿茶", "lǜchá", "green tea"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Giving Feedback",
+        zh: "有意思与不错",
+        tip: "不错 (búcuò) literally means 'not wrong' = 'pretty good / nice!'",
+        teacher: "Practice reacting: 这个不错！ / 很有意思！ / 没意思。",
+        items: [
+          ["有意思", "yǒu yìsi", "interesting / fun"],
+          ["没意思", "méi yìsi", "boring"],
+          ["不错", "búcuò", "pretty good / not bad"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass to test color & hobby characters!",
+        teacher: "Have students read aloud and translate.",
+        items: [
+          ["我喜欢穿黑色的裤子，拿白色的包。", "Wǒ xǐhuan chuān hēisè de kùzi, ná báisè de bāo.", "I like wearing black pants and carrying a white bag."],
+          ["姐姐的爱好是画画和跳舞，她的画很不错。", "Jiějie de àihào shì huàhuà hé tiàowǔ, tā de huà hěn búcuò.", "My older sister's hobbies are drawing and dancing; her paintings are pretty good."],
+          ["我们一边喝奶茶一边说话，真有意思！", "Wǒmen yìbiān hē nǎichá yìbiān shuōhuà, zhēn yǒu yìsi!", "We drink milk tea while chatting—so interesting!"]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Hobbies & Drinks",
+        zh: "情景对话：聊爱好与喝茶",
+        tip: "Ask a classmate about their hobbies and favorite cafe drink!",
+        teacher: "Pairs chat for 90 seconds using 你的爱好是什么？ and 你喜欢喝什么？",
+        prompt: ["Your Turn", "你的爱好是什么？ / 你觉得……有意思吗？", "Nǐ de àihào shì shénme? / Nǐ juéde... yǒu yìsi ma?", "What's your hobby? / Do you find ... interesting?"],
+        items: [
+          ["你喜欢什么颜色？", "Nǐ xǐhuan shénme yánsè?", "What color do you like?", "A"],
+          ["我最喜欢绿色和红色。你的爱好是什么？", "Wǒ zuì xǐhuan lǜsè hé hóngsè. Nǐ de àihào shì shénme?", "I like green and red most. What's your hobby?", "B"],
+          ["我喜欢画画，我觉得很有意思！", "Wǒ xǐhuan huàhuà, wǒ juéde hěn yǒu yìsi!", "I like drawing; I find it really interesting!", "A"],
+          ["不错啊！走，我请你喝杯奶茶或绿茶！", "Búcuò a! Zǒu, wǒ qǐng nǐ hē bēi nǎichá huò lǜchá!", "Nice! Come on, let me treat you to milk tea or green tea!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk2-04",
+    level: "hsk2",
+    no: "04",
+    title: "Sports, Body & Health",
+    zh: "运动、身体与健康",
+    homework: ["directions"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Staying Active & Healthy",
+        zh: "运动与身体健康",
+        tip: "Today's goal: talk about sports you play, parts of the body, and what to say when something hurts.",
+        teacher: "Notice how 踢 (kick) goes with 足球, while 打 (hit) goes with 篮球!",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Exercise & Running",
+        zh: "运动与跑步",
+        tip: "跑步 (pǎobù) = 'run-step' = jogging/running.",
+        teacher: "Ask: 你每天运动吗？你喜欢跑步还是踢足球？",
+        items: [
+          ["运动", "yùndòng", "to exercise / sports"],
+          ["跑", "pǎo", "to run"],
+          ["跑步", "pǎobù", "to jog / run"],
+          ["踢", "tī", "to kick"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Ball Sports & Swimming",
+        zh: "球类与游泳",
+        tip: "球 (qiú) means ball: 足球 (foot-ball), 篮球 (basket-ball).",
+        teacher: "Remind students: 打篮球 (play basketball) vs 踢足球 (play soccer).",
+        items: [
+          ["球", "qiú", "ball"],
+          ["篮球", "lánqiú", "basketball"],
+          ["足球", "zúqiú", "soccer / football"],
+          ["游 / 游泳", "yóu / yóuyǒng", "to swim"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Body & Height",
+        zh: "身体、头、眼、手",
+        tip: "个子 (gèzi) = stature/height: 他个子很高 (He is tall).",
+        teacher: "Point to 头, 眼睛, 手 as the class says each word.",
+        items: [
+          ["身体", "shēntǐ", "body / health"],
+          ["头 / 眼睛 / 手", "tóu / yǎnjing / shǒu", "head / eye / hand"],
+          ["个子", "gèzi", "height / stature"],
+          ["高", "gāo", "tall / high"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Feelings, Pain & Medicine",
+        zh: "累、舒服、疼与药",
+        tip: "Body part + 疼 = '[Body part] hurts': 我头疼 (My head hurts).",
+        teacher: "Point out 洗手间 literally means 'wash-hand room'!",
+        items: [
+          ["累 / 舒服", "lèi / shūfu", "tired / comfortable"],
+          ["疼", "téng", "painful / sore"],
+          ["药 / 药店", "yào / yàodiàn", "medicine / pharmacy"],
+          ["洗 / 洗手间", "xǐ / xǐshǒujiān", "to wash / restroom"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Read smoothly—notice how 踢足球 and 打篮球 pair with different verbs!",
+        teacher: "Hide Pinyin on the second pass.",
+        items: [
+          ["他个子很高，喜欢打篮球和踢足球。", "Tā gèzi hěn gāo, xǐhuan dǎ lánqiú hé tī zúqiú.", "He is very tall and likes playing basketball and soccer."],
+          ["今天跑步跑累了，我洗个手休息一下。", "Jīntiān pǎobù pǎo lèi le, wǒ xǐ ge shǒu xiūxi yíxià.", "I got tired from running today; I'll wash my hands and rest a bit."],
+          ["我头有点儿疼，身体不太舒服，想去药店买药。", "Wǒ tóu yǒudiǎnr téng, shēntǐ bú tài shūfu, xiǎng qù yàodiàn mǎi yào.", "My head hurts a little and I don't feel well; I want to go to the pharmacy for medicine."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Sports & Health",
+        zh: "情景对话：运动与身体",
+        tip: "Ask a partner what sports they do and how they feel today.",
+        teacher: "Have pairs practice checking in on a tired friend.",
+        prompt: ["Your Turn", "你喜欢什么运动？ / 你觉得累吗？", "Nǐ xǐhuan shénme yùndòng? / Nǐ juéde lèi ma?", "What sports do you like? / Do you feel tired?"],
+        items: [
+          ["你经常做什么运动？", "Nǐ jīngcháng zuò shénme yùndòng?", "What sports do you often do?", "A"],
+          ["我喜欢游泳和跑步，对身体很好！", "Wǒ xǐhuan yóuyǒng hé pǎobù, duì shēntǐ hěn hǎo!", "I like swimming and running—great for the body!", "B"],
+          ["你今天怎么没去踢球？", "Nǐ jīntiān zěnme méi qù tīqiú?", "How come you didn't go play soccer today?", "A"],
+          ["我眼睛有点儿疼，想去药店买点儿药。", "Wǒ yǎnjing yǒudiǎnr téng, xiǎng qù yàodiàn mǎi diǎnr yào.", "My eyes hurt a bit; I want to go to the pharmacy for some medicine.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk2-05",
+    level: "hsk2",
+    no: "05",
+    title: "Travel, Transport & Directions",
+    zh: "旅游、交通与方位",
+    homework: ["directions"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Getting Around & Traveling",
+        zh: "出行与问路",
+        tip: "Today's goal: talk about trips abroad, taking the subway or bus, and giving clear directions.",
+        teacher: "Use the classroom layout to physically point out 左边, 右边, 旁边, 门口.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Travel & Flights",
+        zh: "旅游、出国与机场",
+        tip: "机 (from 飞机) + 票 (ticket) = 机票 (plane ticket); 门 + 票 = 门票 (entrance ticket)!",
+        teacher: "Ask: 你想去哪个外国旅游？",
+        items: [
+          ["旅游", "lǚyóu", "to travel"],
+          ["外国 / 出国", "wàiguó / chūguó", "foreign country / go abroad"],
+          ["飞 / 机场", "fēi / jīchǎng", "to fly / airport"],
+          ["票 / 机票 / 门票", "piào / jīpiào / ménpiào", "ticket / plane ticket / entry ticket"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "City Transit",
+        zh: "地铁、公交与打车",
+        tip: "打车 (dǎchē) is the everyday phrase for hailing a taxi or ride-share.",
+        teacher: "Ask: 你平时坐地铁还是坐公交车？",
+        items: [
+          ["站 / 车站", "zhàn / chēzhàn", "stop / station"],
+          ["地铁", "dìtiě", "subway / metro"],
+          ["公交车", "gōngjiāochē", "bus"],
+          ["打车", "dǎchē", "to take a taxi"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Roads, Distance & Walking",
+        zh: "路、远近与离",
+        tip: "Pattern: A 离 B 很近 / 很远 (A is close to / far from B).",
+        teacher: "Practice: 我家离学校很近 / 很远。路上小心！",
+        items: [
+          ["路 / 路上", "lù / lùshang", "road / on the road"],
+          ["走 / 走路", "zǒu / zǒulù", "to walk"],
+          ["远 / 近", "yuǎn / jìn", "far / near"],
+          ["离 / 往", "lí / wǎng", "away from / toward"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Left, Right & Next To",
+        zh: "左右与旁边",
+        tip: "往左走 (go left), 往右走 (go right)!",
+        teacher: "Have students raise their 左手 (left hand) and 右手 (right hand).",
+        items: [
+          ["左 / 左边", "zuǒ / zuǒbian", "left / left side"],
+          ["右 / 右边", "yòu / yòubian", "right / right side"],
+          ["旁边", "pángbiān", "side / beside"],
+          ["前面 / 后面", "qiánmiàn / hòumiàn", "front / behind"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Inside, Outside & Buildings",
+        zh: "上下里外与门口",
+        tip: "楼 (lóu) means both 'building' and 'floor' (一楼 = 1st floor).",
+        teacher: "Ask: 我们在几楼？教室门口有什么？",
+        items: [
+          ["上面 / 下面", "shàngmiàn / xiàmiàn", "above / below"],
+          ["里面 / 外面", "lǐmiàn / wàimiàn", "inside / outside"],
+          ["门 / 门口", "mén / ménkǒu", "door / doorway"],
+          ["楼", "lóu", "building / floor"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Notice A 离 B 很近 and 往左走!",
+        teacher: "Read together with Pinyin, then hide Pinyin for character practice.",
+        items: [
+          ["车站离我家不远，走路十分钟就到。", "Chēzhàn lí wǒ jiā bù yuǎn, zǒulù shí fēnzhōng jiù dào.", "The station isn't far from my home—10 minutes on foot."],
+          ["我们坐地铁去机场，机票我已经买好了。", "Wǒmen zuò dìtiě qù jīchǎng, jīpiào wǒ yǐjīng mǎi hǎo le.", "We're taking the subway to the airport; I already bought the plane tickets."],
+          ["从大楼门口往右边走，旁边就是公交车站。", "Cóng dàlóu ménkǒu wǎng yòubian zǒu, pángbiān jiù shì gōngjiāo chēzhàn.", "Walk right from the building entrance; the bus stop is right beside it."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Asking Directions",
+        zh: "情景对话：问路",
+        tip: "Guide a classmate from the classroom door to the nearest station or cafe.",
+        teacher: "Have pairs give directions to a real place near your class.",
+        prompt: ["Your Turn", "请问，……怎么走？ / 往左走，在……旁边。", "Qǐngwèn,... zěnme zǒu? / Wǎng zuǒ zǒu, zài... pángbiān.", "Excuse me, how do I get to...? / Go left, it's next to..."],
+        items: [
+          ["请问，地铁站在哪儿？离这儿远吗？", "Qǐngwèn, dìtiězhàn zài nǎr? Lí zhèr yuǎn ma?", "Excuse me, where is the subway station? Is it far from here?", "A"],
+          ["不远！你往左边走，前面那座楼旁边就是。", "Bù yuǎn! Nǐ wǎng zuǒbian zǒu, qiánmiàn nà zuò lóu pángbiān jiù shì.", "Not far! Walk left—it's right next to that building in front.", "B"],
+          ["坐地铁去机场要多长时间？", "Zuò dìtiě qù jīchǎng yào duō cháng shíjiān?", "How long does it take to get to the airport by subway?", "A"],
+          ["大概四十分钟，比打车快！路上小心！", "Dàgài sìshí fēnzhōng, bǐ dǎchē kuài! Lùshang xiǎoxīn!", "About 40 minutes, faster than a taxi! Safe travels!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk2-06",
+    level: "hsk2",
+    no: "06",
+    title: "Directional Verbs & Daily Actions",
+    zh: "趋向动词与日常动作",
+    homework: ["daily-routine"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Moving In, Out, Up & Down",
+        zh: "来与去的方向感",
+        tip: "Magic rule: add 来 (toward speaker) or 去 (away from speaker) after 出, 进, 上, 下, 回, 过!",
+        teacher: "Stand near the door to act out 进来 (come in) vs 出去 (go out).",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Out & In",
+        zh: "出与进",
+        tip: "出门 = leave the house/door; 出来 = come out (toward me); 出去 = go out (away from me).",
+        teacher: "Use gestures toward/away from yourself as students say 出来/出去, 进来/进去.",
+        items: [
+          ["出 / 出门", "chū / chūmén", "to go out / leave home"],
+          ["出来 / 出去", "chūlái / chūqù", "come out / go out"],
+          ["进", "jìn", "to enter"],
+          ["进来 / 进去", "jìnlái / jìnqù", "come in / go in"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Up, Down, Over & Back",
+        zh: "上下、过来与回来",
+        tip: "Same pattern! 来 = toward me, 去 = away from me.",
+        teacher: "Quick drill: call out 'come up!' → 上来, 'go back!' → 回去.",
+        items: [
+          ["上来 / 上去", "shànglái / shàngqù", "come up / go up"],
+          ["下来 / 下去", "xiàlái / xiàqù", "come down / go down"],
+          ["过来 / 过去", "guòlái / guòqù", "come over / go over"],
+          ["回来 / 回去", "huílái / huíqù", "come back / go back"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Getting Up, Holding & Waiting",
+        zh: "起来、拿、送与等",
+        tip: "送 (sòng) means 'give as a gift', 'deliver', OR 'see someone off'!",
+        teacher: "Ask: 等一下！你拿什么呢？",
+        items: [
+          ["起来", "qǐlái", "to get up / stand up"],
+          ["拿", "ná", "to take / hold"],
+          ["送", "sòng", "to give / send / see off"],
+          ["等", "děng", "to wait"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Doing, Opening & Ordering",
+        zh: "打、打开、动与点",
+        tip: "打开 (dǎkāi) = open (a book, door, app); 点 (diǎn) = order food or light/tap.",
+        teacher: "Say: 请大家打开书！ (Everyone, please open your books!)",
+        items: [
+          ["打", "dǎ", "to hit / play / make"],
+          ["打开", "dǎkāi", "to open"],
+          ["动", "dòng", "to move"],
+          ["点", "diǎn", "to order / tap / light"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Passing Time, Letting & Counters",
+        zh: "过、让、坏与量词",
+        tip: "让 (ràng) = let/allow/make; 间 (rooms), 条 (long/thin things), 次 (times/occasions).",
+        teacher: "Contrast 过年 (celebrate New Year) with 过 (pass/cross).",
+        items: [
+          ["过 / 过年", "guò / guònián", "to pass / celebrate New Year"],
+          ["让", "ràng", "to let / allow"],
+          ["坏", "huài", "broken / bad"],
+          ["间 / 条 / 次", "jiān / tiáo / cì", "MW: rooms / long things / times"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Pay attention to 来 vs 去 to picture where the speaker is standing!",
+        teacher: "Read aloud together, then hide Pinyin.",
+        items: [
+          ["外边下雨了，快进来吧！", "Wàibiān xià yǔ le, kuài jìnlái ba!", "It's raining outside—hurry and come in!"],
+          ["我拿一本书上去，一会儿就下来。", "Wǒ ná yì běn shū shàngqù, yíhuìr jiù xiàlái.", "I'll take a book upstairs and come right back down."],
+          ["我的手机坏了，哥哥送了我一部新的。", "Wǒ de shǒujī huài le, gēge sòng le wǒ yí bù xīn de.", "My phone broke, so my older brother gave me a new one."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Visitors & Gifts",
+        zh: "情景对话：朋友来家里",
+        tip: "Act out welcoming a friend at the door!",
+        teacher: "Have pairs stand up and act out greeting at the door.",
+        prompt: ["Your Turn", "快进来！ / 等一下，我拿……给你。", "Kuài jìnlái! / Děng yíxià, wǒ ná... gěi nǐ.", "Come on in! / Wait a sec, I'll bring ... for you."],
+        items: [
+          ["你到门口了吗？快进来！", "Nǐ dào ménkǒu le ma? Kuài jìnlái!", "Are you at the door? Come on in!", "A"],
+          ["来了！我给你送点儿水果过来。", "Lái le! Wǒ gěi nǐ sòng diǎnr shuǐguǒ guòlái.", "Coming! I brought some fruit over for you.", "B"],
+          ["太客气了！我还没打开门呢，等我一下！", "Tài kèqi le! Wǒ hái méi dǎkāi mén ne, děng wǒ yíxià!", "You're too kind! I haven't opened the door yet, wait a sec!", "A"],
+          ["没事，我等你好一会儿了，快过年了，祝你开心！", "Méishì, wǒ děng nǐ hǎo yíhuìr le, kuài guònián le, zhù nǐ kāixīn!", "No worries—New Year is almost here, wishing you joy!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk2-07",
+    level: "hsk2",
+    no: "07",
+    title: "Shopping, Food, Nature & Online",
+    zh: "购物、自然与生活",
+    homework: ["food-drink"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Town, Nature & Online Life",
+        zh: "逛街、自然与上网",
+        tip: "Today's goal: talk about malls, restaurants, hotels, weather, and going online.",
+        teacher: "Point out that 花 (huā) has two common uses: noun 'flower' AND verb 'to spend (money/time)'.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Places to Spend Time",
+        zh: "商场、饭馆与酒店",
+        tip: "花钱 = spend money; 花时间 = spend time!",
+        teacher: "Ask: 周末你喜欢去商场还是去饭馆？",
+        items: [
+          ["商场", "shāngchǎng", "shopping mall"],
+          ["饭馆", "fànguǎn", "restaurant"],
+          ["酒店", "jiǔdiàn", "hotel"],
+          ["花", "huā", "to spend (money/time)"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Food, Bed & Ten Thousand",
+        zh: "肉、鱼、床与万",
+        tip: "万 (wàn) = 10,000! (In Chinese, big numbers group by 4 zeros, not 3.)",
+        teacher: "Practice: 一万 (10,000), 两万 (20,000).",
+        items: [
+          ["肉", "ròu", "meat"],
+          ["鱼", "yú", "fish"],
+          ["床", "chuáng", "bed"],
+          ["万", "wàn", "ten thousand"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Sky, Flowers & Birds",
+        zh: "晴天、阴天与花鸟",
+        tip: "晴 (qíng) has the sun radical 日; 阴 (yīn) is cloudy.",
+        teacher: "Ask: 今天是晴天还是阴天？",
+        items: [
+          ["晴", "qíng", "sunny / clear"],
+          ["阴", "yīn", "cloudy / overcast"],
+          ["花", "huā", "flower"],
+          ["鸟", "niǎo", "bird"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Online Life & Hopes",
+        zh: "上网、事情与希望",
+        tip: "上网 = go online; 网上 = on the internet (网上买东西 = shop online).",
+        teacher: "Ask: 你常在网上买东西吗？",
+        items: [
+          ["上网", "shàngwǎng", "to go online"],
+          ["网上", "wǎngshang", "online"],
+          ["事情", "shìqing", "matter / thing"],
+          ["希望", "xīwàng", "to hope"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Notice the two meanings of 花 in sentence 1 and sentence 2!",
+        teacher: "Have students translate each sentence with Pinyin off.",
+        items: [
+          ["今天是晴天，公园里的花很漂亮，也有很多鸟。", "Jīntiān shì qíngtiān, gōngyuán lǐ de huā hěn piàoliang, yě yǒu hěn duō niǎo.", "Today is sunny; the flowers in the park are beautiful and there are many birds."],
+          ["我不喜欢去商场，我常在网上买东西，不花太多钱。", "Wǒ bù xǐhuan qù shāngchǎng, wǒ cháng zài wǎngshang mǎi dōngxi, bù huā tài duō qián.", "I don't like going to the mall; I often shop online without spending too much."],
+          ["这家饭馆的鱼和肉都很好吃，我希望下次再来。", "Zhè jiā fànguǎn de yú hé ròu dōu hěn hǎochī, wǒ xīwàng xià cì zài lái.", "This restaurant's fish and meat are both delicious; I hope to come again next time."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Weekend Plans",
+        zh: "情景对话：周末安排",
+        tip: "Discuss whether to shop online or go to the mall and eat out!",
+        teacher: "Pairs decide on a meal and an activity for the weekend.",
+        prompt: ["Your Turn", "我希望…… / 你经常在网上……吗？", "Wǒ xīwàng... / Nǐ jīngcháng zài wǎngshang... ma?", "I hope... / Do you often ... online?"],
+        items: [
+          ["今天天气怎么样？是晴天吗？", "Jīntiān tiānqì zěnmeyàng? Shì qíngtiān ma?", "How's the weather today? Is it sunny?", "A"],
+          ["今天有点儿阴，不过我们还是去商场吧！", "Jīntiān yǒudiǎnr yīn, búguò wǒmen háishi qù shāngchǎng ba!", "It's a bit cloudy today, but let's still go to the mall!", "B"],
+          ["好啊，晚上去那家新饭馆吃鱼，听说不错。", "Hǎo a, wǎnshang qù nà jiā xīn fànguǎn chī yú, tīngshuō búcuò.", "Sounds good! Let's eat fish at that new restaurant tonight—heard it's good.", "A"],
+          ["太好了！我还有很多事情想告诉你呢。", "Tài hǎo le! Wǒ hái yǒu hěn duō shìqing xiǎng gàosu nǐ ne.", "Awesome! I still have lots of things I want to tell you.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk2-08",
+    level: "hsk2",
+    no: "08",
+    title: "Time, Comparisons & Storytelling",
+    zh: "时间、比较与连词表达",
+    homework: ["comparisons", "connectors", "le-guo"],
+    slides: [
+      {
+        kind: "intro",
+        title: "Connecting Your Ideas",
+        zh: "让表达更自然流利",
+        tip: "Today's goal: compare things, talk about past experiences, and connect sentences with 'because', 'so', and 'although'.",
+        teacher: "This is the capstone HSK 2 deck—focus on smooth, multi-clause speaking!",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Childhood & Weeks",
+        zh: "周、小时与从小",
+        tip: "从小 (cóngxiǎo) = 'from small' = since childhood!",
+        teacher: "Ask: 你从小喜欢什么？",
+        items: [
+          ["周 / 时", "zhōu / shí", "week / time, moment"],
+          ["小时候", "xiǎoshíhou", "childhood"],
+          ["从", "cóng", "from"],
+          ["从小", "cóngxiǎo", "since childhood"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Frequency & Speed",
+        zh: "已经、经常与快慢",
+        tip: "快要……了 (kuàiyào... le) = 'about to happen soon'!",
+        teacher: "Contrast 已经 (already) vs 经常 (often) vs 有时 (sometimes).",
+        items: [
+          ["已经", "yǐjīng", "already"],
+          ["经常 / 有时", "jīngcháng / yǒushí", "often / sometimes"],
+          ["一会儿 / 快要", "yíhuìr / kuàiyào", "a moment / soon, almost"],
+          ["快 / 慢", "kuài / màn", "fast / slow"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Comparing & Grouping",
+        zh: "比、最、每与一起",
+        tip: "Comparison pattern: A 比 B + Adjective (今天比昨天热).",
+        teacher: "Have students make one 比 sentence comparing two things in class.",
+        items: [
+          ["比 / 最", "bǐ / zuì", "than (compare) / most"],
+          ["每", "měi", "every / each"],
+          ["一起", "yìqǐ", "together"],
+          ["这样 / 这么", "zhèyàng / zhème", "like this / so"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Ongoing, Experience & Manner",
+        zh: "着、过、正与那样",
+        tip: "Verb + 过 (guo) = 'have done before'; Verb + 着 (zhe) = ongoing state ('wearing/holding').",
+        teacher: "Give examples: 我去过中国 (I've been to China); 他笑着说 (He smiled while speaking).",
+        items: [
+          ["那样 / 那么", "nàyàng / nàme", "like that / so"],
+          ["就 / 正", "jiù / zhèng", "just, then / right, exactly"],
+          ["着", "zhe", "ongoing state particle"],
+          ["过", "guo", "past experience particle"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Because, So & Although",
+        zh: "因为、所以、虽然、但是",
+        tip: "In Mandarin, 因为……所以…… and 虽然……但是…… work as pairs!",
+        teacher: "Remind students: English doesn't say 'Although... but...', but Mandarin DOES!",
+        items: [
+          ["因为", "yīnwèi", "because"],
+          ["所以", "suǒyǐ", "so / therefore"],
+          ["虽然", "suīrán", "although"],
+          ["但 / 但是", "dàn / dànshì", "but / however"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Choices, Reasons & Modifiers",
+        zh: "还是、为什么、跟与别",
+        tip: "别 (bié) = 'Don't...!'; 得 (after verb) & 地 (before verb) link actions and manner.",
+        teacher: "Quick check: 跟 (with), 为什么 (why), 可能 (maybe), 面 (side/aspect).",
+        items: [
+          ["还是 / 为什么", "háishi / wèi shénme", "or (question) / why"],
+          ["跟 / 别", "gēn / bié", "with / don't"],
+          ["得 / 地", "de / de", "degree particle / adverb particle"],
+          ["可能 / 面", "kěnéng / miàn", "possible, maybe / side, aspect"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Read all 3 multi-clause sentences smoothly without Pinyin on the second pass!",
+        teacher: "Celebrate finishing all 200 HSK 2 words!",
+        items: [
+          ["虽然汉语有点儿难，但是他从小就非常喜欢学。", "Suīrán Hànyǔ yǒudiǎnr nán, dànshì tā cóngxiǎo jiù fēicháng xǐhuan xué.", "Although Chinese is a little hard, he has loved studying it since childhood."],
+          ["因为今天比昨天冷，所以我跟朋友一起喝热茶。", "Yīnwèi jīntiān bǐ zuótiān lěng, suǒyǐ wǒ gēn péngyou yìqǐ hē rè chá.", "Because today is colder than yesterday, I'm drinking hot tea with a friend."],
+          ["我去过北京两次，每次都玩得很高兴！", "Wǒ qù guo Běijīng liǎng cì, měi cì dōu wán de hěn gāoxìng!", "I've been to Beijing twice, and every time I had a great time!"]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Sharing Experiences",
+        zh: "情景对话：聊经历与习惯",
+        tip: "Tell a partner about something you've done before using 过 and 因为……所以……!",
+        teacher: "Have pairs interview each other for 2 minutes using 为什么, 去过, and 经常.",
+        prompt: ["Your Turn", "你去过……吗？ / 因为……，所以我……", "Nǐ qù guo... ma? / Yīnwèi..., suǒyǐ wǒ...", "Have you been to...? / Because..., so I..."],
+        items: [
+          ["你去过中国吗？", "Nǐ qù guo Zhōngguó ma?", "Have you ever been to China?", "A"],
+          ["去过！我小时候跟爸爸妈妈一起去过一次。", "Qù guo! Wǒ xiǎoshíhou gēn bàba māma yìqǐ qù guo yí cì.", "Yes! When I was a kid I went once with my mom and dad.", "B"],
+          ["你觉得那儿怎么样？", "Nǐ juéde nàr zěnmeyàng?", "What did you think of it there?", "A"],
+          ["虽然人很多，但是菜比这儿的好吃，所以我经常想再去！", "Suīrán rén hěn duō, dànshì cài bǐ zhèr de hǎochī, suǒyǐ wǒ jīngcháng xiǎng zài qù!", "Although there were many people, the food was better than here, so I often want to go again!", "B"]
+        ]
+      }
+    ]
   }
 ];
