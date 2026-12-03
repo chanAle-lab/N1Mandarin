@@ -2322,12 +2322,138 @@
   }
   function safeReplace(h) { try { history.replaceState(null, "", h); } catch (e) { /* sandboxed preview */ } }
 
-  /* ---------- About ---------- */
+  /* ---------- About & Classroom Slide Decks ---------- */
+  const slideState = { deckIdx: 0, slideIdx: 0, py: true, presenter: false, warmup: null };
+
+  function renderSlidesStudio() {
+    const decks = window.TEACHER_DECKS || [];
+    if (!decks.length) return "";
+    const dIdx = ((slideState.deckIdx % decks.length) + decks.length) % decks.length;
+    const deck = decks[dIdx];
+    const sIdx = ((slideState.slideIdx % deck.slides.length) + deck.slides.length) % deck.slides.length;
+    const slide = deck.slides[sIdx];
+    const hwLinks = (deck.homework || []).map((id) => paperLink(id)).filter(Boolean);
+    return `
+      <section class="slides-studio${slideState.presenter ? " is-presenter" : ""}" data-slides-studio aria-label="Classroom lesson slide decks">
+        <div class="slides-studio-head">
+          <h2>Classroom Slide Decks <span class="zh">教学幻灯片</span></h2>
+          <div class="slide-toolbar-group">
+            <button type="button" class="btn small ghost" data-slide-py aria-pressed="${slideState.py}">${slideState.py ? "Hide Pinyin" : "Show Pinyin"}</button>
+            <button type="button" class="btn small ghost" data-slide-warmup>🎲 Random Warm-Up</button>
+            <button type="button" class="btn small" data-slide-presenter>${slideState.presenter ? "✕ Exit Presenter" : "⛶ Presenter Mode"}</button>
+          </div>
+        </div>
+        <div class="slides-decks-bar" role="tablist" aria-label="Lesson decks">
+          ${decks.map((dk, i) => `<button type="button" class="chip" data-deck-pick="${i}" aria-pressed="${i === dIdx}">${dk.no} ${esc(dk.title)}</button>`).join("")}
+        </div>
+        ${slideState.warmup ? `
+          <div class="slide-warmup">
+            <div class="slide-warmup-main">
+              <span class="mono small">WARM-UP:</span>
+              <button type="button" class="say-line slide-warmup-zh" data-say="${esc(slideState.warmup[0])}" title="Listen">${zh(slideState.warmup[0])}</button>
+              ${slideState.py ? `<span class="py lat">${esc(slideState.warmup[1])}</span>` : ""}
+              <span class="muted small">— ${esc(slideState.warmup[2])}</span>
+            </div>
+            <button type="button" class="icon-btn" data-warmup-close aria-label="Close warm-up">✕</button>
+          </div>` : ""}
+        <div class="slide-stage${slideState.py ? "" : " hide-py"}">
+          <div class="slide-title-row">
+            <h3>${esc(slide.title)} <span class="zh" lang="zh-Hans">${esc(slide.zh)}</span></h3>
+            <span class="mono small muted">${esc(deck.no)} · Slide ${sIdx + 1} / ${deck.slides.length}</span>
+          </div>
+          ${slide.tip ? `<p class="slide-tip">${latin(esc(slide.tip))}</p>` : ""}
+          <div class="slide-items-grid">
+            ${slide.items.map(([itemZh, itemPy, itemEn]) => `
+              <button type="button" class="slide-item-btn" data-say="${esc(itemZh)}" title="Listen">
+                <span class="slide-item-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
+                <span class="slide-py lat">${esc(itemPy)}</span>
+                <span class="slide-en">${esc(itemEn)}</span>
+              </button>`).join("")}
+          </div>
+          ${sIdx === deck.slides.length - 1 && hwLinks.length ? `<p class="further" style="margin-top:var(--space-2);"><span>Assign homework</span>${hwLinks.join("")}</p>` : ""}
+        </div>
+        <div class="slide-nav-bar">
+          <button type="button" class="btn small ghost" data-slide-prev>← Prev Slide</button>
+          <span class="mono small muted">Use ← / → arrow keys · Tap any card for audio</span>
+          <button type="button" class="btn small" data-slide-next>Next Slide →</button>
+        </div>
+      </section>`;
+  }
+
+  function wireSlidesStudio() {
+    const studio = main.querySelector("[data-slides-studio]");
+    if (!studio) return;
+    const decks = window.TEACHER_DECKS || [];
+    const redraw = () => {
+      const container = main.querySelector("[data-slides-wrap]");
+      if (!container) return;
+      container.innerHTML = renderSlidesStudio();
+      wireSpeak(container);
+      wireSlidesStudio();
+    };
+    studio.querySelectorAll("[data-deck-pick]").forEach((b) => b.addEventListener("click", () => {
+      slideState.deckIdx = +b.dataset.deckPick;
+      slideState.slideIdx = 0;
+      slideState.warmup = null;
+      redraw();
+    }));
+    studio.querySelector("[data-slide-prev]").addEventListener("click", () => {
+      const deck = decks[slideState.deckIdx];
+      slideState.slideIdx = (slideState.slideIdx - 1 + deck.slides.length) % deck.slides.length;
+      redraw();
+    });
+    studio.querySelector("[data-slide-next]").addEventListener("click", () => {
+      const deck = decks[slideState.deckIdx];
+      slideState.slideIdx = (slideState.slideIdx + 1) % deck.slides.length;
+      redraw();
+    });
+    studio.querySelector("[data-slide-py]").addEventListener("click", () => {
+      slideState.py = !slideState.py;
+      redraw();
+    });
+    studio.querySelector("[data-slide-presenter]").addEventListener("click", () => {
+      slideState.presenter = !slideState.presenter;
+      redraw();
+    });
+    studio.querySelector("[data-slide-warmup]").addEventListener("click", () => {
+      const deck = decks[slideState.deckIdx];
+      const allItems = deck.slides.flatMap((s) => s.items);
+      if (allItems.length) {
+        slideState.warmup = allItems[Math.floor(Math.random() * allItems.length)];
+        speak(slideState.warmup[0]);
+        redraw();
+      }
+    });
+    const wc = studio.querySelector("[data-warmup-close]");
+    if (wc) wc.addEventListener("click", () => { slideState.warmup = null; redraw(); });
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (location.hash !== "#/about" || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    const decks = window.TEACHER_DECKS || [];
+    if (!decks.length) return;
+    const deck = decks[slideState.deckIdx];
+    const container = main.querySelector("[data-slides-wrap]");
+    if (!container) return;
+    if (e.key === "ArrowRight") {
+      slideState.slideIdx = (slideState.slideIdx + 1) % deck.slides.length;
+      container.innerHTML = renderSlidesStudio(); wireSpeak(container); wireSlidesStudio();
+    } else if (e.key === "ArrowLeft") {
+      slideState.slideIdx = (slideState.slideIdx - 1 + deck.slides.length) % deck.slides.length;
+      container.innerHTML = renderSlidesStudio(); wireSpeak(container); wireSlidesStudio();
+    } else if (e.key === "Escape" && slideState.presenter) {
+      slideState.presenter = false;
+      container.innerHTML = renderSlidesStudio(); wireSpeak(container); wireSlidesStudio();
+    }
+  });
+
   function renderAbout() {
     document.title = "For teachers — N1Mandarin";
     setActiveNav("about");
-    main.innerHTML = `<section class="narrow about">
+    main.innerHTML = `<section class="about">
       <h1>For teachers: how to use N1Mandarin</h1>
+      <div data-slides-wrap>${renderSlidesStudio()}</div>
+      <div class="narrow">
       <h2>The learning path</h2>
       <p>The <a href="#/">Learn</a> page is written for English-speaking students. Work through it in order: 01 everyday phrase cards, 02 how written Chinese works (六书 & stroke order), 03 where the grammar differs, 04 sounds English doesn't have, 05 common English-speaker mistakes, 06 essential Chinese idioms (成语, curated with Finley Jennings), then 07 the quiz. Each section is formatted as a collapsible drop-down tab that can be expanded or closed at any time. Grammar, mistakes, idiom, and quiz sections all offer interactive pinyin toggles to practice reading with or without pinyin. Each section links to the worksheets that practise it, so you can set the matching paper as homework. The content lives in <code>learn.js</code>.</p>
       <h2>Worksheets in class</h2>
@@ -2345,7 +2471,10 @@
       <h2>Contact</h2>
       <p>Have questions, feedback, or suggestions? Feel free to reach out via email: <a href="mailto:chang8alex8@gmail.com">chang8alex8@gmail.com</a>.</p>
       <p><a class="btn" href="#/papers">See the worksheets</a></p>
+      </div>
     </section>`;
+    wireSpeak(main);
+    wireSlidesStudio();
   }
 
 
