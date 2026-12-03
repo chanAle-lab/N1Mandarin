@@ -1603,6 +1603,21 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
   transition: width .15s, background .15s;
 }
 .slide-dot.is-active { width: 20px; background: var(--color-accent); }
+.slides-subpage-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  padding: var(--space-5) var(--space-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-10);
+}
+.slides-subpage-link h3 { margin: 0 0 4px; font-size: var(--text-lg); }
+.slides-subpage-link h3 .zh { color: var(--color-accent); margin-left: var(--space-2); font-weight: 400; }
+.slides-subpage-link p { margin: 0; }
 
 /* Visual Root Word Clouds (HSK Words) */
 .wc-box {

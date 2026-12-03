@@ -2424,7 +2424,7 @@
     { id: "hsk2", label: "HSK 2" },
     { id: "hsk3", label: "HSK 3" },
     { id: "hsk4", label: "HSK 4" },
-    { id: "extra", label: "Extras & Ministry" }
+    { id: "extra", label: "Extras" }
   ];
   const slideState = { level: "hsk1", deckIdx: 0, slideIdx: 0, py: true, en: true, teacher: true, presenter: false, warmup: null };
   function getDecksForLevel(lvl) {
@@ -2490,20 +2490,21 @@
       </div>`;
   }
 
-  function renderSlidesStudio() {
+  function renderSlidesStudio(forcedLevel) {
     const allDecks = window.TEACHER_DECKS || [];
     if (!allDecks.length) return "";
-    const levelTabs = SLIDE_LEVELS.map((lv) => {
+    const activeLevel = forcedLevel || slideState.level;
+    const levelTabs = forcedLevel ? "" : SLIDE_LEVELS.map((lv) => {
       const count = getDecksForLevel(lv.id).length;
-      const active = slideState.level === lv.id;
+      const active = activeLevel === lv.id;
       return `<button type="button" class="chip" data-slide-level="${lv.id}" aria-pressed="${active}">${esc(lv.label)} <span class="mono small muted">${count ? count : "Soon"}</span></button>`;
     }).join("");
-    const decks = getDecksForLevel(slideState.level);
-    const activeLvl = SLIDE_LEVELS.find((l) => l.id === slideState.level) || SLIDE_LEVELS[0];
+    const decks = getDecksForLevel(activeLevel);
+    const activeLvl = SLIDE_LEVELS.find((l) => l.id === activeLevel) || { id: activeLevel, label: "Enjoy Life Forever" };
     if (!decks.length) {
       return `
         <section class="slides-studio${slideState.presenter ? " is-presenter" : ""}" data-slides-studio aria-label="Classroom lesson slide decks">
-          <div class="slide-level-tabs" role="tablist" aria-label="HSK levels">${levelTabs}</div>
+          ${levelTabs ? `<div class="slide-level-tabs" role="tablist" aria-label="HSK levels">${levelTabs}</div>` : ""}
           <div class="slide-stage">
             <div class="slide-intro-box">
               <span class="slide-intro-kicker">${esc(activeLvl.label)} Curriculum</span>
@@ -2527,7 +2528,7 @@
     const stageCls = `slide-stage${slideState.py ? "" : " hide-py"}${slideState.en ? "" : " hide-en"}`;
     return `
       <section class="slides-studio${slideState.presenter ? " is-presenter" : ""}" data-slides-studio aria-label="Classroom lesson slide decks">
-        <div class="slide-level-tabs" role="tablist" aria-label="HSK levels">${levelTabs}</div>
+        ${levelTabs ? `<div class="slide-level-tabs" role="tablist" aria-label="HSK levels">${levelTabs}</div>` : ""}
         <div class="slides-studio-head">
           <div class="slide-deck-picker-wrap">
             <button type="button" class="btn small ghost" data-deck-prev title="Previous lesson" aria-label="Previous lesson">‹</button>
@@ -2578,16 +2579,17 @@
       </section>`;
   }
 
-  function wireSlidesStudio() {
+  function wireSlidesStudio(forcedLevel) {
     const studio = main.querySelector("[data-slides-studio]");
     if (!studio) return;
-    const decks = getDecksForLevel(slideState.level);
+    const activeLevel = forcedLevel || slideState.level;
+    const decks = getDecksForLevel(activeLevel);
     const redraw = () => {
       const container = main.querySelector("[data-slides-wrap]");
       if (!container) return;
-      container.innerHTML = renderSlidesStudio();
+      container.innerHTML = renderSlidesStudio(forcedLevel);
       wireSpeak(container);
-      wireSlidesStudio();
+      wireSlidesStudio(forcedLevel);
     };
     studio.querySelectorAll("[data-slide-level]").forEach((b) => b.addEventListener("click", () => {
       slideState.level = b.dataset.slideLevel;
@@ -2664,27 +2666,33 @@
   }
 
   document.addEventListener("keydown", (e) => {
-    if (location.hash !== "#/slides" || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
-    const decks = getDecksForLevel(slideState.level);
+    const isSlides = location.hash === "#/slides";
+    const isElf = location.hash === "#/enjoy-life-forever";
+    if ((!isSlides && !isElf) || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    const forcedLevel = isElf ? "elf" : undefined;
+    const decks = getDecksForLevel(forcedLevel || slideState.level);
     if (!decks.length) return;
     const deck = decks[slideState.deckIdx % decks.length];
     const container = main.querySelector("[data-slides-wrap]");
     if (!container) return;
     if (e.key === "ArrowRight") {
       slideState.slideIdx = (slideState.slideIdx + 1) % deck.slides.length;
-      container.innerHTML = renderSlidesStudio(); wireSpeak(container); wireSlidesStudio();
+      container.innerHTML = renderSlidesStudio(forcedLevel); wireSpeak(container); wireSlidesStudio(forcedLevel);
     } else if (e.key === "ArrowLeft") {
       slideState.slideIdx = (slideState.slideIdx - 1 + deck.slides.length) % deck.slides.length;
-      container.innerHTML = renderSlidesStudio(); wireSpeak(container); wireSlidesStudio();
+      container.innerHTML = renderSlidesStudio(forcedLevel); wireSpeak(container); wireSlidesStudio(forcedLevel);
     } else if (e.key === "Escape" && slideState.presenter) {
       slideState.presenter = false;
-      container.innerHTML = renderSlidesStudio(); wireSpeak(container); wireSlidesStudio();
+      container.innerHTML = renderSlidesStudio(forcedLevel); wireSpeak(container); wireSlidesStudio(forcedLevel);
     }
   });
 
   function renderSlidesPage() {
     document.title = "Classroom Slide Decks — N1Mandarin";
     setActiveNav("about");
+    slideState.deckIdx = 0;
+    slideState.slideIdx = 0;
+    slideState.warmup = null;
     main.innerHTML = `
       <div class="toolbar no-print">
         <a class="back" href="#/about">← Back to For teachers</a>
@@ -2692,11 +2700,38 @@
       <section class="page-head">
         <p class="eyebrow">For teachers · 教学幻灯片</p>
         <h1>Classroom Slide Decks <span class="zh">课堂教学幻灯片</span></h1>
-        <p class="lede">6 interactive lesson decks with native audio, live Pinyin toggle, random warm-ups, and fullscreen Presenter Mode for teaching in class.</p>
+        <p class="lede">HSK-organized lesson decks with native audio, Pinyin &amp; English toggles, teacher cues, and fullscreen Presenter Mode.</p>
       </section>
-      <div data-slides-wrap>${renderSlidesStudio()}</div>`;
+      <div data-slides-wrap>${renderSlidesStudio()}</div>
+      <section class="slides-subpage-link">
+        <div>
+          <h3>Spiritual Terms &amp; Ministry <span class="zh">属灵词汇与崇拜服务</span></h3>
+          <p class="muted small">Dedicated slide deck for spiritual conversations, Scripture, prayers, and meetings.</p>
+        </div>
+        <a class="btn" href="#/enjoy-life-forever">Enjoy Life Forever →</a>
+      </section>`;
     wireSpeak(main);
     wireSlidesStudio();
+  }
+
+  function renderEnjoyLifeForeverPage() {
+    document.title = "Enjoy Life Forever — N1Mandarin";
+    setActiveNav("about");
+    slideState.deckIdx = 0;
+    slideState.slideIdx = 0;
+    slideState.warmup = null;
+    main.innerHTML = `
+      <div class="toolbar no-print">
+        <a class="back" href="#/slides">← Back to Classroom Slide Decks</a>
+      </div>
+      <section class="page-head">
+        <p class="eyebrow">For teachers · 属灵词汇</p>
+        <h1>Enjoy Life Forever <span class="zh">永远享受美好的生命</span></h1>
+        <p class="lede">Spiritual terms and ministry conversation slides with native audio, Pinyin &amp; English toggles, and Presenter Mode.</p>
+      </section>
+      <div data-slides-wrap>${renderSlidesStudio("elf")}</div>`;
+    wireSpeak(main);
+    wireSlidesStudio("elf");
   }
 
   function renderAbout() {
@@ -3674,6 +3709,7 @@
     else if (path === "#/pinyin") renderPinyin();
     else if (path === "#/write") renderWrite(qs || "");
     else if (path === "#/slides") renderSlidesPage();
+    else if (path === "#/enjoy-life-forever") renderEnjoyLifeForeverPage();
     else if (path === "#/about") renderAbout();
     else if (path === "#/papers") renderLibrary();
     else renderHome();

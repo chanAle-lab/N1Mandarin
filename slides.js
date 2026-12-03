@@ -1194,8 +1194,8 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-12",
-    level: "extra",
-    no: "12",
+    level: "elf",
+    no: "01",
     title: "Spiritual Terms & Ministry",
     zh: "属灵词汇与崇拜服务",
     homework: ["greetings"],
