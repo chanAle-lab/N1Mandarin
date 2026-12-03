@@ -5,6 +5,7 @@
 window.TEACHER_DECKS = [
   {
     id: "deck-01",
+    level: "hsk1",
     no: "01",
     title: "Greetings, Names & Pronouns",
     zh: "问候、姓名与代词",
@@ -126,6 +127,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-02",
+    level: "hsk1",
     no: "02",
     title: "Numbers, Age & Measure Words",
     zh: "数字、年龄与量词",
@@ -245,6 +247,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-03",
+    level: "hsk1",
     no: "03",
     title: "Time, Dates & Daily Routine",
     zh: "时间、日期与作息",
@@ -365,6 +368,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-04",
+    level: "hsk1",
     no: "04",
     title: "Family, People & School",
     zh: "家庭、人物与学校",
@@ -498,6 +502,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-05",
+    level: "hsk1",
     no: "05",
     title: "Food, Drink & Shopping",
     zh: "饮食与购物",
@@ -606,6 +611,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-06",
+    level: "hsk1",
     no: "06",
     title: "Core Actions, Abilities & Wishes",
     zh: "核心动作与意愿",
@@ -713,6 +719,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-07",
+    level: "hsk1",
     no: "07",
     title: "Describing Things & Glue Words",
     zh: "形容词与常用副词",
@@ -808,6 +815,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-08",
+    level: "hsk1",
     no: "08",
     title: "Places, Work, Travel & Health",
     zh: "地点、工作、出行与健康",
@@ -915,6 +923,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-09",
+    level: "hsk1",
     no: "09",
     title: "Directions, Pointing & Questions",
     zh: "方位、指示与疑问词",
@@ -1021,6 +1030,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-10",
+    level: "hsk1",
     no: "10",
     title: "Objects, Tech, Pets & Weather",
     zh: "物品、科技、宠物与天气",
@@ -1113,6 +1123,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-11",
+    level: "extra",
     no: "11",
     title: "Real-Life Responses & Modern Slang",
     zh: "地道回应与流行语",
@@ -1183,6 +1194,7 @@ window.TEACHER_DECKS = [
   },
   {
     id: "deck-12",
+    level: "extra",
     no: "12",
     title: "Spiritual Terms & Ministry",
     zh: "属灵词汇与崇拜服务",

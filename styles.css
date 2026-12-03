@@ -1420,9 +1420,17 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
 }
 .slide-warmup-main { display: flex; align-items: baseline; gap: var(--space-3); flex-wrap: wrap; }
 .slide-warmup-zh { font-size: var(--text-xl); color: var(--color-accent); }
-.slide-deck-picker-wrap { flex: 1; min-width: 15rem; max-width: 28rem; }
+.slide-level-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-line);
+}
+.slide-deck-picker-wrap { display: flex; align-items: center; gap: var(--space-2); flex: 1; min-width: 15rem; max-width: 30rem; }
 .slide-deck-select {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   font: inherit;
   font-weight: 600;
   font-size: var(--text-sm);

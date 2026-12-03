@@ -2419,7 +2419,17 @@
   function safeReplace(h) { try { history.replaceState(null, "", h); } catch (e) { /* sandboxed preview */ } }
 
   /* ---------- About & Classroom Slide Decks ---------- */
-  const slideState = { deckIdx: 0, slideIdx: 0, py: true, en: true, teacher: true, presenter: false, warmup: null };
+  const SLIDE_LEVELS = [
+    { id: "hsk1", label: "HSK 1" },
+    { id: "hsk2", label: "HSK 2" },
+    { id: "hsk3", label: "HSK 3" },
+    { id: "hsk4", label: "HSK 4" },
+    { id: "extra", label: "Extras & Ministry" }
+  ];
+  const slideState = { level: "hsk1", deckIdx: 0, slideIdx: 0, py: true, en: true, teacher: true, presenter: false, warmup: null };
+  function getDecksForLevel(lvl) {
+    return (window.TEACHER_DECKS || []).filter((d) => (d.level || "hsk1") === lvl);
+  }
   const SLIDE_KIND_LABELS = {
     intro: "Lesson Opening",
     vocab: "Core Vocabulary",
@@ -2481,8 +2491,32 @@
   }
 
   function renderSlidesStudio() {
-    const decks = window.TEACHER_DECKS || [];
-    if (!decks.length) return "";
+    const allDecks = window.TEACHER_DECKS || [];
+    if (!allDecks.length) return "";
+    const levelTabs = SLIDE_LEVELS.map((lv) => {
+      const count = getDecksForLevel(lv.id).length;
+      const active = slideState.level === lv.id;
+      return `<button type="button" class="chip" data-slide-level="${lv.id}" aria-pressed="${active}">${esc(lv.label)} <span class="mono small muted">${count ? count : "Soon"}</span></button>`;
+    }).join("");
+    const decks = getDecksForLevel(slideState.level);
+    const activeLvl = SLIDE_LEVELS.find((l) => l.id === slideState.level) || SLIDE_LEVELS[0];
+    if (!decks.length) {
+      return `
+        <section class="slides-studio${slideState.presenter ? " is-presenter" : ""}" data-slides-studio aria-label="Classroom lesson slide decks">
+          <div class="slide-level-tabs" role="tablist" aria-label="HSK levels">${levelTabs}</div>
+          <div class="slide-stage">
+            <div class="slide-intro-box">
+              <span class="slide-intro-kicker">${esc(activeLvl.label)} Curriculum</span>
+              <p class="slide-intro-goal">${esc(activeLvl.label)} classroom slide decks are being prepared with the same calm, teacher-led flow.</p>
+              <p class="further" style="margin-top:var(--space-2);">
+                <span>Practice ${esc(activeLvl.label)} now</span>
+                <a class="chip" href="#/words">${esc(activeLvl.label)} Word List →</a>
+                <a class="chip" href="#/flashcards">Flashcards →</a>
+              </p>
+            </div>
+          </div>
+        </section>`;
+    }
     const dIdx = ((slideState.deckIdx % decks.length) + decks.length) % decks.length;
     const deck = decks[dIdx];
     const sIdx = ((slideState.slideIdx % deck.slides.length) + deck.slides.length) % deck.slides.length;
@@ -2493,11 +2527,14 @@
     const stageCls = `slide-stage${slideState.py ? "" : " hide-py"}${slideState.en ? "" : " hide-en"}`;
     return `
       <section class="slides-studio${slideState.presenter ? " is-presenter" : ""}" data-slides-studio aria-label="Classroom lesson slide decks">
+        <div class="slide-level-tabs" role="tablist" aria-label="HSK levels">${levelTabs}</div>
         <div class="slides-studio-head">
           <div class="slide-deck-picker-wrap">
+            <button type="button" class="btn small ghost" data-deck-prev title="Previous lesson" aria-label="Previous lesson">‹</button>
             <select class="slide-deck-select" data-deck-pick aria-label="Select lesson deck">
               ${decks.map((dk, i) => `<option value="${i}"${i === dIdx ? " selected" : ""}>${esc(dk.no)} · ${esc(dk.title)} (${esc(dk.zh)})</option>`).join("")}
             </select>
+            <button type="button" class="btn small ghost" data-deck-next title="Next lesson" aria-label="Next lesson">›</button>
           </div>
           <div class="slide-toolbar-group">
             <button type="button" class="btn small ghost" data-slide-py aria-pressed="${slideState.py}">${slideState.py ? "Pinyin: On" : "Pinyin: Off"}</button>
@@ -2544,7 +2581,7 @@
   function wireSlidesStudio() {
     const studio = main.querySelector("[data-slides-studio]");
     if (!studio) return;
-    const decks = window.TEACHER_DECKS || [];
+    const decks = getDecksForLevel(slideState.level);
     const redraw = () => {
       const container = main.querySelector("[data-slides-wrap]");
       if (!container) return;
@@ -2552,6 +2589,14 @@
       wireSpeak(container);
       wireSlidesStudio();
     };
+    studio.querySelectorAll("[data-slide-level]").forEach((b) => b.addEventListener("click", () => {
+      slideState.level = b.dataset.slideLevel;
+      slideState.deckIdx = 0;
+      slideState.slideIdx = 0;
+      slideState.warmup = null;
+      redraw();
+    }));
+    if (!decks.length) return;
     const deckPick = studio.querySelector("[data-deck-pick]");
     if (deckPick) {
       deckPick.addEventListener("change", () => {
@@ -2561,17 +2606,31 @@
         redraw();
       });
     }
+    const dp = studio.querySelector("[data-deck-prev]");
+    if (dp) dp.addEventListener("click", () => {
+      slideState.deckIdx = (slideState.deckIdx - 1 + decks.length) % decks.length;
+      slideState.slideIdx = 0;
+      slideState.warmup = null;
+      redraw();
+    });
+    const dn = studio.querySelector("[data-deck-next]");
+    if (dn) dn.addEventListener("click", () => {
+      slideState.deckIdx = (slideState.deckIdx + 1) % decks.length;
+      slideState.slideIdx = 0;
+      slideState.warmup = null;
+      redraw();
+    });
     studio.querySelectorAll("[data-slide-jump]").forEach((b) => b.addEventListener("click", () => {
       slideState.slideIdx = +b.dataset.slideJump;
       redraw();
     }));
     studio.querySelector("[data-slide-prev]").addEventListener("click", () => {
-      const deck = decks[slideState.deckIdx];
+      const deck = decks[slideState.deckIdx % decks.length];
       slideState.slideIdx = (slideState.slideIdx - 1 + deck.slides.length) % deck.slides.length;
       redraw();
     });
     studio.querySelector("[data-slide-next]").addEventListener("click", () => {
-      const deck = decks[slideState.deckIdx];
+      const deck = decks[slideState.deckIdx % decks.length];
       slideState.slideIdx = (slideState.slideIdx + 1) % deck.slides.length;
       redraw();
     });
@@ -2592,7 +2651,7 @@
       redraw();
     });
     studio.querySelector("[data-slide-warmup]").addEventListener("click", () => {
-      const deck = decks[slideState.deckIdx];
+      const deck = decks[slideState.deckIdx % decks.length];
       const allItems = deck.slides.flatMap((s) => s.items || []);
       if (allItems.length) {
         slideState.warmup = allItems[Math.floor(Math.random() * allItems.length)];
@@ -2606,9 +2665,9 @@
 
   document.addEventListener("keydown", (e) => {
     if (location.hash !== "#/slides" || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
-    const decks = window.TEACHER_DECKS || [];
+    const decks = getDecksForLevel(slideState.level);
     if (!decks.length) return;
-    const deck = decks[slideState.deckIdx];
+    const deck = decks[slideState.deckIdx % decks.length];
     const container = main.querySelector("[data-slides-wrap]");
     if (!container) return;
     if (e.key === "ArrowRight") {
