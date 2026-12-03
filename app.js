@@ -2419,7 +2419,66 @@
   function safeReplace(h) { try { history.replaceState(null, "", h); } catch (e) { /* sandboxed preview */ } }
 
   /* ---------- About & Classroom Slide Decks ---------- */
-  const slideState = { deckIdx: 0, slideIdx: 0, py: true, presenter: false, warmup: null };
+  const slideState = { deckIdx: 0, slideIdx: 0, py: true, en: true, teacher: true, presenter: false, warmup: null };
+  const SLIDE_KIND_LABELS = {
+    intro: "Lesson Opening",
+    vocab: "Core Vocabulary",
+    fluency: "Reading Fluency",
+    dialogue: "Conversation Practice"
+  };
+
+  function renderSlideBody(slide) {
+    const kind = slide.kind || "vocab";
+    if (kind === "intro") {
+      return `
+        <div class="slide-intro-box">
+          <span class="slide-intro-kicker">Today's Focus</span>
+          <p class="slide-intro-goal">${latin(esc(slide.tip || ""))}</p>
+        </div>`;
+    }
+    if (kind === "fluency") {
+      return `
+        <div class="slide-reading-list">
+          ${slide.items.map(([itemZh, itemPy, itemEn]) => `
+            <button type="button" class="slide-reading-row" data-say="${esc(itemZh)}" title="Listen">
+              <span class="slide-reading-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
+              <span class="slide-py lat">${esc(itemPy)}</span>
+              <span class="slide-en">${esc(itemEn)}</span>
+            </button>`).join("")}
+        </div>`;
+    }
+    if (kind === "dialogue") {
+      const p = slide.prompt;
+      return `
+        <div class="slide-dialogue-list">
+          ${slide.items.map(([itemZh, itemPy, itemEn, speaker], idx) => `
+            <button type="button" class="slide-dialogue-row" data-say="${esc(itemZh)}" title="Listen">
+              <span class="slide-speaker">${esc(speaker || (idx % 2 === 0 ? "A" : "B"))}</span>
+              <span class="slide-dialogue-text">
+                <span class="slide-reading-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
+                <span class="slide-py lat">${esc(itemPy)}</span>
+                <span class="slide-en">${esc(itemEn)}</span>
+              </span>
+            </button>`).join("")}
+        </div>
+        ${p ? `
+          <button type="button" class="slide-speak-prompt" data-say="${esc(p[1])}" title="Listen">
+            <span class="slide-prompt-badge">${esc(p[0])}</span>
+            <span class="slide-prompt-zh zh" lang="zh-Hans">${esc(p[1])}</span>
+            <span class="slide-py lat">${esc(p[2])}</span>
+            <span class="slide-en">${esc(p[3])}</span>
+          </button>` : ""}`;
+    }
+    return `
+      <div class="slide-items-grid">
+        ${slide.items.map(([itemZh, itemPy, itemEn]) => `
+          <button type="button" class="slide-item-btn" data-say="${esc(itemZh)}" title="Listen">
+            <span class="slide-item-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
+            <span class="slide-py lat">${esc(itemPy)}</span>
+            <span class="slide-en">${esc(itemEn)}</span>
+          </button>`).join("")}
+      </div>`;
+  }
 
   function renderSlidesStudio() {
     const decks = window.TEACHER_DECKS || [];
@@ -2428,19 +2487,25 @@
     const deck = decks[dIdx];
     const sIdx = ((slideState.slideIdx % deck.slides.length) + deck.slides.length) % deck.slides.length;
     const slide = deck.slides[sIdx];
+    const kind = slide.kind || "vocab";
+    const pct = Math.round(((sIdx + 1) / deck.slides.length) * 100);
     const hwLinks = (deck.homework || []).map((id) => paperLink(id)).filter(Boolean);
+    const stageCls = `slide-stage${slideState.py ? "" : " hide-py"}${slideState.en ? "" : " hide-en"}`;
     return `
       <section class="slides-studio${slideState.presenter ? " is-presenter" : ""}" data-slides-studio aria-label="Classroom lesson slide decks">
         <div class="slides-studio-head">
-          <h2>Classroom Slide Decks <span class="zh">教学幻灯片</span></h2>
-          <div class="slide-toolbar-group">
-            <button type="button" class="btn small ghost" data-slide-py aria-pressed="${slideState.py}">${slideState.py ? "Hide Pinyin" : "Show Pinyin"}</button>
-            <button type="button" class="btn small ghost" data-slide-warmup>🎲 Random Warm-Up</button>
-            <button type="button" class="btn small" data-slide-presenter>${slideState.presenter ? "✕ Exit Presenter" : "⛶ Presenter Mode"}</button>
+          <div class="slide-deck-picker-wrap">
+            <select class="slide-deck-select" data-deck-pick aria-label="Select lesson deck">
+              ${decks.map((dk, i) => `<option value="${i}"${i === dIdx ? " selected" : ""}>${esc(dk.no)} · ${esc(dk.title)} (${esc(dk.zh)})</option>`).join("")}
+            </select>
           </div>
-        </div>
-        <div class="slides-decks-bar" role="tablist" aria-label="Lesson decks">
-          ${decks.map((dk, i) => `<button type="button" class="chip" data-deck-pick="${i}" aria-pressed="${i === dIdx}">${dk.no} ${esc(dk.title)}</button>`).join("")}
+          <div class="slide-toolbar-group">
+            <button type="button" class="btn small ghost" data-slide-py aria-pressed="${slideState.py}">${slideState.py ? "Pinyin: On" : "Pinyin: Off"}</button>
+            <button type="button" class="btn small ghost" data-slide-en aria-pressed="${slideState.en}">${slideState.en ? "English: On" : "English: Off"}</button>
+            <button type="button" class="btn small ghost" data-slide-teacher aria-pressed="${slideState.teacher}">${slideState.teacher ? "Teacher Cue: On" : "Teacher Cue: Off"}</button>
+            <button type="button" class="btn small ghost" data-slide-warmup>Warm-Up</button>
+            <button type="button" class="btn small" data-slide-presenter>${slideState.presenter ? "Exit Presenter" : "Presenter Mode"}</button>
+          </div>
         </div>
         ${slideState.warmup ? `
           <div class="slide-warmup">
@@ -2448,30 +2513,30 @@
               <span class="mono small">WARM-UP:</span>
               <button type="button" class="say-line slide-warmup-zh" data-say="${esc(slideState.warmup[0])}" title="Listen">${zh(slideState.warmup[0])}</button>
               ${slideState.py ? `<span class="py lat">${esc(slideState.warmup[1])}</span>` : ""}
-              <span class="muted small">— ${esc(slideState.warmup[2])}</span>
+              ${slideState.en ? `<span class="muted small">— ${esc(slideState.warmup[2])}</span>` : ""}
             </div>
             <button type="button" class="icon-btn" data-warmup-close aria-label="Close warm-up">✕</button>
           </div>` : ""}
-        <div class="slide-stage${slideState.py ? "" : " hide-py"}">
+        <div class="${stageCls}">
+          <div class="slide-progress-bar" aria-hidden="true"><span style="width:${pct}%"></span></div>
           <div class="slide-title-row">
-            <h3>${esc(slide.title)} <span class="zh" lang="zh-Hans">${esc(slide.zh)}</span></h3>
-            <span class="mono small muted">${esc(deck.no)} · Slide ${sIdx + 1} / ${deck.slides.length}</span>
+            <div>
+              <span class="slide-kind-pill">${esc(SLIDE_KIND_LABELS[kind] || "Lesson")}</span>
+              <h3>${esc(slide.title)} <span class="zh" lang="zh-Hans">${esc(slide.zh)}</span></h3>
+            </div>
+            <span class="mono small muted">${esc(deck.no)} · ${sIdx + 1} / ${deck.slides.length}</span>
           </div>
-          ${slide.tip ? `<p class="slide-tip">${latin(esc(slide.tip))}</p>` : ""}
-          <div class="slide-items-grid">
-            ${slide.items.map(([itemZh, itemPy, itemEn]) => `
-              <button type="button" class="slide-item-btn" data-say="${esc(itemZh)}" title="Listen">
-                <span class="slide-item-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
-                <span class="slide-py lat">${esc(itemPy)}</span>
-                <span class="slide-en">${esc(itemEn)}</span>
-              </button>`).join("")}
-          </div>
+          ${kind !== "intro" && slide.tip ? `<p class="slide-tip">${latin(esc(slide.tip))}</p>` : ""}
+          ${renderSlideBody(slide)}
+          ${slideState.teacher && slide.teacher ? `<p class="slide-teacher-cue"><strong>Teacher cue:</strong> ${latin(esc(slide.teacher))}</p>` : ""}
           ${sIdx === deck.slides.length - 1 && hwLinks.length ? `<p class="further" style="margin-top:var(--space-2);"><span>Assign homework</span>${hwLinks.join("")}</p>` : ""}
         </div>
         <div class="slide-nav-bar">
-          <button type="button" class="btn small ghost" data-slide-prev>← Prev Slide</button>
-          <span class="mono small muted">Use ← / → arrow keys · Tap any card for audio</span>
-          <button type="button" class="btn small" data-slide-next>Next Slide →</button>
+          <button type="button" class="btn small ghost" data-slide-prev>← Prev</button>
+          <div class="slide-dots" role="tablist" aria-label="Slides in deck">
+            ${deck.slides.map((sl, i) => `<button type="button" class="slide-dot${i === sIdx ? " is-active" : ""}" data-slide-jump="${i}" aria-label="Slide ${i + 1}: ${esc(sl.title)}" title="${esc(sl.title)}"></button>`).join("")}
+          </div>
+          <button type="button" class="btn small" data-slide-next>Next →</button>
         </div>
       </section>`;
   }
@@ -2487,10 +2552,17 @@
       wireSpeak(container);
       wireSlidesStudio();
     };
-    studio.querySelectorAll("[data-deck-pick]").forEach((b) => b.addEventListener("click", () => {
-      slideState.deckIdx = +b.dataset.deckPick;
-      slideState.slideIdx = 0;
-      slideState.warmup = null;
+    const deckPick = studio.querySelector("[data-deck-pick]");
+    if (deckPick) {
+      deckPick.addEventListener("change", () => {
+        slideState.deckIdx = +deckPick.value;
+        slideState.slideIdx = 0;
+        slideState.warmup = null;
+        redraw();
+      });
+    }
+    studio.querySelectorAll("[data-slide-jump]").forEach((b) => b.addEventListener("click", () => {
+      slideState.slideIdx = +b.dataset.slideJump;
       redraw();
     }));
     studio.querySelector("[data-slide-prev]").addEventListener("click", () => {
@@ -2507,13 +2579,21 @@
       slideState.py = !slideState.py;
       redraw();
     });
+    studio.querySelector("[data-slide-en]").addEventListener("click", () => {
+      slideState.en = !slideState.en;
+      redraw();
+    });
+    studio.querySelector("[data-slide-teacher]").addEventListener("click", () => {
+      slideState.teacher = !slideState.teacher;
+      redraw();
+    });
     studio.querySelector("[data-slide-presenter]").addEventListener("click", () => {
       slideState.presenter = !slideState.presenter;
       redraw();
     });
     studio.querySelector("[data-slide-warmup]").addEventListener("click", () => {
       const deck = decks[slideState.deckIdx];
-      const allItems = deck.slides.flatMap((s) => s.items);
+      const allItems = deck.slides.flatMap((s) => s.items || []);
       if (allItems.length) {
         slideState.warmup = allItems[Math.floor(Math.random() * allItems.length)];
         speak(slideState.warmup[0]);
