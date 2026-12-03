@@ -2525,7 +2525,7 @@
   }
 
   document.addEventListener("keydown", (e) => {
-    if (location.hash !== "#/about" || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    if (location.hash !== "#/slides" || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
     const decks = window.TEACHER_DECKS || [];
     if (!decks.length) return;
     const deck = decks[slideState.deckIdx];
@@ -2543,13 +2543,31 @@
     }
   });
 
+  function renderSlidesPage() {
+    document.title = "Classroom Slide Decks — N1Mandarin";
+    setActiveNav("about");
+    main.innerHTML = `
+      <div class="toolbar no-print">
+        <a class="back" href="#/about">← Back to For teachers</a>
+      </div>
+      <section class="page-head">
+        <p class="eyebrow">For teachers · 教学幻灯片</p>
+        <h1>Classroom Slide Decks <span class="zh">课堂教学幻灯片</span></h1>
+        <p class="lede">6 interactive lesson decks with native audio, live Pinyin toggle, random warm-ups, and fullscreen Presenter Mode for teaching in class.</p>
+      </section>
+      <div data-slides-wrap>${renderSlidesStudio()}</div>`;
+    wireSpeak(main);
+    wireSlidesStudio();
+  }
+
   function renderAbout() {
     document.title = "For teachers — N1Mandarin";
     setActiveNav("about");
-    main.innerHTML = `<section class="about">
+    main.innerHTML = `<section class="narrow about">
       <h1>For teachers: how to use N1Mandarin</h1>
-      <div data-slides-wrap>${renderSlidesStudio()}</div>
-      <div class="narrow">
+      <h2>Classroom slide decks</h2>
+      <p>Use the interactive <b>Classroom Slide Decks</b> (Lessons 01–06) during live lessons. Every phrase has tap-to-hear audio, a live Pinyin Show/Hide toggle to test students on the projector, a Random Warm-Up spinner, and fullscreen Presenter Mode.</p>
+      <p><a class="btn" href="#/slides">Go to Classroom Slide Decks →</a></p>
       <h2>The learning path</h2>
       <p>The <a href="#/">Learn</a> page is written for English-speaking students. Work through it in order: 01 everyday phrase cards, 02 how written Chinese works (六书 & stroke order), 03 where the grammar differs, 04 sounds English doesn't have, 05 common English-speaker mistakes, 06 essential Chinese idioms (成语, curated with Finley Jennings), then 07 the quiz. Each section is formatted as a collapsible drop-down tab that can be expanded or closed at any time. Grammar, mistakes, idiom, and quiz sections all offer interactive pinyin toggles to practice reading with or without pinyin. Each section links to the worksheets that practise it, so you can set the matching paper as homework. The content lives in <code>learn.js</code>.</p>
       <h2>Worksheets in class</h2>
@@ -2567,10 +2585,7 @@
       <h2>Contact</h2>
       <p>Have questions, feedback, or suggestions? Feel free to reach out via email: <a href="mailto:chang8alex8@gmail.com">chang8alex8@gmail.com</a>.</p>
       <p><a class="btn" href="#/papers">See the worksheets</a></p>
-      </div>
     </section>`;
-    wireSpeak(main);
-    wireSlidesStudio();
   }
 
 
@@ -3519,6 +3534,7 @@
     else if (path === "#/generate") renderGenerate(qs || "");
     else if (path === "#/pinyin") renderPinyin();
     else if (path === "#/write") renderWrite(qs || "");
+    else if (path === "#/slides") renderSlidesPage();
     else if (path === "#/about") renderAbout();
     else if (path === "#/papers") renderLibrary();
     else renderHome();
