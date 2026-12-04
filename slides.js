@@ -7216,5 +7216,2887 @@ window.TEACHER_DECKS = [
         ]
       }
     ]
+  },
+{
+    id: "hsk6-01",
+    level: "hsk6",
+    no: "01",
+    title: "People, Family & Social Relationships",
+    zh: "人物、家庭与社交关系",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "People, Family & Social Ties",
+        zh: "人物、家庭与社交",
+        tip: "Today's goal: talk fluently about extended family roles, marriage milestones, and social circles.",
+        teacher: "Have students distinguish maternal vs. paternal relatives (舅舅/姨 vs. 姑姑/侄子) and 嫁 vs. 娶.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Family & Relatives",
+        zh: "亲属与辈分",
+        tip: "姑姑 (father's sister) vs. 姨 (mother's sister); 侄子 (brother's son) vs. 外甥 (sister's son).",
+        teacher: "Ask students to introduce three relatives using 长辈, 亲属, and 家属.",
+        items: [
+          ["长辈 / 后代 / 后人", "zhǎngbèi / hòudài / hòurén", "elder generation / descendants / later generations"],
+          ["亲属 / 家属 / 媳妇", "qīnshǔ / jiāshǔ / xífu", "relative / family member / daughter-in-law"],
+          ["姑姑 / 舅舅 / 姨", "gūgu / jiùjiu / yí", "paternal aunt / maternal uncle / maternal aunt"],
+          ["侄子 / 外甥 / 老太太", "zhízi / wàisheng / lǎotàitai", "nephew (brother's) / nephew (sister's) / old lady"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Marriage, Care & Youth",
+        zh: "婚姻、关爱与青春",
+        tip: "嫁 is used when a woman marries into a family (她嫁给了他); 娶 is when a man takes a wife (他娶了她).",
+        teacher: "Contrast 关爱 (active loving care) and 关怀 (thoughtful concern, often from elders or leaders).",
+        items: [
+          ["婚姻 / 求婚 / 订婚", "hūnyīn / qiúhūn / dìnghūn", "marriage / propose marriage / get engaged"],
+          ["嫁 / 娶 / 夫人", "jià / qǔ / fūrén", "marry (woman) / marry (man) / wife, madam"],
+          ["亲密 / 团圆 / 关爱", "qīnmì / tuányuán / guān'ài", "close, intimate / reunite / care for"],
+          ["关怀 / 顾 / 青春", "guānhuái / gù / qīngchūn", "show concern / look after / youth"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Life Stages, Roles & Identity",
+        zh: "人生阶段与人物角色",
+        tip: "师父 is a respectful term for a master of a craft or martial art (paired with 徒弟, apprentice).",
+        teacher: "Highlight 未成年人 (minor) in legal or social news contexts, and 个体 (individual).",
+        items: [
+          ["婴儿 / 娃娃 / 少儿 / 未成年人", "yīng'ér / wáwa / shào'ér / wèichéngniánrén", "baby / doll, baby / children / minor"],
+          ["王子 / 公主 / 盲人", "wángzǐ / gōngzhǔ / mángrén", "prince / princess / blind person"],
+          ["师父 / 徒弟 / 大师", "shīfu / túdì / dàshī", "master / apprentice / grand master"],
+          ["高手 / 人士 / 个体", "gāoshǒu / rénshì / gètǐ", "expert / public figure / individual"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Social Interaction & Community",
+        zh: "社交、往来与群体",
+        tip: "打交道 is a separable verb-object phrase: 跟陌生人打交道 (deal with strangers).",
+        teacher: "Note 人家 can mean 'other people', or colloquially 'I/me' depending on tone.",
+        items: [
+          ["拜访 / 陪同 / 互助", "bàifǎng / péitóng / hùzhù", "call on, visit / accompany / mutual aid"],
+          ["打交道 / 交际 / 来往", "dǎ jiāodao / jiāojì / láiwǎng", "deal with / socialize / come and go"],
+          ["往来 / 同伴 / 大伙儿", "wǎnglái / tóngbàn / dàhuǒr", "have dealings / companion / everyone"],
+          ["众人 / 人家 / 自我", "zhòngrén / rénjia / zìwǒ", "the crowd / other people / oneself"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Read once with Pinyin for accuracy, then read again focusing only on the characters.",
+        teacher: "Have students underline the relationship nouns and verbs in each sentence.",
+        items: [
+          ["春节快到了，大伙儿都盼着回家和长辈、亲属团圆，互相拜访。", "Chūnjié kuài dào le, dàhuǒr dōu pànzhe huíjiā hé zhǎngbèi, qīnshǔ tuányuán, hùxiāng bàifǎng.", "Spring Festival is almost here; everyone looks forward to returning home to reunite with elders and relatives and visit one another."],
+          ["在工作中经常和不同行业的人士打交道，能提高我们的交际能力。", "Zài gōngzuò zhōng jīngcháng hé bùtóng hángyè de rénshì dǎ jiāodao, néng tígāo wǒmen de jiāojì nénglì.", "Frequently dealing with people from different industries at work can improve our social skills."],
+          ["师父不仅教给徒弟专业本领，还像家人一样关爱和照顾他们的生活。", "Shīfu bùjǐn jiāogěi túdì zhuānyè běnlǐng, hái xiàng jiārén yíyàng guān'ài hé zhàogù tāmen de shēnghuó.", "The master not only teaches apprentices professional skills, but also cares for and looks after their lives like family."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Family News",
+        zh: "情景对话：聊聊家里的喜事",
+        tip: "Practice using 订婚, 拜访, and 长辈 naturally in conversation.",
+        teacher: "Have pairs role-play catching up on family celebrations.",
+        prompt: ["Your Turn", "听说你表哥最近订婚了，长辈们一定……", "Tīngshuō nǐ biǎogē zuìjìn dìnghūn le, zhǎngbèimen yídìng...", "I heard your cousin got engaged recently; the elders must..."],
+        items: [
+          ["听说你表哥上个月求婚成功，已经订婚了，真的吗？", "Tīngshuō nǐ biǎogē shàng ge yuè qiúhūn chénggōng, yǐjīng dìnghūn le, zhēnde ma?", "I heard your cousin's proposal succeeded last month and he's already engaged—is that true?", "A"],
+          ["是真的！姑姑、舅舅和姨都特别高兴，家里像过节一样热闹。", "Shì zhēnde! Gūgu, jiùjiu hé yí dōu tèbié gāoxìng, jiālǐ xiàng guòjié yíyàng rènào.", "It's true! My aunts and uncle are all thrilled; home feels as lively as a holiday.", "B"],
+          ["两家平时来往多吗？长辈们相处得怎么样？", "Liǎng jiā píngshí láiwǎng duō ma? Zhǎngbèimen xiāngchǔ de zěnmeyàng?", "Do the two families visit each other often? How do the elders get along?", "A"],
+          ["经常互相拜访呢，大伙儿彼此关爱，特别亲密。", "Jīngcháng hùxiāng bàifǎng ne, dàhuǒr bǐcǐ guān'ài, tèbié qīnmì.", "They visit each other often; everyone cares for one another and is super close.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-02",
+    level: "hsk6",
+    no: "02",
+    title: "Character, Virtues & Personal Qualities",
+    zh: "品格、美德与个人素质",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Character & Personal Virtues",
+        zh: "品格与个人素质",
+        tip: "Today's goal: describe moral character, work ethic, willpower, and interpersonal demeanor precisely.",
+        teacher: "Have students pick three virtues they value most in a friend or colleague.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Morality, Integrity & Honor",
+        zh: "道德、诚信与荣誉",
+        tip: "老实 means honest and well-behaved, though in casual speech it can sometimes imply naive or overly passive.",
+        teacher: "Contrast 朴素 (simple, frugal in lifestyle/dress) with 高尚 (noble in character).",
+        items: [
+          ["道德 / 诚信 / 公正 / 高尚", "dàodé / chéngxìn / gōngzhèng / gāoshàng", "morality / honest & trustworthy / fair & just / noble"],
+          ["奉献 / 榜样 / 荣誉 / 英雄", "fèngxiàn / bǎngyàng / róngyù / yīngxióng", "dedicate / role model / honor / hero"],
+          ["老实 / 朴素 / 素质", "lǎoshi / pǔsù / sùzhì", "honest / simple & plain / personal caliber"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Talent, Diligence & Self-Discipline",
+        zh: "才能、勤奋与自律",
+        tip: "才华 often refers to literary or artistic talent, while 才能 covers general capability.",
+        teacher: "Distinguish 用功 (studying hard) from 用心 (doing something attentively/with heart).",
+        items: [
+          ["才华 / 才能 / 特长 / 天才", "cáihuá / cáinéng / tècháng / tiāncái", "talent / ability / strong point / genius"],
+          ["杰出 / 上进 / 勤劳", "jiéchū / shàngjìn / qínláo", "outstanding / eager to improve / hardworking"],
+          ["用功 / 用心 / 自律", "yònggōng / yòngxīn / zìlǜ", "diligent / attentive / self-disciplined"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Resolve, Grit & Attention to Detail",
+        zh: "意志、果断与细致",
+        tip: "干脆 means decisive/straightforward as an adjective, or 'simply/just' as an adverb.",
+        teacher: "Contrast 精心 / 细致 (meticulous, careful) against 马虎 (careless, sloppy).",
+        items: [
+          ["坚定 / 坚决 / 顽强 / 勇于", "jiāndìng / jiānjué / wánqiáng / yǒngyú", "steadfast / resolute / tenacious / brave enough to"],
+          ["干脆 / 踏实 / 狠", "gāncuì / tāshi / hěn", "decisive / steady & grounded / fierce, ruthless"],
+          ["精心 / 细致 / 马虎", "jīngxīn / xìzhì / mǎhu", "meticulous / thorough / careless"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Temperament & Demeanor",
+        zh: "气质、温和与待人",
+        tip: "大方 means generous with money/time OR poised and natural in manner (opposite of 小气, stingy).",
+        teacher: "Contrast 温和 (mild weather or gentle temper) with 温柔 (tender, soft-spoken).",
+        items: [
+          ["气质 / 谦虚 / 大方", "qìzhì / qiānxū / dàfang", "temperament / modest / generous, poised"],
+          ["好客 / 周到 / 小气", "hàokè / zhōudào / xiǎoqi", "hospitable / thoughtful / stingy"],
+          ["温和 / 温柔 / 单纯", "wēnhé / wēnróu / dānchún", "mild, gentle / tender / pure, simple"],
+          ["天真 / 听话 / 淘气", "tiānzhēn / tīnghuà / táoqì", "naive, innocent / obedient / naughty"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Pay attention to how adjectives pair into four-character rhythms like 踏实肯干 or 谦虚大方.",
+        teacher: "Ask students which quality in the sentences best describes someone they admire.",
+        items: [
+          ["她虽然才华横溢，但平时非常谦虚朴素，做事也极其踏实细致。", "Tā suīrán cáihuá héngyì, dàn píngshí fēicháng qiānxū pǔsù, zuòshì yě jíqí tāshi xìzhì.", "Although she is brimming with talent, she is very modest and unpretentious, and extremely grounded and thorough in her work."],
+          ["面对困难，我们要保持坚定的信念，发扬顽强拼搏的精神，决不能马虎。", "Miànduì kùnnan, wǒmen yào bǎochí jiāndìng de xìnniàn, fāyáng wánqiáng pīnbó de jīngshén, jué bù néng mǎhu.", "Facing difficulties, we must maintain firm conviction, show indomitable fighting spirit, and never be careless."],
+          ["真正高尚的品质，不仅体现在个人荣誉上，更体现在为社会无私奉献的精神里。", "Zhēnzhèng gāoshàng de pǐnzhì, bùjǐn tǐxiàn zài gèrén róngyù shàng, gèng tǐxiàn zài wèi shèhuì wúsī fèngxiàn de jīngshén lǐ.", "Truly noble character is reflected not only in personal honor, but even more in a spirit of selfless dedication to society."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Recommending a Colleague",
+        zh: "情景对话：推荐优秀同事",
+        tip: "Use 踏实, 细致, and 周到 to give strong professional praise.",
+        teacher: "Pairs take turns describing an ideal teammate using at least four adjectives from Deck 02.",
+        prompt: ["Your Turn", "我觉得小王特别适合这个项目，因为他……", "Wǒ juéde Xiǎo Wáng tèbié shìhé zhège xiàngmù, yīnwèi tā...", "I think Xiao Wang is especially suited for this project because he..."],
+        items: [
+          ["这次的项目负责人，你心目中有合适的人选吗？", "Zhècì de xiàngmù fùzérén, nǐ xīnmù zhōng yǒu héshì de rénxuǎn ma?", "Do you have a suitable candidate in mind to lead this project?", "A"],
+          ["我推荐林敏。她不仅才能出众，而且做事特别踏实、细致。", "Wǒ tuījiàn Lín Mǐn. Tā bùjǐn cáinéng chūzhòng, érqiě zuòshì tèbié tāshi, xìzhì.", "I recommend Lin Min. Not only is she exceptionally capable, she's also very steady and meticulous.", "B"],
+          ["听说她对团队也很周到，从不马虎，大家都很信服她。", "Tīngshuō tā duì tuánduì yě hěn zhōudào, cóngbù mǎhu, dàjiā dōu hěn xìnfú tā.", "I heard she's also very considerate toward the team and never sloppy—everyone respects her.", "A"],
+          ["没错，她还很谦虚上进，是大家学习的榜样，我们干脆就定她吧！", "Méicuò, tā hái hěn qiānxū shàngjìn, shì dàjiā xuéxí de bǎngyàng, wǒmen gāncuì jiù dìng tā ba!", "Right, and she's modest and driven—a role model for all. Let's just pick her!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-03",
+    level: "hsk6",
+    no: "03",
+    title: "Emotions, Attitudes & Inner Feelings",
+    zh: "情绪、态度与内心感受",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Emotions & Inner Attitudes",
+        zh: "情绪与态度",
+        tip: "Today's goal: express subtle emotional states, interpersonal attitudes, and inner hopes with HSK 6 precision.",
+        teacher: "Highlight the rich '看' compound verbs (看待/看好/看重/看得起/看不起).",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Joy, Inspiration & Admiration",
+        zh: "欢乐、鼓舞与敬佩",
+        tip: "痛快 means thoroughly delighted/satisfying (玩得真痛快) or straightforward.",
+        teacher: "Distinguish 崇拜 (idolize/worship) from 佩服 (admire someone's skill or character).",
+        items: [
+          ["欢乐 / 痛快 / 笑容", "huānlè / tòngkuài / xiàoróng", "joyful / delighted / smile"],
+          ["鼓舞 / 激发 / 激情", "gǔwǔ / jīfā / jīqíng", "inspire / stimulate / passion"],
+          ["打动 / 感激 / 好感", "dǎdòng / gǎnjī / hǎogǎn", "move emotionally / be grateful / favorable impression"],
+          ["崇拜 / 佩服 / 赞赏", "chóngbài / pèifú / zànshǎng", "worship, idolize / admire / appreciate"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Longing, Memories & Heart",
+        zh: "渴望、怀念与内心",
+        tip: "怀念 is for past times, places, or people no longer here; 思念 is missing loved ones far away.",
+        teacher: "Notice how 心 compounds build abstract emotional nouns: 心愿, 心底, 心灵.",
+        items: [
+          ["渴望 / 盼望 / 期望", "kěwàng / pànwàng / qīwàng", "long for / look forward to / expect"],
+          ["向往 / 怀念 / 思念", "xiàngwǎng / huáiniàn / sīniàn", "yearn for / cherish memory / miss"],
+          ["心愿 / 欲望 / 趣味", "xīnyuàn / yùwàng / qùwèi", "wish, desire / desire / delight, interest"],
+          ["心爱 / 心底 / 心灵", "xīn'ài / xīndǐ / xīnlíng", "beloved / bottom of heart / heart, soul"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Sadness, Worry & Anxiety",
+        zh: "悲伤、担忧与焦虑",
+        tip: "孤独 emphasizes feeling alone/isolated in spirit; 寂寞 emphasizes feeling bored/lonesome without company.",
+        teacher: "Practice: 别为这点小事发愁 (Don't worry about such a small matter).",
+        items: [
+          ["悲伤 / 悲观 / 沉重 / 灰心", "bēishāng / bēiguān / chénzhòng / huīxīn", "sad / pessimistic / heavy-hearted / discouraged"],
+          ["绝望 / 孤独 / 寂寞", "juéwàng / gūdú / jìmò", "despair / lonely / lonesome"],
+          ["愁 / 发愁 / 担忧", "chóu / fāchóu / dānyōu", "worry / feel anxious / be worried"],
+          ["不安 / 焦虑 / 恐惧", "bù'ān / jiāolǜ / kǒngjù", "uneasy / anxious / fearful"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Anger, Hurt & Sudden Feelings",
+        zh: "愤怒、委屈与尴尬",
+        tip: "委屈 means feeling wronged or unfairly treated (受委屈); 心疼 means feeling pained for someone you care about.",
+        teacher: "Note 吓 (xià) in spoken Chinese: 吓了我一跳 (scared me!).",
+        items: [
+          ["愤怒 / 恨 / 吓", "fènnù / hèn / xià", "angry / hate / frighten"],
+          ["委屈 / 心疼 / 可怜", "wěiqu / xīnténg / kělián", "feel wronged / feel distressed for / pitiful, pity"],
+          ["尴尬 / 呆 / 冲动", "gāngà / dāi / chōngdòng", "awkward / blank, dazed / impulsive"],
+          ["急切 / 不耐烦 / 惊讶", "jíqiè / bú nàifán / jīngyà", "eager / impatient / surprised"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Attitudes, Evaluation & Endurance",
+        zh: "态度、看重与信任",
+        tip: "看中 (take a fancy to / select) and 看重 (value / regard as important) share the exact same pronunciation kànzhòng!",
+        teacher: "Contrast 看得起 (think highly of) with 看不起 (look down upon).",
+        items: [
+          ["看待 / 看好 / 看中 / 看重", "kàndài / kànhǎo / kànzhòng / kànzhòng", "regard / be optimistic about / take a fancy to / value"],
+          ["看得起 / 看不起 / 嫌", "kàndeqǐ / kànbuqǐ / xián", "think highly of / look down on / dislike, mind"],
+          ["认同 / 信赖 / 信念", "rèntóng / xìnlài / xìnniàn", "identify with / trust / faith, belief"],
+          ["疑惑 / 忍受 / 勉强", "yíhuò / rěnshòu / miǎnqiǎng", "doubt / endure / reluctant, force"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Willingness, Indifference & Mood",
+        zh: "意愿、态度与气氛",
+        tip: "无所谓 means 'indifferent / doesn't matter to me'; 在意 means 'to care about / mind'.",
+        teacher: "Practice: 我非常乐于帮助大家 (I am very happy to help everyone).",
+        items: [
+          ["肯 / 乐于 / 自愿", "kěn / lèyú / zìyuàn", "be willing / happy to / volunteer"],
+          ["被动 / 不顾 / 为难", "bèidòng / búgù / wéinán", "passive / disregard / feel awkward"],
+          ["无所谓 / 在意 / 自豪", "wúsuǒwèi / zàiyì / zìháo", "indifferent / care about / proud"],
+          ["倾向 / 感想 / 气氛", "qīngxiàng / gǎnxiǎng / qìfēn", "tendency / impression / atmosphere"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Focus on emotional nuance—notice how cause and feeling connect in complex sentences.",
+        teacher: "Have students identify whether each sentence expresses positive, negative, or mixed emotions.",
+        items: [
+          ["在异国他乡感到孤独和寂寞时，家人的鼓励总能让我重新激发前进的激情。", "Zài yìguó-tāxiāng gǎndào gūdú hé jìmò shí, jiārén de gǔlì zǒng néng ràng wǒ chóngxīn jīfā qiánjìn de jīqíng.", "When I feel lonely in a foreign land, my family's encouragement always rekindles my passion to move forward."],
+          ["他虽然受了不少委屈，却从不灰心，始终带着坚定的信念克服困难。", "Tā suīrán shòu le bùshǎo wěiqu, què cóngbù huīxīn, shǐzhōng dàizhe jiāndìng de xìnniàn kèfú kùnnan.", "Although he suffered quite a few grievances, he never lost heart and always overcame difficulties with firm conviction."],
+          ["老师真诚的赞赏深深打动了她，让她对未来的学习充满了自豪与向往。", "Lǎoshī zhēnchéng de zànshǎng shēnshēn dǎdòng le tā, ràng tā duì wèilái de xuéxí chōngmǎn le zìháo yǔ xiàngwǎng.", "The teacher's sincere appreciation deeply moved her, filling her with pride and longing for her future studies."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Comforting a Friend",
+        zh: "情景对话：安慰焦虑的朋友",
+        tip: "Practice using 焦虑, 灰心, and 看好 to encourage someone.",
+        teacher: "Pairs role-play giving emotional support before a big exam or interview.",
+        prompt: ["Your Turn", "别这么焦虑，我们大家都很看好你……", "Bié zhème jiāolǜ, wǒmen dàjiā dōu hěn kànhǎo nǐ...", "Don't be so anxious; we all have high hopes for you..."],
+        items: [
+          ["你今天看起来心情有点沉重，是不是还在为面试的事发愁？", "Nǐ jīntiān kànqǐlái xīnqíng yǒudiǎn chénzhòng, shìbushì hái zài wèi miànshì de shì fāchóu?", "You look a bit heavy-hearted today—are you still worrying about the interview?", "A"],
+          ["是啊，最近特别焦虑，总怕自己表现不好，心里很不安。", "Shì a, zuìjìn tèbié jiāolǜ, zǒng pà zìjǐ biǎoxiàn bù hǎo, xīnlǐ hěn bù'ān.", "Yeah, I've been really anxious lately, always afraid I won't perform well—I feel very uneasy.", "B"],
+          ["别灰心！你能力这么强，大家都很看好你，别太在意一时的压力。", "Bié huīxīn! Nǐ nénglì zhème qiáng, dàjiā dōu hěn kànhǎo nǐ, bié tài zàiyì yìshí de yālì.", "Don't lose heart! You're so capable; everyone is rooting for you—don't mind temporary pressure too much.", "A"],
+          ["听你这么说我痛快多了，谢谢你的鼓舞，我一定会全力以赴！", "Tīng nǐ zhème shuō wǒ tòngkuài duō le, xièxie nǐ de gǔwǔ, wǒ yídìng huì quánlì yǐfù!", "Hearing you say that makes me feel much better! Thanks for the encouragement—I'll give it my all!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-04",
+    level: "hsk6",
+    no: "04",
+    title: "Thinking, Reasoning & Decision-Making",
+    zh: "思维、推理与决策",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Thinking, Reasoning & Decisions",
+        zh: "思维、推理与决策",
+        tip: "Today's goal: build academic and workplace fluency for analyzing ideas, evaluating evidence, and making decisions.",
+        teacher: "Point out verb-noun pairs like 假设, 设想, 评估, and 决策.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Mind, Reason & Essence",
+        zh: "头脑、理性与实质",
+        tip: "要点 (key points) vs. 要素 (essential elements/factors) vs. 前提 (premise/prerequisite).",
+        teacher: "Practice: 透过现象看实质 (See the essence through surface phenomena).",
+        items: [
+          ["头脑 / 智力 / 本能", "tóunǎo / zhìlì / běnnéng", "mind, brains / intelligence / instinct"],
+          ["理 / 理念 / 理性", "lǐ / lǐniàn / lǐxìng", "reason, logic / concept / rational"],
+          ["抽象 / 内涵 / 实质", "chōuxiàng / nèihán / shízhì", "abstract / connotation / essence"],
+          ["要点 / 要素 / 前提", "yàodiǎn / yàosù / qiántí", "key point / essential factor / premise"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Recognition, Insight & Focus",
+        zh: "认知、辨别与启发",
+        tip: "启发 (inspire, enlighten) is often used with 给/受到: 这本书给了我很大启发.",
+        teacher: "Contrast 眼光 (vision, taste, judgment) with 焦点 (focal point of discussion).",
+        items: [
+          ["认知 / 识 / 识别", "rènzhī / shí / shíbié", "cognition, recognize / know / distinguish"],
+          ["区分 / 类别 / 线索", "qūfēn / lèibié / xiànsuǒ", "differentiate / category / clue"],
+          ["焦点 / 眼光 / 心目", "jiāodiǎn / yǎnguāng / xīnmù", "focus / vision, judgment / mind's eye"],
+          ["启发 / 启示 / 联想", "qǐfā / qǐshì / liánxiǎng", "inspire / enlightenment / associate"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Guessing, Hypotheses & Doubt",
+        zh: "猜测、预料与质疑",
+        tip: "料2 (liào, verb 'to anticipate/expect', as in 没料到) is distinct from 材料 (material).",
+        teacher: "Distinguish 猜测 (casual guess) from 推测 (reasoned inference based on clues).",
+        items: [
+          ["猜测 / 推测 / 料2", "cāicè / tuīcè / liào", "guess / speculate, infer / anticipate"],
+          ["预料 / 预期 / 假设", "yùliào / yùqī / jiǎshè", "predict / expect / suppose, hypothesis"],
+          ["幻想 / 设想 / 试图", "huànxiǎng / shèxiǎng / shìtú", "fantasize / conceive / attempt"],
+          ["质疑 / 误 / 误解", "zhìyí / wù / wùjiě", "question, doubt / mistake / misunderstand"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Evaluation, Verification & Reflection",
+        zh: "评估、证实与反思",
+        tip: "采纳 means to adopt a suggestion or proposal (采纳意见); 认可 means to approve/acknowledge.",
+        teacher: "Contrast 反思 (deep self-reflection on mistakes/lessons) with 回顾 (looking back/reviewing history).",
+        items: [
+          ["衡量 / 评估 / 鉴定", "héngliáng / pínggū / jiàndìng", "weigh, measure / evaluate / appraise"],
+          ["筛选 / 采纳 / 认可", "shāixuǎn / cǎinà / rènkě", "screen, filter / adopt / approve"],
+          ["认定 / 证实 / 公认", "rèndìng / zhèngshí / gōngrèn", "conclude / verify, confirm / widely recognized"],
+          ["反思 / 回顾 / 真相", "fǎnsī / huígù / zhēnxiàng", "reflect / look back / truth"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Strategy, Perspective & Decisions",
+        zh: "思路、立场与决策",
+        tip: "清醒 can mean sober (not drunk) or clear-headed/rational (保持清醒的头脑).",
+        teacher: "Practice: 换个思路想问题 (Think about the problem from a new angle).",
+        items: [
+          ["思路 / 动机 / 立场 / 专注", "sīlù / dòngjī / lìchǎng / zhuānzhù", "train of thought / motive / standpoint / focused"],
+          ["解读 / 借鉴 / 寻求 / 途径", "jiědú / jièjiàn / xúnqiú / tújìng", "interpret / draw lessons from / seek / channel, way"],
+          ["决策 / 忽略 / 清醒", "juécè / hūlüè / qīngxǐng", "decision-making / overlook / clear-headed"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Watch how logical connectors link reasoning steps from hypothesis to decision.",
+        teacher: "Have students summarize each sentence's core argument in five words or fewer.",
+        items: [
+          ["做重大决策之前，我们必须保持清醒的头脑，全面评估各种要素，不能忽略任何细节。", "Zuò zhòngdà juécè zhīqián, wǒmen bìxū bǎochí qīngxǐng de tóunǎo, quánmiàn pínggū gèzhǒng yàosù, bù néng hūlüè rènhé xìjié.", "Before making major decisions, we must keep a clear head, thoroughly evaluate every factor, and not overlook any detail."],
+          ["事实已经证实了之前的推测，这让我们更加深刻地反思自己的认知误区。", "Shìshí yǐjīng zhèngshí le zhīqián de tuīcè, zhè ràng wǒmen gèngjiā shēnkè de fǎnsī zìjǐ de rènzhī wùqū.", "The facts have confirmed our earlier inference, prompting us to reflect more deeply on our cognitive blind spots."],
+          ["借鉴别人的成功经验能启发新思路，帮助我们寻求解决问题的有效途径。", "Jièjiàn biérén de chénggōng jīngyàn néng qǐfā xīn sīlù, bāngzhù wǒmen xúnqiú jiějué wèntí de yǒuxiào tújìng.", "Drawing lessons from others' successes can inspire new lines of thought and help us find effective ways to solve problems."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Evaluating a Proposal",
+        zh: "情景对话：评估新方案",
+        tip: "Use 评估, 立场, and 采纳 to discuss ideas objectively.",
+        teacher: "Have pairs debate two options using 衡量, 前提, and 预期.",
+        prompt: ["Your Turn", "从长远来看，我觉得我们应该先评估……", "Cóng chángyuǎn lái kàn, wǒ juéde wǒmen yīnggāi xiān pínggū...", "In the long run, I think we should first evaluate..."],
+        items: [
+          ["关于下季度的方案，大家的焦点主要集中在哪里？", "Guānyú xià jìdù de fāng'àn, dàjiā de jiāodiǎn zhǔyào jízhōng zài nǎlǐ?", "Regarding next quarter's proposal, where is everyone's focus mainly centered?", "A"],
+          ["主要在于怎么衡量成本和预期效果，不少人对预算提出了质疑。", "Zhǔyào zàiyú zěnme héngliáng chéngběn hé yùqī xiàoguǒ, bùshǎo rén duì yùsuàn tíchū le zhìyí.", "Mainly on how to weigh costs against expected results; quite a few people questioned the budget.", "B"],
+          ["这确实是个关键前提。我们可以借鉴去年的经验，再筛选一下要点。", "Zhè quèshí shì ge guānjiàn qiántí. Wǒmen kěyǐ jièjiàn qùnián de jīngyàn, zài shāixuǎn yíxià yàodiǎn.", "That's indeed a key premise. We can draw on last year's experience and filter the key points.", "A"],
+          ["好主意！等评估结果出来，咱们再决定是否采纳这个方案。", "Hǎo zhǔyi! Děng pínggū jiéguǒ chūlái, zánmen zài juédìng shìfǒu cǎinà zhège fāng'àn.", "Good idea! Once the evaluation results are out, we'll decide whether to adopt this plan.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-05",
+    level: "hsk6",
+    no: "05",
+    title: "Communication, Speech & Expression",
+    zh: "沟通、言语与表达",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Communication & Expression",
+        zh: "沟通与表达",
+        tip: "Today's goal: master formal and informal verbs of speaking, explaining, debating, praising, and giving feedback.",
+        teacher: "Draw attention to register differences: 谈论/探讨 (formal discussion) vs. 逗/算了 (casual speech).",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Dialogue, Listening & Contact",
+        zh: "交谈、倾听与联络",
+        tip: "通信 (exchanging letters/messages; telecom) vs. 通讯 (news dispatch / communication technology).",
+        teacher: "Contrast 听取 (officially solicit and listen to opinions/reports) with 倾听 (listen attentively).",
+        items: [
+          ["交谈 / 会见 / 当面", "jiāotán / huìjiàn / dāngmiàn", "converse / meet formally / face to face"],
+          ["倾听 / 听取 / 得知", "qīngtīng / tīngqǔ / dézhī", "listen attentively / listen to / learn of"],
+          ["答复 / 传达 / 反馈", "dáfù / chuándá / fǎnkuì", "reply / convey, pass on / give feedback"],
+          ["通话 / 通信 / 通讯", "tōnghuà / tōngxìn / tōngxùn", "phone call / correspond / telecommunications"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Explaining, Describing & Writing",
+        zh: "讲解、描写与书写",
+        tip: "解答 (answer questions/puzzles) vs. 讲解 (teach/explain concepts) vs. 解说 (narrate/commentate).",
+        teacher: "Practice distinguishing 叙述 (narrate events) and 描绘 / 描写 (paint a vivid picture/describe).",
+        items: [
+          ["讲解 / 解答 / 解说", "jiǎngjiě / jiědá / jiěshuō", "explain / answer, solve / narrate, commentate"],
+          ["简介 / 叙述 / 描绘", "jiǎnjiè / xùshù / miáohuì", "brief intro / narrate / depict"],
+          ["描写 / 比方 / 朗读", "miáoxiě / bǐfang / lǎngdú", "describe / analogy / read aloud"],
+          ["书写 / 书面 / 母语", "shūxiě / shūmiàn / mǔyǔ", "write / in writing / mother tongue"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Discussion, Debate & Agreement",
+        zh: "讨论、争论与承诺",
+        tip: "热议 (heated public discussion) is very common in media headlines (引发网友热议).",
+        teacher: "Contrast 探讨 (explore a topic deeply together) with 争论 (argue/debate opposing sides).",
+        items: [
+          ["谈论 / 探讨 / 议论", "tánlùn / tàntǎo / yìlùn", "talk about / deliberate / comment on"],
+          ["热议 / 评论 / 论坛", "rèyì / pínglùn / lùntán", "heated discussion / comment / forum"],
+          ["争论 / 谈判 / 主张", "zhēnglùn / tánpàn / zhǔzhāng", "debate / negotiate / advocate"],
+          ["赞同 / 征求 / 承诺", "zàntóng / zhēngqiú / chéngnuò", "agree with / solicit / promise"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Notices, Titles & Meaning",
+        zh: "公告、称呼与含义",
+        tip: "启事 (notice/announcement, e.g. 寻物启事) is distinct from 启示 (enlightenment) in Deck 04!",
+        teacher: "Highlight 称呼 (how you address someone) vs. 称号 (an honorary title) vs. 称作 (be called).",
+        items: [
+          ["公告 / 公开 / 启事 / 口号", "gōnggào / gōngkāi / qǐshì / kǒuhào", "announcement / make public / notice / slogan"],
+          ["称号 / 称呼 / 称作 / 命名", "chēnghào / chēnghu / chēngzuò / mìngmíng", "title / address as / be called / name"],
+          ["含义 / 符号 / 口头", "hányì / fúhào / kǒutóu", "meaning / symbol / oral, verbal"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Praise, Hints & Warnings",
+        zh: "夸奖、暗示与指责",
+        tip: "祝福 (bless / wish well for an occasion) and 祝愿 (express sincere good wishes for the future) are close synonyms.",
+        teacher: "Contrast 暗示 (subtle hint) with 提示 (clear prompt/reminder) and 透露 (leak/reveal information).",
+        items: [
+          ["夸 / 夸奖 / 祝福 / 祝愿", "kuā / kuājiǎng / zhùfú / zhùyuàn", "praise / commend / bless / wish well"],
+          ["暗示 / 提示 / 透露 / 实话", "ànshì / tíshì / tòulù / shíhuà", "hint / prompt / reveal / the truth"],
+          ["警告 / 指责 / 投诉", "jǐnggào / zhǐzé / tóusù", "warn / criticize, accuse / complain"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Tone, Gestures & Spoken Interjections",
+        zh: "语气、手势与日常表达",
+        tip: "算了 (forget it / let it go) is one of the most useful spoken phrases for dropping a minor issue.",
+        teacher: "Have students practice natural intonation for 嘿 (hey!), 哇 (wow!), and 声调 (tones).",
+        items: [
+          ["嘲笑 / 逗 / 认错 / 求", "cháoxiào / dòu / rèncuò / qiú", "mock / tease / admit mistake / beg, request"],
+          ["言语 / 声调 / 手势 / 热线", "yányǔ / shēngdiào / shǒushì / rèxiàn", "speech / tone / gesture / hotline"],
+          ["嘿 / 哇 / 算了", "hēi / wā / suànle", "hey / wow / forget it"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Notice how communication verbs pair with prepositions like 向, 对, and 跟.",
+        teacher: "Ask students to read the third sentence aloud with clear 声调 and natural pacing.",
+        items: [
+          ["公司公开征求员工意见后，及时听取了大家的反馈，并在公告中作出了答复。", "Gōngsī gōngkāi zhēngqiú yuángōng yìjiàn hòu, jíshí tīngqǔ le dàjiā de fǎnkuì, bìng zài gōnggào zhōng zuòchū le dáfù.", "After publicly soliciting employee opinions, the company promptly listened to everyone's feedback and replied in an announcement."],
+          ["当面交谈时，除了言语表达，适当的眼神和手势也能传达真诚的含义。", "Dāngmiàn jiāotán shí, chúle yányǔ biǎodá, shìdàng de yǎnshén hé shǒushì yě néng chuándá zhēnchéng de hányì.", "During face-to-face conversation, besides verbal expression, appropriate eye contact and gestures can also convey sincere meaning."],
+          ["不要随意嘲笑或指责别人，多倾听、多夸奖，才能让沟通变得更有温度。", "Búyào suíyì cháoxiào huò zhǐzé biérén, duō qīngtīng, duō kuājiǎng, cái néng ràng gōutōng biànde gèng yǒu wēndù.", "Don't casually mock or criticize others; listening more and praising more makes communication warmer."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Sharing Good News & Advice",
+        zh: "情景对话：沟通反馈",
+        tip: "Use 透露, 反馈, and 祝愿 in a realistic workplace chat.",
+        teacher: "Pairs role-play sharing news about a public announcement or product launch.",
+        prompt: ["Your Turn", "我刚得知一个好消息，网上对咱们的……", "Wǒ gāng dézhī yí ge hǎo xiāoxi, wǎngshàng duì zánmen de...", "I just learned some good news—online feedback about our..."],
+        items: [
+          ["嘿，我刚从客服热线得知，新产品的反馈在论坛上引发热议了！", "Hēi, wǒ gāng cóng kèfú rèxiàn dézhī, xīn chǎnpǐn de fǎnkuì zài lùntán shàng yǐnfā rèyì le!", "Hey, I just learned from the customer hotline that feedback on the new product sparked heated discussion on the forum!", "A"],
+          ["哇，真的吗？大家主要是夸奖，还是有投诉或质疑？", "Wā, zhēnde ma? Dàjiā zhǔyào shì kuājiǎng, háishì yǒu tóusù huò zhìyí?", "Wow, really? Are people mostly praising it, or are there complaints or doubts?", "B"],
+          ["说实话，大部分网友都赞同咱们的理念，只有少数人希望把使用说明写得更清楚。", "Shuō shíhuà, dàbùfen wǎngyǒu dōu zàntóng zánmen de lǐniàn, zhǐyǒu shǎoshù rén xīwàng bǎ shǐyòng shuōmíng xiě de gèng qīngchu.", "To tell the truth, most netizens agree with our concept; only a few want the instructions written more clearly.", "A"],
+          ["那我们明天就公开答复，再做个简短的解说视频，祝愿销量越来越好！", "Nà wǒmen míngtiān jiù gōngkāi dáfù, zài zuò ge jiǎnduǎn de jiěshuō shìpín, zhùyuàn xiāoliàng yuèláiyuè hǎo!", "Then let's publish an open reply tomorrow and make a brief explainer video—here's wishing sales keep rising!", "B"]
+        ]
+      }
+    ]
+  },
+{
+    id: "hsk6-06",
+    level: "hsk6",
+    no: "06",
+    title: "Work, Career & Workplace Operations",
+    zh: "职场、工作与办公流程",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Careers & Daily Operations",
+        zh: "求职与办公实务",
+        tip: "Today's goal: talk fluently about job hunting, workplace roles, and daily office workflows.",
+        teacher: "Have students compare their own job duties using 职责, 岗位, and 流程.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Careers, Positions & Hiring",
+        zh: "求职、职位与招聘",
+        tip: "同行 means both 'same profession' (tóngháng) and 'travel together' (tóngxíng).",
+        teacher: "Practice distinguishing 求职 (apply for a job) and 录用 (officially hire).",
+        items: [
+          ["白领 / 职员 / 同行 / 顾问", "báilǐng / zhíyuán / tóngháng / gùwèn", "white-collar / staff / peer / consultant"],
+          ["求职 / 招 / 招收 / 录用", "qiúzhí / zhāo / zhāoshōu / lùyòng", "job hunt / recruit / hire / employ"],
+          ["从业 / 兼职 / 岗位 / 职位", "cóngyè / jiānzhí / gǎngwèi / zhíwèi", "work in field / part-time / post / position"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Roles, Duties & Collaboration",
+        zh: "职责、人事与协助",
+        tip: "助理 is usually an official title (Executive Assistant), while 助手 is a general helper.",
+        teacher: "Ask: 你在工作中经常需要协助哪些同事？",
+        items: [
+          ["职务 / 职责 / 人事 / 劳动力", "zhíwù / zhízé / rénshì / láodònglì", "job duties / responsibility / HR / workforce"],
+          ["助理 / 助手 / 辅助 / 协助", "zhùlǐ / zhùshǒu / fǔzhù / xiézhù", "assistant / helper / auxiliary / assist"],
+          ["值班 / 打卡 / 薪水 / 机遇", "zhíbān / dǎkǎ / xīnshui / jīyù", "on duty / clock in / salary / opportunity"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Processes, Documents & Office Tasks",
+        zh: "流程、文档与事务",
+        tip: "流程 covers overall business workflow, while 工序 refers to manufacturing steps.",
+        teacher: "Review office nouns: 文档, 档案, 附件, and 传真.",
+        items: [
+          ["流程 / 工序 / 步骤 / 进度", "liúchéng / gōngxù / bùzhòu / jìndù", "workflow / work process / step / progress"],
+          ["事务 / 事项 / 文档 / 档案", "shìwù / shìxiàng / wéndàng / dàng'àn", "affairs / item / document / archive"],
+          ["附件 / 传真 / 印 / 查询", "fùjiàn / chuánzhēn / yìn / cháxún", "attachment / fax / stamp, print / look up"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Execution, Evaluation & Effort",
+        zh: "汇报、考核与实干",
+        tip: "下功夫 (xià gōngfu) is a separable verb phrase: 下了很大功夫.",
+        teacher: "Contrast 技巧 (skillful technique) with 手法 (method or artistic/tactical approach).",
+        items: [
+          ["汇报 / 考核 / 修订 / 延期", "huìbào / kǎohé / xiūdìng / yánqī", "report / appraise / revise / postpone"],
+          ["备用 / 制 / 种地 / 繁忙", "bèiyòng / zhì / zhòngdì / fánmáng", "backup / manufacture / farm / busy"],
+          ["技巧 / 手法 / 出力 / 下功夫", "jìqiǎo / shǒufǎ / chūlì / xià gōngfu", "skill / technique / exert effort / work hard"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Have students read aloud and identify the workplace collocations.",
+        items: [
+          ["自从走上新的管理岗位后，她每天工作都非常繁忙，但依然按时向部门汇报项目进度。", "Zìcóng zǒushàng xīn de guǎnlǐ gǎngwèi hòu, tā měitiān gōngzuò dōu fēicháng fánmáng, dàn yīrán ànshí xiàng bùmén huìbào xiàngmù jìndù.", "Since taking on her new management post, she has been swamped daily, yet still reports project progress on time."],
+          ["为了顺利通过年底的人事考核，这位年轻职员在提升专业技巧上没少下功夫。", "Wèile shùnlì tōngguò niándǐ de rénshì kǎohé, zhè wèi niánqīng zhíyuán zài tíshēng zhuānyè jìqiǎo shàng méi shǎo xià gōngfu.", "To pass the year-end HR appraisal smoothly, this young staff member put great effort into honing professional skills."],
+          ["请各位求职者先仔细阅读招聘流程，并将个人简历作为附件发送到人事部邮箱。", "Qǐng gèwèi qiúzhízhě xiān zǐxì yuèdú zhāopìn liúchéng, bìng jiāng gèrén jiǎnlì zuòwéi fùjiàn fāsòng dào rénshìbù yóuxiāng.", "Applicants, please read the hiring workflow carefully first and send your resume as an attachment to HR."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Onboarding a New Hire",
+        zh: "情景对话：新员工入职",
+        tip: "Role-play an HR coordinator briefing a newly hired assistant!",
+        teacher: "Pairs use 打卡, 岗位, 职责, and 文档.",
+        prompt: ["Your Turn", "你好，欢迎加入我们团队！今天我先给你介绍一下……", "Nǐhǎo, huānyíng jiārù wǒmen tuánduì! Jīntiān wǒ xiān gěi nǐ jièshào yíxià...", "Hello, welcome to our team! Today let me first introduce..."],
+        items: [
+          ["王助理，欢迎正式入职！这是你的工牌，每天早上九点前记得打卡。", "Wáng zhùlǐ, huānyíng zhèngshì rùzhí! Zhè shì nǐ de gōngpái, měitiān zǎoshang jiǔ diǎn qián jìde dǎkǎ.", "Assistant Wang, welcome aboard! Here is your badge—remember to clock in before 9 a.m. daily.", "A"],
+          ["谢谢您！我已经把入职档案和相关附件都交给人事部了，接下来我的主要职责是什么？", "Xièxie nín! Wǒ yǐjīng bǎ rùzhí dàng'àn hé xiāngguān fùjiàn dōu jiāo gěi rénshìbù le, jiēxiàlái wǒ de zhǔyào zhízé shì shénme?", "Thank you! I already turned in my onboarding file and attachments to HR—what are my main duties next?", "B"],
+          ["你主要协助顾问整理客户文档、查询资料，并跟进各个项目的进度。", "Nǐ zhǔyào xiézhù gùwèn zhěnglǐ kèhù wéndàng, cháxún zīliào, bìng gēnjìn gège xiàngmù de jìndù.", "You will mainly assist the consultant in organizing client documents, looking up data, and tracking project progress.", "A"],
+          ["明白！我会尽快熟悉工作流程，多向各位同行前辈学习。", "Míngbai! Wǒ huì jǐnkuài shúxī gōngzuò liúchéng, duō xiàng gèwèi tóngháng qiánbèi xuéxí.", "Understood! I will learn the workflow quickly and learn from experienced peers.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-07",
+    level: "hsk6",
+    no: "07",
+    title: "Leadership, Management & Organization",
+    zh: "领导、管理与组织建设",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Strategic Leadership & Governance",
+        zh: "管理智慧与团队领导",
+        tip: "Today's goal: master formal verbs and nouns for organizational leadership and decision-making.",
+        teacher: "Have students brainstorm how a CEO uses 规划, 激励, and 机制 to run a company.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Founding, Building & Planning",
+        zh: "创办、规划与筹备",
+        tip: "创办 focuses on starting a business/school; 创立 emphasizes creating a brand, theory, or system.",
+        teacher: "Practice collocations: 打造品牌, 确立目标, 筹备会议.",
+        items: [
+          ["创办 / 创建 / 创立 / 打造", "chuàngbàn / chuàngjiàn / chuànglì / dǎzào", "found / create / establish / build"],
+          ["确立 / 树立 / 策划 / 策略", "quèlì / shùlì / cèhuà / cèlüè", "establish / set up / plan / strategy"],
+          ["规划 / 筹备 / 布置 / 承办", "guīhuà / chóubèi / bùzhì / chéngbàn", "plan / prepare / arrange / undertake"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Hierarchy, Leadership & Authority",
+        zh: "高层、指挥与授权",
+        tip: "带领 is everyday 'lead a team'; 率领 is more formal ('lead troops/delegation').",
+        teacher: "Note that 副 (deputy/vice-) precedes titles: 副总裁, 副主管.",
+        items: [
+          ["总裁 / 主管 / 上级 / 高层", "zǒngcái / zhǔguǎn / shàngjí / gāocéng", "CEO / supervisor / superior / top leadership"],
+          ["副 / 协会 / 团体 / 指挥", "fù / xiéhuì / tuántǐ / zhǐhuī", "deputy / association / group / command"],
+          ["主导 / 带领 / 率领 / 率先", "zhǔdǎo / dàilǐng / shuàilǐng / shuàixiān", "lead / guide / command / take the lead"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Execution, Mobilization & Coordination",
+        zh: "推行、分工与协调",
+        tip: "调动 can mean 'transfer personnel' OR 'mobilize enthusiasm' (调动积极性).",
+        teacher: "Ask: 在大型项目中，各部门如何明确分工并保持协调？",
+        items: [
+          ["推行 / 发动 / 调动 / 引导", "tuīxíng / fādòng / diàodòng / yǐndǎo", "implement / launch / mobilize / guide"],
+          ["分工 / 划分 / 分级 / 协调", "fēngōng / huàfēn / fēnjí / xiétiáo", "divide work / partition / classify / coordinate"],
+          ["委托 / 指定 / 配备 / 发放", "wěituō / zhǐdìng / pèibèi / fāfàng", "entrust / designate / equip / distribute"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Selection, Motivation & Teamwork",
+        zh: "选拔、激励与团结",
+        tip: "评选 = evaluate and choose; 入选 = be selected into a list/team.",
+        teacher: "Highlight 履行职责 (fulfill duties) and 激励机制 (incentive mechanism).",
+        items: [
+          ["用人 / 选拔 / 评选 / 入选", "yòngrén / xuǎnbá / píngxuǎn / rùxuǎn", "employ talent / select / choose / be selected"],
+          ["名额 / 优先 / 激励 / 号召", "míng'é / yōuxiān / jīlì / hàozhào", "quota / priority / motivate / call upon"],
+          ["团结 / 主办 / 履行 / 许可", "tuánjié / zhǔbàn / lǚxíng / xǔkě", "unite / host / fulfill / permit"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Governance, Rules & Compliance",
+        zh: "制度、监督与纪律",
+        tip: "规范 works as noun ('norm'), adjective ('standardized'), and verb ('to regulate').",
+        teacher: "Contrast 监督 (supervise/oversee) with 约束 (restrain/bind).",
+        items: [
+          ["体系 / 机制 / 规范 / 纪律", "tǐxì / jīzhì / guīfàn / jìlǜ", "system / mechanism / standard / discipline"],
+          ["监督 / 维护 / 约束 / 撤回", "jiāndū / wéihù / yuēshù / chèhuí", "supervise / uphold / restrain / withdraw"],
+          ["命令 / 指示 / 服 / 服从", "mìnglìng / zhǐshì / fú / fúcóng", "order / instruct / obey / comply"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Read aloud and notice the formal four-character verb-object pairs.",
+        items: [
+          ["总裁在高层会议上强调，公司必须建立更完善的激励机制，才能充分调动员工的积极性。", "Zǒngcái zài gāocéng huìyì shàng qiángdiào, gōngsī bìxū jiànlì gèng wánshàn de jīlì jīzhì, cáinéng chōngfèn diàodòng yuángōng de jījíxìng.", "At the executive meeting, the CEO stressed that the company must build a sounder incentive mechanism to fully motivate staff."],
+          ["为了承办这次全国行业协会的年度大会，筹备小组提前三个月就开始规划和协调各项工作。", "Wèile chéngbàn zhè cì quánguó hángyè xiéhuì de niándù dàhuì, chóubèi xiǎozǔ tíqián sān ge yuè jiù kāishǐ guīhuà hé xiétiáo gèxiàng gōngzuò.", "To host the national industry association's annual conference, the prep team began planning and coordinating three months ahead."],
+          ["优秀的领导者不仅要善于用人和选拔人才，更要率先遵守团队纪律、维护制度规范。", "Yōuxiù de lǐngdǎozhě bùjǐn yào shànyú yòngrén hé xuǎnbá réncái, gèng yào shuàixiān zūnshǒu tuánduì jìlǜ, wéihù zhìdù guīfàn.", "Outstanding leaders must not only excel at deploying and selecting talent, but also take the lead in upholding discipline and standards."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Launching a New Strategy",
+        zh: "情景对话：推进新策略",
+        tip: "Role-play an executive and a department director discussing a new rollout!",
+        teacher: "Pairs use 推行, 分工, 协调, and 监督.",
+        prompt: ["Your Turn", "关于下个季度的新策略，我想听听你的……", "Guānyú xià ge jìdù de xīn cèlüè, wǒ xiǎng tīngting nǐ de...", "Regarding next quarter's new strategy, I'd like to hear your..."],
+        items: [
+          ["陈主管，总部决定下个月正式推行新的管理体系，你们部门做好筹备了吗？", "Chén zhǔguǎn, zǒngbù juédìng xià ge yuè zhèngshì tuīxíng xīn de guǎnlǐ tǐxì, nǐmen bùmén zuòhǎo chóubèi le ma?", "Director Chen, HQ has decided to roll out the new management system next month—is your team ready?", "A"],
+          ["已经准备好了！我昨天带领团队明确了分工，并指定专人负责各小组之间的协调。", "Yǐjīng zhǔnbèi hǎo le! Wǒ zuótiān dàilǐng tuánduì míngquè le fēngōng, bìng zhǐdìng zhuānrén fùzé gè xiǎozǔ zhījiān de xiétiáo.", "We're ready! Yesterday I led the team in clarifying division of labor and appointed leads to coordinate across groups.", "B"],
+          ["很好！在推行过程中，一定要注意倾听一线员工的反馈，同时做好进度监督。", "Hěn hǎo! Zài tuīxíng guòchéng zhōng, yídìng yào zhùyì qīngtīng yíxiàn yuángōng de fǎnkuì, tóngshí zuòhǎo jìndù jiāndū.", "Great! During the rollout, be sure to listen to frontline feedback and closely supervise progress.", "A"],
+          ["放心吧，王副总裁！我们一定认真履行职责，确保新策略顺利落地。", "Fàngxīn ba, Wáng fù zǒngcái! Wǒmen yídìng rènzhēn lǚxíng zhízé, quèbǎo xīn cèlüè shùnlì luòdì.", "Rest assured, VP Wang! We will diligently fulfill our duties and ensure the new strategy lands smoothly.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-08",
+    level: "hsk6",
+    no: "08",
+    title: "Business, Finance, Trade & Economics",
+    zh: "商业、金融与贸易经济",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Markets, Commerce & Capital",
+        zh: "经商理财与市场贸易",
+        tip: "Today's goal: build rich fluency across manufacturing, retail, banking, and investment.",
+        teacher: "Have students group words they use as consumers vs. words used by investors.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Commerce, Production & Supply",
+        zh: "产业、生产与供应",
+        tip: "业 attaches to nouns to name industries: 金融业, 制造业, 零售业.",
+        teacher: "Distinguish 厂家 (factory/maker) from 厂商 (manufacturer/vendor).",
+        items: [
+          ["业 / 集团 / 厂商 / 厂家", "yè / jítuán / chǎngshāng / chǎngjiā", "industry / corporation / company / manufacturer"],
+          ["产出 / 产地 / 国产 / 制品", "chǎnchū / chǎndì / guóchǎn / zhìpǐn", "output / origin / domestic / product"],
+          ["农产品 / 原材料 / 原料 / 仓库", "nóngchǎnpǐn / yuáncáiliào / yuánliào / cāngkù", "farm goods / raw materials / material / warehouse"],
+          ["供给 / 供应 / 现货", "gōngjǐ / gōngyìng / xiànhuò", "supply / provide / spot goods"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Retail, Trade & Marketing",
+        zh: "零售、贸易与营销",
+        tip: "性价比 (xìngjiàbǐ) = performance-to-price ratio, one of China's favorite consumer terms!",
+        teacher: "Contrast 推销 (push/promote sales) with 畅销 (sell like hotcakes).",
+        items: [
+          ["经商 / 开设 / 店铺 / 百货", "jīngshāng / kāishè / diànpù / bǎihuò", "do business / open / shop / department store"],
+          ["贸易 / 博览会 / 参展 / 商标", "màoyì / bólǎnhuì / cānzhǎn / shāngbiāo", "trade / expo / exhibit / trademark"],
+          ["渠道 / 代理 / 推销 / 畅销", "qúdào / dàilǐ / tuīxiāo / chàngxiāo", "channel / represent / promote sales / sell well"],
+          ["定制 / 定价 / 性价比", "dìngzhì / dìngjià / xìngjiàbǐ", "customize / set price / value for money"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Orders, Transactions & Services",
+        zh: "订单、交易与售后",
+        tip: "补偿 is general compensation/making up a loss; 赔偿 specifically means paying damages.",
+        teacher: "Practice real-world phrases: 开发票, 申请退税, 享保修.",
+        items: [
+          ["采购 / 下单 / 订单 / 成交", "cǎigòu / xiàdān / dìngdān / chéngjiāo", "procure / place order / order / close deal"],
+          ["发票 / 账单 / 券 / 实惠", "fāpiào / zhàngdān / quàn / shíhuì", "invoice / bill / coupon / good value"],
+          ["保修 / 补偿 / 赔偿", "bǎoxiū / bǔcháng / péicháng", "warranty / compensate / indemnify"],
+          ["补贴 / 免税 / 退税", "bǔtiē / miǎnshuì / tuìshuì", "subsidy / tax-free / tax refund"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Money, Banking & Accounting",
+        zh: "货币、银行与财务",
+        tip: "款 (kuǎn) is both 'a sum of money' (贷款, 汇款) and a classifier for product models!",
+        teacher: "Note the tone difference: 会计 is pronounced kuàijì (not huìjì).",
+        items: [
+          ["金融 / 财务 / 会计 / 货币", "jīnróng / cáiwù / kuàijì / huòbì", "finance / financial affairs / accountant / currency"],
+          ["金钱 / 金子 / 金额 / 款", "jīnqián / jīnzi / jīn'é / kuǎn", "money / gold / amount / sum of money"],
+          ["储蓄 / 余额 / 贷款", "chǔxù / yú'é / dàikuǎn", "savings / balance / loan"],
+          ["利息 / 汇 / 汇款", "lìxī / huì / huìkuǎn", "interest / remit / wire money"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Investment, Stocks & Wealth",
+        zh: "投资、股市与资产",
+        tip: "Careful: 财务 (cáiwù) = finance/accounts, whereas 财物 (cáiwù) = property/valuables!",
+        teacher: "Ask: 你认为普通人应该如何理性理财？",
+        items: [
+          ["投资 / 基金 / 股票 / 股市", "tóuzī / jījīn / gǔpiào / gǔshì", "invest / fund / stock / stock market"],
+          ["炒股 / 上市 / 发行 / 理财", "chǎogǔ / shàngshì / fāxíng / lǐcái", "trade stocks / go public / issue / manage wealth"],
+          ["资本 / 资产 / 财产", "zīběn / zīchǎn / cáichǎn", "capital / assets / property"],
+          ["财物 / 财富 / 富裕", "cáiwù / cáifù / fùyù", "belongings / wealth / wealthy"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Operations, Revenue & Risk",
+        zh: "运营、收支与风险",
+        tip: "倒闭 emphasizes shutting down operations; 破产 emphasizes legal bankruptcy.",
+        teacher: "Practice: 降低成本, 提高收益, 避免亏损.",
+        items: [
+          ["运营 / 持有 / 占有 / 收购", "yùnyíng / chíyǒu / zhànyǒu / shōugòu", "operate / hold / possess / acquire"],
+          ["收取 / 收益 / 回报 / 支出", "shōuqǔ / shōuyì / huíbào / zhīchū", "collect / profit / return / expenditure"],
+          ["分期 / 转让 / 代价", "fēnqī / zhuǎnràng / dàijià", "installment / transfer / cost, price"],
+          ["亏损 / 倒闭 / 破产", "kuīsǔn / dǎobì / pòchǎn", "lose money / close down / go bankrupt"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Have students read aloud and summarize each sentence's economic takeaway.",
+        items: [
+          ["这款国产智能家电凭借极高的性价比，在国际博览会上一经展出就格外畅销。", "Zhè kuǎn guóchǎn zhìnéng jiādiàn píngjiè jí gāo de xìngjiàbǐ, zài guójì bólǎnhuì shàng yì jīng zhǎnchū jiù géwài chàngxiāo.", "With its outstanding value for money, this domestic smart appliance sold briskly as soon as it debuted at the international expo."],
+          ["由于原材料价格上涨加上运营成本过高，那家老牌厂家连续三年亏损，最终无奈破产。", "Yóuyú yuáncáiliào jiàgé shàngzhǎng jiāshàng yùnyíng chéngběn guò gāo, nà jiā lǎopái chǎngjiā liánxù sān nián kuīsǔn, zuìzhōng wúnài pòchǎn.", "Due to rising raw material prices and excessive operating costs, that veteran manufacturer lost money for three straight years and went bankrupt."],
+          ["金融专家建议大家合理分配储蓄与投资比例，不要把全部资金盲目投入股市。", "Jīnróng zhuānjiā jiànyì dàjiā hélǐ fēnpèi chǔxù yǔ tóuzī bǐlì, búyào bǎ quánbù zījīn mángmù tóurù gǔshì.", "Financial experts advise balancing savings and investments wisely instead of pouring all capital blindly into the stock market."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Negotiating a Trade Order",
+        zh: "情景对话：商务采购洽谈",
+        tip: "Role-play a buyer and a supplier negotiating price, invoice, and warranty!",
+        teacher: "Pairs use 采购, 现货, 性价比, and 保修.",
+        prompt: ["Your Turn", "林总，我们看过贵公司的样品，对这批货……", "Lín zǒng, wǒmen kànguo guì gōngsī de yàngpǐn, duì zhè pī huò...", "Director Lin, we've reviewed your company's samples, and for this batch..."],
+        items: [
+          ["林总，贵公司的产品性价比很高，我们打算先采购五千件，请问仓库有现货吗？", "Lín zǒng, guì gōngsī de chǎnpǐn xìngjiàbǐ hěn gāo, wǒmen dǎsuàn xiān cǎigòu wǔqiān jiàn, qǐngwèn cāngkù yǒu xiànhuò ma?", "Director Lin, your product offers great value—we plan to buy 5,000 units first. Do you have stock in the warehouse?", "A"],
+          ["有的，只要今天下单，我们三天内就能安排发货，并且提供两年免费保修。", "Yǒu de, zhǐyào jīntiān xiàdān, wǒmen sān tiān nèi jiù néng ānpái fāhuò, bìngqiě tígōng liǎng nián miǎnfèi bǎoxiū.", "Yes! If you place the order today, we can ship within three days and provide a two-year free warranty.", "B"],
+          ["太好了！另外，这批订单需要开具正式发票，货款可以分两期汇款吗？", "Tài hǎo le! Lìngwài, zhè pī dìngdān xūyào kāijù zhèngshì fāpiào, huòkuǎn kěyǐ fēn liǎng qī huìkuǎn ma?", "Great! Also, we need an official invoice for this order—can we wire the payment in two installments?", "A"],
+          ["没问题，我们马上让财务拟定合同，祝咱们合作愉快、顺利成交！", "Méi wèntí, wǒmen mǎshàng ràng cáiwù nǐdìng hétong, zhù zánmen hézuò yúkuài, shùnlì chéngjiāo!", "No problem—we'll have finance draft the contract right away. Here's to a smooth deal and great partnership!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-09",
+    level: "hsk6",
+    no: "09",
+    title: "Law, Politics, Government & Public Policy",
+    zh: "法律、政治与公共政策",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Civic Life, Law & Governance",
+        zh: "法治社会与国际视野",
+        tip: "Today's goal: discuss public policy, legal regulations, civic rights, and international affairs.",
+        teacher: "Have students connect 政策, 保障, and 福利 to real-life public services.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "State, Officials & Diplomacy",
+        zh: "国家、官员与外交",
+        tip: "官方 means 'official (government-sanctioned)'; 局 (jú) means 'bureau/office' or 'situation'.",
+        teacher: "Review civic vocabulary: 公安, 联合国, 外交.",
+        items: [
+          ["官方 / 官 / 官员 / 大臣", "guānfāng / guān / guānyuán / dàchén", "official / official / government official / minister"],
+          ["总理 / 国王 / 大使 / 联合国", "zǒnglǐ / guówáng / dàshǐ / Liánhéguó", "prime minister / king / ambassador / United Nations"],
+          ["外交 / 局 / 州", "wàijiāo / jú / zhōu", "diplomacy / bureau / state, prefecture"],
+          ["国旗 / 国歌 / 国情", "guóqí / guógē / guóqíng", "national flag / national anthem / national conditions"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Politics, Policy & Public Values",
+        zh: "政治、政策与公民权利",
+        tip: "政策 = government/organizational policy; 保障 = guarantee/protect rights or livelihoods.",
+        teacher: "Ask: 政府推出新政策时，怎样才能更好地保障公民的隐私与福利？",
+        items: [
+          ["民主 / 平等 / 正义 / 和平", "mínzhǔ / píngděng / zhèngyì / hépíng", "democracy / equal / justice / peace"],
+          ["公民 / 投票 / 当选", "gōngmín / tóupiào / dāngxuǎn", "citizen / vote / be elected"],
+          ["政策 / 治理 / 保障", "zhèngcè / zhìlǐ / bǎozhàng", "policy / govern / guarantee"],
+          ["福利 / 公 / 隐私", "fúlì / gōng / yǐnsī", "welfare / public, fair / privacy"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Law, Enforcement & Justice",
+        zh: "法律、秩序与处罚",
+        tip: "处罚 is administrative/disciplinary punishment; 惩罚 is broader moral or legal punishment.",
+        teacher: "Practice: 严格遵守法规, 严禁违规操作, 追究责任.",
+        items: [
+          ["法定 / 法规 / 法官 / 秩序", "fǎdìng / fǎguī / fǎguān / zhìxù", "statutory / laws / judge / order"],
+          ["公安 / 严禁 / 不许", "gōng'ān / yánjìn / bùxǔ", "public security / strictly prohibit / not allowed"],
+          ["违规 / 犯 / 罪", "wéiguī / fàn / zuì", "violate rule / commit crime / crime, guilt"],
+          ["惩罚 / 处罚 / 追究", "chéngfá / chǔfá / zhuījiū", "punish / penalize / hold accountable"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Power, Military & Historical Change",
+        zh: "权力、军事与变革",
+        tip: "Don't confuse 权力 (power/authority) with 权利 (rights, HSK 5) — same pronunciation quánlì!",
+        teacher: "Contrast 撤销 (cancel an order/policy/post) with 撤回 (withdraw a proposal/statement).",
+        items: [
+          ["权力 / 势力 / 革命 / 解放", "quánlì / shìlì / gémìng / jiěfàng", "authority / power, influence / revolution / liberate"],
+          ["军队 / 部队 / 军人", "jūnduì / bùduì / jūnrén", "army / troops / soldier"],
+          ["将军 / 士兵 / 兵", "jiāngjūn / shìbīng / bīng", "general / soldier / soldier"],
+          ["枪 / 牢 / 撤销", "qiāng / láo / chèxiāo", "gun / prison / abolish, cancel"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Have students read aloud and note formal legal and diplomatic phrasing.",
+        items: [
+          ["新出台的法规明确规定，任何机构都严禁收集或泄露公民的个人隐私，违者将被依法追究责任。", "Xīn chūtái de fǎguī míngquè guīdìng, rènhé jīgòu dōu yánjìn shōují huò xièlòu gōngmín de gèrén yǐnsī, wéizhě jiāng bèi yīfǎ zhuījiū zérèn.", "Newly enacted regulations clearly stipulate that all institutions are strictly barred from collecting or leaking citizen privacy, or face legal accountability."],
+          ["在联合国大会上，各国大使围绕维护世界和平、促进平等发展等议题展开了深入讨论。", "Zài Liánhéguó dàhuì shàng, gèguó dàshǐ wéirào wéihù shìjiè hépíng, cùjìn píngděng fāzhǎn děng yìtí zhǎnkāi le shēnrù tǎolùn.", "At the UN General Assembly, ambassadors held in-depth discussions on upholding world peace and promoting equal development."],
+          ["当地政府根据实际国情制定了更加合理的社会福利政策，有效保障了民众的基本生活。", "Dāngdì zhèngfǔ gēnjù shíjì guóqíng zhìdìng le gèngjiā hélǐ de shèhuì fúlì zhèngcè, yǒuxiào bǎozhàng le mínzhòng de jīběn shēnghuó.", "Local authorities crafted more sensible welfare policies based on national conditions, effectively safeguarding citizens' basic livelihoods."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Discussing a New City Policy",
+        zh: "情景对话：公共政策讨论",
+        tip: "Role-play two citizens discussing a newly announced traffic and privacy regulation!",
+        teacher: "Pairs use 政策, 秩序, 保障, and 严禁.",
+        prompt: ["Your Turn", "你看到今天官方发布的最新政策了吗？我觉得……", "Nǐ kàndào jīntiān guānfāng fābù de zuìxīn zhèngcè le ma? Wǒ juéde...", "Did you see the latest policy officially released today? I think..."],
+        items: [
+          ["你看到今天官方发布的新法规了吗？市中心以后严禁电动车违规穿行了。", "Nǐ kàndào jīntiān guānfāng fābù de xīn fǎguī le ma? Shìzhōngxīn yǐhòu yánjìn diàndòngchē wéiguī chuānxíng le.", "Did you see the new regulation officially issued today? E-bikes are now strictly barred from weaving illegally downtown.", "A"],
+          ["看到了！我觉得这项政策很有必要，能更好地维护交通秩序、保障行人安全。", "Kàndào le! Wǒ juéde zhè xiàng zhèngcè hěn yǒu bìyào, néng gènghǎo de wéihù jiāotōng zhìxù, bǎozhàng xíngrén ānquán.", "Yes! I think this policy is very necessary—it better maintains traffic order and protects pedestrian safety.", "B"],
+          ["没错，而且听说还会加大处罚力度，让所有人真正把规则牢记在心。", "Méicuò, érqiě tīngshuō hái huì jiādà chǔfá lìdù, ràng suǒyǒu rén zhēnzhèng bǎ guīzé láojì zài xīn.", "Right, and I hear penalties will be toughened so everyone truly keeps the rules in mind.", "A"],
+          ["希望执法过程也能做到公平公正，同时注意保护市民的隐私。", "Xīwàng zhífǎ guòchéng yě néng zuòdào gōngpíng gōngzhèng, tóngshí zhùyì bǎohù shìmín de yǐnsī.", "Hopefully enforcement will be fair and just while also protecting citizens' privacy.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-10",
+    level: "hsk6",
+    no: "10",
+    title: "Society, Culture, History & Set Expressions",
+    zh: "社会、文化与成语表达",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Heritage, Community & Idioms",
+        zh: "文化传承与经典成语",
+        tip: "Today's goal: talk richly about Chinese history, folk customs, public welfare, and essential idioms.",
+        teacher: "Have students pick two idioms from Slide 5 and weave them into a mini-story.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "History, Heritage & Landmarks",
+        zh: "历史、朝代与文物",
+        tip: "古迹 refers to historic sites/monuments; 遗址 refers to archaeological ruins.",
+        teacher: "Ask: 你参观过哪些印象深刻的古代遗址或国宝级文物？",
+        items: [
+          ["朝代 / 皇帝 / 古人 / 祖先", "cháodài / huángdì / gǔrén / zǔxiān", "dynasty / emperor / ancients / ancestors"],
+          ["古迹 / 遗址 / 文物 / 国宝", "gǔjì / yízhǐ / wénwù / guóbǎo", "historic site / ruins / cultural relic / national treasure"],
+          ["瓷器 / 剑 / 箭", "cíqì / jiàn / jiàn", "porcelain / sword / arrow"],
+          ["祖国 / 本土 / 天下", "zǔguó / běntǔ / tiānxià", "motherland / native land / the world"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Culture, Tradition & Ceremonies",
+        zh: "文化、习俗与礼仪",
+        tip: "传承 = inherit and pass down to future generations; 相传 = legend/tradition has it.",
+        teacher: "Practice talking about New Year traditions using 拜年, 灯笼, and 习俗.",
+        items: [
+          ["文明 / 遗产 / 传承 / 继承", "wénmíng / yíchǎn / chuánchéng / jìchéng", "civilization / heritage / pass down / inherit"],
+          ["相传 / 民间 / 民俗", "xiāngchuán / mínjiān / mínsú", "hand down / folk / folk custom"],
+          ["习俗 / 方言 / 灯笼", "xísú / fāngyán / dēnglong", "custom / dialect / lantern"],
+          ["典礼 / 仪式 / 拜年", "diǎnlǐ / yíshì / bàinián", "ceremony / rite / New Year visit"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Beliefs, Etiquette & Social Life",
+        zh: "礼数、声望与生活",
+        tip: "规矩 means 'rules/customs' as a noun and 'well-behaved/proper' as an adjective.",
+        teacher: "Compare 热门 (popular topic/major) with 热点 (current hot-button issue).",
+        items: [
+          ["规矩 / 场合 / 面子 / 名气", "guīju / chǎnghé / miànzi / míngqi", "rules / occasion / face / fame"],
+          ["喜事 / 吉祥 / 神", "xǐshì / jíxiáng / shén", "happy event / auspicious / god, spirit"],
+          ["主流 / 潮流 / 热门", "zhǔliú / cháoliú / rèmén", "mainstream / trend / popular"],
+          ["热点 / 成语 / 和谐", "rèdiǎn / chéngyǔ / héxié", "hot spot / idiom / harmonious"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Public Welfare, Society & Demographics",
+        zh: "社会、公益与民生",
+        tip: "捐款 = donate money specifically; 捐赠 = donate money, books, supplies, or organs.",
+        teacher: "Discuss community care using 公益, 养老院, and 贫困.",
+        items: [
+          ["社 / 公众 / 民众", "shè / gōngzhòng / mínzhòng", "society / the public / populace"],
+          ["群众 / 外界 / 移民", "qúnzhòng / wàijiè / yímín", "the masses / outside world / immigrate"],
+          ["公益 / 捐款 / 捐赠", "gōngyì / juānkuǎn / juānzèng", "public welfare / donate money / donate"],
+          ["贫困 / 养老 / 养老院", "pínkùn / yǎnglǎo / yǎnglǎoyuàn", "poor / elder care / nursing home"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "HSK 6 Idioms & Set Expressions",
+        zh: "成语与固定搭配",
+        tip: "众所周知 and 至关重要 are super high-frequency connectors in HSK 6 essays!",
+        teacher: "Have students drill tone changes in 一帆风顺 (yìfān) and 一模一样 (yìmú).",
+        items: [
+          ["众所周知 / 至关重要 / 一帆风顺 / 一模一样", "zhòngsuǒzhōuzhī / zhìguān-zhòngyào / yìfān-fēngshùn / yìmú-yíyàng", "well known / crucial / smooth sailing / identical"],
+          ["成千上万 / 千家万户 / 家家户户", "chéngqiān-shàngwàn / qiānjiā-wànhù / jiājiāhùhù", "tens of thousands / countless homes / every household"],
+          ["人山人海 / 衣食住行 / 方方面面", "rénshān-rénhǎi / yī-shí-zhù-xíng / fāngfāngmiànmiàn", "sea of people / basic necessities / all aspects"],
+          ["多才多艺 / 大吃一惊 / 自言自语", "duōcái-duōyì / dàchī-yìjīng / zìyán-zìyǔ", "versatile / greatly surprised / talk to oneself"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Read aloud and notice how idioms add rhythm and authority to formal prose.",
+        items: [
+          ["众所周知，保护历史遗址与珍贵文物，对于传承民族文明和本土文化至关重要。", "Zhòngsuǒzhōuzhī, bǎohù lìshǐ yízhǐ yǔ zhēnguì wénwù, duìyú chuánchéng mínzú wénmíng hé běntǔ wénhuà zhìguān-zhòngyào.", "As everyone knows, protecting historic ruins and precious relics is crucial to passing down civilization and local culture."],
+          ["春节期间，家家户户挂起吉祥的红灯笼，庙会上人山人海，充满浓浓的民俗风情。", "Chūnjié qījiān, jiājiāhùhù guàqǐ jíxiáng de hóng dēnglong, miàohuì shàng rénshān-rénhǎi, chōngmǎn nóngnóng de mínsú fēngqíng.", "During Spring Festival, every household hangs auspicious red lanterns, and temple fairs teem with crowds and folk charm."],
+          ["这位多才多艺的艺术家不仅名气很大，还长期积极参与公益事业，向贫困地区捐赠了大量资金。", "Zhè wèi duōcái-duōyì de yìshùjiā bùjǐn míngqi hěn dà, hái chángqī jījí cānyù gōngyì shìyè, xiàng pínkùn dìqū juānzèng le dàliàng zījīn.", "This versatile artist is not only renowned, but also actively supports public welfare and has donated generously to poor areas."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Visiting a Cultural Fair",
+        zh: "情景对话：非遗文化展",
+        tip: "Role-play two friends marveling at folk crafts and New Year traditions at a museum fair!",
+        teacher: "Pairs use 遗产, 传承, 人山人海, and 大吃一惊.",
+        prompt: ["Your Turn", "今天的传统文化展真热闹，你最感兴趣的是……", "Jīntiān de chuántǒng wénhuà zhǎn zhēn rènào, nǐ zuì gǎn xìngqù de shì...", "Today's traditional culture fair is so lively—what interests you most is..."],
+        items: [
+          ["今天的民俗文化节真是人山人海！你看那边展出的古代瓷器，做工实在太精妙了。", "Jīntiān de mínsú wénhuàjié zhēnshì rénshān-rénhǎi! Nǐ kàn nàbiān zhǎnchū de gǔdài cíqì, zuògōng shízài tài jīngmiào le.", "Today's folk culture festival is a sea of people! Look at the ancient porcelain over there—the craftsmanship is exquisite.", "A"],
+          ["是啊，听说那些烧制手艺是从好几个朝代前相传下来的，至今依然被认真传承着。", "Shì a, tīngshuō nàxiē shāozhì shǒuyì shì cóng hǎojǐ ge cháodài qián xiāngchuán xiàlái de, zhìjīn yīrán bèi rènzhēn chuánchéng zhe.", "Yes, I heard those firing techniques were handed down from several dynasties ago and are still faithfully preserved today.", "B"],
+          ["最让我大吃一惊的是，现场还有不少年轻人在用各地的方言表演民间故事。", "Zuì ràng wǒ dàchī-yìjīng de shì, xiànchǎng hái yǒu bùshǎo niánqīngrén zài yòng gèdì de fāngyán biǎoyǎn mínjiān gùshi.", "What amazed me most is seeing so many young people performing folk tales in regional dialects right here.", "A"],
+          ["这样既能留住宝贵的文化遗产，也能让传统习俗跟上现代生活的潮流！", "Zhèyàng jì néng liúzhù bǎoguì de wénhuà yíchǎn, yě néng ràng chuántǒng xísú gēnshàng xiàndài shēnghuó de cháoliú!", "That way we both preserve precious cultural heritage and help traditional customs keep up with modern trends!", "B"]
+        ]
+      }
+    ]
+  },
+{
+    id: "hsk6-11",
+    level: "hsk6",
+    no: "11",
+    title: "Education, Research & Academic Study",
+    zh: "教育、科研与学术研究",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Academic Life & Inquiry",
+        zh: "求学与科研",
+        tip: "Today's goal: discuss university coursework, mentorship, and academic research fluently.",
+        teacher: "Have students share their favorite 科目 (subject) and whether they preferred 文科 or 理科.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Schooling, Courses & Enrollment",
+        zh: "学业、课程与招生",
+        tip: "必修 (compulsory) vs 选修 (elective); 专科 (associate/specialty) vs 学位 (academic degree).",
+        teacher: "Practice: 他在大学就读时选修了不少理科科目。",
+        items: [
+          ["就读 / 念书 / 升学 / 招生", "jiùdú / niànshū / shēngxué / zhāoshēng", "attend school / study / advance in school / recruit students"],
+          ["初等 / 专科 / 学位 / 学员", "chūděng / zhuānkē / xuéwèi / xuéyuán", "elementary / junior college / academic degree / trainee, student"],
+          ["科目 / 必修 / 选修 / 科", "kēmù / bìxiū / xuǎnxiū / kē", "subject / compulsory course / elective / field of study"],
+          ["文科 / 理科 / 夏令营", "wénkē / lǐkē / xiàlìngyíng", "liberal arts / sciences / summer camp"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Teaching, Guidance & Study Habits",
+        zh: "教学、辅导与治学",
+        tip: "补课 makes up a missed class; 补习 is extra tutoring outside regular school.",
+        teacher: "Contrast 教训 (serious lesson/scolding) with 传授 (impart knowledge/skills).",
+        items: [
+          ["导师 / 传授 / 辅导 / 示范", "dǎoshī / chuánshòu / fǔdǎo / shìfàn", "mentor / impart / tutor / demonstrate"],
+          ["补课 / 补习 / 抄 / 教训", "bǔkè / bǔxí / chāo / jiàoxùn", "make up class / take extra lessons / copy / lesson, lecture"],
+          ["好学 / 入门 / 精通 / 学问", "hàoxué / rùmén / jīngtōng / xuéwen", "eager to learn / get started / master / knowledge"],
+          ["钢笔 / 文具 / 音节", "gāngbǐ / wénjù / yīnjié", "fountain pen / stationery / syllable"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Research, Inquiry & Literature",
+        zh: "科研、探索与文献",
+        tip: "课题 is a research project/topic; 专题 is a focused special topic.",
+        teacher: "Have students trace a research workflow: 搜集文献 -> 研讨课题 -> 考察验证.",
+        items: [
+          ["课题 / 专题 / 学会 / 研讨", "kètí / zhuāntí / xuéhuì / yántǎo", "research topic / special topic / learned society / discuss"],
+          ["探索 / 考察 / 考古 / 验证", "tànsuǒ / kǎochá / kǎogǔ / yànzhèng", "explore / investigate / archaeology / verify"],
+          ["定义 / 案例 / 搜集 / 文献", "dìngyì / ànlì / sōují / wénxiàn", "define, definition / case study / collect / literature"],
+          ["书籍 / 目录 / 图表", "shūjí / mùlù / túbiǎo", "books / catalog, contents / chart, diagram"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Read once with Pinyin, then cover Pinyin and read at natural speed.",
+        teacher: "Ask students to identify the research verbs in each sentence.",
+        items: [
+          ["为了完成这个研究课题，导师带我们搜集了大量文献，并结合具体案例进行深入研讨。", "Wèile wánchéng zhège yánjiū kètí, dǎoshī dài wǒmen sōují le dàliàng wénxiàn, bìng jiéhé jùtǐ ànlì jìnxíng shēnrù yántǎo.", "To finish this research topic, our mentor led us in gathering literature and discussing concrete cases."],
+          ["无论文科还是理科，想要真正精通一门学问，都不能只靠死记硬背，而要不断探索和验证。", "Wúlùn wénkē háishì lǐkē, xiǎngyào zhēnzhèng jīngtōng yì mén xuéwen, dōu bù néng zhǐ kào sǐjì-yìngbèi, ér yào búduàn tànsuǒ hé yànzhèng.", "Whether in humanities or sciences, mastering a field requires continuous exploration and verification, not rote memorization."],
+          ["这本入门书籍不仅目录清晰，还附有详细图表，非常适合好学的学员自主学习。", "Zhè běn rùmén shūjí bùjǐn mùlù qīngxī, hái fùyǒu xiángxì túbiǎo, fēicháng shìhé hàoxué de xuéyuán zìzhǔ xuéxí.", "This introductory book has a clear table of contents and detailed charts, ideal for eager self-learners."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Choosing a Research Topic",
+        zh: "情景对话：商讨研究课题",
+        tip: "Use 导师, 文献, 必修, and 验证 in your role-play!",
+        teacher: "Have pairs play an advisor and a grad student planning a thesis.",
+        prompt: ["Your Turn", "导师，关于这个专题的文献我已经……", "Dǎoshī, guānyú zhège zhuāntí de wénxiàn wǒ yǐjīng...", "Advisor, regarding the literature for this special topic, I have already..."],
+        items: [
+          ["老师，这学期我除了必修科目外，还想跟您一起做一个专题研究。", "Lǎoshī, zhè xuéqī wǒ chúle bìxiū kēmù wài, hái xiǎng gēn nín yìqǐ zuò yí ge zhuāntí yánjiū.", "Professor, besides my compulsory courses this term, I'd like to do a special-topic study with you.", "A"],
+          ["好啊！你这么好学，可以先去搜集相关文献，再选定一个具体课题。", "Hǎo a! Nǐ zhème hàoxué, kěyǐ xiān qù sōují xiāngguān wénxiàn, zài xuǎndìng yí ge jùtǐ kètí.", "Great! Since you're so eager to learn, start by gathering related literature and choosing a specific topic.", "B"],
+          ["我打算先做实地考察，再用图表把数据整理出来，方便进一步验证。", "Wǒ dǎsuàn xiān zuò shídì kǎochá, zài yòng túbiǎo bǎ shùjù zhěnglǐ chūlái, fāngbiàn jìnyíbù yànzhèng.", "I plan to do fieldwork first, then organize data with charts to make further verification easier.", "A"],
+          ["思路很清晰！下周学会研讨前，我再给你做一次详细辅导。", "Sīlù hěn qīngxī! Xiàzhōu xuéhuì yántǎo qián, wǒ zài gěi nǐ zuò yí cì xiángxì fǔdǎo.", "Clear plan! Before next week's institute seminar, I'll give you a detailed tutoring session.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-12",
+    level: "hsk6",
+    no: "12",
+    title: "Science, Technology & Innovation",
+    zh: "科技、能源与创新",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Tech, Energy & Discovery",
+        zh: "科技创新与科学探索",
+        tip: "Today's goal: talk accurately about digital tools, physics/chemistry terms, and clean energy.",
+        teacher: "Ask students how 人工智能 and 数字化 have changed their daily routines.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Digital World, AI & Connectivity",
+        zh: "数字、网络与人工智能",
+        tip: "流量 means both internet data allowance and traffic/flow rate.",
+        teacher: "Contrast 联网 (connect to network) with 链接 (hyperlink/connect).",
+        items: [
+          ["人工智能 / 数字化 / 高新技术 / 创意", "réngōng zhìnéng / shùzìhuà / gāoxīn-jìshù / chuàngyì", "artificial intelligence / digitize / high-tech / creativity"],
+          ["网 / 联网 / 下线 / 浏览器", "wǎng / liánwǎng / xiàxiàn / liúlǎnqì", "network / go online / go offline / browser"],
+          ["点击 / 链接 / 流量 / 多媒体", "diǎnjī / liànjiē / liúliàng / duōméitǐ", "click / link / data traffic / multimedia"],
+          ["传输 / 存储 / 输出 / 扫描", "chuánshū / cúnchǔ / shūchū / sǎomiáo", "transmit / store / output / scan"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Hardware, Devices & Engineering",
+        zh: "设备、构造与工程",
+        tip: "模拟 (simulate) vs 模型 (physical/data model) vs 型号 (product model number).",
+        teacher: "Practice: 这台新仪器已经申请了国家专利。",
+        items: [
+          ["仪器 / 装备 / 机械 / 型号", "yíqì / zhuāngbèi / jīxiè / xínghào", "instrument / equipment / machinery / model number"],
+          ["摄像头 / 话筒 / 图像 / 定位", "shèxiàngtóu / huàtǒng / túxiàng / dìngwèi", "camera / microphone / image / locate, position"],
+          ["构造 / 模型 / 模拟 / 对接", "gòuzào / móxíng / mónǐ / duìjiē", "construct / model / simulate / dock, link up"],
+          ["专利 / 科普 / 原理", "zhuānlì / kēpǔ / yuánlǐ", "patent / science popularization / principle"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Physics, Chemistry & Matter",
+        zh: "物理、化学与物质",
+        tip: "Three states of matter: 固体 (solid), 液体 (liquid), 气体 (gas).",
+        teacher: "Highlight 常温 (room temperature) and 提取 (extract a substance/data).",
+        items: [
+          ["物体 / 固体 / 液体 / 气体", "wùtǐ / gùtǐ / yètǐ / qìtǐ", "object / solid / liquid / gas"],
+          ["元素 / 金属 / 氧气 / 酒精", "yuánsù / jīnshǔ / yǎngqì / jiǔjīng", "element / metal / oxygen / alcohol"],
+          ["合成 / 提取 / 有机 / 常温", "héchéng / tíqǔ / yǒujī / chángwēn", "synthesize / extract / organic / room temperature"],
+          ["发光 / 概率 / 基因", "fāguāng / gàilǜ / jīyīn", "emit light / probability / gene"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Energy, Testing & Space Exploration",
+        zh: "能源、检测与太空",
+        tip: "监测 (continuous monitoring) vs 检测 (testing/detection) vs 检验 (inspection/verification).",
+        teacher: "Discuss why 新能源 like 太阳能 are crucial today.",
+        items: [
+          ["能源 / 能量 / 新能源 / 太阳能", "néngyuán / néngliàng / xīnnéngyuán / tàiyángnéng", "energy source / energy / new energy / solar energy"],
+          ["电力 / 电源 / 发电 / 燃料", "diànlì / diànyuán / fādiàn / ránliào", "electricity / power source / generate power / fuel"],
+          ["监测 / 检测 / 检验", "jiāncè / jiǎncè / jiǎnyàn", "monitor / test / inspect"],
+          ["进化 / 太空 / 天文", "jìnhuà / tàikōng / tiānwén", "evolve / outer space / astronomy"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Pay attention to technical collocations like 传输数据 and 监测系统.",
+        teacher: "Have students summarize each sentence in 10 Chinese characters or fewer.",
+        items: [
+          ["随着高新技术的不断发展，人工智能和多媒体设备已经深入到日常生活的方方面面。", "Suízhe gāoxīn-jìshù de búduàn fāzhǎn, réngōng zhìnéng hé duōméitǐ shèbèi yǐjīng shēnrù dào rìcháng shēnghuó de fāngfāng-miànmiàn.", "With continuous advances in high-tech, AI and multimedia devices have entered every aspect of daily life."],
+          ["为了保障太空任务顺利对接，科研人员利用计算机模型进行了上千次模拟检测。", "Wèile bǎozhàng tàikōng rènwu shùnlì duìjiē, kēyán rényuán lìyòng jìsuànjī móxíng jìnxíng le shàngqiān cì mónǐ jiǎncè.", "To ensure smooth space docking, researchers ran thousands of simulated tests using computer models."],
+          ["大力开发太阳能等新能源，不仅可以提供稳定电力，还能大幅减少传统燃料的消耗。", "Dàlì kāifā tàiyángnéng děng xīnnéngyuán, bùjǐn kěyǐ tígōng wěndìng diànlì, hái néng dàfú jiǎnshǎo chuántǒng ránliào de xiāohào.", "Developing solar and other new energy provides stable electricity and sharply cuts traditional fuel consumption."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Testing a New Prototype",
+        zh: "情景对话：新设备测试",
+        tip: "Use 型号, 专利, 电源, and 监测 in a tech lab role-play!",
+        teacher: "Have pairs act out two engineers inspecting a new device.",
+        prompt: ["Your Turn", "这台新型号仪器的原理主要是……", "Zhè tái xīn xínghào yíqì de yuánlǐ zhǔyào shì...", "The principle of this new model instrument is mainly..."],
+        items: [
+          ["这台最新型号的监测仪器已经联网，你可以点击链接查看实时图像。", "Zhè tái zuìxīn xínghào de jiāncè yíqì yǐjīng liánwǎng, nǐ kěyǐ diǎnjī liànjiē chákàn shíshí túxiàng.", "This newest monitoring instrument is online; click the link to view live images.", "A"],
+          ["太好了！它的传输速度比以前快多了，存储空间也很大。", "Tài hǎo le! Tā de chuánshū sùdù bǐ yǐqián kuài duō le, cúnchǔ kōngjiān yě hěn dà.", "Awesome! Its transmission speed is much faster than before, and storage is huge.", "B"],
+          ["因为我们改进了内部构造，还给电源部分配了太阳能备用装置。", "Yīnwèi wǒmen gǎijìn le nèibù gòuzào, hái gěi diànyuán bùfen pèi le tàiyángnéng bèiyòng zhuāngzhì.", "Because we improved the internal structure and added a solar backup to the power source.", "A"],
+          ["真是很有创意的设计！检验合格后就可以正式申请专利了。", "Zhēnshì hěn yǒu chuàngyì de shèjì! Jiǎnyàn hégé hòu jiù kěyǐ zhèngshì shēnqǐng zhuānlì le.", "What a creative design! Once it passes inspection, we can apply for a patent.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-13",
+    level: "hsk6",
+    no: "13",
+    title: "Medicine, Health & The Human Body",
+    zh: "医疗、健康与人体",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "The Body, Medicine & Wellness",
+        zh: "人体结构、疾病与保健",
+        tip: "Today's goal: describe symptoms precisely, name organs and departments, and discuss healthy living.",
+        teacher: "Remind students to distinguish 视觉/听觉/味觉 (senses) from 视力 (eyesight).",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Head, Face & External Body Parts",
+        zh: "头部与身体部位",
+        tip: "脑袋 is colloquial for head/mind; 颈椎 (cervical spine) is common when talking about desk work!",
+        teacher: "Have students point to each part as they read: 眉毛, 嗓子, 颈椎, 肩膀.",
+        items: [
+          ["脑袋 / 脑子 / 面部 / 眉毛", "nǎodai / nǎozi / miànbù / méimao", "head / brain / face / eyebrow"],
+          ["胡子 / 口腔 / 舌头 / 嗓子", "húzi / kǒuqiāng / shétou / sǎngzi", "beard / oral cavity / tongue / throat"],
+          ["脖子 / 颈椎 / 肩膀 / 手臂", "bózi / jǐngzhuī / jiānbǎng / shǒubì", "neck / cervical spine / shoulder / arm"],
+          ["胸 / 怀 / 骨头", "xiōng / huái / gǔtou", "chest / bosom / bone"],
+          ["皮 / 肥 / 一身", "pí / féi / yìshēn", "skin / fat / whole body"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Internal Organs, Blood & Senses",
+        zh: "器官、血液与感官",
+        tip: "血压 (blood pressure), 血型 (blood type), 血管 (blood vessel), 血液 (blood).",
+        teacher: "Practice: 多看绿色植物有助于保护视力。",
+        items: [
+          ["心脏 / 肺 / 肝 / 肠", "xīnzàng / fèi / gān / cháng", "heart / lung / liver / intestine"],
+          ["神经 / 细胞 / 血管 / 血液", "shénjīng / xìbāo / xuèguǎn / xuèyè", "nerve / cell / blood vessel / blood"],
+          ["血型 / 血压 / 遗传 / 免疫", "xuèxíng / xuèyā / yíchuán / miǎnyì", "blood type / blood pressure / inherit / immunity"],
+          ["视觉 / 视力 / 听觉 / 味觉", "shìjué / shìlì / tīngjué / wèijué", "vision / eyesight / hearing / taste"],
+          ["近视 / 食欲 / 胃口", "jìnshì / shíyù / wèikǒu", "nearsighted / appetite / appetite"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Symptoms, Discomfort & Injuries",
+        zh: "症状、不适与伤痛",
+        tip: "Note the tone of 吐 (tù, vomit) vs tǔ (spit), and 晕 (yūn, dizzy/faint) vs yùn (晕车, carsick).",
+        teacher: "Role-play a quick checkup using 症状, 发炎, 肿, and 痒.",
+        items: [
+          ["症状 / 不适 / 疲劳 / 饥饿", "zhèngzhuàng / búshì / píláo / jī'è", "symptom / unwell / tired / hungry"],
+          ["发炎 / 炎症 / 肿 / 痒", "fāyán / yánzhèng / zhǒng / yǎng", "become inflamed / inflammation / swell / itchy"],
+          ["恶心 / 吐 / 晕 / 晕车", "ěxin / tù / yūn / yùnchē", "nauseous / vomit / dizzy / carsick"],
+          ["毒 / 中毒 / 中暑 / 肺炎", "dú / zhòngdú / zhòngshǔ / fèiyán", "poison / be poisoned / heatstroke / pneumonia"],
+          ["伤口 / 伤员 / 残疾 / 轮椅", "shāngkǒu / shāngyuán / cánjí / lúnyǐ", "wound / wounded person / disability / wheelchair"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Diseases, Microbes & Medical Care",
+        zh: "疾病、诊疗与医药",
+        tip: "患 is a formal verb for contracting an illness; 患者 = patient.",
+        teacher: "Contrast hospital departments: 内科 (internal medicine), 外科 (surgery), 儿科 (pediatrics).",
+        items: [
+          ["病毒 / 细菌 / 感染 / 传染", "bìngdú / xìjūn / gǎnrǎn / chuánrǎn", "virus / bacteria / infect / transmit disease"],
+          ["传染病 / 发病 / 患 / 患者", "chuánrǎnbìng / fābìng / huàn / huànzhě", "infectious disease / fall ill / suffer from / patient"],
+          ["内科 / 外科 / 儿科 / 急救", "nèikē / wàikē / érkē / jíjiù", "internal medicine / surgery / pediatrics / first aid"],
+          ["医药 / 服用 / 消毒", "yīyào / fúyòng / xiāodú", "medicine / take medicine / disinfect"],
+          ["防治 / 康复 / 按摩", "fángzhì / kāngfù / ànmó", "prevent & treat / recover / massage"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Nutrition, Life Cycle & Wellness",
+        zh: "营养、生命与保健",
+        tip: "身心 (body and mind) + 减压 (relieve stress) = modern holistic wellness!",
+        teacher: "Ask: 你平时怎么减压和保健？",
+        items: [
+          ["蛋白质 / 脂肪 / 维生素 / 肥胖", "dànbáizhì / zhīfáng / wéishēngsù / féipàng", "protein / fat / vitamin / obese"],
+          ["发育 / 青春期 / 怀孕 / 强壮", "fāyù / qīngchūnqī / huáiyùn / qiángzhuàng", "grow, develop / adolescence / pregnant / strong, robust"],
+          ["保健 / 减压 / 身心", "bǎojiàn / jiǎnyā / shēnxīn", "health care / relieve stress / body & mind"],
+          ["活力 / 生命力 / 长寿", "huólì / shēngmìnglì / chángshòu", "vitality / life force / longevity"],
+          ["寿命 / 衰老 / 死亡", "shòumìng / shuāilǎo / sǐwáng", "lifespan / age, decline / die"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Focus on natural pacing with longer medical terms like 传染病 and 蛋白质.",
+        teacher: "Have students underline all health advice verbs.",
+        items: [
+          ["为了有效防治传染病，医院不仅要严格消毒，还要提醒患者按时服用医药。", "Wèile yǒuxiào fángzhì chuánrǎnbìng, yīyuàn bùjǐn yào yángé xiāodú, hái yào tíxǐng huànzhě ànshí fúyòng yīyào.", "To effectively prevent and treat infectious diseases, hospitals must disinfect strictly and remind patients to take medicine on time."],
+          ["长期低头看电脑容易引起颈椎不适和视力下降，适当按摩和休息有助于缓解疲劳。", "Chángqī dītóu kàn diànnǎo róngyì yǐnqǐ jǐngzhuī búshì hé shìlì xiàjiàng, shìdàng ànmó hé xiūxi yǒuzhùyú huǎnjiě píláo.", "Looking down at computers long-term easily causes neck discomfort and declining eyesight; massage and rest help relieve fatigue."],
+          ["均衡摄入蛋白质与维生素，控制过多脂肪，再配合适度锻炼，能让人保持强壮和活力。", "Jūnhéng shèrù dànbáizhì yǔ wéishēngsù, kòngzhì guòduō zhīfáng, zài pèihé shìdù duànliàn, néng ràng rén bǎochí qiángzhuàng hé huólì.", "Balanced intake of protein and vitamins, limiting excess fat, plus moderate exercise keep a person strong and energetic."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: At the Clinic",
+        zh: "情景对话：医院就诊",
+        tip: "Use 症状, 发炎, 血压, and 康复 in a doctor-patient dialogue!",
+        teacher: "Pairs switch roles between doctor and patient.",
+        prompt: ["Your Turn", "医生，我这两天感觉有点不适，主要症状是……", "Yīshēng, wǒ zhè liǎng tiān gǎnjué yǒudiǎn búshì, zhǔyào zhèngzhuàng shì...", "Doctor, I've felt unwell the past two days; my main symptoms are..."],
+        items: [
+          ["大夫，我这两天总觉得嗓子痒、头有点晕，而且也没什么胃口。", "Dàifu, wǒ zhè liǎng tiān zǒng juéde sǎngzi yǎng, tóu yǒudiǎn yūn, érqiě yě méi shénme wèikǒu.", "Doctor, my throat has been itchy for two days, I feel a bit dizzy, and I have no appetite.", "A"],
+          ["我先给你量一下血压，再看看口腔是不是有炎症。", "Wǒ xiān gěi nǐ liáng yíxià xuèyā, zài kànkan kǒuqiāng shìbúshì yǒu yánzhèng.", "Let me check your blood pressure first, then see if there's inflammation in your mouth and throat.", "B"],
+          ["会不会是天气太热中暑了，还是被病毒感染了？", "Huìbúhuì shì tiānqì tài rè zhòngshǔ le, háishì bèi bìngdú gǎnrǎn le?", "Could it be heatstroke from the hot weather, or a viral infection?", "A"],
+          ["别担心，只是轻微发炎。按时服用这些药，多休息几天就能康复。", "Bié dānxīn, zhǐshì qīngwēi fāyán. Ànshí fúyòng zhèxiē yào, duō xiūxi jǐ tiān jiù néng kāngfù.", "Don't worry, it's just mild inflammation. Take this medicine on time and rest a few days to recover.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-14",
+    level: "hsk6",
+    no: "14",
+    title: "Nature, Geography, Weather & Environment",
+    zh: "自然、地理、气候与环保",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Earth, Climate & Ecology",
+        zh: "自然风光、气象与生态",
+        tip: "Today's goal: describe geography, weather extremes, wildlife, and low-carbon environmental efforts.",
+        teacher: "Have students name their favorite natural 景观 and discuss local climate.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Continents, Poles & Landforms",
+        zh: "大洲、极地与地形",
+        tip: "Note: 南极洲 (continent of Antarctica) vs 北极 (North Pole).",
+        teacher: "Practice comparing landscapes: 高原, 草原, 山峰, 海拔.",
+        items: [
+          ["北美洲 / 南美洲 / 大洋洲 / 南极洲", "Běiměizhōu / Nánměizhōu / Dàyángzhōu / Nánjízhōu", "North America / South America / Oceania / Antarctica"],
+          ["北极 / 两极 / 地域 / 地形", "běijí / liǎngjí / dìyù / dìxíng", "North Pole / two poles / region / terrain"],
+          ["地质 / 大地 / 高原 / 草原", "dìzhì / dàdì / gāoyuán / cǎoyuán", "geology / earth / plateau / grassland"],
+          ["海拔 / 山峰 / 高峰 / 山顶", "hǎibá / shānfēng / gāofēng / shāndǐng", "altitude / mountain peak / summit / mountaintop"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Coasts, Water, Terrain & Floods",
+        zh: "海岸、水域与地貌",
+        tip: "淹 and 淹没 both mean flood/submerge; 淹没 is more formal/written.",
+        teacher: "Contrast 海岸 (coastline) with 沿海 (coastal area/zone).",
+        items: [
+          ["山坡 / 坡 / 沟 / 岛", "shānpō / pō / gōu / dǎo", "mountainside / slope / ditch / island"],
+          ["岸 / 海岸 / 两岸 / 沿海", "àn / hǎi'àn / liǎng'àn / yánhǎi", "shore / coast / both shores / coastal"],
+          ["海面 / 海域 / 水面 / 水流", "hǎimiàn / hǎiyù / shuǐmiàn / shuǐliú", "sea surface / sea area / water surface / water flow"],
+          ["洪水 / 淹 / 淹没 / 泥", "hóngshuǐ / yān / yānmò / ní", "flood / flood, submerge / drown, submerge / mud"],
+          ["风光 / 景观 / 景象", "fēngguāng / jǐngguān / jǐngxiàng", "scenery / landscape / scene"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Weather, Climate & Sky",
+        zh: "天气、气候与天象",
+        tip: "干燥 (dry air/skin) vs 干旱 (drought/arid climate); 严寒 (severe cold) vs 炎热 (scorching heat).",
+        teacher: "Practice: 阵雨过后，天空出现了一道美丽的彩虹。",
+        items: [
+          ["晴朗 / 潮湿 / 湿度 / 干燥", "qínglǎng / cháoshī / shīdù / gānzào", "sunny / damp / humidity / dry"],
+          ["干旱 / 炎热 / 严寒 / 寒冬", "gānhàn / yánrè / yánhán / hándōng", "arid, drought / scorching hot / severe cold / cold winter"],
+          ["风力 / 风雨 / 阵雨 / 台风", "fēnglì / fēngyǔ / zhènyǔ / táifēng", "wind force / wind & rain / rain shower / typhoon"],
+          ["雷 / 打雷 / 闪电", "léi / dǎléi / shǎndiàn", "thunder / to thunder / lightning"],
+          ["彩虹 / 月光 / 月球 / 影子", "cǎihóng / yuèguāng / yuèqiú / yǐngzi", "rainbow / moonlight / moon / shadow"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Agriculture, Plants & Flora",
+        zh: "农耕、作物与植物",
+        tip: "结 (jiē) in 结出果实 means 'to bear fruit/results'.",
+        teacher: "Cultural note: 梅花 and 兰花 and 菊花 are among the traditional 'Four Gentlemen' plants in Chinese art.",
+        items: [
+          ["农田 / 田 / 土壤 / 肥沃", "nóngtián / tián / tǔrǎng / féiwò", "farmland / field / soil / fertile"],
+          ["播种 / 庄稼 / 水稻 / 小麦", "bōzhǒng / zhuāngjia / shuǐdào / xiǎomài", "sow seeds / crops / rice / wheat"],
+          ["结 / 丰收 / 枝 / 木材", "jiē / fēngshōu / zhī / mùcái", "bear fruit / bumper harvest / branch / timber"],
+          ["花朵 / 梅花 / 兰花 / 菊花", "huāduǒ / méihuā / lánhuā / júhuā", "flower / plum blossom / orchid / chrysanthemum"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Animals & Wild Nature",
+        zh: "动物与野生自然",
+        tip: "野 (wild) appears in 野生 (wild-grown/wildlife) and 野外 (outdoors/in the wild).",
+        teacher: "Ask: 你去过野外看野生动物吗？",
+        items: [
+          ["狮子 / 狼 / 老鼠 / 鲨鱼", "shīzi / láng / lǎoshǔ / shāyú", "lion / wolf / mouse / shark"],
+          ["乌龟 / 蜜蜂 / 蚂蚁 / 繁殖", "wūguī / mìfēng / mǎyǐ / fánzhí", "tortoise / bee / ant / reproduce"],
+          ["母 / 万物 / 野", "mǔ / wànwù / yě", "female / all living things / wild"],
+          ["野生 / 野外 / 天然", "yěshēng / yěwài / tiānrán", "wild / outdoors / natural"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Minerals, Energy & Ecology",
+        zh: "矿产、环保与生态",
+        tip: "减少二氧化碳排放 + 节能 + 绿化 = 低碳生活!",
+        teacher: "Discuss how cities reduce 污水 and promote 生态 protection.",
+        items: [
+          ["煤 / 石油 / 天然气 / 化石", "méi / shíyóu / tiānránqì / huàshí", "coal / petroleum / natural gas / fossil"],
+          ["铜 / 银 / 生态", "tóng / yín / shēngtài", "copper / silver / ecology"],
+          ["绿化 / 节能 / 低碳", "lǜhuà / jiénéng / dītàn", "afforest, green / save energy / low-carbon"],
+          ["二氧化碳 / 排放 / 污水", "èryǎnghuàtàn / páifàng / wūshuǐ", "carbon dioxide / emit, discharge / sewage"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Notice how four-character phrases like 肥沃土壤 and 晴朗天气 enrich description.",
+        teacher: "Have students read aloud and visualize each scene.",
+        items: [
+          ["这片草原气候温和、土壤肥沃，春天播种后，秋天总能迎来水稻和小麦的丰收。", "Zhè piàn cǎoyuán qìhòu wēnhé, tǔrǎng féiwò, chūntiān bōzhǒng hòu, qiūtiān zǒng néng yínglái shuǐdào hé xiǎomài de fēngshōu.", "This grassland has a mild climate and fertile soil; after spring sowing, autumn always brings a rich rice and wheat harvest."],
+          ["沿海地域夏季常受台风和暴雨影响，如果排水不畅，洪水很容易淹没低洼农田。", "Yánhǎi dìyù xiàjì cháng shòu táifēng hé bàoyǔ yǐngxiǎng, rúguǒ páishuǐ búchàng, hóngshuǐ hěn róngyì yānmò dīwā nóngtián.", "Coastal areas often face typhoons and heavy rain in summer; without good drainage, floods easily submerge low farmland."],
+          ["为了保护两极与全球生态，我们应当减少二氧化碳排放，坚持节能低碳的生活方式。", "Wèile bǎohù liǎngjí yǔ quánqiú shēngtài, wǒmen yīngdāng jiǎnshǎo èryǎnghuàtàn páifàng, jiānchí jiénéng dītàn de shēnghuó fāngshì.", "To protect the poles and global ecology, we should cut carbon dioxide emissions and adopt an energy-saving, low-carbon lifestyle."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Eco-Travel & Climate",
+        zh: "情景对话：高原风光与环保",
+        tip: "Use 海拔, 晴朗, 生态, and 低碳 in your conversation!",
+        teacher: "Pairs talk about a memorable outdoor trip.",
+        prompt: ["Your Turn", "那里的地形和风光真让人难忘，尤其是……", "Nàlǐ de dìxíng hé fēngguāng zhēn ràng rén nánwàng, yóuqí shì...", "The terrain and scenery there are unforgettable, especially..."],
+        items: [
+          ["你上次去那座高原考察，那里的天气和地形怎么样？", "Nǐ shàngcì qù nà zuò gāoyuán kǎochá, nàlǐ de tiānqì hé dìxíng zěnmeyàng?", "How were the weather and terrain on your plateau trip last time?", "A"],
+          ["海拔虽然高，但白天特别晴朗，还能清楚看到远处的山峰和草原风光。", "Hǎibá suīrán gāo, dàn báitiān tèbié qínglǎng, hái néng qīngchu kàndào yuǎnchù de shānfēng hé cǎoyuán fēngguāng.", "Though the altitude is high, days were super clear, with views of distant mountain peaks and grasslands.", "B"],
+          ["那里的野生动物和植被多吗？生态环境保护得怎么样？", "Nàlǐ de yěshēng dòngwù hé zhíbèi duō ma? Shēngtài huánjìng bǎohù de zěnmeyàng?", "Are there many wild animals and plants? How well is the ecology protected?", "A"],
+          ["当地一直在推进绿化，限制污水排放，还鼓励游客低碳出行，生态保持得特别好。", "Dāngdì yìzhí zài tuījìn lǜhuà, xiànzhì wūshuǐ páifàng, hái gǔlì yóukè dītàn chūxíng, shēngtài bǎochí de tèbié hǎo.", "Locals have been expanding greenery, limiting sewage, and encouraging low-carbon travel, so the ecology is thriving.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-15",
+    level: "hsk6",
+    no: "15",
+    title: "Cities, Housing, Infrastructure & Travel",
+    zh: "城市、建筑、交通与旅行",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Urban Spaces & Journeys",
+        zh: "城乡面貌与出行旅游",
+        tip: "Today's goal: talk about architecture, urban planning, transit, and international travel.",
+        teacher: "Have students contrast living in a 都市 (metropolis) vs a 城镇 or 村庄.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Cities, Towns & Housing",
+        zh: "城乡、住宅与建筑",
+        tip: "楼道 (building stairwell/hallway) vs 走廊 (corridor in a school, hotel, or office).",
+        teacher: "Practice: 许多老旧建筑物拆除后正在原地重建。",
+        items: [
+          ["都市 / 城镇 / 镇 / 村庄", "dūshì / chéngzhèn / zhèn / cūnzhuāng", "metropolis / town / town / village"],
+          ["郊外 / 家园 / 住宅 / 房价", "jiāowài / jiāyuán / zhùzhái / fángjià", "suburbs / homeland / residence / housing price"],
+          ["隔壁 / 楼道 / 走廊", "gébì / lóudào / zǒuláng", "next door / hallway / corridor"],
+          ["墙壁 / 砖 / 水泥", "qiángbì / zhuān / shuǐní", "wall / brick / cement"],
+          ["建筑物 / 拆除 / 重建", "jiànzhùwù / chāichú / chóngjiàn", "building / demolish / rebuild"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Sites, Infrastructure & Public Works",
+        zh: "场地、设施与工程",
+        tip: "场馆 covers stadiums, exhibition halls, and large public venues; 园林 refers to classical gardens.",
+        teacher: "Highlight 管道输送 (pipeline transport) and 照明 (lighting).",
+        items: [
+          ["工地 / 场地 / 场馆 / 空地", "gōngdì / chǎngdì / chǎngguǎn / kòngdì", "construction site / site / venue, stadium / open ground"],
+          ["基地 / 桥梁 / 水库 / 井", "jīdì / qiáoliáng / shuǐkù / jǐng", "base / bridge / reservoir / well"],
+          ["管道 / 输送 / 照明", "guǎndào / shūsòng / zhàomíng", "pipeline / convey / lighting"],
+          ["通道 / 栏 / 宫", "tōngdào / lán / gōng", "passage / railing / palace"],
+          ["塔 / 园林 / 街头", "tǎ / yuánlín / jiētóu", "pagoda, tower / classical garden / street"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Roads, Vehicles & Transit",
+        zh: "道路、车辆与交通",
+        tip: "倒车 (dǎochē) = reverse a vehicle (note: dǎo = reverse; in some dialects dǎochē also means transfer).",
+        teacher: "Contrast 畅通 (smooth/unimpeded traffic) with 拥挤 (crowded/congested).",
+        items: [
+          ["人行道 / 路面 / 路况 / 路程", "rénxíngdào / lùmiàn / lùkuàng / lùchéng", "sidewalk / road surface / road conditions / distance"],
+          ["畅通 / 拥挤 / 轨道 / 航空", "chàngtōng / yōngjǐ / guǐdào / hángkōng", "unimpeded / crowded / track, rail / aviation"],
+          ["机动车 / 客车 / 货车 / 摩托车", "jīdòngchē / kèchē / huòchē / mótuōchē", "motor vehicle / passenger bus / truck / motorcycle"],
+          ["轮子 / 刹车 / 倒车", "lúnzi / shāchē / dǎochē", "wheel / brake / reverse a car"],
+          ["港口 / 码头 / 运送", "gǎngkǒu / mǎtóu / yùnsòng", "port / dock / transport"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Ships, Borders & Sightseeing",
+        zh: "航运、出入境与旅游",
+        tip: "出境 (exit border) ↔ 入境 (enter border); 托运 = check luggage or ship freight.",
+        teacher: "Ask: 你出游时更喜欢住酒店还是特色民宿？",
+        items: [
+          ["船只 / 轮船 / 乘 / 抵达", "chuánzhī / lúnchuán / chéng / dǐdá", "vessels / steamship / ride, board / arrive"],
+          ["出境 / 入境 / 托运 / 预定", "chūjìng / rùjìng / tuōyùn / yùdìng", "exit country / enter country / check luggage / reserve"],
+          ["出游 / 观光 / 旅程 / 旅途", "chūyóu / guānguāng / lǚchéng / lǚtú", "go on trip / sightsee / journey / trip"],
+          ["游人 / 名胜 / 民宿", "yóurén / míngshèng / mínsù", "tourist / scenic spot / homestay"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Notice the contrast between urban infrastructure terms and travel expressions.",
+        teacher: "Have students read aloud and point out transport verbs.",
+        items: [
+          ["新建成的桥梁和地下通道大大改善了都市的路况，让早高峰的交通变得更加畅通。", "Xīn jiànchéng de qiáoliáng hé dìxià tōngdào dàdà gǎishàn le dūshì de lùkuàng, ràng zǎo gāofēng de jiāotōng biànde gèngjiā chàngtōng.", "The newly built bridges and underpasses greatly improved urban road conditions, making rush-hour traffic smoother."],
+          ["把那排旧砖房拆除并重建成体育场馆和园林后，附近住宅区的环境明显提升了不少。", "Bǎ nà pái jiù zhuānfáng chāichú bìng chóngjiàn chéng tǐyù chǎngguǎn hé yuánlín hòu, fùjìn zhùzháiqū de huánjìng míngxiǎn tíshēng le bùshǎo.", "After demolishing those old brick houses and rebuilding them into a stadium and gardens, the nearby residential area improved markedly."],
+          ["假期里名胜古迹的游人特别多，打算出游的话最好提前预定民宿和机票。", "Jiàqī lǐ míngshèng gǔjì de yóurén tèbié duō, dǎsuàn chūyóu dehuà zuìhǎo tíqián yùdìng mínsù hé jīpiào.", "Scenic spots are packed with tourists during holidays; if you plan to travel, better book homestays and flights early."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Planning a Holiday Trip",
+        zh: "情景对话：规划出游行程",
+        tip: "Use 预定, 托运, 抵达, and 观光 in your travel dialogue!",
+        teacher: "Pairs plan a weekend getaway to a scenic town or coastal city.",
+        prompt: ["Your Turn", "我已经预定好了民宿，而且听说那里的路况……", "Wǒ yǐjīng yùdìng hǎo le mínsù, érqiě tīngshuō nàlǐ de lùkuàng...", "I've already booked the homestay, and I heard the road conditions there..."],
+        items: [
+          ["下周出游的机票和海边民宿你都预定好了吗？", "Xiàzhōu chūyóu de jīpiào hé hǎibiān mínsù nǐ dōu yùdìng hǎo le ma?", "Have you booked the flights and seaside homestay for next week's trip?", "A"],
+          ["都订好了！不过行李比较多，明天去机场得先办托运手续。", "Dōu dìng hǎo le! Búguò xíngli bǐjiào duō, míngtiān qù jīchǎng děi xiān bàn tuōyùn shǒuxù.", "All booked! We have quite a bit of luggage though, so we'll need to check bags at the airport tomorrow.", "B"],
+          ["没问题，抵达港口后我们可以乘轮船去岛上观光，再去逛逛那座古镇。", "Méi wèntí, dǐdá gǎngkǒu hòu wǒmen kěyǐ chéng lúnchuán qù dǎoshàng guānguāng, zài qù guàngguang nà zuò gǔzhèn.", "No problem. After arriving at the port, we can take a ship to sightsee on the island and visit that old town.", "A"],
+          ["太棒了！希望这段旅程路况畅通，游人别太拥挤就好。", "Tài bàng le! Xīwàng zhè duàn lǚchéng lùkuàng chàngtōng, yóurén bié tài yōngjǐ jiù hǎo.", "Awesome! Hopefully the roads are clear and the tourists aren't too crowded on this trip.", "B"]
+        ]
+      }
+    ]
+  },
+{
+    id: "hsk6-16",
+    level: "hsk6",
+    no: "16",
+    title: "Daily Life, Food, Clothing & Home",
+    zh: "居家生活、饮食与服饰",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Home, Cuisine & Wardrobe",
+        zh: "日常饮食与居家",
+        tip: "Today's goal: describe cooking ingredients, festive dishes, outfits, and household essentials naturally.",
+        teacher: "Have students share one favorite seasonal food and one must-have home appliance.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Kitchen, Condiments & Utensils",
+        zh: "厨房调料与器皿",
+        tip: "酱 (sauce/paste) forms compounds like 酱油 (soy sauce) and 果酱 (jam); 烫 means both 'to scald' and 'scalding hot'.",
+        teacher: "Contrast 饮用水 (drinking water) with 自来水 (tap water), and review 电饭锅.",
+        items: [
+          ["酱 / 酱油 / 醋 / 辣椒", "jiàng / jiàngyóu / cù / làjiāo", "sauce / soy sauce / vinegar / chili pepper"],
+          ["面粉 / 奶粉 / 料 / 饮用水", "miànfěn / nǎifěn / liào / yǐnyòngshuǐ", "flour / milk powder / material / drinking water"],
+          ["自来水 / 酒水 / 电饭锅 / 壶", "zìláishuǐ / jiǔshuǐ / diànfànguō / hú", "tap water / alcoholic drinks / rice cooker / pot, kettle"],
+          ["叉 / 罐 / 烫", "chā / guàn / tàng", "fork / can, jar / scald, scalding hot"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Dining, Snacks & Festive Foods",
+        zh: "餐饮风味与节令美食",
+        tip: "汤圆 (southern, boiled) and 元宵 (northern, rolled) are eaten at Lantern Festival; 粽子 is for Dragon Boat Festival.",
+        teacher: "Ask students whether they prefer 清淡 (light/mild) food or spicy dishes.",
+        items: [
+          ["用餐 / 套餐 / 自助 / 品尝", "yòngcān / tàocān / zìzhù / pǐncháng", "have a meal / set meal / self-service / taste"],
+          ["招待 / 宴会 / 可口 / 口感", "zhāodài / yànhuì / kěkǒu / kǒugǎn", "entertain / banquet / tasty / taste, texture"],
+          ["清淡 / 粥 / 香肠", "qīngdàn / zhōu / xiāngcháng", "light, mild / porridge / sausage"],
+          ["花生 / 薯片 / 糖果", "huāshēng / shǔpiàn / tángguǒ", "peanut / potato chip / candy"],
+          ["汤圆 / 元宵 / 粽子", "tāngyuán / yuánxiāo / zòngzi", "Tangyuan dumplings / Yuanxiao dumplings / sticky rice dumpling"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Clothing, Fabrics & Fashion",
+        zh: "服饰面料与潮流",
+        tip: "搭配 works for both outfits ('match clothes') and food ('pair flavors').",
+        teacher: "Practice: 这件新款羽绒服不仅款式时尚，而且特别保暖。",
+        items: [
+          ["羽绒服 / 背心 / 内衣 / 袖子", "yǔróngfú / bèixīn / nèiyī / xiùzi", "down jacket / vest / underwear / sleeve"],
+          ["棉 / 布 / 针 / 保暖", "mián / bù / zhēn / bǎonuǎn", "cotton / cloth / needle / keep warm"],
+          ["时尚 / 款式 / 新款 / 搭配", "shíshàng / kuǎnshì / xīnkuǎn / dāpèi", "fashion / style / new style / match, pair"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Beauty, Jewelry & Home Routine",
+        zh: "美妆首饰与居家日常",
+        tip: "粉 means both 'powder' (makeup/flour) and 'pink'; 家常 often describes home-style cooking (家常菜).",
+        teacher: "Have students name three accessories using 项链, 耳环, and 戒指.",
+        items: [
+          ["化妆 / 香水 / 粉 / 项链", "huàzhuāng / xiāngshuǐ / fěn / xiàngliàn", "put on makeup / perfume / powder, pink / necklace"],
+          ["耳环 / 戒指 / 珍珠", "ěrhuán / jièzhi / zhēnzhū", "earring / ring / pearl"],
+          ["珠宝 / 家常 / 家居", "zhūbǎo / jiācháng / jiājū", "jewelry, gems / daily life / household, home"],
+          ["洗漱 / 歇 / 枕头", "xǐshù / xiē / zhěntou", "wash up / rest / pillow"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Home Utilities & Household Items",
+        zh: "家居设施与日用杂物",
+        tip: "开关 is a noun ('light switch') and a verb ('open and close'); 通风 means 'to ventilate'.",
+        teacher: "Discuss basic home safety with 插座, 开关, 热水器, and 火柴.",
+        items: [
+          ["浴室 / 窗口 / 通风 / 暖气", "yùshì / chuāngkǒu / tōngfēng / nuǎnqì", "bathroom / window / ventilate / heater"],
+          ["热水器 / 插座 / 开关 / 灰尘", "rèshuǐqì / chāzuò / kāiguān / huīchén", "water heater / socket, outlet / switch / dust"],
+          ["气味 / 火柴 / 胶带", "qìwèi / huǒchái / jiāodài", "smell, odor / match / adhesive tape"],
+          ["胶水 / 棍 / 卡片", "jiāoshuǐ / gùn / kǎpiàn", "glue / stick, rod / card"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Have students read aloud with natural pacing and identify the festive and household nouns.",
+        items: [
+          ["冬天的早晨虽然很冷，但家里开着暖气，喝上一碗热乎乎的清淡白粥，让人觉得格外保暖舒心。", "Dōngtiān de zǎochen suīrán hěn lěng, dàn jiālǐ kāizhe nuǎnqì, hēshang yì wǎn rèhūhū de qīngdàn báizhōu, ràng rén juéde géwài bǎonuǎn shūxīn.", "Though winter mornings are cold, with the heater on at home, having a warm bowl of light porridge feels extra cozy."],
+          ["为了办好这次家庭宴会，妈妈不仅用酱油和醋精心调味，还准备了口感极佳的汤圆来招待大家。", "Wèile bànhǎo zhè cì jiātíng yànhuì, māma bùjǐn yòng jiàngyóu hé cù jīngxīn tiáowèi, hái zhǔnbèi le kǒugǎn jíjiā de tāngyuán lái zhāodài dàjiā.", "To host this family banquet well, Mom seasoned carefully with soy sauce and vinegar and prepared tasty Tangyuan for everyone."],
+          ["每天早上洗漱完毕后，她都会打开窗口给房间通风，再选一套时尚的衣服和珍珠项链搭配好才出门。", "Měitiān zǎoshang xǐshù wánbì hòu, tā dōu huì dǎkāi chuāngkǒu gěi fángjiān tōngfēng, zài xuǎn yí tào shíshàng de yīfu hé zhēnzhū xiàngliàn dāpèihǎo cái chūmén.", "Each morning after washing up, she opens the window to ventilate the room, then pairs a stylish outfit with a pearl necklace before heading out."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Preparing for a Dinner",
+        zh: "情景对话：筹备家庭聚餐",
+        tip: "Use 品尝, 口感, 搭配, and 招待 in your own dinner-party role-play!",
+        teacher: "Pairs plan a weekend meal and outfit using at least 5 words from this deck.",
+        prompt: ["Your Turn", "今晚的宴会你打算准备什么家常菜来招待客人？", "Jīnwǎn de yànhuì nǐ dǎsuàn zhǔnbèi shénme jiāchángcài lái zhāodài kèrén?", "What home-style dishes do you plan to prepare to entertain guests tonight?"],
+        items: [
+          ["晚上朋友来家里吃饭，我用新买的电饭锅煮了粥，还准备了几个清淡的家常菜。", "Wǎnshang péngyou lái jiālǐ chīfàn, wǒ yòng xīn mǎi de diànfànguō zhǔ le zhōu, hái zhǔnbèi le jǐ ge qīngdàn de jiāchángcài.", "Friends are coming for dinner tonight—I cooked porridge in the new rice cooker and made a few light home-style dishes.", "A"],
+          ["听起来很不错！需要我带点酒水或者饭后品尝的糖果和薯片吗？", "Tīngqǐlái hěn búcuò! Xūyào wǒ dài diǎn jiǔshuǐ huòzhě fànhòu pǐncháng de tángguǒ hé shǔpiàn ma?", "Sounds great! Should I bring some drinks, or candy and chips to taste after dinner?", "B"],
+          ["不用太客气，不过带几包花生来下茶倒挺好，顺便帮我尝尝新调料的口感。", "Búyòng tài kèqi, búguò dài jǐ bāo huāshēng lái xiàchá dào tǐng hǎo, shùnbiàn bāng wǒ chángchang xīn tiáoliào de kǒugǎn.", "No need to be too polite, though bringing peanuts for tea would be nice—and help me taste the new seasoning.", "A"],
+          ["没问题！我刚开窗给客厅通风，这就去换件新款毛衣搭配那条珍珠项链。", "Méiwèntí! Wǒ gāng kāichuāng gěi kètīng tōngfēng, zhè jiù qù huàn jiàn xīnkuǎn máoyī dāpèi nà tiáo zhēnzhū xiàngliàn.", "No problem! I just opened the window to air out the living room; now I'll change into a new sweater to match that pearl necklace.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-17",
+    level: "hsk6",
+    no: "17",
+    title: "Arts, Media, Literature & Entertainment",
+    zh: "文学艺术、传媒与演艺",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Culture, Press & the Stage",
+        zh: "文艺创作与影视传媒",
+        tip: "Today's goal: discuss books, journalism, visual arts, music, and film or stage productions fluently.",
+        teacher: "Warm up by asking students to name a favorite novel, film genre, or musical instrument.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Literature, Genres & Editing",
+        zh: "文学体裁与编写",
+        tip: "改编 means 'to adapt' (e.g. a novel into a film); 剧本 is a script or screenplay.",
+        teacher: "Contrast 悲剧 (tragedy) with 喜剧 (comedy), and 诗词 with 散文.",
+        items: [
+          ["文艺 / 著作 / 散文 / 童话", "wényì / zhùzuò / sǎnwén / tónghuà", "literature & art / work, writing / prose / fairy tale"],
+          ["诗词 / 诗歌 / 剧本 / 科幻", "shīcí / shīgē / jùběn / kēhuàn", "poetry / poems / script / science fiction"],
+          ["悲剧 / 喜剧 / 题材 / 情节", "bēijù / xǐjù / tícái / qíngjié", "tragedy / comedy / theme / plot"],
+          ["编写 / 编辑 / 编 / 改编", "biānxiě / biānjí / biān / gǎibiān", "write / edit, editor / weave, compile / adapt"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Press, Publishing & Broadcasting",
+        zh: "报刊出版与媒体传播",
+        tip: "版 can be a noun ('edition') or a classifier ('one edition of a newspaper'); 卷 and 章 are classifiers for volumes and chapters.",
+        teacher: "Practice: 这部著作的最新版本共分三卷，刚刚由报社编辑出版。",
+        items: [
+          ["报刊 / 报社 / 新媒体 / 频道", "bàokān / bàoshè / xīnméitǐ / píndào", "newspapers & magazines / newspaper office / new media / channel"],
+          ["稿件 / 稿子 / 版 / 版本", "gǎojiàn / gǎozi / bǎn / bǎnběn", "manuscript / draft / edition / version"],
+          ["卷 / 章 / 访谈 / 播", "juàn / zhāng / fǎngtán / bō", "volume / chapter / interview / broadcast"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Visual Arts, Design & Aesthetics",
+        zh: "书画造型与审美鉴赏",
+        tip: "塑造 means 'to sculpt/mold' physically or 'to portray' a character in literature or film.",
+        teacher: "Highlight 审美 (aesthetic appreciation) and 技艺 (artistry/craftsmanship).",
+        items: [
+          ["书画 / 绘画 / 漫画 / 动漫", "shūhuà / huìhuà / mànhuà / dòngmàn", "calligraphy & painting / draw, paint / comic / animation"],
+          ["图案 / 造型 / 塑造 / 技艺", "tú'àn / zàoxíng / sùzào / jìyì", "pattern, design / styling / shape, portray / artistry"],
+          ["古典 / 审美 / 观赏", "gǔdiǎn / shěnměi / guānshǎng", "classical / appreciate beauty / view, admire"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Music, Opera & Stagecraft",
+        zh: "音乐曲艺与舞台演出",
+        tip: "场景 is a specific scene setting; 场面 emphasizes the spectacle or scale of a scene; 场次 counts showings or sessions.",
+        teacher: "Explain 相声 (traditional comedic crosstalk) and 戏曲 (traditional Chinese opera).",
+        items: [
+          ["乐器 / 乐曲 / 曲 / 节奏", "yuèqì / yuèqǔ / qǔ / jiézòu", "musical instrument / composition / song, tune / rhythm"],
+          ["民歌 / 歌唱 / 演奏 / 戏曲", "míngē / gēchàng / yǎnzòu / xìqǔ", "folk song / sing / perform music / traditional opera"],
+          ["相声 / 排练 / 上台 / 出场", "xiàngsheng / páiliàn / shàngtái / chūchǎng", "crosstalk / rehearse / take the stage / appear on stage"],
+          ["场次 / 场景 / 场面", "chǎngcì / chǎngjǐng / chǎngmiàn", "sessions, showings / scene / spectacle, scene"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Film, Streaming & Performers",
+        zh: "影视录制与台前幕后",
+        tip: "主角 (leading role) is read zhǔjué (not zhǔjiǎo!); 主播 means both 'to host a livestream' and 'anchor/streamer'.",
+        teacher: "Check pronunciation of 主角 (zhǔjué) and 模特儿 (mótèr).",
+        items: [
+          ["摄像 / 录像 / 录制 / 镜头", "shèxiàng / lùxiàng / lùzhì / jìngtóu", "film, videotape / video recording / record / lens, camera shot"],
+          ["麦克风 / 字幕 / 主播", "màikèfēng / zìmù / zhǔbō", "microphone / subtitles / live streamer"],
+          ["扮演 / 主角 / 主演", "bànyǎn / zhǔjué / zhǔyǎn", "play the role of / leading role / star in"],
+          ["偶像 / 艺人 / 模特儿", "ǒuxiàng / yìrén / mótèr", "idol / artist, performer / model"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Read aloud smoothly and notice how 改编, 塑造, and 场景 connect in film reviews.",
+        items: [
+          ["这部科幻电影改编自一部经典著作，不仅情节紧凑、节奏明快，主角的塑造也十分感人。", "Zhè bù kēhuàn diànyǐng gǎibiān zì yí bù jīngdiǎn zhùzuò, bùjǐn qíngjié jǐncòu, jiézòu míngkuài, zhǔjué de sùzào yě shífēn gǎnrén.", "This sci-fi film is adapted from a classic work; not only are the plot tight and pacing brisk, the portrayal of the lead is deeply moving."],
+          ["为了呈现出最好的舞台场面，艺人们连续几周加紧排练，连民歌的演奏和灯光镜头都反复打磨。", "Wèile chéngxiàn chū zuì hǎo de wǔtái chǎngmiàn, yìrénmen liánxù jǐ zhōu jiājǐn páiliàn, lián míngē de yǎnzòu hé dēngguāng jìngtóu dōu fǎnfù dǎmó.", "To present the best stage spectacle, the performers rehearsed intensively for weeks, refining even the folk music and lighting shots."],
+          ["随着新媒体的发展，许多青年主播开始在节目中访谈古典书画名家，帮助大众提升审美水平。", "Suízhe xīnméitǐ de fāzhǎn, xǔduō qīngnián zhǔbō kāishǐ zài jiémù zhōng fǎngtán gǔdiǎn shūhuà míngjiā, bāngzhù dàzhòng tíshēng shěnměi shuǐpíng.", "With the rise of new media, many young hosts interview classical calligraphy and painting masters, helping the public elevate their aesthetic taste."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Behind the Scenes",
+        zh: "情景对话：新剧彩排",
+        tip: "Role-play an editor and a director discussing a script adaptation!",
+        teacher: "Pairs use 剧本, 改编, 排练, and 镜头.",
+        prompt: ["Your Turn", "你对这次剧本改编和演员的排练满意吗？", "Nǐ duì zhè cì jùběn gǎibiān hé yǎnyuán de páiliàn mǎnyì ma?", "Are you satisfied with this script adaptation and the actors' rehearsal?"],
+        items: [
+          ["我刚看了最新版本的剧本，故事题材很新颖，喜剧和悲剧的节奏把握得也很好。", "Wǒ gāng kàn le zuìxīn bǎnběn de jùběn, gùshi tícái hěn xīnyǐng, xǐjù hé bēijù de jiézòu bǎwò de yě hěn hǎo.", "I just read the latest script version—the theme is fresh, and the pacing of comedy and tragedy is well balanced.", "A"],
+          ["谢谢！不过昨晚排练时，我觉得第三章开头的那个场景还可以再调整一下。", "Xièxie! Búguò zuówǎn páiliàn shí, wǒ juéde dì-sān zhāng kāitóu de nàge chǎngjǐng hái kěyǐ zài tiáozhěng yíxià.", "Thanks! Yet during last night's rehearsal, I felt the scene at the start of chapter three could still be adjusted.", "B"],
+          ["对，主角出场时的镜头可以拉近一点，再配上一首古典乐曲，氛围会更浓。", "Duì, zhǔjué chūchǎng shí de jìngtóu kěyǐ lājìn yìdiǎn, zài pèishang yì shǒu gǔdiǎn yuèqǔ, fēnwéi huì gèng nóng.", "Right, the camera shot when the lead enters can zoom in, paired with a classical piece for richer atmosphere.", "A"],
+          ["好主意！等今晚录制完成后，我们就加上字幕在新媒体频道播出来。", "Hǎo zhǔyì! Děng jīnwǎn lùzhì wánchéng hòu, wǒmen jiù jiāshang zìmù zài xīnméitǐ píndào bōchūlai.", "Great idea! Once recording finishes tonight, we'll add subtitles and broadcast it on the new media channel.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-18",
+    level: "hsk6",
+    no: "18",
+    title: "Sports, Competition & Recreation",
+    zh: "体育竞技与休闲娱乐",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Athletics, Medals & Leisure",
+        zh: "竞技体育与休闲",
+        tip: "Today's goal: talk accurately about Olympic events, rankings, board games, and leisure hobbies.",
+        teacher: "Ask students which sports they enjoy watching vs. playing in their free time.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Sports & Athletic Events",
+        zh: "体育项目与赛事",
+        tip: "田径 covers both track (running) and field (jumping/throwing) events; 俱乐部 is a phonetic loan from 'club'.",
+        teacher: "Have students group these into water, winter, ball, and track events.",
+        items: [
+          ["田径 / 体操 / 跳水 / 射击", "tiánjìng / tǐcāo / tiàoshuǐ / shèjī", "track & field / gymnastics / diving / shooting"],
+          ["滑冰 / 滑雪 / 棒球 / 台球", "huábīng / huáxuě / bàngqiú / táiqiú", "skate / ski / baseball / billiards"],
+          ["赛事 / 竞赛 / 俱乐部", "sàishì / jìngsài / jùlèbù", "competition event / compete / club"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Medals, Rankings & Results",
+        zh: "奖牌名次与胜负",
+        tip: "1st = 冠军 (HSK 5), 2nd = 亚军 (runner-up), 3rd = 季军 (third place)! Notice 金牌 / 银牌 / 铜牌.",
+        teacher: "Contrast 击败 (defeat an opponent) with 淘汰 (eliminate from a tournament).",
+        items: [
+          ["金牌 / 银牌 / 铜牌 / 奖牌", "jīnpái / yínpái / tóngpái / jiǎngpái", "gold medal / silver medal / bronze medal / medal"],
+          ["亚军 / 季军 / 排名", "yàjūn / jìjūn / páimíng", "runner-up / third place / rank"],
+          ["击败 / 淘汰 / 奖品", "jībài / táotài / jiǎngpǐn", "defeat / eliminate / prize"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Board Games, Lotteries & Hobbies",
+        zh: "棋类活动与休闲抽奖",
+        tip: "中 in 中奖 is read zhòng (4th tone, 'to hit/win'), not zhōng!",
+        teacher: "Explain the difference between 围棋 (Go) and 象棋 (Chinese chess).",
+        items: [
+          ["围棋 / 象棋 / 棋子", "wéiqí / xiàngqí / qízǐ", "Go / Chinese chess / chess piece"],
+          ["钓鱼 / 收藏 / 空闲", "diàoyú / shōucáng / kòngxián", "fish / collect / leisure, free time"],
+          ["彩票 / 抽奖 / 中奖", "cǎipiào / chōujiǎng / zhòngjiǎng", "lottery ticket / lucky draw / win a prize"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Focus on tone accuracy for 亚军, 季军, 淘汰, and 中奖 (zhòngjiǎng).",
+        items: [
+          ["在今年的田径和跳水赛事中，中国选手凭借出色发挥夺得多枚金牌，最终排名总榜前列。", "Zài jīnnián de tiánjìng hé tiàoshuǐ sàishì zhōng, Zhōngguó xuǎnshǒu píngjiè chūsè fāhuī duóde duō méi jīnpái, zuìzhōng páimíng zǒngbǎng qiánliè.", "In this year's track-and-field and diving events, Chinese athletes won multiple gold medals and ranked near the top overall."],
+          ["尽管在半决赛中被对手击败遗憾淘汰，这位年轻的体操运动员依然凭借坚韧的表现赢得了铜牌。", "Jǐnguǎn zài bànjuésài zhōng bèi duìshǒu jībài yíhàn táotài, zhè wèi niánqīng de tǐcāo yùndòngyuán yīrán píngjiè jiānrèn de biǎoxiàn yíngdé le tóngpái.", "Although defeated and eliminated in the semifinals, this young gymnast still earned a bronze medal through gritty performance."],
+          ["一到周末空闲时间，爷爷要么去河边钓鱼，要么去社区俱乐部和老友下几盘象棋或围棋。", "Yí dào zhōumò kòngxián shíjiān, yéye yàome qù hébiān diàoyú, yàome qù shèqū jùlèbù hé lǎoyǒu xià jǐ pán xiàngqí huò wéiqí.", "Whenever weekend free time arrives, Grandpa either goes fishing by the river or plays Chinese chess or Go with old friends at the club."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Weekend Sports & Hobbies",
+        zh: "情景对话：赛后闲聊",
+        tip: "Role-play two club members talking about a match and a lucky draw!",
+        teacher: "Pairs practice using 排名, 亚军, 淘汰, and 中奖.",
+        prompt: ["Your Turn", "你周末去体育俱乐部参加比赛了吗？排名怎么样？", "Nǐ zhōumò qù tǐyù jùlèbù cānjiā bǐsài le ma? Páimíng zěnmeyàng?", "Did you go to the sports club match over the weekend? How did you rank?"],
+        items: [
+          ["参加了！我在台球竞赛中一路过关，可惜决赛还是被去年冠军击败，只拿了亚军。", "Cānjiā le! Wǒ zài táiqiú jìngsài zhōng yílù guòguān, kěxī juésài háishi bèi qùnián guànjūn jībài, zhǐ ná le yàjūn.", "I did! I advanced all the way in the billiards contest, though unfortunately I was beaten by last year's champion and got runner-up.", "A"],
+          ["能拿到银牌已经很厉害了！那你听说现场还有幸运抽奖活动吗？", "Néng nádào yínpái yǐjīng hěn lìhai le! Nà nǐ tīngshuō xiànchǎng hái yǒu xìngyùn chōujiǎng huódòng ma?", "Winning silver is already awesome! Did you hear there was also a lucky draw on site?", "B"],
+          ["听说了！我本来以为自己没希望，没想到最后居然中奖了，奖品是一套精美的象棋棋子。", "Tīngshuō le! Wǒ běnlái yǐwéi zìjǐ méi xīwàng, méi xiǎngdào zuìhòu jūrán zhòngjiǎng le, jiǎngpǐn shì yí tào jīngměi de xiàngqí qízǐ.", "I heard! I thought I had no chance, yet I actually won a prize—an exquisite set of Chinese chess pieces.", "A"],
+          ["运气真棒！等你哪天有空闲，咱们找个地方一边喝茶一边切磋几盘，顺便聊聊你的收藏。", "Yùnqì zhēn bàng! Děng nǐ nǎtiān yǒu kòngxián, zánmen zhǎo ge dìfang yìbiān hēchá yìbiān qiēcuō jǐ pán, shùnbiàn liáoliao nǐ de shōucáng.", "What luck! Whenever you have free time, let's find a spot to drink tea, play a few games, and chat about your collection.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-19",
+    level: "hsk6",
+    no: "19",
+    title: "Physical Actions & Movement",
+    zh: "身体动作与位移",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Motion, Posture & Handling",
+        zh: "行走姿态与动作控制",
+        tip: "Today's goal: master precise HSK 6 action verbs for movement, body posture, placing, blocking, and flowing.",
+        teacher: "Use TPR (Total Physical Response) or quick gestures to act out verbs like 蹲, 跪, 端, 撑, and 拐弯.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Running, Turning & Path Movement",
+        zh: "行进转向与轨迹",
+        tip: "拐 means 'to turn' or 'to limp'; 跟踪 means 'to tail/track someone' (stronger than 跟随 'to follow').",
+        teacher: "Contrast 穿过 (pass through) with 渡 (cross a river/ferry).",
+        items: [
+          ["奔跑 / 穿过 / 闯 / 渡", "bēnpǎo / chuānguò / chuǎng / dù", "run / pass through / rush, break in / cross a river"],
+          ["跟随 / 跟踪 / 拐 / 拐弯", "gēnsuí / gēnzōng / guǎi / guǎiwān", "follow / track, tail / turn, limp / turn a corner"],
+          ["后退 / 回头 / 滑行", "hòutuì / huítóu / huáxíng", "retreat / turn around / glide, slide"],
+          ["划 / 脚印 / 落地", "huà / jiǎoyìn / luòdì", "row, paddle / footprint / land"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Posture, Balance & Waiting",
+        zh: "姿态停立与承托",
+        tip: "端 means holding something flat with both hands (like a bowl or tray); 顶 can mean 'top', 'carry on the head', or a measure word for hats.",
+        teacher: "Have students demonstrate 立, 蹲, 跪, and 撑.",
+        items: [
+          ["立 / 蹲 / 跪 / 踩", "lì / dūn / guì / cǎi", "stand / squat / kneel / step on"],
+          ["跌 / 撑 / 顶 / 端", "diē / chēng / dǐng / duān", "fall / prop up / carry on head / hold, carry"],
+          ["吊 / 浮 / 待 / 举动", "diào / fú / dài / jǔdòng", "hang, suspend / float / stay, wait / action, move"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Placing, Storing & Handling",
+        zh: "摆放储存与收放",
+        tip: "盛 (chéng) means 'to hold/ladle' (e.g. 盛饭), while shèng means 'flourishing' (e.g. 盛开).",
+        teacher: "Highlight 卷 (juǎn, roll) and 解 (jiě, untie/solve).",
+        items: [
+          ["摆 / 摆放 / 保管 / 储存", "bǎi / bǎifàng / bǎoguǎn / chǔcún", "place, arrange / put, place / keep safely / store"],
+          ["盛 / 搭 / 覆盖 / 夹", "chéng / dā / fùgài / jiā", "hold, contain / build, set up / cover / press, squeeze"],
+          ["卷 / 扣 / 解", "juǎn / kòu / jiě", "roll, curl / button, deduct / untie, solve"],
+          ["出示 / 归还 / 采集", "chūshì / guīhuán / cǎijí", "show, present / return / collect, gather"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Cutting, Catching, Blocking & Avoiding",
+        zh: "砍割拦截与避让",
+        tip: "落 here is read là ('to leave behind', as in 落在后面), distinct from luò ('to fall').",
+        teacher: "Contrast 闭 (close eyes/mouth) with 封闭 (seal off an area).",
+        items: [
+          ["割 / 砍 / 刺 / 点燃", "gē / kǎn / cì / diǎnrán", "cut / chop / stab, thorn / ignite"],
+          ["捕 / 夺 / 拦 / 避", "bǔ / duó / lán / bì", "catch, capture / seize / block / avoid"],
+          ["躲避 / 闭 / 封闭 / 落", "duǒbì / bì / fēngbì / là", "hide, avoid / close / seal, close / leave behind"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Flowing, Mixing & Revealing",
+        zh: "流动汇聚与显露",
+        tip: "露 has two readings in HSK 6: lòu (colloquial, e.g. 露面 'show one's face') and lù (formal, e.g. 暴露 'expose').",
+        teacher: "Practice: 淋湿了衣服要赶紧晾干; 大家轮流发言。",
+        items: [
+          ["流动 / 流入 / 淋 / 晾", "liúdòng / liúrù / lín / liàng", "flow / flow into / drench, pour / dry, air"],
+          ["混 / 聚集 / 放飞", "hùn / jùjí / fàngfēi", "mix, blend / gather / fly freely"],
+          ["露 / 露 / 轮", "lòu / lù / lún", "reveal (colloq.) / expose (formal) / wheel, take turns"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Have students pay special attention to 盛 (chéng), 落 (là), and 露 (lù/lòu).",
+        items: [
+          ["探险队员们沿着雪地上的脚印穿过树林，在河边搭起临时帐篷，又小心翼翼地躲避开危险路段。", "Tànxiǎn duìyuánmen yánzhe xuědì shàng de jiǎoyìn chuānguò shùlín, zài hébiān dāqi línshí zhàngpeng, yòu xiǎoxīnyìyì de duǒbì kāi wēixiǎn lùduàn.", "The explorers followed footprints in the snow through the woods, pitched a temporary tent by the river, and carefully avoided dangerous sections."],
+          ["进馆前请先出示证件，贵重物品由前台妥善保管，千万不要把东西落在座位上。", "Jìnguǎn qián qǐng xiān chūshì zhèngjiàn, guìzhòng wùpǐn yóu qiántái tuǒshàn bǎoguǎn, qiānwàn búyào bǎ dōngxi là zài zuòwèi shàng.", "Please show your ID before entering; valuables are kept safely at the front desk—be sure not to leave anything behind on your seat."],
+          ["一场大雨过后，雨水顺着山坡流入溪流，大雪覆盖的小径露出湿润的泥土，鸟儿也重新被放飞蓝天。", "Yì chǎng dàyǔ guòhòu, yǔshuǐ shùnzhe shānpō liúrù xīliú, dàxuě fùgài de xiǎojìng lùchū shīrùn de nítǔ, niǎor yě chóngxīn bèi fàngfēi lántiān.", "After a heavy rain, water flowed down the slope into the stream, the covered trail revealed damp earth, and birds soared freely into the blue sky."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Moving & Organizing",
+        zh: "情景对话：搬家整理",
+        tip: "Use 摆放, 端, 储存, and 归还 in a moving-day scenario!",
+        teacher: "Pairs act out organizing a room or campsite together.",
+        prompt: ["Your Turn", "这些箱子和家具怎么摆放比较合适？", "Zhèxiē xiāngzi hé jiājù zěnme bǎifàng bǐjiào héshì?", "How should we arrange these boxes and furniture?"],
+        items: [
+          ["先把书架立在墙角，再把那几幅画挂起来，小物件就分类储存在柜子里。", "Xiān bǎ shūjià lì zài qiángjiǎo, zài bǎ nà jǐ fú huà guàqǐlái, xiǎo wùjiàn jiù fēnlèi chǔcún zài guìzi lǐ.", "Stand the bookshelf in the corner first, hang those paintings, and store the small items by category in the cabinet.", "A"],
+          ["好，我去把客厅里刚淋过雨的外套拿去阳台晾一下，别跟干衣服混在一起。", "Hǎo, wǒ qù bǎ kètīng lǐ gāng línguò yǔ de wàitào ná qù yángtái liàng yíxià, bié gēn gān yīfu hùn zài yìqǐ.", "Okay, I'll take the rain-drenched coats to the balcony to air dry so they don't mix with the dry clothes.", "B"],
+          ["顺便把桌子上的那碗汤端到厨房，别踩到门口卷起来的地毯。", "Shùnbiàn bǎ zhuōzi shàng de nà wǎn tāng duān dào chúfáng, bié cǎidào ménkǒu juǎnqǐlái de dìtǎn.", "Also carry that bowl of soup from the table to the kitchen, and don't step on the rolled-up rug by the door.", "A"],
+          ["放心吧，忙完这阵儿咱们轮流歇会儿，明天别忘了把借来的工具归还给邻居。", "Fàngxīn ba, mángwán zhè zhènr zánmen lúnliú xiēhuìr, míngtiān bié wàng le bǎ jièlái de gōngjù guīhuán gěi línjū.", "Don't worry—once we finish this batch we'll take turns resting, and tomorrow let's return the borrowed tools to the neighbor.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-20",
+    level: "hsk6",
+    no: "20",
+    title: "Handling, Crafting & Physical Operations",
+    zh: "手工操作与物理动作",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Crafting, Cleaning & Physical Force",
+        zh: "精细操作与日常动作",
+        tip: "Today's goal: distinguish fine-grained Mandarin verbs for hands-on work, cleaning, liquids, and physical impact.",
+        teacher: "Highlight pairs with close meanings such as 飘 vs 漂, 清理 vs 清扫 vs 清洗, and 粘 vs 粘贴.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Holding, Pulling & Supporting",
+        zh: "拿取牵引与支撑",
+        tip: "捧 means cradling with both hands; 掏 means reaching into a pocket or hole to pull something out.",
+        teacher: "Practice: 请双手捧稳花瓶; 我从口袋里掏出一把钥匙。",
+        items: [
+          ["捧 / 拾 / 掏 / 携带", "pěng / shí / tāo / xiédài", "hold in both hands / pick up / pull out / carry"],
+          ["牵 / 拖 / 使劲 / 转交", "qiān / tuō / shǐjìn / zhuǎnjiāo", "pull, lead / drag, pull / exert effort / pass on"],
+          ["支 / 支撑 / 披", "zhī / zhīchēng / pī", "support / prop up / drape over"],
+          ["塞 / 折 / 扭", "sāi / zhé / niǔ", "stuff, cork / break, fold / twist, turn"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Looking, Gesturing & Bodily Motion",
+        zh: "观察姿态与旋转",
+        tip: "睁 (open eyes) pairs with 闭 (close eyes); 转 is read zhuàn when spinning in place ('revolve') and zhuǎn when changing direction ('turn around', 转身).",
+        teacher: "Have students contrast 瞧 (casual 'look') with 望 (gaze into the distance) and 仰 (look up).",
+        items: [
+          ["瞧 / 望 / 仰 / 睁", "qiáo / wàng / yǎng / zhēng", "look, see / gaze / look up / open eyes"],
+          ["招手 / 转身 / 迈 / 模仿", "zhāoshǒu / zhuǎnshēn / mài / mófǎng", "wave / turn around / step, stride / imitate"],
+          ["吞 / 吐 / 旋转 / 转动", "tūn / tǔ / xuánzhuǎn / zhuàndòng", "swallow / spit / rotate, revolve / rotate, spin"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Crafting, Cleaning & Digging",
+        zh: "清理粘贴与挖掘",
+        tip: "清理 (clear up/tidy), 清扫 (sweep clean), 清洗 (wash clean); 飘 (float in wind) vs 漂 (drift on water).",
+        teacher: "Contrast 粘 (zhān, adhere/glue) with 粘贴 (paste/stick onto).",
+        items: [
+          ["清理 / 清扫 / 清洗 / 染", "qīnglǐ / qīngsǎo / qīngxǐ / rǎn", "clean up / sweep / wash / dye"],
+          ["粘 / 粘贴 / 铺", "zhān / zhāntiē / pū", "stick, glue / stick, paste / spread, pave"],
+          ["挖 / 埋 / 钻", "wā / mái / zuān", "dig / bury / drill, go into"],
+          ["扎 / 泡 / 转", "zhā / pào / zhuàn", "prick, stab / bubble, steep / turn, revolve"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Liquids, Scattering & Impact",
+        zh: "喷洒飘散与扑灭",
+        tip: "散 has two readings: sǎn (come loose/scattered, e.g. 散架) and sàn (disperse a crowd/fog, e.g. 散开).",
+        teacher: "Contrast 扑 (pounce/rush at) with 扑灭 (extinguish a fire).",
+        items: [
+          ["泼 / 喷 / 撒 / 冒", "pō / pēn / sǎ / mào", "splash / spray / sprinkle / emit, risk"],
+          ["飘 / 漂 / 散", "piāo / piāo / sǎn", "float in air / drift on water / scatter, loose"],
+          ["散 / 扑灭 / 灭", "sàn / pūmiè / miè", "disperse / extinguish / put out, destroy"],
+          ["炸 / 碰撞 / 闪", "zhà / pèngzhuàng / shǎn", "explode, blast / collide / flash"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Throwing, Pursuing & Concealing",
+        zh: "投射追捕与隐藏",
+        tip: "中 (zhòng) means 'to hit a target' (e.g. 射中, 中奖); 阻挡 means 'to block/obstruct'.",
+        teacher: "Practice: 消防员及时赶到并扑灭了大火; 警察抓住了企图逃跑的嫌疑人。",
+        items: [
+          ["抛 / 射 / 中 / 扑", "pāo / shè / zhòng / pū", "throw / shoot / hit target / pounce on"],
+          ["捉 / 阻挡 / 引", "zhuō / zǔdǎng / yǐn", "catch, capture / block, stop / lead, guide"],
+          ["隐藏 / 逃 / 逃跑", "yǐncáng / táo / táopǎo", "hide, conceal / escape / flee, run away"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Have students read aloud and note the difference between 飘, 漂, and 扑灭.",
+        items: [
+          ["志愿者们一早来到公园，先把落叶清扫干净，再认真清洗长椅，还沿着小路铺上了整齐的石板。", "Zhìyuànzhěmen yìzǎo láidào gōngyuán, xiān bǎ luòyè qīngsǎo gānjìng, zài rènzhēn qīngxǐ chángyǐ, hái yánzhe xiǎolù pūshang le zhěngqí de shíbǎn.", "Volunteers arrived at the park early, swept up the fallen leaves, washed the benches thoroughly, and laid neat flagstones along the path."],
+          ["风筝在空中轻轻飘荡，几片树叶在水面上慢慢漂流，远处的孩子正朝我们用力招手。", "Fēngzheng zài kōngzhōng qīngqīng piāodàng, jǐ piàn shùyè zài shuǐmiàn shàng mànmàn piāoliú, yuǎnchù de háizi zhèng cháo wǒmen yònglì zhāoshǒu.", "Kites drifted gently in the air, a few leaves floated slowly on the water, and children in the distance waved vigorously at us."],
+          ["发现仓库冒出浓烟后，大家立刻拿起灭火器冲上前去，不到十分钟就成功扑灭了火情。", "Fāxiàn cāngkù màochū nóngyān hòu, dàjiā lìkè náqǐ mièhuǒqì chōngshàngqián qù, búdào shí fēnzhōng jiù chénggōng pūmiè le huǒqíng.", "Upon seeing thick smoke rising from the warehouse, everyone grabbed fire extinguishers, rushed forward, and put out the fire in under ten minutes."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: DIY Workshop",
+        zh: "情景对话：手工修理",
+        tip: "Role-play fixing a craft project or cleaning up a studio!",
+        teacher: "Pairs use 清理, 粘贴, 支撑, and 旋转.",
+        prompt: ["Your Turn", "这个木头模型看起来有点歪，我们怎么修一下？", "Zhège mùtou móxíng kànqǐlái yǒudiǎn wāi, wǒmen zěnme xiū yíxià?", "This wooden model looks a bit crooked—how should we fix it?"],
+        items: [
+          ["先把散落的零件拾起来，用抹布清理一下灰，再把这根小木条粘上去做支撑。", "Xiān bǎ sǎnluò de língjiàn shíqǐlái, yòng mābù qīnglǐ yíxià huī, zài bǎ zhè gēn xiǎo mùtiáo zhānshàngqu zuò zhīchēng.", "First pick up the scattered parts, wipe off the dust with a cloth, and glue this small wooden strip on as a support.", "A"],
+          ["好，我把桌面上的纸屑清扫干净，再把贴纸稳稳地粘贴在底座上。", "Hǎo, wǒ bǎ zhuōmiàn shàng de zhǐxiè qīngsǎo gānjìng, zài bǎ tiēzhǐ wěnwěn de zhāntiē zài dǐzuò shàng.", "Okay, I'll sweep the paper scraps off the desk and firmly paste the sticker onto the base.", "B"],
+          ["别使劲太猛，轻轻转动一下顶部的齿轮，瞧瞧它能不能顺畅地旋转。", "Bié shǐjìn tài měng, qīngqīng zhuàndòng yíxià dǐngbù de chǐlún, qiáoqiao tā néng bu néng shùnchàng de xuánzhuǎn.", "Don't push too hard—gently turn the top gear and see if it can rotate smoothly.", "A"],
+          ["转起来了！我再把那张说明卡片塞进盒子里，明天麻烦你帮我转交给老师。", "Zhuànqǐlái le! Wǒ zài bǎ nà zhāng shuōmíng kǎpiàn sāijìn hézi lǐ, míngtiān máfan nǐ bāng wǒ zhuǎnjiāo gěi lǎoshī.", "It's spinning! I'll tuck the instruction card into the box—tomorrow please pass it on to the teacher for me.", "B"]
+        ]
+      }
+    ]
+  },
+{
+    id: "hsk6-21",
+    level: "hsk6",
+    no: "21",
+    title: "Change, Growth, Cause & Process",
+    zh: "变化、成长、因果与过程",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Change, Growth, Cause & Process",
+        zh: "变化、成长与过程",
+        tip: "Today's goal: describe how systems originate, evolve, merge, trigger results, and overcome setbacks.",
+        teacher: "Have students contrast pairs like 起源 vs 源于, 融合 vs 融化, and 弥补 vs 修复.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Origins, Beginnings & Emergence",
+        zh: "起源与萌芽",
+        tip: "起源 is used for things/customs; 源于 means 'to stem from'; 诞生 highlights something brand-new.",
+        teacher: "Drill: 这项技术起源于实验室，如今呈现出巨大的潜力。",
+        items: [
+          ["诞生 / 起源 / 由来 / 源于", "dànshēng / qǐyuán / yóulái / yuányú", "be born / originate / origin / stem from"],
+          ["开创 / 开启 / 开头 / 启动", "kāichuàng / kāiqǐ / kāitóu / qǐdòng", "initiate / open / begin / launch"],
+          ["兴起 / 新兴 / 涌现 / 来临", "xīngqǐ / xīnxīng / yǒngxiàn / láilín", "rise / emerging / emerge / arrive"],
+          ["前景 / 潜力 / 动力 / 动态", "qiánjǐng / qiánlì / dònglì / dòngtài", "prospect / potential / driving force / dynamic"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Growth, Breakthrough & Results",
+        zh: "成长、突破与成效",
+        tip: "成效 and 效应 both translate as 'effect', but 效应 refers to a broader phenomenon (e.g., 蝴蝶效应).",
+        teacher: "Contrast 突破 (break through a bottleneck) with 超越 (surpass a rival or limit).",
+        items: [
+          ["培育 / 历经 / 进展 / 突破", "péiyù / lìjīng / jìnzhǎn / tūpò", "cultivate / go through / progress / break through"],
+          ["超越 / 扩展 / 放大 / 强化", "chāoyuè / kuòzhǎn / fàngdà / qiánghuà", "surpass / expand / magnify / strengthen"],
+          ["巩固 / 优化 / 改造 / 配套", "gǒnggù / yōuhuà / gǎizào / pèitào", "consolidate / optimize / transform / complement"],
+          ["成效 / 效应 / 结果 / 考验", "chéngxiào / xiàoyìng / jiēguǒ / kǎoyàn", "result / effect / bear fruit / test"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Transformation, Blending & Cycles",
+        zh: "转化、融合与循环",
+        tip: "融化 = melt (ice/snow); 融合 = merge/blend (cultures/ideas); 融入 = integrate into a group.",
+        teacher: "Ask students to give an example of 简化流程 or 优化方案.",
+        items: [
+          ["转换 / 转移 / 过渡 / 还原", "zhuǎnhuàn / zhuǎnyí / guòdù / huányuán", "convert / shift / transition / restore"],
+          ["合并 / 融合 / 融入 / 混合", "hébìng / rónghé / róngrù / hùnhé", "merge / blend / integrate into / mix"],
+          ["融化 / 关联 / 调节 / 简化", "rónghuà / guānlián / tiáojié / jiǎnhuà", "melt / connect / adjust / simplify"],
+          ["压缩 / 分散 / 流通 / 循环", "yāsuō / fēnsàn / liútōng / xúnhuán", "compress / scatter / circulate / cycle"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Causes, Addition & Repair",
+        zh: "引发、补充与修复",
+        tip: "补 (mend/make up) is everyday; 弥补 (make up for a loss/regret) and 修复 (restore/repair) are more formal.",
+        teacher: "Practice collocations: 引发争议, 赋予意义, 吸取教训, 弥补不足.",
+        items: [
+          ["引发 / 引入 / 赋予 / 伴随", "yǐnfā / yǐnrù / fùyǔ / bànsuí", "trigger / introduce / endow / accompany"],
+          ["呈现 / 散发 / 生成 / 释放", "chéngxiàn / sànfā / shēngchéng / shìfàng", "present / emit / generate / release"],
+          ["再生 / 吸取 / 添 / 添加", "zàishēng / xīqǔ / tiān / tiānjiā", "regenerate / absorb / add / add to"],
+          ["补 / 弥补 / 修复 / 纠正", "bǔ / míbǔ / xiūfù / jiūzhèng", "mend / make up for / repair / correct"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Decline, Restraint & Continuity",
+        zh: "减损、限制与延续",
+        tip: "摆脱 means 'break free from' (a dilemma or habit); 消除 removes problems; 排除 rules out possibilities.",
+        teacher: "Highlight 拖延症 (procrastination) and 恶性循环 (vicious cycle).",
+        items: [
+          ["加剧 / 加重 / 变质 / 减弱", "jiājù / jiāzhòng / biànzhì / jiǎnruò", "intensify / worsen / deteriorate / weaken"],
+          ["丧失 / 消耗 / 摆脱 / 消除", "sàngshī / xiāohào / bǎituō / xiāochú", "lose / consume / break free / eliminate"],
+          ["排除 / 抑制 / 局限 / 免", "páichú / yìzhì / júxiàn / miǎn", "exclude / suppress / restrict / avoid"],
+          ["取代 / 中断 / 拖延 / 延续", "qǔdài / zhōngduàn / tuōyán / yánxù", "replace / interrupt / delay / continue"],
+          ["依赖 / 轮流 / 运行", "yīlài / lúnliú / yùnxíng", "rely on / take turns / operate"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass and focus on smooth phrasing!",
+        teacher: "Have students identify the cause-and-effect verbs in each sentence.",
+        items: [
+          ["历经多年的技术改造与优化，这家新兴企业终于摆脱了对外部设备的依赖，实现了关键突破。", "Lìjīng duōnián de jìshù gǎizào yǔ yōuhuà, zhè jiā xīnxīng qǐyè zhōngyú bǎituō le duì wàibù shèbèi de yīlài, shíxiàn le guānjiàn tūpò.", "After years of technical remodeling and optimization, this emerging company finally broke free from reliance on external equipment and achieved a key breakthrough."],
+          ["过度消耗资源不仅会加剧环境问题，还可能引发一系列难以修复的连锁效应。", "Guòdù xiāohào zīyuán bùjǐn huì jiājù huánjìng wèntí, hái kěnéng yǐnfā yí xìliè nányǐ xiūfù de liánsuǒ xiàoyìng.", "Excessive resource consumption not only aggravates environmental issues, but may also trigger a series of hard-to-repair chain effects."],
+          ["为了弥补经验上的不足，团队吸取了多方建议，及时纠正偏差并巩固了项目成效。", "Wèile míbǔ jīngyàn shàng de bùzú, tuánduì xīqǔ le duōfāng jiànyì, jíshí jiūzhèng piānchā bìng gǒnggù le xiàngmù chéngxiào.", "To make up for its lack of experience, the team absorbed suggestions from all sides, corrected deviations in time, and consolidated project results."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Upgrading a System",
+        zh: "情景对话：项目升级",
+        tip: "Discuss how a project transitioned from early problems to steady results!",
+        teacher: "Pairs use 启动, 突破, 弥补, and 前景.",
+        prompt: ["Your Turn", "项目启动以后，我们经历了……", "Xiàngmù qǐdòng yǐhòu, wǒmen jīnglì le...", "After the project launched, we went through..."],
+        items: [
+          ["新系统启动以后运行得怎么样？还会经常中断吗？", "Xīn xìtǒng qǐdòng yǐhòu yùnxíng de zěnmeyàng? Hái huì jīngcháng zhōngduàn ma?", "How is the new system running since launch? Does it still cut out often?", "A"],
+          ["早就改善了！我们优化了流程，还修复了几个漏洞，现在成效很明显。", "Zǎo jiù gǎishàn le! Wǒmen yōuhuà le liúchéng, hái xiūfù le jǐ ge lòudòng, xiànzài chéngxiào hěn míngxiǎn.", "It improved long ago! We optimized the workflow and fixed several bugs—results are clear now.", "B"],
+          ["太好了，之前的拖延确实加剧了大家的压力，现在终于步入正轨。", "Tài hǎo le, zhīqián de tuōyán quèshí jiājù le dàjiā de yālì, xiànzài zhōngyú bùrù zhèngguǐ.", "Great—earlier delays really increased everyone's pressure, and now we're finally on track.", "A"],
+          ["是啊，只要继续巩固优势，这个项目未来的前景一定非常广阔。", "Shì a, zhǐyào jìxù gǒnggù yōushì, zhège xiàngmù wèilái de qiánjǐng yídìng fēicháng guǎngkuò.", "Yes, as long as we keep consolidating our strengths, this project's future prospects are bright.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-22",
+    level: "hsk6",
+    no: "22",
+    title: "Quality, Condition & Attributes",
+    zh: "品质、状态与属性",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Quality, Condition & Attributes",
+        zh: "品质、状态与属性",
+        tip: "Today's goal: describe objects, craftsmanship, environments, and abstract conditions with precision.",
+        teacher: "Have students pair antonyms like 坚固 vs 脆弱, 充实 vs 单调, and 精准 vs 夸张.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Excellence, Precision & Appeal",
+        zh: "精致、精准与魅力",
+        tip: "精美 describes visual craft; 精致 emphasizes fine detail; 精确/精准 stress exactness.",
+        teacher: "Contrast 高端 (high-end market) with 高超 (superb skill).",
+        items: [
+          ["精美 / 精致 / 精确 / 精准", "jīngměi / jīngzhì / jīngquè / jīngzhǔn", "exquisite / refined / accurate / precise"],
+          ["高超 / 高端 / 高等 / 美观", "gāochāo / gāoduān / gāoděng / měiguān", "superb / high-end / advanced / attractive"],
+          ["迷人 / 动听 / 酷 / 地道", "mírén / dòngtīng / kù / dìdao", "charming / melodious / cool / authentic"],
+          ["出名 / 惊人 / 罕见 / 贵重", "chūmíng / jīngrén / hǎnjiàn / guìzhòng", "famous / astonishing / rare / precious"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Texture, Strength & Speed",
+        zh: "质地、坚固与快捷",
+        tip: "脆 means crispy (food) or brittle (material); 脆弱 means emotionally or structurally fragile.",
+        teacher: "Note that 纯 and 净 can both act as adverbs meaning 'merely/just' in spoken Mandarin.",
+        items: [
+          ["坚固 / 坚硬 / 结实 / 材质", "jiāngù / jiānyìng / jiēshi / cáizhì", "solid / hard / sturdy / material"],
+          ["脆 / 脆弱 / 薄弱 / 尖", "cuì / cuìruò / bóruò / jiān", "crisp / fragile / weak / sharp"],
+          ["对称 / 均匀 / 纯 / 净", "duìchèn / jūnyún / chún / jìng", "symmetrical / uniform / pure / clean, only"],
+          ["便捷 / 快捷 / 飞速", "biànjié / kuàijié / fēisù", "convenient / fast / at lightning speed"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Vitality, Scale & Context",
+        zh: "活力、规模与局面",
+        tip: "充实 describes a fulfilling day or solid argument; 健全 means healthy and well-established (systems/laws).",
+        teacher: "Practice: 营造良好的氛围, 处于关键局面, 抓住核心问题.",
+        items: [
+          ["活跃 / 充实 / 持久 / 健全", "huóyuè / chōngshí / chíjiǔ / jiànquán", "active / substantial / lasting / sound"],
+          ["宏大 / 剧烈 / 力度 / 极端", "hóngdà / jùliè / lìdù / jíduān", "grand / intense / strength / extreme"],
+          ["氛围 / 局面 / 核心", "fēnwéi / júmiàn / héxīn", "atmosphere / situation / core"],
+          ["功效 / 多元 / 典型", "gōngxiào / duōyuán / diǎnxíng", "efficacy / diverse / typical"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Flaws, Negatives & Urgency",
+        zh: "缺陷、消极与匆忙",
+        tip: "枯燥 refers to dull content (lectures/books); 单调 refers to repetitive color, sound, or routine.",
+        teacher: "Contrast 匆匆 (literary adverbial) and 匆忙 (everyday adjective/adverb).",
+        items: [
+          ["昂贵 / 恶劣 / 负面 / 黑暗", "ángguì / èliè / fùmiàn / hēi'àn", "expensive / vile / negative / dark"],
+          ["单调 / 枯燥 / 过时", "dāndiào / kūzào / guòshí", "monotonous / dull / outdated"],
+          ["落后 / 烂 / 赖", "luòhòu / làn / lài", "backward / rotten / bad, rely on"],
+          ["多余 / 匆匆 / 匆忙", "duōyú / cōngcōng / cōngmáng", "superfluous / hurried / hasty"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Standards, Nuance & Traces",
+        zh: "规范、差异与痕迹",
+        tip: "出入 as a noun means 'discrepancy' (e.g., 数据有些出入), distinct from the verb 'enter and exit'.",
+        teacher: "Drill: 打破常规, 初步可行, 没有例外.",
+        items: [
+          ["常规 / 初步 / 等级 / 差异", "chángguī / chūbù / děngjí / chāyì", "convention / preliminary / rank / difference"],
+          ["出入 / 对应 / 间接", "chūrù / duìyìng / jiànjiē", "discrepancy / correspond / indirect"],
+          ["可行 / 看似 / 夸张", "kěxíng / kànsì / kuāzhāng", "feasible / seem / exaggerated"],
+          ["例外 / 痕迹 / 黄", "lìwài / hénjì / huáng", "exception / trace / yellow"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Read at natural speed, paying attention to modifier pairs!",
+        teacher: "Ask students which adjectives carry positive vs negative evaluation.",
+        items: [
+          ["这件工艺品不仅材质坚固、造型对称，细节处理也十分精致，堪称难得的佳作。", "Zhè jiàn gōngyìpǐn bùjǐn cáizhì jiāngù, zàoxíng duìchèn, xìjié chǔlǐ yě shífēn jīngzhì, kānchēng nándé de jiāzuò.", "This craftwork not only has solid material and a symmetrical form, its details are also exquisite—a rare masterpiece."],
+          ["看似枯燥的基础训练其实至关重要，它能弥补基础薄弱的问题，带来持久的进步。", "Kànsì kūzào de jīchǔ xùnliàn qíshí zhìguān zhòngyào, tā néng míbǔ jīchǔ bóruò de wèntí, dàilái chíjiǔ de jìnbù.", "Seemingly dry basic training is actually vital; it fixes weak fundamentals and brings lasting progress."],
+          ["尽管初期的测试数据存在些许出入，但整体方案依然可行，并未产生明显的负面影响。", "Jǐnguǎn chūqī de cèshì shùjù cúnzài xiēxǔ chūrù, dàn zhěngtǐ fāng'àn yīrán kěxíng, bìng wèi chǎnshēng míngxiǎn de fùmiàn yǐngxiǎng.", "Although early test data showed slight discrepancies, the overall plan remains feasible without clear negative impact."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Reviewing a Product",
+        zh: "情景对话：评估新品",
+        tip: "Evaluate a design or product using quality and attribute words!",
+        teacher: "Pairs use 材质, 精致, 昂贵, and 可行.",
+        prompt: ["Your Turn", "这款产品的材质……，不过价格……", "Zhè kuǎn chǎnpǐn de cáizhì..., búguò jiàgé...", "This product's material is..., though the price..."],
+        items: [
+          ["你看这款新品的样品，外观是不是特别精美？", "Nǐ kàn zhè kuǎn xīnpǐn de yàngpǐn, wàiguān shìbushì tèbié jīngměi?", "Look at this new product sample—isn't the exterior super exquisite?", "A"],
+          ["确实很精致，而且材质也很结实，拿在手里一点也不脆弱。", "Quèshí hěn jīngzhì, érqiě cáizhì yě hěn jiēshi, ná zài shǒulǐ yìdiǎn yě bú cuìruò.", "Truly refined, and the material is sturdy—doesn't feel fragile at all.", "B"],
+          ["不过成本会不会太高？定得太昂贵的话，市场接受度可能受影响。", "Búguò chéngběn huìbúhuì tài gāo? Dìng de tài ángguì de huà, shìchǎng jiēshòudù kěnéng shòu yǐngxiǎng.", "Won't the cost be too high? If priced too expensively, market acceptance might suffer.", "A"],
+          ["有道理，我们得在高端品质和快捷交付之间找到更均匀的平衡。", "Yǒu dàolǐ, wǒmen děi zài gāoduān pǐnzhì hé kuàijié jiāofù zhījiān zhǎodào gèng jūnyún de pínghéng.", "Fair point—we need a more balanced middle ground between high-end quality and fast delivery.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-23",
+    level: "hsk6",
+    no: "23",
+    title: "Evaluation, Degree & State",
+    zh: "评价、程度与性状",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Evaluation, Degree & State",
+        zh: "评价、程度与性状",
+        tip: "Today's goal: evaluate quality, appropriateness, clarity, and physical or abstract states like a native speaker.",
+        teacher: "Have students distinguish formal evaluative adjectives (优异, 显著, 恰当) from everyday sensory ones (柔软, 松, 歪).",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Excellence, Merit & Utility",
+        zh: "优异、新颖与效用",
+        tip: "巧妙 praises clever design or phrasing; 优异 praises outstanding grades or performance.",
+        teacher: "Contrast 通用 (general-purpose) with 专用 (dedicated/specialized).",
+        items: [
+          ["一流 / 优异 / 妙 / 巧妙", "yīliú / yōuyì / miào / qiǎomiào", "first-class / excellent / wonderful / ingenious"],
+          ["神奇 / 新颖 / 崭新 / 圆满", "shénqí / xīnyǐng / zhǎnxīn / yuánmǎn", "magical / novel / brand-new / satisfactory"],
+          ["闻名 / 显著 / 益处 / 用处", "wénmíng / xiǎnzhù / yìchù / yòngchù", "famous / remarkable / benefit / usefulness"],
+          ["性能 / 专用 / 通用 / 齐全", "xìngnéng / zhuānyòng / tōngyòng / qíquán", "performance / dedicated / universal / complete"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Appropriateness, Order & Rigor",
+        zh: "恰当、有序与严厉",
+        tip: "适度 (moderate) and 适宜 (suitable for climate/health) often pair with 运动 or 气候.",
+        teacher: "Drill: 切实可行, 严厉批评, 频繁出现, 人口密集.",
+        items: [
+          ["恰当 / 适度 / 适宜 / 切实", "qiàdàng / shìdù / shìyí / qièshí", "appropriate / moderate / suitable / practical"],
+          ["首要 / 特定 / 正规 / 有序", "shǒuyào / tèdìng / zhèngguī / yǒuxù", "primary / specific / formal / orderly"],
+          ["一贯 / 严 / 严厉 / 迫切", "yíguàn / yán / yánlì / pòqiè", "consistent / strict / severe / urgent"],
+          ["频繁 / 密集 / 密", "pínfán / mìjí / mì", "frequent / dense / close"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Appearance, Clarity & Color",
+        zh: "外表、清晰与色彩",
+        tip: "鲜明 highlights contrast or clear stance (立场鲜明); 鲜艳 describes bright, vivid colors.",
+        teacher: "Note that 模样 (múyàng) uses second tone mú, not mó!",
+        items: [
+          ["外表 / 模样 / 形态 / 清晰", "wàibiǎo / múyàng / xíngtài / qīngxī", "exterior / look / form / clear"],
+          ["清 / 清洁 / 明亮", "qīng / qīngjié / míngliàng", "clear / clean / bright"],
+          ["鲜明 / 鲜艳 / 透明", "xiānmíng / xiānyàn / tòumíng", "distinct / vivid / transparent"],
+          ["透 / 显 / 棕色", "tòu / xiǎn / zōngsè", "penetrate, thorough / show / brown"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Texture, Shape & Intensity",
+        zh: "质感、形态与程度",
+        tip: "异常 as an adverb means 'exceptionally/extremely' (异常平静); as an adjective it means 'abnormal'.",
+        teacher: "Contrast 庞大 (huge in scale/organization) with 浓厚 (strong interest or thick fog/flavor).",
+        items: [
+          ["柔软 / 松 / 弹性 / 弯曲", "róuruǎn / sōng / tánxìng / wānqū", "soft / loose / elasticity / curved"],
+          ["歪 / 庞大 / 暖", "wāi / pángdà / nuǎn", "crooked / huge / warm"],
+          ["热度 / 浓厚 / 十足", "rèdù / nónghòu / shízú", "heat / strong, rich / full"],
+          ["有劲 / 异常 / 中等", "yǒujìn / yìcháng / zhōngděng", "energetic / unusual, extremely / medium"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Nature, Stance & Equivalence",
+        zh: "特性、立场与对应",
+        tip: "正面 vs 片面: seeing the positive/direct side vs taking a one-sided view.",
+        teacher: "Highlight 易于 (easy to + verb) as a concise written structure.",
+        items: [
+          ["特性 / 情形 / 正面 / 片面", "tèxìng / qíngxing / zhèngmiàn / piànmiàn", "characteristic / situation / positive / one-sided"],
+          ["平凡 / 原始 / 人为", "píngfán / yuánshǐ / rénwéi", "ordinary / primitive / man-made"],
+          ["外来 / 同类 / 相应", "wàilái / tónglèi / xiāngyìng", "foreign / same kind / corresponding"],
+          ["现存 / 易于 / 杂", "xiàncún / yìyú / zá", "existing / easy to / mixed"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Focus on crisp four-character pairings like 色彩鲜艳 and 切实有效!",
+        teacher: "Have students underline the degree/evaluation words as they read.",
+        items: [
+          ["这所大学一直保持着严谨的学风，凭借一流的教学质量与优异的科研成果闻名全国。", "Zhè suǒ dàxué yìzhí bǎochízhe yánjǐn de xuéfēng, píngjiè yīliú de jiàoxué zhìliàng yǔ yōuyì de kēyán chéngguǒ wénmíng quánguó.", "This university has always maintained a rigorous academic ethos, renowned nationwide for first-class teaching and excellent research."],
+          ["看待社会现象不能过于片面，而应当结合具体情形，采取恰当且切实的应对措施。", "Kàndài shèhuì xiànxiàng bùnéng guòyú piànmiàn, ér yīngdāng jiéhé jùtǐ qíngxing, cǎiqǔ qiàdàng qiě qièshí de yìngduì cuòshī.", "We shouldn't view social phenomena too one-sidedly, but rather consider concrete circumstances and take appropriate, practical measures."],
+          ["这件新颖的设备不仅性能显著提升，操作也更加透明、有序，非常易于上手。", "Zhè jiàn xīnyǐng de shèbèi bùjǐn xìngnéng xiǎnzhù tíshēng, cāozuò yě gèngjiā tòumíng, yǒuxù, fēicháng yìyú shàngshǒu.", "This innovative device not only boasts markedly improved performance, its operation is also more transparent, orderly, and easy to pick up."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Judging a Proposal",
+        zh: "情景对话：方案点评",
+        tip: "Give balanced feedback using both praise and constructive critique!",
+        teacher: "Pairs use 新颖, 切实, 片面, and 圆满.",
+        prompt: ["Your Turn", "这个想法很新颖，不过要切实落地……", "Zhège xiǎngfǎ hěn xīnyǐng, búguò yào qièshí luòdì...", "This idea is very novel, though to implement it practically..."],
+        items: [
+          ["这次文化节的策划方案你看了吗？整体感觉怎么样？", "Zhè cì wénhuàjié de cèhuà fāng'àn nǐ kàn le ma? Zhěngtǐ gǎnjué zěnmeyàng?", "Have you read the cultural festival proposal? How does it feel overall?", "A"],
+          ["构思非常巧妙，主题也很鲜明，能看出团队对传统文化有浓厚的兴趣。", "Gòusī fēicháng qiǎomiào, zhǔtí yě hěn xiānmíng, néng kànchū tuánduì duì chuántǒng wénhuà yǒu nónghòu de xìngqù.", "The concept is ingenious and the theme is clear—you can tell the team has a strong passion for traditional culture.", "B"],
+          ["不过预算部分是不是写得太松了？有些条款还不够正规、严密。", "Búguò yùsuàn bùfen shìbushì xiě de tài sōng le? Yǒuxiē tiáokuǎn hái búgòu zhèngguī, yánmì.", "Isn't the budget section a bit too loose? Some clauses aren't formal or tight enough yet.", "A"],
+          ["对，只要把细节修改得更恰当一些，这次活动肯定能取得圆满成功。", "Duì, zhǐyào bǎ xìjié xiūgǎi de gèng qiàdàng yìxiē, zhè cì huódòng kěndìng néng qǔdé yuánmǎn chénggōng.", "Right—once we refine the details more appropriately, this event will surely achieve complete success.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-24",
+    level: "hsk6",
+    no: "24",
+    title: "Quantity, Measurement & Degree",
+    zh: "数量、度量与时空",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Quantity, Measurement & Degree",
+        zh: "数量、度量与时空",
+        tip: "Today's goal: report statistics, physical dimensions, specialized measure words, and exact timeframes.",
+        teacher: "Have students practice reading percentages, rates (率), and time boundaries (截至 vs 截止).",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Ratios, Totals & Change Rates",
+        zh: "比例、总量与幅度",
+        tip: "百分比 vs 百分点: 'from 10% to 12%' is an increase of 2 百分点 (percentage points).",
+        teacher: "Practice: 同比增长三个百分点, 频率大幅上升, 从多个层面分析.",
+        items: [
+          ["百分点 / 比重 / 率 / 频率", "bǎifēndiǎn / bǐzhòng / lǜ / pínlǜ", "percentage point / proportion / rate / frequency"],
+          ["密度 / 次数 / 成 / 共计", "mìdù / cìshù / chéng / gòngjì", "density / number of times / one-tenth / total"],
+          ["倍增 / 加倍 / 大幅 / 幅度", "bèizēng / jiābèi / dàfú / fúdù", "double / double / substantially / range"],
+          ["层次 / 层面 / 间隔", "céngcì / céngmiàn / jiàngé", "level / dimension / interval"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Dimensions, Units & Geometry",
+        zh: "测量、尺寸与空间",
+        tip: "尺 and 寸 are traditional Chinese units (1 尺 = 10 寸 ≈ 1/3 meter); 毫米/毫升 are metric.",
+        teacher: "Contrast 垂直 (vertical/perpendicular) with 横 (horizontal/across).",
+        items: [
+          ["测量 / 尺寸 / 长短 / 尺", "cèliáng / chǐcùn / chángduǎn / chǐ", "measure / size / length / ruler, chi"],
+          ["寸 / 毫米 / 毫升 / 平方", "cùn / háomǐ / háoshēng / píngfāng", "cun / millimeter / milliliter / square"],
+          ["平方米 / 垂直 / 横", "píngfāngmǐ / chuízhí / héng", "square meter / vertical / horizontal"],
+          ["侧 / 环 / 广阔", "cè / huán / guǎngkuò", "side / ring, loop / vast"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Classifiers & Time Limits",
+        zh: "常用量词与期限",
+        tip: "截至 = as of (followed by a date/time); 截止 = to close/cut off (no object needed, e.g., 报名截止).",
+        teacher: "Drill measure words: 一栋楼, 千家万户, 一局棋, 一番话, 一串钥匙.",
+        items: [
+          ["栋 / 户 / 局 / 番", "dòng / hù / jú / fān", "mw building / mw household / mw game / mw occurrence"],
+          ["串 / 盘 / 粒 / 滴", "chuàn / pán / lì / dī", "string, bunch / plate, coil / grain / drop"],
+          ["工夫 / 定时 / 漫长", "gōngfu / dìngshí / màncháng", "time, skill / set time / very long"],
+          ["期限 / 截止 / 截至", "qīxiàn / jiézhǐ / jiézhì", "time limit / cut off / as of"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Locations, Boundaries & Spans",
+        zh: "方位、边界与跨度",
+        tip: "海内外 = both at home and abroad; 遍地 = everywhere across the ground.",
+        teacher: "Ask students to contrast 部位 (part of a body/machine) with 方位 (compass direction/position).",
+        items: [
+          ["地方 / 部位 / 方位 / 角落", "dìfāng / bùwèi / fāngwèi / jiǎoluò", "place / part, position / direction / corner"],
+          ["跟前 / 内外 / 海内外", "gēnqián / nèiwài / hǎi nèiwài", "in front of / inside & out / home & abroad"],
+          ["遍地 / 结尾 / 后期", "biàndì / jiéwěi / hòuqī", "everywhere / ending / late stage"],
+          ["历年 / 常年 / 年度", "lìnián / chángnián / niándù", "over the years / year-round / annual"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Eras, Moments & Intervals",
+        zh: "时代、时刻与前后",
+        tip: "当天 (dàngtiān) = that very day (fourth tone dàng); 当代/当今/当下 all take first tone dāng.",
+        teacher: "Contrast 此刻 (this very moment) with 片刻 (a brief moment).",
+        items: [
+          ["当初 / 公元 / 当代 / 当今", "dāngchū / gōngyuán / dāngdài / dāngjīn", "originally / A.D. / contemporary / at present"],
+          ["当下 / 此刻 / 片刻", "dāngxià / cǐkè / piànkè", "right now / this moment / short moment"],
+          ["当天 / 凌晨 / 近来", "dàngtiān / língchén / jìnlái", "that very day / early morning / recently"],
+          ["其间 / 过后 / 年终", "qíjiān / guòhòu / niánzhōng", "in the meantime / afterwards / year-end"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Pay extra attention to tone shifts on 当 (dāng vs dàng) and 截止 vs 截至!",
+        teacher: "Have students read out the exact numbers, units, and time markers clearly.",
+        items: [
+          ["截至年终统计，今年海内外参观人次大幅增长，所占比重较去年同期上升了五个百分点。", "Jiézhì niánzhōng tǒngjì, jīnnián hǎi nèiwài cānguān réncì dàfú zēngzhǎng, suǒ zhàn bǐzhòng jiào qùnián tóngqī shàngshēng le wǔ ge bǎifēndiǎn.", "As of year-end statistics, visitor trips from home and abroad grew substantially, with the share rising five percentage points year-on-year."],
+          ["工程人员仔细测量了这栋建筑的尺寸，确保每一根横梁与立柱的垂直度都精确到毫米。", "Gōngchéng rényuán zǐxì cèliáng le zhè dòng jiànzhù de chǐcùn, quèbǎo měi yì gēn héngliáng yǔ lìzhù de chuízhídù dōu jīngquè dào háomǐ.", "Engineers carefully measured the building's dimensions, ensuring every beam and pillar's verticality is accurate to the millimeter."],
+          ["经历了漫长的等待过后，大家在凌晨收到通知的此刻，都不约而同地松了一口气。", "Jīnglì le màncháng de děngdài guòhòu, dàjiā zài língchén shōudào tōngzhī de cǐkè, dōu bùyuē'értóng de sōng le yì kǒu qì.", "After a long wait, the moment everyone received the notice at dawn, they all breathed a sigh of relief."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Checking the Year-End Data",
+        zh: "情景对话：核对年终数据",
+        tip: "Discuss stats, deadlines, and measurements naturally!",
+        teacher: "Pairs use 截至, 百分点, 平方米, and 年度.",
+        prompt: ["Your Turn", "截至目前，今年的年度数据……", "Jiézhì mùqián, jīnnián de niándù shùjù...", "As of now, this year's annual data..."],
+        items: [
+          ["快到年终了，这次年度报告的报名和数据收集什么时候截止？", "Kuài dào niánzhōng le, zhè cì niándù bàogào de bàomíng hé shùjù shōují shénme shíhou jiézhǐ?", "It's nearly year-end—when is the cutoff for this annual report's registration and data collection?", "A"],
+          ["期限就定在明天下午五点，截至今天凌晨，已经有两百多户提交了资料。", "Qīxiàn jiù dìng zài míngtiān xiàwǔ wǔ diǎn, jiézhì jīntiān língchén, yǐjīng yǒu liǎngbǎi duō hù tíjiāo le zīliào.", "The deadline is tomorrow at 5 p.m.; as of early this morning, over two hundred households have submitted materials.", "B"],
+          ["效率真高！听说整体面积和密度比当初规划的都扩大了不少？", "Xiàolǜ zhēn gāo! Tīngshuō zhěngtǐ miànjī hé mìdù bǐ dāngchū guīhuà de dōu kuòdà le bùshǎo?", "So efficient! I heard the total area and density expanded quite a bit compared to the original plan?", "A"],
+          ["没错，总共多出了三千平方米，绿化率也提高了将近四个百分点！", "Méicuò, zǒnggòng duōchū le sānqiān píngfāngmǐ, lǜhuàlǜ yě tígāo le jiāngjìn sì ge bǎifēndiǎn!", "That's right—three thousand extra square meters in total, and the greening rate rose nearly four percentage points!", "B"]
+        ]
+      }
+    ]
+  },
+{
+    id: "hsk6-25",
+    level: "hsk6",
+    no: "25",
+    title: "Time, Space & Sequence",
+    zh: "时间、空间与序列",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Timeframes, Distance & Measurement",
+        zh: "时间、空间与序列",
+        tip: "Today's goal: describe precise timeframes (上旬/中旬/下旬), spatial extent, ratios, and classic classifiers.",
+        teacher: "Highlight formal time pairs like 日前 vs 日后, 先前 vs 往后, and 起初 vs 事后.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Past, Future & Time Periods",
+        zh: "过去、未来与时段",
+        tip: "上旬 (1st–10th), 中旬 (11th–20th), 下旬 (21st–end of month). 日前 means 'a few days ago', while 日后 means 'in the future'.",
+        teacher: "Contrast 为期 (lasting for a set duration) with 为止 (up until a deadline).",
+        items: [
+          ["起初 / 先前 / 以往 / 原先", "qǐchū / xiānqián / yǐwǎng / yuánxiān", "at first / previously / in the past / former"],
+          ["日前 / 事后 / 日后 / 往后", "rìqián / shìhòu / rìhòu / wǎnghòu", "days ago / afterward / in the future / later on"],
+          ["往年 / 上旬 / 中旬 / 下旬", "wǎngnián / shàngxún / zhōngxún / xiàxún", "past years / early month / mid-month / late month"],
+          ["前期 / 周期 / 为期 / 为止", "qiánqī / zhōuqī / wéiqī / wéizhǐ", "early stage / cycle / scheduled for / up until"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Moments, Lifespan & Daily Time",
+        zh: "瞬间、岁月与日常时间",
+        tip: "一辈子 is conversational for 'a lifetime'; 终身 is more formal ('lifelong', e.g., 终身学习).",
+        teacher: "Practice distinguishing 一时 (for a moment/temporarily) and 瞬间 (in an instant).",
+        items: [
+          ["清晨 / 深夜 / 日夜 / 钟头", "qīngchén / shēnyè / rìyè / zhōngtóu", "early morning / late night / day and night / hour"],
+          ["瞬间 / 一时 / 一阵 / 实时", "shùnjiān / yìshí / yízhèn / shíshí", "instant / temporarily / a burst of / real-time"],
+          ["时机 / 时光 / 岁月", "shíjī / shíguāng / suìyuè", "opportunity / time / years"],
+          ["岁数 / 一辈子 / 终身", "suìshu / yíbèizi / zhōngshēn", "age / a lifetime / lifelong"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Space, Distance & Position",
+        zh: "空间、距离与方位",
+        tip: "起点 (starting point) ↔ 终点 (end point). 重心 can mean physical center of gravity or metaphorical 'core focus'.",
+        teacher: "Ask students to locate 周边 (surrounding area) and 一带 (a stretch/region) on a local map.",
+        items: [
+          ["起点 / 终点 / 全程 / 延伸", "qǐdiǎn / zhōngdiǎn / quánchéng / yánshēn", "starting point / end point / whole journey / extend"],
+          ["中央 / 重心 / 周边 / 一带", "zhōngyāng / zhòngxīn / zhōubiān / yídài", "center / core, gravity / periphery / region, area"],
+          ["远方 / 遥远 / 远程 / 相连", "yuǎnfāng / yáoyuǎn / yuǎnchéng / xiānglián", "distant place / distant / remote / connected"],
+          ["贴近 / 竖 / 线", "tiējìn / shù / xiàn", "press close to / vertical, erect / thread, line"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Quantity, Ratio & Limits",
+        zh: "数量、比例与限度",
+        tip: "占比 (proportion/share) and 人均 (per capita) appear constantly in news and business reports.",
+        teacher: "Drill: 这两款产品的价格相差不大，容量却差了一倍。",
+        items: [
+          ["数目 / 总计 / 剩余 / 占比", "shùmù / zǒngjì / shèngyú / zhànbǐ", "number, quantity / total / remaining / proportion"],
+          ["人均 / 时速 / 容量 / 体积", "rénjūn / shísù / róngliàng / tǐjī", "per capita / speed per hour / capacity / volume"],
+          ["相差 / 相等 / 限 / 限度", "xiāngchà / xiāngděng / xiàn / xiàndù", "differ / equal / limit / limit, extent"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Sequence, Scale & Classifiers",
+        zh: "系列、程度与量词",
+        tip: "Pair nouns with HSK 6 classifiers: 一扇门 (a door), 一艘船 (a ship), 一株植物 (a plant), 两升水 (two liters of water).",
+        teacher: "Note 足 can mean 'foot' or 'sufficient/fully' (e.g., 准备得很足).",
+        items: [
+          ["系列 / 一系列 / 诸多 / 微小", "xìliè / yíxìliè / zhūduō / wēixiǎo", "series / a series of / numerous / tiny"],
+          ["足 / 圈 / 样 / 扇", "zú / quān / yàng / shàn", "sufficient / circle, ring / kind, type / mw for doors"],
+          ["升 / 艘 / 株", "shēng / sōu / zhū", "liter / mw for ships / mw for plants"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Have students identify every time and spatial marker in these sentences.",
+        items: [
+          ["这项为期两周的调研将于本月中旬正式启动，目前已制定出一系列具体方案。", "Zhè xiàng wéiqī liǎng zhōu de diàoyán jiāng yú běn yuè zhōngxún zhèngshì qǐdòng, mùqián yǐ zhìdìng chū yíxìliè jùtǐ fāng'àn.", "This two-week survey will officially launch mid-month; a series of concrete plans are ready."],
+          ["这条高速铁路把省会中央与周边一带紧密相连，全程时速可达三百公里。", "Zhè tiáo gāosù tiělù bǎ shěnghuì zhōngyāng yǔ zhōubiān yídài jǐnmì xiānglián, quánchéng shísù kě dá sānbǎi gōnglǐ.", "This high-speed rail closely connects the capital center with surrounding areas at speeds up to 300 km/h."],
+          ["起初大家对远程办公的效率还有诸多顾虑，但事后统计显示人均产出不降反升。", "Qǐchū dàjiā duì yuǎnchéng bàngōng de xiàolǜ hái yǒu zhūduō gùlǜ, dàn shìhòu tǒngjì xiǎnshì rénjūn chǎnchū bú jiàng fǎn shēng.", "At first everyone had many doubts about remote work efficiency, yet afterward data showed per-capita output rose."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Planning a Project Timeline",
+        zh: "情景对话：规划项目周期",
+        tip: "Role-play scheduling a project using 上旬/下旬, 为期, 重心, and 贴近!",
+        teacher: "Pairs map out a real or imaginary schedule with clear deadlines.",
+        prompt: ["Your Turn", "这个项目预计下个月上旬启动，到目前为止……", "Zhège xiàngmù yùjì xià ge yuè shàngxún qǐdòng, dào mùqián wéizhǐ...", "This project is set to start early next month; so far..."],
+        items: [
+          ["你之前提过的那一系列培训，具体安排在什么时候？", "Nǐ zhīqián tíguò de nà yíxìliè péixùn, jùtǐ ānpái zài shénme shíhou?", "When is that series of trainings you mentioned earlier actually scheduled?", "A"],
+          ["前期准备已经完成，预计下个月上旬开始，为期三周，下旬结束。", "Qiánqī zhǔnbèi yǐjīng wánchéng, yùjì xià ge yuè shàngxún kāishǐ, wéiqī sān zhōu, xiàxún jiéshù.", "Early prep is done; it starts early next month, lasts three weeks, and ends late next month.", "B"],
+          ["节奏挺紧凑的。那这轮培训的重心是什么？", "Jiézòu tǐng jǐncòu de. Nà zhè lún péixùn de zhòngxīn shì shénme?", "That's a tight pace. What is the core focus of this round of training?", "A"],
+          ["主要是贴近一线业务，帮新人把握工作周期，别等到事后才补救。", "Zhǔyào shì tiējìn yíxiàn yèwù, bāng xīnrén bǎwò gōngzuò zhōuqī, bié děngdào shìhòu cái bǔjiù.", "Mainly staying close to frontline work to help newcomers grasp work cycles rather than fixing things afterward.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-26",
+    level: "hsk6",
+    no: "26",
+    title: "Problems, Conflict, Risk & Crisis",
+    zh: "问题、冲突、风险与危机",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Confronting Challenges & Crises",
+        zh: "问题、冲突、风险与危机",
+        tip: "Today's goal: talk accurately about disputes, system flaws, disasters, emergency rescue, and fraud.",
+        teacher: "Note tone and register differences: 吵架 (everyday quarrel) vs 纠纷 (legal/formal dispute) vs 冲突 (clash/conflict).",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Conflict, Disputes & War",
+        zh: "冲突、争端与战争",
+        tip: "争议 (controversy/dispute over an issue) vs 纠纷 (conflict of interest/dispute between parties).",
+        teacher: "Contrast 对抗 (confront head-on) with 抵抗 (resist an attack or pressure).",
+        items: [
+          ["吵架 / 争吵 / 纠纷 / 争议", "chǎojià / zhēngchǎo / jiūfēn / zhēngyì", "quarrel / argue / dispute / controversy"],
+          ["冲突 / 对立 / 对抗 / 抵抗", "chōngtū / duìlì / duìkàng / dǐkàng", "conflict / oppose / confront / resist"],
+          ["斗争 / 争夺 / 夺取 / 占据", "dòuzhēng / zhēngduó / duóqǔ / zhànjù", "struggle / compete for / capture / occupy"],
+          ["战斗 / 打仗 / 战争 / 武器", "zhàndòu / dǎzhàng / zhànzhēng / wǔqì", "battle / go to war / war / weapon"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Attack, Coercion & Harm",
+        zh: "攻击、逼迫与伤害",
+        tip: "打击 can mean a physical strike, a crackdown (打击犯罪), or an emotional blow.",
+        teacher: "Highlight 强迫 (active: force someone) vs 被迫 (passive: be forced to).",
+        items: [
+          ["攻击 / 打击 / 冲击 / 打架", "gōngjī / dǎjī / chōngjī / dǎjià", "attack / strike / impact, assault / fight"],
+          ["杀 / 自杀 / 消灭 / 战胜", "shā / zìshā / xiāomiè / zhànshèng", "kill / suicide / annihilate / defeat"],
+          ["败 / 暴力 / 害 / 损伤", "bài / bàolì / hài / sǔnshāng", "fail, be defeated / violence / harm / injure, damage"],
+          ["逼 / 强迫 / 被迫 / 伤亡", "bī / qiǎngpò / bèipò / shāngwáng", "force / compel / be forced / casualties"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Disasters, Explosions & Rescue",
+        zh: "灾害、突发与救援",
+        tip: "Scale of disaster words: 灾 (disaster) → 灾害 (calamity) → 灾难 (catastrophe).",
+        teacher: "Practice: 消防队员第一时间赶赴灾区展开救援。",
+        items: [
+          ["灾 / 灾害 / 灾难 / 灾区", "zāi / zāihài / zāinàn / zāiqū", "disaster / calamity / catastrophe / disaster area"],
+          ["旱灾 / 火灾 / 受灾 / 消防", "hànzāi / huǒzāi / shòuzāi / xiāofáng", "drought / fire disaster / disaster-hit / firefighting"],
+          ["突发 / 爆发 / 爆 / 爆炸", "tūfā / bàofā / bào / bàozhà", "sudden / break out / burst / explode"],
+          ["救命 / 救援 / 救灾", "jiùmìng / jiùyuán / jiùzāi", "save a life / rescue / disaster relief"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Crisis, Risk & Calls for Help",
+        zh: "危机、遭遇与求助",
+        tip: "遭到 / 遭受 / 遭遇 all introduce negative events; 陷入 means 'fall into' (e.g., 陷入危机).",
+        teacher: "Distinguish 求救 (cry for urgent rescue) from 求助 (seek help/advice) and 救助 (provide aid).",
+        items: [
+          ["危机 / 险 / 冒险 / 陷入", "wēijī / xiǎn / màoxiǎn / xiànrù", "crisis / dangerous / take a risk / fall into"],
+          ["遭到 / 遭受 / 遭遇 / 求救", "zāodào / zāoshòu / zāoyù / qiújiù", "suffer / endure / encounter / cry for help"],
+          ["求助 / 救助 / 挫折", "qiúzhù / jiùzhù / cuòzhé", "ask for help / rescue, aid / frustrate, setback"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Obstacles, Flaws & Disruption",
+        zh: "障碍、故障与干扰",
+        tip: "漏洞 (loophole/bug) and 缺陷 (defect) describe system flaws; 阻碍 / 妨碍 / 干扰 describe interference.",
+        teacher: "Contrast 损坏 (damage to an object) with 故障 (mechanical or technical malfunction).",
+        items: [
+          ["故障 / 损坏 / 短缺 / 混乱", "gùzhàng / sǔnhuài / duǎnquē / hùnluàn", "malfunction / damage / shortage / chaotic"],
+          ["漏洞 / 缺陷 / 弱点 / 暴露", "lòudòng / quēxiàn / ruòdiǎn / bàolù", "loophole / defect / weakness / expose"],
+          ["干扰 / 妨碍 / 阻碍", "gānrǎo / fáng'ài / zǔ'ài", "disturb / hinder / obstruct"],
+          ["障碍 / 困扰 / 耽误", "zhàng'ài / kùnrǎo / dānwu", "obstacle / trouble / delay"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Hardship, Noise & Deception",
+        zh: "艰辛、噪声与欺骗",
+        tip: "骗子 (swindler) uses 欺骗 (deception) so people 上当 (fall for a trick).",
+        teacher: "Note 小偷儿 has erhua in standard HSK pronunciation (xiǎotōur).",
+        items: [
+          ["难点 / 艰难 / 艰辛", "nándiǎn / jiānnán / jiānxīn", "difficult point / difficult / arduous"],
+          ["噪声 / 偷 / 小偷儿", "zàoshēng / tōu / xiǎotōur", "noise / steal / thief"],
+          ["骗子 / 欺骗 / 上当", "piànzi / qīpiàn / shàngdàng", "swindler / deceive / be cheated"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Read aloud with clear phrasing around passive/adversative verbs like 遭到 and 陷入.",
+        items: [
+          ["突发火灾后，消防队伍迅速赶往现场救援，有效避免了更大规模的伤亡。", "Tūfā huǒzāi hòu, xiāofáng duìwǔ xùnsù gǎnwǎng xiànchǎng jiùyuán, yǒuxiào bìmiǎn le gèng dà guīmó de shāngwáng.", "After the sudden fire broke out, firefighters rushed to rescue on-site, effectively preventing greater casualties."],
+          ["这次系统故障暴露出安全设计上的重大漏洞，如果不及时修复，公司将陷入信任危机。", "Zhè cì xìtǒng gùzhàng bàolù chū ānquán shèjì shàng de zhòngdà lòudòng, rúguǒ bù jíshí xiūfù, gōngsī jiāng xiànrù xìnrèn wēijī.", "This system malfunction exposed a major security loophole; if not fixed promptly, the company will fall into a trust crisis."],
+          ["面对技术难点与资金短缺的双重困扰，团队历经艰辛，终于克服重重障碍战胜了挫折。", "Miànduì jìshù nándiǎn yǔ zījīn duǎnquē de shuāngchóng kùnrǎo, tuánduì lìjīng jiānxīn, zhōngyú kèfú chóngchóng zhàng'ài zhànshèng le cuòzhé.", "Facing both technical bottlenecks and funding shortages, the team endured hardships and overcame obstacles to defeat setbacks."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Handling a Crisis",
+        zh: "情景对话：应对突发危机",
+        tip: "Use 故障, 漏洞, 耽误, and 危机 in a workplace emergency briefing!",
+        teacher: "Pairs brainstorm quick root-cause analysis and next steps.",
+        prompt: ["Your Turn", "刚才系统突然出现故障，幸好我们及时发现了……", "Gāngcái xìtǒng tūrán chūxiàn gùzhàng, xìnghǎo wǒmen jíshí fāxiàn le...", "Just now the system suddenly malfunctioned; luckily we spotted..."],
+        items: [
+          ["不好了，刚才服务器遭到恶意攻击，好几项服务都中断了！", "Bùhǎo le, gāngcái fúwùqì zāodào èyì gōngjī, hǎojǐ xiàng fúwù dōu zhōngduàn le!", "Bad news—our servers just suffered a malicious attack and several services went down!", "A"],
+          ["先别混乱！技术组查清楚是哪个漏洞暴露出来了吗？", "Xiān bié hùnluàn! Jìshùzǔ chá qīngchu shì nǎge lòudòng bàolù chūlái le ma?", "Don't panic! Has tech found which loophole was exposed?", "B"],
+          ["已经定位到难点了，但修复需要两小时，我怕耽误客户使用，引发更大的纠纷。", "Yǐjīng dìngwèi dào nándiǎn le, dàn xiūfù xūyào liǎng xiǎoshí, wǒ pà dānwu kèhù shǐyòng, yǐnfā gèng dà de jiūfēn.", "We located the bottleneck, but fixing takes two hours; I'm worried delaying clients could spark bigger disputes.", "A"],
+          ["马上向外部求助并发布公告，坦诚说明情况反而能化解信任危机。", "Mǎshàng xiàng wàibù qiúzhù bìng fābù gōnggào, tǎnchéng shuōmíng qíngkuàng fǎn'ér néng huàjiě xìnrèn wēijī.", "Seek external support right away and issue a notice—being transparent will actually defuse the trust crisis.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-27",
+    level: "hsk6",
+    no: "27",
+    title: "Grammar, Connectors, Adverbs & Formal Discourse",
+    zh: "语法、连词、副词与书面表达",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "High-Level Discourse & Precision",
+        zh: "语法、连词、副词与书面表达",
+        tip: "Today's goal: master HSK 6 conjunctions, literary adverbs, negative structures, and formal prepositions.",
+        teacher: "Remind students that mastering these 99 structural words transforms intermediate speech into fluent, formal Chinese!",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Conjunctions & Logical Connectors",
+        zh: "连词与逻辑关联",
+        tip: "以便 (so that + positive goal) ↔ 以免 (so as not to / lest + unwanted outcome).",
+        teacher: "Contrast 与其 A 不如 B (rather than A, better B) with 要么 A 要么 B (either A or B).",
+        items: [
+          ["即便 / 就算 / 虽 / 除非", "jíbiàn / jiùsuàn / suī / chúfēi", "even if / even though / although / unless"],
+          ["要么 / 与其 / 进而 / 加以", "yàome / yǔqí / jìn'ér / jiāyǐ", "either... or / rather than / and then / apply, add"],
+          ["以便 / 以免 / 为此 / 之所以", "yǐbiàn / yǐmiǎn / wèicǐ / zhīsuǒyǐ", "so that / lest / therefore / the reason why"],
+          ["因 / 不料 / 倒是 / 则", "yīn / búliào / dàoshì / zé", "because / unexpectedly / contrary to expectation / then, or"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Negation, Limits & Necessity",
+        zh: "否定、限制与必然",
+        tip: "未必 (not necessarily) softens disagreement; 不至于 (not to the point of) reassures someone.",
+        teacher: "Practice: 事情未必那么糟，也不至于无法挽回。",
+        items: [
+          ["未 / 未必 / 不曾 / 不至于", "wèi / wèibì / bùcéng / búzhìyú", "not yet / not necessarily / never / unlikely to"],
+          ["不得 / 不宜 / 不成 / 毫不", "bùdé / bùyí / bùchéng / háo bù", "must not / inadvisable / won't do / not at all"],
+          ["毫无 / 难免 / 无疑 / 限于", "háo wú / nánmiǎn / wúyí / xiànyú", "completely without / inevitable / undoubtedly / limited to"],
+          ["只得 / 只顾 / 除 / 从未", "zhǐdé / zhǐgù / chú / cóngwèi", "have to / only care about / except / never"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Frequency, Continuity & Timing",
+        zh: "频率、持续与瞬间",
+        tip: "Verb + 不已 (e.g., 激动不已 'endlessly excited'); 不禁 + verb (e.g., 不禁笑了起来 'couldn't help laughing').",
+        teacher: "Contrast 接连 (one after another in quick succession) with 一再 / 再三 (repeatedly, stressing effort/warning).",
+        items: [
+          ["不时 / 不禁 / 不已 / 不止", "bùshí / bùjīn / bùyǐ / bùzhǐ", "at times / cannot help / endlessly / incessantly"],
+          ["接连 / 一再 / 再三 / 仍旧", "jiēlián / yízài / zàisān / réngjiù", "in a row / repeatedly / over and over / still"],
+          ["依旧 / 一向 / 日益 / 顿时", "yījiù / yíxiàng / rìyì / dùnshí", "as before / consistently / increasingly / immediately"],
+          ["眼看 / 赶忙 / 当场", "yǎnkàn / gǎnmáng / dāngchǎng", "soon / hurriedly / on the spot"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Degree, Precision & Scope",
+        zh: "程度、精确与范围",
+        tip: "好不 + adjective actually means 'VERY' (e.g., 好不热闹 = very lively), not 'not'! 好容易 = 'with great difficulty'.",
+        teacher: "Drill 恰好 vs 恰恰: 恰好 often fits lucky timing; 恰恰 highlights exact match or sharp contrast.",
+        items: [
+          ["极为 / 较为 / 恰好 / 恰恰", "jíwéi / jiàowéi / qiàhǎo / qiàqià", "extremely / relatively / just right / exactly"],
+          ["好不 / 好容易 / 总算 / 算是", "hǎobù / hǎoróngyì / zǒngsuàn / suànshì", "very, really / with difficulty / finally / considered as"],
+          ["大致 / 大都 / 凡是 / 处处", "dàzhì / dàdū / fánshì / chùchù", "roughly / mostly / every, all / everywhere"],
+          ["一律 / 一一 / 一道 / 一同", "yílǜ / yīyī / yídào / yìtóng", "uniformly / one by one / together / along with"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Manner, Intent & Modality",
+        zh: "方式、刻意与情态",
+        tip: "特地 / 特意 both mean 'specially/on purpose', while 白白 means 'in vain / wasted'.",
+        teacher: "Highlight 得以 ('was able to, thanks to...') vs 足以 ('sufficient to...').",
+        items: [
+          ["白白 / 明明 / 默默 / 偷偷", "báibái / míngmíng / mòmò / tōutōu", "in vain / obviously / silently / secretly"],
+          ["特 / 特地 / 特意 / 一口气", "tè / tèdì / tèyì / yìkǒuqì", "especially / specially / deliberately / in one breath"],
+          ["尽 / 多亏 / 足以 / 得以", "jìn / duōkuī / zúyǐ / déyǐ", "to the utmost / thanks to / sufficient to / able to"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Reference & Formal Verbs",
+        zh: "指代与书面动词",
+        tip: "前者 (the former) vs 后者 (the latter); 该 + noun = 'that/the aforementioned...' in formal documents.",
+        teacher: "Practice formal verb collocations: 给予支持, 涉及隐私, 借助工具, 出于好意.",
+        items: [
+          ["本身 / 该 / 前者 / 后者", "běnshēn / gāi / qiánzhě / hòuzhě", "itself / that, such / the former / the latter"],
+          ["上述 / 原本 / 出于 / 借助", "shàngshù / yuánběn / chūyú / jièzhù", "above-mentioned / originally / due to / use as means"],
+          ["给予 / 涉及 / 属 / 犹如", "jǐyǔ / shèjí / shǔ / yóurú", "give / involve / belong to / as if"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Prepositions, Questions & Particles",
+        zh: "介词、疑问与助词",
+        tip: "至于 ('as for') shifts topic; 趁 ('while/taking advantage of') pairs with 趁早 or 趁着天气好.",
+        teacher: "Contrast formal 所 (所见所闻) and 为何 (why) with spoken sentence-final 啦 and 嘛.",
+        items: [
+          ["归 / 透过 / 于 / 趁", "guī / tòuguò / yú / chèn", "return, by / through / in, at, to / take advantage of"],
+          ["冲 / 为何 / 至于 / 所", "chòng / wèihé / zhìyú / suǒ", "towards / why / as for / nominalizing particle"],
+          ["得了 / 啦 / 嘛 / 也好", "déle / la / ma / yěhǎo", "finished, stop / excitement particle / obviousness particle / that's fine"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Hide Pinyin on the second pass!",
+        teacher: "Have students underline every connector and formal preposition before reading aloud.",
+        items: [
+          ["即便任务再繁重，我们也要提前做好上述准备，以便顺利推进，以免白白浪费时间。", "Jíbiàn rènwu zài fánzhòng, wǒmen yě yào tíqián zuòhǎo shàngshù zhǔnbèi, yǐbiàn shùnlì tuījìn, yǐmiǎn báibái làngfèi shíjiān.", "Even if the task is heavy, we must make the above preparations in advance so it goes smoothly and avoids wasting time in vain."],
+          ["该方案之所以得以通过，多亏了团队一再完善细节，进而使各方意见最终趋于一致。", "Gāi fāng'àn zhīsuǒyǐ déyǐ tōngguò, duōkuī le tuánduì yízài wánshàn xìjié, jìn'ér shǐ gèfāng yìjiàn zuìzhōng qūyú yízhì.", "The reason the plan could pass was thanks to the team repeatedly refining details, thereby aligning everyone's views."],
+          ["与其一味抱怨环境日益复杂，倒不如趁现在借助新技术提升自身能力，这无疑更明智。", "Yǔqí yíwèi bàoyuàn huánjìng rìyì fùzá, dàobùrú chèn xiànzài jièzhù xīn jìshù tíshēng zìshēn nénglì, zhè wúyí gèng míngzhì.", "Rather than endlessly complaining about growing complexity, it's wiser to leverage new tech now to improve our own skills."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Debating a Decision",
+        zh: "情景对话：理性讨论方案",
+        tip: "Use 之所以, 未必, 恰好, and 至于 to sound persuasive and natural!",
+        teacher: "Pairs debate two options (前者 vs 后者) using at least 4 connectors from the deck.",
+        prompt: ["Your Turn", "在我看来，这件事之所以重要，是因为……", "Zài wǒ kànlái, zhè jiàn shì zhīsuǒyǐ zhòngyào, shì yīnwèi...", "In my view, the reason this matters is because..."],
+        items: [
+          ["你看了刚才发的那两份方案吗？前者稳妥，后者更有创新性，你倾向哪一个？", "Nǐ kàn le gāngcái fā de nà liǎng fèn fāng'àn ma? Qiánzhě wěntuǒ, hòuzhě gèng yǒu chuàngxīnxìng, nǐ qīngxiàng nǎ yí ge?", "Did you read those two proposals sent earlier? The former is steady, the latter more innovative—which do you prefer?", "A"],
+          ["我倒是觉得后者虽有风险，但未必不能控制，而且恰好符合我们日益增长的需求。", "Wǒ dàoshì juéde hòuzhě suī yǒu fēngxiǎn, dàn wèibì bù néng kòngzhì, érqiě qiàhǎo fúhé wǒmen rìyì zēngzhǎng de xūqiú.", "Actually, although the latter carries risk, it's not necessarily uncontrollable, and it happens to fit our growing needs.", "B"],
+          ["有道理！那我们再三核对一下预算，以免到时候出现资金不足的问题。", "Yǒu dàolǐ! Nà wǒmen zàisān héduì yíxià yùsuàn, yǐmiǎn dào shíhou chūxiàn zījīn bùzú de wèntí.", "Makes sense! Let's double-check the budget repeatedly lest we run short on funds later.", "A"],
+          ["好，细节方面咱们明天一同讨论，至于最终审批，归部门负责人拍板嘛！", "Hǎo, xìjié fāngmiàn zánmen míngtiān yìtóng tǎolùn, zhìyú zuìzhōng shěnpī, guī bùmén fùzérén pāibǎn ma!", "Okay, we'll discuss details together tomorrow; as for final approval, that's up to the department head!", "B"]
+        ]
+      }
+    ]
   }
 ];
