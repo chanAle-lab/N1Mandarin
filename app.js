@@ -16,14 +16,15 @@
     if (/number|classifier/.test(first)) return "Numbers & measures";
     return "Other";
   }
-  const LISTS = { 1: window.HSK1 || [], 2: window.HSK2 || [], 3: window.HSK3 || [], 4: window.HSK4 || [], 5: window.HSK5 || [], 6: window.HSK6 || [] };
+  const LISTS = { 1: window.HSK1 || [], 2: window.HSK2 || [], 3: window.HSK3 || [], 4: window.HSK4 || [], 5: window.HSK5 || [], 6: window.HSK6 || [], 7: window.HSK79 || [] };
   const WORDS = [];
   Object.entries(LISTS).forEach(([lv, list]) => list.forEach(([n, zh, py, pos, en]) =>
     WORDS.push({ id: `${lv}-${n}`, lv: +lv, n, zh, py, pos: pos || "phrase", en, group: groupOf(pos) })));
   // Level picker shared by the word list, flashcards and generator
-  const LEVELS = [["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["6", "HSK 6"], ["all", "HSK 1–6"]];
+  const LEVELS = [["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["6", "HSK 6"], ["7", "HSK 7–9"], ["all", "HSK 1–9"]];
   // "12" (HSK 1 + 2) is kept so generator links made before HSK 3 was added still rebuild the same paper
   const levelName = (l) => l === "12" ? "HSK 1 + 2" : (LEVELS.find((x) => x[0] === l) || LEVELS[0])[1];
+  const lvLabel = (lv) => +lv === 7 ? "HSK 7–9" : `HSK ${lv}`;
   let level = "1";
   const levelWords = (l = level) => WORDS.filter((w) => l === "all" || (l === "12" ? w.lv <= 2 : String(w.lv) === l));
   const levelRow = (attr) => `<div class="chip-row level-row" role="group" aria-label="HSK level">
@@ -696,14 +697,15 @@
   function buildDailyQuestions() {
     const today = localDayStr(0);
     if (dailyState.qs && dailyState.date === today) return dailyState.qs;
-    // Prefer words not yet marked known, falling back to all HSK 1-4 words
-    const unlearned = WORDS.filter((w) => !known.has(w.id));
-    const pool = unlearned.length >= 20 ? unlearned : WORDS;
+    // Prefer words with English meanings not yet marked known
+    const withEn = WORDS.filter((w) => w.en);
+    const unlearned = withEn.filter((w) => !known.has(w.id));
+    const pool = unlearned.length >= 20 ? unlearned : withEn;
     const picked = shuffled(pool, "daily-" + today).slice(0, 10);
     const qs = picked.map((w, idx) => {
       const mode = idx % 3; // 0: zh -> en, 1: en -> zh, 2: py -> zh
-      const distractors = shuffled(WORDS.filter((x) => x.id !== w.id && x.group === w.group), `d-${today}-${idx}`).slice(0, 3);
-      while (distractors.length < 3) distractors.push(WORDS[(idx * 17 + distractors.length) % WORDS.length]);
+      const distractors = shuffled(withEn.filter((x) => x.id !== w.id && x.group === w.group), `d-${today}-${idx}`).slice(0, 3);
+      while (distractors.length < 3) distractors.push(withEn[(idx * 17 + distractors.length) % withEn.length]);
       const opts = shuffled([w, ...distractors], `o-${today}-${idx}`);
       const ok = opts.indexOf(w);
       if (mode === 0) return { prompt: w.zh, sub: `HSK ${w.lv} · ${w.py}`, zhAudio: w.zh, opts: opts.map((x) => shortEn(x.en)), ok, ansText: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
@@ -1797,11 +1799,11 @@
     if (!list.length) return `<tr><td colspan="6" class="empty">No words match. Try a different search or group.</td></tr>`;
     return list.map((w) => `
       <tr class="${known.has(w.id) ? "is-known" : ""}">
-        <td class="num">${level === "all" || level === "12" ? `<span class="lv">${w.lv}</span>` : ""}${w.n}</td>
+        <td class="num">${level === "all" || level === "12" ? `<span class="lv">${w.lv === 7 ? "7–9" : w.lv}</span>` : ""}${w.n}</td>
         <td class="w-zh"><span class="zh" lang="zh-Hans">${renderCharLinks(w.zh)}</span></td>
         <td class="w-py"><span class="cover">${esc(w.py)}</span></td>
         <td class="w-pos">${esc(w.pos)}</td>
-        <td class="w-en"><span class="cover">${esc(w.en)}</span></td>
+        <td class="w-en"><span class="cover">${w.en ? esc(w.en) : `<span class="muted">—</span>`}</span></td>
         <td class="w-act no-print">${speakBtn(w.zh)}<button class="icon-btn know" data-know="${w.id}" aria-pressed="${known.has(w.id)}" title="Mark as known" aria-label="Mark ${esc(w.zh)} as known">✓</button></td>
       </tr>`).join("");
   }
@@ -1811,9 +1813,9 @@
     setActiveNav("words");
     main.innerHTML = `
       <section class="page-head">
-        <p class="eyebrow">New HSK 3.0 · Levels 1 to 6</p>
+        <p class="eyebrow">New HSK 3.0 · Levels 1 to 9</p>
         <h1>HSK word list <span class="zh">词汇表</span></h1>
-        <p class="lede">All 300 HSK 1, 200 HSK 2, 500 HSK 3, 1,000 HSK 4, 1,600 HSK 5 and 1,800 HSK 6 words. Search by characters, pinyin (tone marks optional) or English, or click any character to explore its compound words. Hide the pinyin or meanings to test yourself, then click a covered cell to check it.</p>
+        <p class="lede">All 300 HSK 1, 200 HSK 2, 500 HSK 3, 1,000 HSK 4, 1,600 HSK 5, 1,800 HSK 6 and 5,600 HSK 7–9 words. Search by characters, pinyin (tone marks optional) or English, or click any character to explore its compound words. Hide the pinyin or meanings to test yourself, then click a covered cell to check it.</p>
       </section>
       <div class="words-tools no-print">
         <div class="search-row">
@@ -2256,14 +2258,14 @@
     const rec = (store.srs || {})[w.id];
     const faces = {
       zh: `<span class="fc-big zh" lang="zh-Hans">${esc(w.zh)}</span>`,
-      en: `<span class="fc-en-front">${esc(shortEn(w.en))}</span>`,
+      en: `<span class="fc-en-front">${w.en ? esc(shortEn(w.en)) : `${esc(w.py)} <span class="muted">(${esc(w.pos || lvLabel(w.lv))})</span>`}</span>`,
       py: `<span class="fc-py-front">${esc(w.py)}</span>`
     };
     const back = `
       <span class="fc-mid zh" lang="zh-Hans">${esc(w.zh)}</span>
       <span class="fc-py">${esc(w.py)}</span>
-      <span class="fc-en">${esc(w.en)}</span>
-      <span class="fc-pos">${esc(w.pos)} · HSK ${w.lv} No. ${w.n}</span>`;
+      ${w.en ? `<span class="fc-en">${esc(w.en)}</span>` : ""}
+      <span class="fc-pos">${esc(w.pos)} · ${lvLabel(w.lv)} No. ${w.n}</span>`;
     const done = fc.deck.filter((x) => known.has(x.id)).length;
     stage.innerHTML = `
       <div class="fc-progress"><span>Card ${fc.i + 1} of ${fc.deck.length}</span><span>${done} known in this set</span></div>
@@ -2355,17 +2357,17 @@
     };
     const sections = gen.secs.map((key) => {
       if (key === "py") return { type: "tone", title: "Write the pinyin", instructions: "Write the pinyin for each word, with tone marks.", items: take(gen.n).map((w) => ({ q: w.zh, a: w.py })) };
-      if (key === "en") return { type: "translate", title: "What does it mean?", instructions: "Write the English meaning of each word.", items: take(gen.n).map((w) => ({ q: w.zh, py: w.py, a: w.en })) };
-      if (key === "zh") return { type: "translate", title: "Write the characters", instructions: "Write each word in Chinese characters. The pinyin is there to help.", items: take(gen.n).map((w) => ({ q: shortEn(w.en), py: w.py, a: w.zh })) };
+      if (key === "en") return { type: "translate", title: "What does it mean?", instructions: "Write the English meaning of each word.", items: take(gen.n, (w) => !!w.en).map((w) => ({ q: w.zh, py: w.py, a: w.en })) };
+      if (key === "zh") return { type: "translate", title: "Write the characters", instructions: "Write each word in Chinese characters. The pinyin is there to help.", items: take(gen.n, (w) => !!w.en).map((w) => ({ q: shortEn(w.en), py: w.py, a: w.zh })) };
       if (key === "match") {
         const seen = new Set();
-        const ws = take(8, (w) => { const e = shortEn(w.en); if (seen.has(e) || e.length > 28) return false; seen.add(e); return true; });
+        const ws = take(8, (w) => { const e = shortEn(w.en); if (!e || seen.has(e) || e.length > 28) return false; seen.add(e); return true; });
         return { type: "match", title: "Match the words to their meanings", instructions: "Write the letter of the correct meaning in each box.", items: ws.map((w) => ({ zh: w.zh, py: w.py, a: shortEn(w.en) })) };
       }
-      if (key === "grid") return { type: "grid", title: "Practise writing", instructions: "Trace the grey characters, then write the word on your own.", items: take(6, (w) => w.zh.length === 1).map((w) => ({ zh: w.zh, py: w.py, en: shortEn(w.en) })) };
-    });
+      if (key === "grid") return { type: "grid", title: "Practise writing", instructions: "Trace the grey characters, then write the word on your own.", items: take(6, (w) => w.zh.length === 1).map((w) => ({ zh: w.zh, py: w.py, en: w.en ? shortEn(w.en) : "" })) };
+    }).filter((s) => s && s.items.length);
     return {
-      id: "gen" + level + gen.code, title: `${levelName(level)} Vocabulary Practice`, zh: { "1": "一级词汇练习", "2": "二级词汇练习", "3": "三级词汇练习", "4": "四级词汇练习", "12": "一、二级词汇练习", all: "一至四级词汇练习" }[level],
+      id: "gen" + level + gen.code, title: `${levelName(level)} Vocabulary Practice`, zh: { "1": "一级词汇练习", "2": "二级词汇练习", "3": "三级词汇练习", "4": "四级词汇练习", "5": "五级词汇练习", "6": "六级词汇练习", "7": "七至九级词汇练习", "12": "一、二级词汇练习", all: "一至九级词汇练习" }[level],
       eyebrow: `${levelName(level)} (3.0) · Paper code ${gen.code}${gen.group !== "All" ? " · " + esc(gen.group) : ""}`,
       sections
     };
@@ -2426,6 +2428,7 @@
     { id: "hsk4", label: "HSK 4" },
     { id: "hsk5", label: "HSK 5" },
     { id: "hsk6", label: "HSK 6" },
+    { id: "hsk79", label: "HSK 7–9" },
     { id: "extra", label: "Extras" }
   ];
   const slideState = { level: "hsk1", deckIdx: 0, slideIdx: 0, py: true, en: true, teacher: true, presenter: false, warmup: null };
@@ -2751,13 +2754,13 @@
       <h2>Marking</h2>
       <p>Switch on <b>Answer key</b> and print a second copy for yourself, or show it on the board. Matching letters are fixed, so the student copy and the key always line up.</p>
       <h2>HSK word list and flashcards</h2>
-      <p>The <a href="#/words">word list</a> has all 300 New HSK 3.0 Level 1 words, 200 Level 2 words, 500 Level 3 words, 1,000 Level 4 words, 1,600 Level 5 words and 1,800 Level 6 words. Use the Level buttons to switch between HSK 1–6 or all six. Hide pinyin or meanings to quiz yourself, press the speaker to hear a word, and tick words you know. <a href="#/flashcards">Flashcards</a> use the same "known" ticks, so you can focus on the words you're still learning.</p>
+      <p>The <a href="#/words">word list</a> has all 300 New HSK 3.0 Level 1 words, 200 Level 2 words, 500 Level 3 words, 1,000 Level 4 words, 1,600 Level 5 words, 1,800 Level 6 words and 5,600 Level 7–9 words. Use the Level buttons to switch between HSK 1–9 or all levels. Hide pinyin or meanings to quiz yourself, press the speaker to hear a word, and tick words you know. <a href="#/flashcards">Flashcards</a> use the same "known" ticks, so you can focus on the words you're still learning.</p>
       <h2>Pinyin sounds</h2>
       <p>The <a href="#/pinyin">pinyin page</a> splits any syllable into its initial, final and tone, and explains spelling rules like y/w and the dropped dots on ü. Tap a sound in the charts to hear it and see HSK words that use it, or print the chart for the classroom wall.</p>
       <h2>Generating papers</h2>
-      <p>The <a href="#/generate">generator</a> picks words at random from HSK 1–6, or all six. Every paper has a code: type the same code with the same settings to rebuild the identical paper, or copy the page link to share it.</p>
+      <p>The <a href="#/generate">generator</a> picks words at random from HSK 1–9, or all levels. Every paper has a code: type the same code with the same settings to rebuild the identical paper, or copy the page link to share it.</p>
       <h2>Adding worksheets</h2>
-      <p>Worksheet content lives in <code>papers.js</code> and the vocabulary in <code>hsk1.js</code>–<code>hsk6.js</code>. Copy an existing paper object, give it a new <code>id</code>, and use the section types <code>tone</code>, <code>match</code>, <code>fill</code>, <code>translate</code>, <code>grid</code> or <code>reading</code>.</p>
+      <p>Worksheet content lives in <code>papers.js</code> and the vocabulary in <code>hsk1.js</code>–<code>hsk6.js</code> and <code>hsk79.js</code>. Copy an existing paper object, give it a new <code>id</code>, and use the section types <code>tone</code>, <code>match</code>, <code>fill</code>, <code>translate</code>, <code>grid</code> or <code>reading</code>.</p>
       <h2>Contact</h2>
       <p>Have questions, feedback, or suggestions? Feel free to reach out via email: <a href="mailto:chang8alex8@gmail.com">chang8alex8@gmail.com</a>.</p>
       <p><a class="btn" href="#/papers">See the worksheets</a></p>
