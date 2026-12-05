@@ -2420,16 +2420,16 @@
     if (p.get("n")) gen.n = Math.min(20, Math.max(4, parseInt(p.get("n"), 10) || 10));
     if (p.get("s")) gen.secs = p.get("s").split("").map((c) => ({ p: "py", e: "en", z: "zh", m: "match", g: "grid" }[c])).filter(Boolean);
     if (p.get("g") && GROUPS.includes(p.get("g"))) gen.group = p.get("g");
-    if (p.get("L")) { const L = { "1": "1", "2": "2", "3": "3", "4": "4", "12": "12", "123": "all", "1234": "all" }[p.get("L")]; if (L) level = L; }
+    if (p.get("L")) { const L = { "1": "1", "2": "2", "3": "3", "4": "4", "5": "5", "6": "6", "7": "7", "12": "12", "123": "all", "1234": "all", all: "all" }[p.get("L")]; if (L) level = L; }
     if (!gen.code) gen.code = 1000 + Math.floor(Math.random() * 9000);
   }
   function genHash() {
     const s = gen.secs.map((k) => ({ py: "p", en: "e", zh: "z", match: "m", grid: "g" }[k])).join("");
-    return `#/generate?L=${level === "all" ? "1234" : level}&code=${gen.code}&n=${gen.n}&s=${s}&g=${encodeURIComponent(gen.group)}`;
+    return `#/generate?L=${level}&code=${gen.code}&n=${gen.n}&s=${s}&g=${encodeURIComponent(gen.group)}`;
   }
 
   function buildGenerated() {
-    const rand = rng(gen.code * 7919 + gen.n + ({ "1": 0, "2": 101, "12": 202, "3": 303, "4": 404, all: 505 }[level] || 0));
+    const rand = rng(gen.code * 7919 + gen.n + ({ "1": 0, "2": 101, "12": 202, "3": 303, "4": 404, all: 505, "5": 606, "6": 707, "7": 808 }[level] || 0));
     let pool = levelWords().filter((w) => gen.group === "All" || w.group === gen.group);
     if (gen.learning) pool = pool.filter((w) => !known.has(w.id));
     pool = shuffleWith(pool, rand);
@@ -2466,7 +2466,7 @@
     const p = buildGenerated();
     main.innerHTML = `
       <section class="page-head no-print">
-        <p class="eyebrow">New HSK 3.0 · Levels 1 to 4</p>
+        <p class="eyebrow">New HSK 3.0 · Levels 1 to 9</p>
         <h1>Paper generator <span class="zh">出卷</span></h1>
         <p class="lede">Choose what goes on the paper, then print. The paper code rebuilds exactly the same paper, so you can reprint it or share the link with another teacher.</p>
       </section>
