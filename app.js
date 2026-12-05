@@ -2515,6 +2515,7 @@
     { id: "hsk5", label: "HSK 5" },
     { id: "hsk6", label: "HSK 6" },
     { id: "hsk79", label: "HSK 7–9" },
+    { id: "grammar", label: "Grammar" },
     { id: "extra", label: "Extras" }
   ];
   const slideState = { level: "hsk1", deckIdx: 0, slideIdx: 0, py: true, en: true, teacher: true, presenter: false, warmup: null };
