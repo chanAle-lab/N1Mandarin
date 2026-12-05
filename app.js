@@ -2850,7 +2850,7 @@
       <p>Worksheet content lives in <code>papers.js</code> and the vocabulary in <code>hsk1.js</code>–<code>hsk6.js</code> and <code>hsk79.js</code>. Copy an existing paper object, give it a new <code>id</code>, and use the section types <code>tone</code>, <code>match</code>, <code>fill</code>, <code>translate</code>, <code>grid</code> or <code>reading</code>.</p>
       <h2>Contact</h2>
       <p>Have questions, feedback, or suggestions? Feel free to reach out via email: <a href="mailto:chang8alex8@gmail.com">chang8alex8@gmail.com</a>.</p>
-      <p><a class="btn" href="#/papers">See the worksheets</a></p>
+      <p style="display:flex;gap:var(--space-3);flex-wrap:wrap;"><a class="btn" href="#/papers">See the worksheets</a><a class="btn" href="#/slides">Go to Classroom Slide Decks →</a></p>
     </section>`;
   }
 
