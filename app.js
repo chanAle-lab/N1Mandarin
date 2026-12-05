@@ -18,15 +18,25 @@
   }
   const LISTS = { 1: window.HSK1 || [], 2: window.HSK2 || [], 3: window.HSK3 || [], 4: window.HSK4 || [], 5: window.HSK5 || [], 6: window.HSK6 || [], 7: window.HSK79 || [] };
   const WORDS = [];
+  const plainPy = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, "");
   Object.entries(LISTS).forEach(([lv, list]) => list.forEach(([n, zh, py, pos, en]) =>
-    WORDS.push({ id: `${lv}-${n}`, lv: +lv, n, zh, py, pos: pos || "phrase", en, group: groupOf(pos) })));
+    WORDS.push({
+      id: `${lv}-${n}`, lv: +lv, n, zh, py,
+      pyPlain: plainPy(py),
+      pos: pos || "phrase",
+      en,
+      enLow: (en || "").toLowerCase(),
+      group: groupOf(pos)
+    })));
+  const WORDS_BY_LEVEL = { all: WORDS, "12": WORDS.filter((w) => w.lv <= 2) };
+  Object.keys(LISTS).forEach((lv) => { WORDS_BY_LEVEL[lv] = WORDS.filter((w) => String(w.lv) === lv); });
   // Level picker shared by the word list, flashcards and generator
   const LEVELS = [["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["6", "HSK 6"], ["7", "HSK 7–9"], ["all", "HSK 1–9"]];
   // "12" (HSK 1 + 2) is kept so generator links made before HSK 3 was added still rebuild the same paper
   const levelName = (l) => l === "12" ? "HSK 1 + 2" : (LEVELS.find((x) => x[0] === l) || LEVELS[0])[1];
   const lvLabel = (lv) => +lv === 7 ? "HSK 7–9" : `HSK ${lv}`;
   let level = "1";
-  const levelWords = (l = level) => WORDS.filter((w) => l === "all" || (l === "12" ? w.lv <= 2 : String(w.lv) === l));
+  const levelWords = (l = level) => WORDS_BY_LEVEL[l] || [];
   const levelRow = (attr) => `<div class="chip-row level-row" role="group" aria-label="HSK level">
       <span class="chip-label">Level</span>
       ${LEVELS.map(([v, label]) => `<button class="chip" ${attr}="${v}" aria-pressed="${level === v}">${label}</button>`).join("")}
@@ -1738,18 +1748,28 @@
     return scored.slice(0, limit);
   }
 
-  function wordMatches(w) {
+  function makeWordFilter() {
     const q = wl.q.trim().toLowerCase();
-    const plain = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-    return (wl.group === "All" || w.group === wl.group) &&
-      (!wl.onlyLearning || !known.has(w.id)) &&
-      (!q || w.zh.includes(q) || plain(w.py).replace(/\s/g, "").includes(plain(q).replace(/\s/g, "")) || w.en.toLowerCase().includes(q));
+    const qPy = q ? plainPy(q) : "";
+    const grp = wl.group;
+    const onlyL = wl.onlyLearning;
+    return (w) => (grp === "All" || w.group === grp) &&
+      (!onlyL || !known.has(w.id)) &&
+      (!q || w.zh.includes(q) || w.pyPlain.includes(qPy) || w.enLow.includes(q));
   }
+  function wordMatches(w) { return makeWordFilter()(w); }
 
   function renderCharLinks(zhStr) {
-    return Array.from(zhStr).map((c) => /[\u4e00-\u9fff]/.test(c)
-      ? `<button type="button" class="char-explore-btn" data-explore-char="${esc(c)}" title="Explore HSK 1–4 words with ${esc(c)}">${esc(c)}</button>`
-      : esc(c)).join("");
+    let out = "";
+    for (const c of zhStr) {
+      if (/[\u4e00-\u9fff]/.test(c)) {
+        const ec = escRaw(c);
+        out += `<button type="button" class="char-explore-btn" data-explore-char="${ec}" title="Explore HSK 1–4 words with ${ec}">${ec}</button>`;
+      } else {
+        out += escRaw(c);
+      }
+    }
+    return out;
   }
 
   function charExplorerHtml(ch) {
@@ -1794,18 +1814,19 @@
       </div>`;
   }
 
-  function wordRows() {
-    const list = levelWords().filter(wordMatches);
-    if (!list.length) return `<tr><td colspan="6" class="empty">No words match. Try a different search or group.</td></tr>`;
-    return list.map((w) => `
-      <tr class="${known.has(w.id) ? "is-known" : ""}">
-        <td class="num">${level === "all" || level === "12" ? `<span class="lv">${w.lv === 7 ? "7–9" : w.lv}</span>` : ""}${w.n}</td>
-        <td class="w-zh"><span class="zh" lang="zh-Hans">${renderCharLinks(w.zh)}</span></td>
-        <td class="w-py"><span class="cover">${esc(w.py)}</span></td>
-        <td class="w-pos">${esc(w.pos)}</td>
-        <td class="w-en"><span class="cover">${w.en ? esc(w.en) : `<span class="muted">—</span>`}</span></td>
-        <td class="w-act no-print">${speakBtn(w.zh)}<button class="icon-btn know" data-know="${w.id}" aria-pressed="${known.has(w.id)}" title="Mark as known" aria-label="Mark ${esc(w.zh)} as known">✓</button></td>
-      </tr>`).join("");
+  function wordRowHtml(w, showLv) {
+    const isKnown = known.has(w.id);
+    const ez = escRaw(w.zh);
+    const speak = canSpeak ? `<button class="icon-btn" data-say="${ez}" aria-label="Play ${ez}" title="Listen">${ICON_SOUND}</button>` : "";
+    return `<tr class="${isKnown ? "is-known" : ""}"><td class="num">${showLv ? `<span class="lv">${w.lv === 7 ? "7–9" : w.lv}</span>` : ""}${w.n}</td><td class="w-zh"><span class="zh" lang="zh-Hans">${renderCharLinks(w.zh)}</span></td><td class="w-py"><span class="cover">${escRaw(w.py)}</span></td><td class="w-pos">${escRaw(w.pos)}</td><td class="w-en"><span class="cover">${w.en ? escRaw(w.en) : `<span class="muted">—</span>`}</span></td><td class="w-act no-print">${speak}<button class="icon-btn know" data-know="${w.id}" aria-pressed="${isKnown}" title="Mark as known" aria-label="Mark ${ez} as known">✓</button></td></tr>`;
+  }
+
+  function wordRowsSlice(list, start, count) {
+    const end = Math.min(start + count, list.length);
+    const showLv = level === "all" || level === "12";
+    let html = "";
+    for (let i = start; i < end; i++) html += wordRowHtml(list[i], showLv);
+    return html;
   }
 
   function renderWords() {
@@ -1858,16 +1879,71 @@
       <div class="table-wrap">
         <table class="words ${wl.hidePy ? "hide-py" : ""} ${wl.hideEn ? "hide-en" : ""}">
           <thead><tr><th class="num">No.</th><th>Word</th><th>Pinyin</th><th class="w-pos">Type</th><th>Meaning</th><th class="no-print"><span class="sr">Actions</span></th></tr></thead>
-          <tbody data-wrows>${wordRows()}</tbody>
+          <tbody data-wrows></tbody>
         </table>
       </div>
+      <div class="words-more no-print" data-wmore hidden></div>
       <p class="source">Word lists: New HSK Vocabulary Levels 1–4 (HSK 3.0), compiled by MandarinBean.com.</p>`;
-    const refresh = () => { main.querySelector("[data-wrows]").innerHTML = wordRows(); wireRows(); updateCount(); };
+    const WORD_PAGE = 150;
+    const tbody = main.querySelector("[data-wrows]");
+    const countEl = main.querySelector("[data-count]");
+    const moreEl = main.querySelector("[data-wmore]");
+    let currentPool = [];
+    let filteredList = [];
+    let renderedCount = 0;
+
     const updateCount = () => {
-      const pool = levelWords();
-      const shown = pool.filter(wordMatches).length;
-      main.querySelector("[data-count]").textContent = `Showing ${shown} of ${pool.length} ${levelName(level)} words · ${pool.filter((w) => known.has(w.id)).length} marked as known`;
+      let knownCount = 0;
+      for (let i = 0; i < currentPool.length; i++) if (known.has(currentPool[i].id)) knownCount++;
+      countEl.textContent = `Showing ${filteredList.length} of ${currentPool.length} ${levelName(level)} words · ${knownCount} marked as known`;
     };
+    const updateMore = () => {
+      const rem = filteredList.length - renderedCount;
+      if (rem <= 0) {
+        moreEl.hidden = true;
+        moreEl.innerHTML = "";
+        return;
+      }
+      moreEl.hidden = false;
+      moreEl.innerHTML = `<span class="muted small">Loaded ${renderedCount} of ${filteredList.length} matching words</span><button type="button" class="btn small ghost" data-load-more>Load ${Math.min(WORD_PAGE, rem)} more</button><button type="button" class="btn small ghost" data-load-all>Show all ${filteredList.length}</button>`;
+    };
+    const appendMore = (count = WORD_PAGE) => {
+      if (renderedCount >= filteredList.length) return;
+      const html = wordRowsSlice(filteredList, renderedCount, count);
+      tbody.insertAdjacentHTML("beforeend", html);
+      renderedCount = Math.min(renderedCount + count, filteredList.length);
+      updateMore();
+    };
+    const flushAllRows = () => {
+      if (renderedCount < filteredList.length) appendMore(filteredList.length - renderedCount);
+    };
+    const refresh = () => {
+      currentPool = levelWords();
+      const pred = makeWordFilter();
+      filteredList = currentPool.filter(pred);
+      if (!filteredList.length) {
+        tbody.innerHTML = `<tr><td colspan="6" class="empty">No words match. Try a different search or group.</td></tr>`;
+        renderedCount = 0;
+      } else {
+        renderedCount = Math.min(WORD_PAGE, filteredList.length);
+        tbody.innerHTML = wordRowsSlice(filteredList, 0, renderedCount);
+      }
+      updateCount();
+      updateMore();
+    };
+    refresh();
+
+    moreEl.addEventListener("click", (e) => {
+      if (e.target.closest("[data-load-more]")) appendMore(WORD_PAGE);
+      else if (e.target.closest("[data-load-all]")) flushAllRows();
+    });
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((en) => en.isIntersecting) && renderedCount < filteredList.length) appendMore(WORD_PAGE);
+      }, { rootMargin: "300px" });
+      io.observe(moreEl);
+    }
+
     const explorerBox = main.querySelector("[data-char-explorer]");
     function openExplorer(ch, scroll = false) {
       if (!explorerBox) return;
@@ -1892,26 +1968,37 @@
     }
     if (wl.exploreChar) openExplorer(wl.exploreChar);
 
-    function wireRows() {
-      wireSpeak(main.querySelector("[data-wrows]"));
-      main.querySelectorAll("[data-explore-char]").forEach((b) => b.addEventListener("click", () => {
-        openExplorer(b.dataset.exploreChar, true);
-      }));
-      main.querySelectorAll("[data-know]").forEach((b) => b.addEventListener("click", () => {
-        const n = b.dataset.know;
-        known.has(n) ? known.delete(n) : known.add(n); store.save();
-        b.setAttribute("aria-pressed", known.has(n)); b.closest("tr").classList.toggle("is-known", known.has(n));
+    /* Single delegated listener on tbody — zero per-row listener overhead */
+    tbody.addEventListener("click", (e) => {
+      const expBtn = e.target.closest("[data-explore-char]");
+      if (expBtn) { openExplorer(expBtn.dataset.exploreChar, true); return; }
+      const sayBtn = e.target.closest("[data-say]");
+      if (sayBtn) { e.stopPropagation(); speak(sayBtn.dataset.say, sayBtn); return; }
+      const knowBtn = e.target.closest("[data-know]");
+      if (knowBtn) {
+        const n = knowBtn.dataset.know;
+        known.has(n) ? known.delete(n) : known.add(n);
+        store.save();
+        const isK = known.has(n);
+        knowBtn.setAttribute("aria-pressed", isK);
+        knowBtn.closest("tr").classList.toggle("is-known", isK);
         if (wl.onlyLearning) refresh(); else updateCount();
-      }));
-      main.querySelectorAll(".cover").forEach((c) => c.addEventListener("click", () => c.classList.toggle("peek")));
-    }
+        return;
+      }
+      const cover = e.target.closest(".cover");
+      if (cover) cover.classList.toggle("peek");
+    });
+
     main.querySelectorAll("[data-wlevel]").forEach((b) => b.addEventListener("click", () => {
       level = b.dataset.wlevel; main.querySelectorAll("[data-wlevel]").forEach((x) => x.setAttribute("aria-pressed", x === b)); refresh();
     }));
+    let searchTimer = 0;
     main.querySelector("[data-wsearch]").addEventListener("input", (e) => {
       wl.q = e.target.value;
+      clearTimeout(searchTimer);
       if (/^[\u4e00-\u9fff]$/.test(wl.q.trim())) openExplorer(wl.q.trim());
-      refresh();
+      if (!wl.q.trim()) { refresh(); return; }
+      searchTimer = setTimeout(refresh, 120);
     });
     main.querySelectorAll("[data-group]").forEach((b) => b.addEventListener("click", () => {
       wl.group = b.dataset.group; main.querySelectorAll("[data-group]").forEach((x) => x.setAttribute("aria-pressed", x === b)); refresh();
@@ -1922,7 +2009,7 @@
       t.classList.toggle("hide-py", wl.hidePy); t.classList.toggle("hide-en", wl.hideEn);
       if (c.dataset.w === "onlyLearning") refresh();
     }));
-    main.querySelector("[data-print]").addEventListener("click", () => window.print());
+    main.querySelector("[data-print]").addEventListener("click", () => { flushAllRows(); window.print(); });
 
     /* Draw-to-lookup wiring */
     const drawToggle = main.querySelector("[data-draw-toggle]");
@@ -2089,7 +2176,6 @@
       }
     }
 
-    wireRows(); updateCount();
   }
 
   /* ---------- Flashcards & Spaced Repetition (SRS) ---------- */
