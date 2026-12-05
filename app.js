@@ -1402,7 +1402,7 @@
       <section class="page-head">
         <p class="eyebrow">For teachers and self-study · 练习纸</p>
         <h1>Worksheets <span class="zh">练习纸</span></h1>
-        <p class="lede">${papers.length} printable papers that follow the learning path: pinyin and tones, everyday phrases, grammar points, and character practice for HSK 1–4. Each one has an answer key and prints cleanly on A4. Need more? <a href="#/generate">Generate a new HSK paper</a>.</p>
+        <p class="lede">${papers.length} printable papers that follow the learning path: pinyin and tones, everyday phrases, grammar points, and character practice for HSK 1–9. Each one has an answer key and prints cleanly on A4. Need more? <a href="#/generate">Generate a new HSK paper</a>.</p>
       </section>
       <section id="library" class="library">
         <div class="library-head">

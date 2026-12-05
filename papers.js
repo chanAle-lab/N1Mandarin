@@ -2229,5 +2229,477 @@ window.PAPERS = [
         ]
       }
     ]
+  },
+{
+    id: "hsk5-vocab",
+    no: "46",
+    title: "HSK 5 Core Vocabulary & Collocations",
+    zh: "五级核心词汇与搭配",
+    level: "HSK 5",
+    skill: "Vocabulary",
+    minutes: 20,
+    eyebrow: "Paper 46 · HSK 5 · Vocabulary",
+    summary: "Master high-frequency HSK 5 nouns, verbs, and natural collocations through matching and contextual sentence completion.",
+    sections: [
+      {
+        type: "match",
+        title: "Match each HSK 5 word to its meaning",
+        instructions: "Write the letter of the correct English meaning next to each word.",
+        items: [
+          { zh: "趋势", py: "qūshì", a: "trend / tendency" },
+          { zh: "体会", py: "tǐhuì", a: "to know from experience / realize" },
+          { zh: "避免", py: "bìmiǎn", a: "to avoid / avert" },
+          { zh: "承担", py: "chéngdān", a: "to undertake / bear (responsibility)" },
+          { zh: "改善", py: "gǎishàn", a: "to improve / make better" },
+          { zh: "发挥", py: "fāhuī", a: "to bring into play / give full play to" },
+          { zh: "珍惜", py: "zhēnxī", a: "to cherish / treasure" },
+          { zh: "启发", py: "qǐfā", a: "to inspire / enlighten" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Complete each sentence with the best word",
+        instructions: "Fill each blank with the appropriate HSK 5 verb from the bank.",
+        bank: ["发挥", "承担", "避免", "改善", "珍惜"],
+        items: [
+          { zh: "我们要学会___自己的优势，争取在比赛中取得好成绩。", py: "Wǒmen yào xuéhuì ___ zìjǐ de yōushì, zhēngqǔ zài bǐsài zhōng qǔdé hǎo chéngjì.", a: "发挥" },
+          { zh: "作为团队负责人，他愿意___这次项目失败的责任。", py: "Zuòwéi tuánduì fùzérén, tā yuànyì ___ zhè cì xiàngmù shībài de zérèn.", a: "承担" },
+          { zh: "为了___不必要的误会，最好把规则提前写清楚。", py: "Wèile ___ bú bìyào de wùhuì, zuì hǎo bǎ guīzé tíqián xiě qīngchu.", a: "避免" },
+          { zh: "近年来，这座城市采取了许多措施来___空气质量。", py: "Jìnnián lái, zhè zuò chéngshì cǎiqǔ le xǔduō cuòshī lái ___ kōngqì zhìliàng.", a: "改善" },
+          { zh: "大学时光非常宝贵，大家一定要好好___。", py: "Dàxué shíguāng fēicháng bǎoguì, dàjiā yídìng yào hǎohǎo ___.", a: "珍惜" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk5-grammar",
+    no: "47",
+    title: "HSK 5 Connectors & Discourse Markers",
+    zh: "五级关联词与语篇衔接",
+    level: "HSK 5",
+    skill: "Grammar",
+    minutes: 20,
+    eyebrow: "Paper 47 · HSK 5 · Grammar",
+    summary: "Practice HSK 5 complex sentence connectors including 即使……也, 宁可……也不, 与其……不如, 从而, and 除非.",
+    sections: [
+      {
+        type: "fill",
+        title: "Choose the right HSK 5 connector",
+        instructions: "Fill each blank with the connector from the bank that best fits the logic.",
+        bank: ["即使", "宁可", "与其", "从而", "除非"],
+        items: [
+          { zh: "___遇到再大的困难，我们也不能轻易放弃。", py: "___ yùdào zài dà de kùnnan, wǒmen yě bù néng qīngyì fàngqì.", a: "即使" },
+          { zh: "他___自己多跑几趟，也不愿意给别人添麻烦。", py: "Tā ___ zìjǐ duō pǎo jǐ tàng, yě bú yuànyì gěi biérén tiān máfan.", a: "宁可" },
+          { zh: "___抱怨环境不够好，不如踏踏实实提升自己的能力。", py: "___ bàoyuàn huánjìng búgòu hǎo, bùrú tātāshíshí tíshēng zìjǐ de nénglì.", a: "与其" },
+          { zh: "公司优化了生产流程，___大大降低了成本。", py: "Gōngsī yōuhuà le shēngchǎn liúchéng, ___ dàdà jiàngdī le chéngběn.", a: "从而" },
+          { zh: "___天气突然恶化，否则明天的户外活动照常进行。", py: "___ tiānqì tūrán èhuà, fǒuzé míngtiān de hùwài huódòng zhàocháng jìnxíng.", a: "除非" }
+        ]
+      },
+      {
+        type: "translate",
+        title: "Translate into Chinese using HSK 5 connectors",
+        instructions: "Write your answer in characters and include pinyin if helpful.",
+        items: [
+          { q: "Even if the task is very challenging, we must complete it on time.", a: "即使任务很有挑战性，我们也必须按时完成。 (Jíshǐ rènwu hěn yǒu tiǎozhànxìng, wǒmen yě bìxū ànshí wánchéng.)" },
+          { q: "Rather than waiting passively for opportunities, it is better to create them yourself.", a: "与其被动地等待机会，不如自己去创造机会。 (Yǔqí bèidòng de děngdài jīhuì, bùrú zìjǐ qù chuàngzào jīhuì.)" },
+          { q: "He would rather walk for half an hour than take a crowded subway.", a: "他宁可走半个小时，也不愿意坐拥挤的地铁。 (Tā nìngkě zǒu bàn ge xiǎoshí, yě bú yuànyì zuò yōngjǐ de dìtiě.)" },
+          { q: "Unless you sign up in advance, you cannot enter the lecture hall.", a: "除非你提前报名，否则不能进入报告厅。 (Chúfēi nǐ tíqián bàomíng, fǒuzé bù néng jìnrù bàogàotīng.)" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk5-work-society",
+    no: "48",
+    title: "HSK 5 Career, Tech & Society",
+    zh: "五级专题：职场、科技与社会",
+    level: "HSK 5",
+    skill: "Vocabulary",
+    minutes: 20,
+    eyebrow: "Paper 48 · HSK 5 · Vocabulary",
+    summary: "Build fluency in HSK 5 workplace, technology, and social discussion vocabulary across matching, gap-fill, and translation tasks.",
+    sections: [
+      {
+        type: "match",
+        title: "Match each topic term to its English meaning",
+        instructions: "Write the letter of the matching English meaning next to each term.",
+        items: [
+          { zh: "简历", py: "jiǎnlì", a: "résumé / CV" },
+          { zh: "待遇", py: "dàiyù", a: "salary and benefits / treatment" },
+          { zh: "行业", py: "hángyè", a: "industry / trade" },
+          { zh: "创新", py: "chuàngxīn", a: "innovation / to innovate" },
+          { zh: "普及", py: "pǔjí", a: "to popularize / widespread" },
+          { zh: "隐私", py: "yǐnsī", a: "privacy" },
+          { zh: "现象", py: "xiànxiàng", a: "phenomenon" },
+          { zh: "竞争", py: "jìngzhēng", a: "competition / to compete" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Complete the sentences in context",
+        instructions: "Fill each blank with one word from the bank.",
+        bank: ["待遇", "创新", "普及", "隐私"],
+        items: [
+          { zh: "随着智能手机的___，越来越多的人习惯在网上购物和学习。", py: "Suízhe zhìnéng shǒujī de ___, yuèláiyuè duō de rén xíguàn zài wǎngshàng gòuwù hé xuéxí.", a: "普及" },
+          { zh: "这家科技公司不仅___优厚，而且非常重视员工的个人成长。", py: "Zhè jiā kējì gōngsī bùjǐn ___ yōuhòu, érqiě fēicháng zhòngshì yuángōng de gèrén chéngzhǎng.", a: "待遇" },
+          { zh: "在数字化时代，如何保护用户的个人___成了一个重要话题。", py: "Zài shùzìhuà shídài, rúhé bǎohù yònghù de gèrén ___ chéng le yí ge zhòngyào huàtí.", a: "隐私" },
+          { zh: "要想在激烈的市场中保持优势，企业就必须不断进行技术___。", py: "Yào xiǎng zài jīliè de shìchǎng zhōng bǎochí yōushì, qǐyè jiù bìxū búduàn jìnxíng jìshù ___.", a: "创新" }
+        ]
+      },
+      {
+        type: "translate",
+        title: "Translate into natural Chinese",
+        instructions: "Use the HSK 5 vocabulary practiced above.",
+        items: [
+          { q: "Before attending the interview, remember to update your résumé.", a: "参加面试之前，记得更新你的简历。 (Cānjiā miànshì zhīqián, jìde gēngxīn nǐ de jiǎnlì.)" },
+          { q: "Remote work has become a very common social phenomenon in recent years.", a: "远程办公近年来成了一种很普遍的社会现象。 (Yuǎnchéng bàngōng jìnnián lái chéng le yì zhǒng hěn pǔbiàn de shèhuì xiànxiàng.)" },
+          { q: "Although competition in this industry is intense, it also brings new opportunities.", a: "虽然这个行业的竞争很激烈，但也带来了新的机会。 (Suīrán zhège hángyè de jìngzhēng hěn jīliè, dàn yě dàilái le xīn de jīhuì.)" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk5-reading",
+    no: "49",
+    title: "HSK 5 Reading: Urban Life & Innovation",
+    zh: "五级阅读：城市生活与创新",
+    level: "HSK 5",
+    skill: "Reading",
+    minutes: 25,
+    eyebrow: "Paper 49 · HSK 5 · Reading",
+    summary: "Read an HSK 5 passage on smart urban transportation and green innovation, answer comprehension questions, and reinforce key vocabulary.",
+    sections: [
+      {
+        type: "reading",
+        title: "Read the passage and answer the questions",
+        passage: "近年来，随着城市人口不断增加，交通拥堵和环境污染成了许多大城市面临的共同难题。为了解决这些问题，不少城市开始利用智能交通系统来提高道路效率。例如，一些路口安装了能够根据车流量自动调节时间的红绿灯，从而缩短了司机等待的时间。同时，政府也大力推广新能源汽车和共享单车，鼓励市民选择更加环保的出行方式。事实证明，科技创新不仅改变了人们的出行习惯，也让城市生活变得更加便利和舒适。",
+        passagePy: "Jìnnián lái, suízhe chéngshì rénkǒu búduàn zēngjiā, jiāotōng yōngdǔ hé huánjìng wūrǎn chéng le xǔduō dà chéngshì miànlín de gòngtóng nántí. Wèile jiějué zhèxiē wèntí, bùshǎo chéngshì kāishǐ lìyòng zhìnéng jiāotōng xìtǒng lái tígāo dàolù xiàolǜ. Lìrú, yìxiē lùkǒu ānzhuāng le nénggòu gēnjù chēliúliàng zìdòng tiáojié shíjiān de hónglǜdēng, cóng'ér suōduǎn le sījī děngdài de shíjiān. Tóngshí, zhèngfǔ yě dàlì tuīguǎng xīn néngyuán qìchē hé gòngxiǎng dānchē, gǔlì shìmín xuǎnzé gèngjiā huánbǎo de chūxíng fāngshì. Shìshí zhèngmíng, kējì chuàngxīn bùjǐn gǎibiàn le rénmen de chūxíng xíguàn, yě ràng chéngshì shēnghuó biànde gèngjiā biànlì hé shūshì.",
+        items: [
+          { q: "What two common problems do many large cities face as their populations grow?", a: "交通拥堵和环境污染。 (Traffic congestion and environmental pollution.)" },
+          { q: "How do the smart traffic lights mentioned in the passage help reduce waiting time?", a: "它们能够根据车流量自动调节时间。 (They can automatically adjust their timing based on traffic flow.)" },
+          { q: "What eco-friendly travel options is the government promoting?", a: "新能源汽车和共享单车。 (New-energy vehicles and shared bicycles.)" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Reinforce key vocabulary from the passage",
+        instructions: "Fill each blank with a word from the passage.",
+        bank: ["面临", "效率", "缩短", "推广"],
+        items: [
+          { zh: "新系统上线后，团队处理订单的___提高了将近一倍。", py: "Xīn xìtǒng shàngxiàn hòu, tuánduì chǔlǐ dìngdān de ___ tígāo le jiāngjìn yí bèi.", a: "效率" },
+          { zh: "开通直达高铁以后，两座城市之间的旅行时间大大___了。", py: "Kāitōng zhídá gāotiě yǐhòu, liǎng zuò chéngshì zhījiān de lǚxíng shíjiān dàdà ___ le.", a: "缩短" },
+          { zh: "这家传统书店目前正___着客流量减少的挑战。", py: "Zhè jiā chuántǒng shūdiàn mùqián zhèng ___ zhe kèliúliàng jiǎnshǎo de tiǎozhàn.", a: "面临" },
+          { zh: "环保部门正在全国范围内___垃圾分类的理念。", py: "Huánbǎo bùmén zhèngzài quánguó fànwéi nèi ___ lājī fēnlèi de lǐniàn.", a: "推广" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-vocab",
+    no: "50",
+    title: "HSK 6 Precision Verbs & Abstract Nouns",
+    zh: "六级精确动词与抽象名词",
+    level: "HSK 6",
+    skill: "Vocabulary",
+    minutes: 25,
+    eyebrow: "Paper 50 · HSK 6 · Vocabulary",
+    summary: "Refine upper-advanced lexical precision with HSK 6 formal verbs and abstract nouns in matching and contextual fill exercises.",
+    sections: [
+      {
+        type: "match",
+        title: "Match each HSK 6 word to its meaning",
+        instructions: "Write the letter of the correct English meaning next to each word.",
+        items: [
+          { zh: "遏制", py: "èzhì", a: "to curb / contain / check" },
+          { zh: "赋予", py: "fùyǔ", a: "to endow / entrust with" },
+          { zh: "弥补", py: "míbǔ", a: "to make up for / remedy" },
+          { zh: "妥协", py: "tuǒxié", a: "to compromise / reach a compromise" },
+          { zh: "潜力", py: "qiánlì", a: "potential / latent capacity" },
+          { zh: "格局", py: "géjú", a: "pattern / structure / vision" },
+          { zh: "共识", py: "gòngshí", a: "consensus / common understanding" },
+          { zh: "瓶颈", py: "píngjǐng", a: "bottleneck" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Select the most precise HSK 6 word",
+        instructions: "Fill each blank with the word from the bank that fits the formal register.",
+        bank: ["遏制", "弥补", "妥协", "共识", "瓶颈"],
+        items: [
+          { zh: "经过多轮协商，双方终于在核心条款上达成了___。", py: "Jīngguò duō lún xiéshāng, shuāngfāng zhōngyú zài héxīn tiáokuǎn shàng dáchéng le ___.", a: "共识" },
+          { zh: "监管部门出台了一系列新规，旨在___市场上的恶性竞争。", py: "Jiānguǎn bùmén chūtái le yí xìliè xīnguī, zhǐzài ___ shìchǎng shàng de èxìng jìngzhēng.", a: "遏制" },
+          { zh: "科研团队突破了技术___，使芯片性能实现了质的飞跃。", py: "Kēyán tuánduì tūpò le jìshù ___, shǐ xīnpiàn xìngnéng shíxiàn le zhì de fēiyuè.", a: "瓶颈" },
+          { zh: "单纯依靠加班，往往很难___前期规划不足带来的损失。", py: "Dānchún yīkào jiābān, wǎngwǎng hěn nán ___ qiánqī guīhuà bùzú dàilái de sǔnshī.", a: "弥补" },
+          { zh: "在原则性问题上绝不能轻易___，否则后果不堪设想。", py: "Zài yuánzéxìng wèntí shàng jué bù néng qīngyì ___, fǒuzé hòuguǒ bùkān shèxiǎng.", a: "妥协" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-grammar",
+    no: "51",
+    title: "HSK 6 Formal Structures & Rhetoric",
+    zh: "六级书面句式与修辞表达",
+    level: "HSK 6",
+    skill: "Grammar",
+    minutes: 25,
+    eyebrow: "Paper 51 · HSK 6 · Grammar",
+    summary: "Master HSK 6 formal written syntax and rhetorical connectors including 固然, 倘若, 尚且, 莫过于, and 无非.",
+    sections: [
+      {
+        type: "fill",
+        title: "Complete the formal sentences",
+        instructions: "Fill each blank with the HSK 6 formal marker that fits the rhetorical nuance.",
+        bank: ["固然", "倘若", "尚且", "莫过于", "无非"],
+        items: [
+          { zh: "这项方案的短期收益___可观，但从长远来看仍存在隐患。", py: "Zhè xiàng fāng'àn de duǎnqī shōuyì ___ kěguān, dàn cóng chángyuǎn lái kàn réng cúnzài yǐnhuàn.", a: "固然" },
+          { zh: "___缺乏必要的监督机制，再好的制度也难以落到实处。", py: "___ quēfá bìyào de jiāndū jīzhì, zài hǎo de zhìdù yě nányǐ luò dào shíchù.", a: "倘若" },
+          { zh: "成年人面对突发变故___需要时间调整，更何况一个孩子？", py: "Chéngniánrén miànduì tūfā biàngù ___ xūyào shíjiān tiáozhěng, gèng hékuàng yí ge háizi?", a: "尚且" },
+          { zh: "人生最宝贵的财富，___健康的身体与志同道合的朋友。", py: "Rénshēng zuì bǎoguì de cáifù, ___ jiànkāng de shēntǐ yǔ zhìtóngdàohé de péngyou.", a: "莫过于" },
+          { zh: "他之所以提出反对意见，___是担心项目预算超支罢了。", py: "Tā zhīsuǒyǐ tíchū fǎnduì yìjiàn, ___ shì dānxīn xiàngmù yùsuàn chāozhī bàle.", a: "无非" }
+        ]
+      },
+      {
+        type: "translate",
+        title: "Translate into formal written Chinese",
+        instructions: "Use HSK 6 formal structures such as 固然, 倘若, 尚且……更何况, and 莫过于.",
+        items: [
+          { q: "Good intentions are admittedly important, yet practical results matter even more.", a: "良好的初衷固然重要，然而实际成效更为关键。 (Liánghǎo de chūzhōng gùrán zhòngyào, rán'ér shíjì chéngxiào gèng wéi guānjiàn.)" },
+          { q: "If an enterprise ignores user feedback, it will eventually lose market trust.", a: "倘若企业忽视用户反馈，最终必将失去市场信任。 (Tǎngruò qǐyè hūshì yònghù fǎnkuì, zuìzhōng bìjiāng shīqù shìchǎng xìnrèn.)" },
+          { q: "Even seasoned experts find it hard to avoid mistakes, let alone beginners.", a: "经验丰富的专家尚且难免出错，更何况初学者呢？ (Jīngyàn fēngfù de zhuānjiā shàngqiě nánmiǎn chūcuò, gèng hékuàng chūxuézhě ne?)" },
+          { q: "What worries educators most is nothing other than students losing their curiosity.", a: "最令教育者担忧的，莫过于学生失去好奇心。 (Zuì lìng jiàoyùzhě dānyōu de, mòguòyú xuésheng shīqù hàoqíxīn.)" }
+        ]
+      }
+    ]
+  },
+{
+    id: "hsk6-idioms",
+    no: "52",
+    title: "HSK 6 Set Phrases & Literary Idioms",
+    zh: "六级成语与固定搭配",
+    level: "HSK 6",
+    skill: "Vocabulary",
+    minutes: 25,
+    eyebrow: "Paper 52 · HSK 6 · Vocabulary",
+    summary: "Master eight high-frequency HSK 6 four-character idioms and practice applying five literary expressions accurately in context.",
+    sections: [
+      {
+        type: "match",
+        title: "Match each idiom to its meaning",
+        instructions: "Write the letter of the matching English meaning next to each idiom.",
+        items: [
+          { zh: "循序渐进", py: "xúnxù jiànjìn", a: "To advance step by step in proper order" },
+          { zh: "潜移默化", py: "qiányí mòhuà", a: "To exert a subtle, imperceptible influence" },
+          { zh: "力所能及", py: "lì suǒ néng jí", a: "Within one's power / ability" },
+          { zh: "理所当然", py: "lǐ suǒ dāngrán", a: "As a matter of course / natural and right" },
+          { zh: "不言而喻", py: "bù yán ér yù", a: "Self-evident / goes without saying" },
+          { zh: "脱颖而出", py: "tuōyǐng ér chū", a: "To stand out from the crowd / reveal talent" },
+          { zh: "一举两得", py: "yì jǔ liǎng dé", a: "Kill two birds with one stone" },
+          { zh: "迫不及待", py: "pò bù jí dài", a: "Impatient / unable to wait any longer" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Complete the sentences",
+        instructions: "Fill each blank with the most appropriate idiom from the box.",
+        bank: ["循序渐进", "潜移默化", "不言而喻", "脱颖而出", "一举两得"],
+        items: [
+          { zh: "学习任何一门外语都必须___，不能急于求成。", py: "Xuéxí rènhé yì mén wàiyǔ dōu bìxū ___, bù néng jíyú qiúchéng.", a: "循序渐进" },
+          { zh: "父母的言行举止对孩子有着___的影响。", py: "Fùmǔ de yánxíng jǔzhǐ duì háizi yǒuzhe ___ de yǐngxiǎng.", a: "潜移默化" },
+          { zh: "团队合作对完成这项复杂任务的重要性___。", py: "Tuánduì hézuò duì wánchéng zhè xiàng fùzá rènwu de zhòngyàoxìng ___.", a: "不言而喻" },
+          { zh: "凭借扎实的专业能力，她在数百名应聘者中___。", py: "Píngjiè zhāshí de zhuānyè nénglì, tā zài shùbǎi míng yìngpìnzhě zhōng ___.", a: "脱颖而出" },
+          { zh: "骑自行车上班既能锻炼身体，又能减少碳排放，真可谓___。", py: "Qí zìxíngchē shàngbān jì néng duànliàn shēntǐ, yòu néng jiǎnshǎo tàn páifàng, zhēn kěwèi ___.", a: "一举两得" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk6-reading",
+    no: "53",
+    title: "HSK 6 Reading: Environment & Responsibility",
+    zh: "六级阅读：环境保护与社会责任",
+    level: "HSK 6",
+    skill: "Reading",
+    minutes: 25,
+    eyebrow: "Paper 53 · HSK 6 · Reading",
+    summary: "Read an HSK 6 passage on sustainable consumption and corporate environmental responsibility, then answer comprehension questions and translate key sentences.",
+    sections: [
+      {
+        type: "reading",
+        title: "Read the passage and answer the questions",
+        instructions: "Read the passage carefully, then answer the comprehension questions in Chinese and English.",
+        passage: "随着工业化和城市化进程的不断加快，生态环境正面临前所未有的挑战。过去，人们往往只注重经济增长的速度，却忽视了资源的有限性以及环境污染带来的长远代价。近年来，越来越多的企业意识到，追求经济效益与承担社会责任并不是互相矛盾的，而是相辅相成的。一方面，通过改进生产工艺、淘汰高耗能设备，企业不仅降低了运营成本，还树立了良好的社会形象；另一方面，普通消费者的环保意识也在逐渐增强，大家开始主动减少一次性塑料制品的使用，优先选择绿色低碳的产品。保护环境并非一朝一夕之功，它需要政府、企业与每一位公民长期共同努力，才能真正实现人与自然的和谐共生。",
+        passagePy: "Suízhe gōngyèhuà hé chéngshìhuà jìnchéng de búduàn jiākuài, shēngtàihuánjìng zhèng miànlín qiánsuǒwèiyǒu de tiǎozhàn. Guòqù, rénmen wǎngwǎng zhǐ zhùzhòng jīngjì zēngzhǎng de sùdù, què hūshì le zīyuán de yǒuxiànxìng yǐjí huánjìng wūrǎn dàilái de chángyuǎn dàijià. Jìnniánlái, yuèláiyuè duō de qǐyè yìshí dào, zhuīqiú jīngjì xiàoyì yǔ chéngdān shèhuì zérèn bìng bú shì hùxiāng máodùn de, ér shì xiāngfǔxiāngchéng de. Yì fāngmiàn, tōngguò gǎijìn shēngchǎn gōngyì, táotài gāo hàonéng shèbèi, qǐyè bùjǐn jiàngdī le yùnyíng chéngběn, hái shùlì le liánghǎo de shèhuì xíngxiàng; lìng yì fāngmiàn, pǔtōng xiāofèizhě de huánbǎo yìshí yě zài zhújiàn zēngqiáng, dàjiā kāishǐ zhǔdòng jiǎnshǎo yícìxìng sùliào zhìpǐn de shǐyòng, yōuxiān xuǎnzé lǜsè dītàn de chǎnpǐn. Bǎohù huánjìng bìng fēi yìzhāo yìxī zhī gōng, tā xūyào zhèngfǔ, qǐyè yǔ měi yí wèi gōngmín chángqī gòngtóng nǔlì, cái néng zhēnzhèng shíxiàn rén yǔ zìrán de héxié gòngshēng.",
+        items: [
+          { q: "What mistake did people often make in the past regarding economic growth?", a: "只注重经济增长的速度，却忽视了资源的有限性和环境污染的长远代价。 (Focusing only on growth speed while ignoring resource limits and the long-term cost of pollution.)" },
+          { q: "How do businesses benefit from upgrading production processes and phasing out high-energy equipment?", a: "不仅降低了运营成本，还树立了良好的社会形象。 (They lower operating costs and build a positive public image.)" },
+          { q: "What concrete actions are ordinary consumers taking according to the passage?", a: "主动减少一次性塑料制品的使用，优先选择绿色低碳的产品。 (Proactively cutting back on single-use plastics and prioritizing green, low-carbon products.)" }
+        ]
+      },
+      {
+        type: "translate",
+        title: "Translate into Chinese",
+        instructions: "Translate each sentence into formal HSK 6 Chinese using key expressions from the reading.",
+        items: [
+          { q: "Economic efficiency and social responsibility are not contradictory; rather, they complement each other.", a: "经济效益与社会责任并不矛盾，而是相辅相成。" },
+          { q: "Protecting the environment cannot be accomplished overnight.", a: "保护环境并非一朝一夕之功。" },
+          { q: "Only through long-term joint efforts can we achieve harmonious coexistence between humanity and nature.", a: "只有通过长期共同努力，才能实现人与自然的和谐共生。" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk79-vocab",
+    no: "54",
+    title: "HSK 7–9 Academic & Policy Vocabulary",
+    zh: "七至九级学术与政策词汇",
+    level: "HSK 7–9",
+    skill: "Vocabulary",
+    minutes: 25,
+    eyebrow: "Paper 54 · HSK 7–9 · Vocabulary",
+    summary: "Learn eight advanced HSK 7–9 academic and public-policy terms and deploy five of them in formal analytical sentences.",
+    sections: [
+      {
+        type: "match",
+        title: "Match each term to its meaning",
+        instructions: "Write the letter of the matching English meaning next to each formal term.",
+        items: [
+          { zh: "统筹兼顾", py: "tǒngchóu jiāngù", a: "To plan holistically while balancing all interests" },
+          { zh: "权衡利弊", py: "quánhéng lìbì", a: "To weigh the pros and cons" },
+          { zh: "标本兼治", py: "biāoběn jiānzhì", a: "To address both symptoms and root causes" },
+          { zh: "滞后性", py: "zhìhòuxìng", a: "Time lag / delayed effect" },
+          { zh: "前瞻性", py: "qiánzhānxìng", a: "Foresight / forward-looking nature" },
+          { zh: "行之有效", py: "xíng zhī yǒuxiào", a: "Proven effective in practice" },
+          { zh: "瓶颈", py: "píngjǐng", a: "Bottleneck / critical constraint" },
+          { zh: "冗余", py: "rǒngyú", a: "Redundancy / superfluous excess" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Complete the sentences",
+        instructions: "Fill each blank with the best HSK 7–9 term from the box.",
+        bank: ["权衡利弊", "标本兼治", "滞后性", "前瞻性", "瓶颈"],
+        items: [
+          { zh: "在制定重大公共政策之前，决策者必须充分___。", py: "Zài zhìdìng zhòngdà gōnggòng zhèngcè zhīqián, juécèzhě bìxū chōngfèn ___.", a: "权衡利弊" },
+          { zh: "治理交通拥堵需要___，既要疏导路口，也要完善公共交通体系。", py: "Zhìlǐ jiāotōng yōngdǔ xūyào ___, jì yào shūdǎo lùkǒu, yě yào wánshàn gōnggòng jiāotōng tǐxì.", a: "标本兼治" },
+          { zh: "由于宏观调控存在一定的___，政策效果往往要半年后才显现。", py: "Yóuyú hóngguān tiáokòng cúnzài yídìng de ___, zhèngcè xiàoguǒ wǎngwǎng yào bàn nián hòu cái xiǎnxiàn.", a: "滞后性" },
+          { zh: "这份五年规划极具___，提前布局了新能源与人工智能基础设施。", py: "Zhè fèn wǔ nián guīhuà jí jù ___, tíqián bùjú le xīn néngyuán yǔ réngōng zhìnéng jīchǔ shèshī.", a: "前瞻性" },
+          { zh: "核心芯片制造技术长期以来一直是制约该产业升级的___。", py: "Héxīn xīnpiàn zhìzào jìshù chángqī yǐlái yìzhí shì zhìyuē gāi chǎnyè shēngjí de ___.", a: "瓶颈" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk79-grammar",
+    no: "55",
+    title: "HSK 7–9 Classical Particles & Formal Prose",
+    zh: "七至九级文言虚词与书面语表达",
+    level: "HSK 7–9",
+    skill: "Grammar",
+    minutes: 30,
+    eyebrow: "Paper 55 · HSK 7–9 · Grammar",
+    summary: "Practice classical grammatical particles and formal written connectors (之, 其, 而, 以, 乃) that frequently appear in HSK 7–9 prose.",
+    sections: [
+      {
+        type: "fill",
+        title: "Complete with the formal particle",
+        instructions: "Select the appropriate classical particle or formal connector from the box for each sentence.",
+        bank: ["之", "其", "而", "以", "乃"],
+        items: [
+          { zh: "学问___大者，往往谦逊温和，不露锋芒。", py: "Xuéwèn ___ dàzhě, wǎngwǎng qiānxùn wēnhé, bú lù fēngmáng.", a: "之" },
+          { zh: "对待传统工艺，既要保留___精髓，又当赋予现代审美。", py: "Duìdài chuántǒng gōngyì, jì yào bǎoliú ___ jīngsuǐ, yòu dāng fùyǔ xiàndài shěnměi.", a: "其" },
+          { zh: "治学当博观___约取，不可浅尝辄止。", py: "Zhìxué dāng bóguān ___ yuēqǔ, bù kě qiǎncháng zhézhǐ.", a: "而" },
+          { zh: "我们应___长远眼光审视技术变革，切忌短视。", py: "Wǒmen yīng ___ chángyuǎn yǎnguāng shěnshì jìshù biàngé, qièjì duǎnshì.", a: "以" },
+          { zh: "诚信___立身之本，亦是企业长久发展的基石。", py: "Chéngxìn ___ lìshēn zhī běn, yì shì qǐyè chángjiǔ fāzhǎn de jīshí.", a: "乃" }
+        ]
+      },
+      {
+        type: "translate",
+        title: "Translate into formal Chinese",
+        instructions: "Render each English sentence into concise formal Chinese using classical particles (之, 其, 乃, 鉴于, 与其……不如).",
+        items: [
+          { q: "Sincerity is the foundation of establishing oneself in society.", a: "诚信乃立身之本。" },
+          { q: "In view of the rapid changes in the market, we must adjust our strategy in a timely manner.", a: "鉴于市场变化迅速，我们须及时调整策略。" },
+          { q: "Rather than complaining about difficulties, it is better to seek feasible solutions.", a: "与其抱怨困难，不如寻求可行之策。" },
+          { q: "Preserve its essence while discarding its dregs.", a: "取其精华，去其糟粕。" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk79-idioms",
+    no: "56",
+    title: "HSK 7–9 Advanced 成语 & Literary Expressions",
+    zh: "七至九级高阶成语与书面典故",
+    level: "HSK 7–9",
+    skill: "Vocabulary",
+    minutes: 25,
+    eyebrow: "Paper 56 · HSK 7–9 · Vocabulary",
+    summary: "Explore eight advanced literary 成语 and scholarly expressions at the HSK 7–9 level and practice using five of them in academic and literary contexts.",
+    sections: [
+      {
+        type: "match",
+        title: "Match each literary expression to its meaning",
+        instructions: "Write the letter of the matching English meaning next to each expression.",
+        items: [
+          { zh: "高屋建瓴", py: "gāowū jiànlíng", a: "To view a situation from a commanding height / strategic vantage point" },
+          { zh: "鞭辟入里", py: "biānpì rùlǐ", a: "Penetrating and incisive (of analysis or critique)" },
+          { zh: "潜滋暗长", py: "qiánzī ànzhǎng", a: "To grow secretly and imperceptibly" },
+          { zh: "曲高和寡", py: "qǔgāo hèguǎ", a: "Too highbrow to be widely understood or appreciated" },
+          { zh: "未雨绸缪", py: "wèiyǔ chóumóu", a: "To prepare for a rainy day / take precautions in advance" },
+          { zh: "相得益彰", py: "xiāngdé yìzhāng", a: "To bring out the best in each other" },
+          { zh: "集思广益", py: "jísī guǎngyì", a: "To pool collective wisdom for greater benefit" },
+          { zh: "革故鼎新", py: "gégù dǐngxīn", a: "To discard the old and usher in the new" }
+        ]
+      },
+      {
+        type: "fill",
+        title: "Complete the sentences",
+        instructions: "Fill each blank with the most fitting literary idiom from the box.",
+        bank: ["高屋建瓴", "鞭辟入里", "未雨绸缪", "相得益彰", "集思广益"],
+        items: [
+          { zh: "教授的讲座___，从宏观历史脉络梳理了现代科学思想的演变。", py: "Jiàoshòu de jiǎngzuò ___, cóng hóngguān lìshǐ màiluò shūlǐ le xiàndài kēxué sīxiǎng de yǎnbiàn.", a: "高屋建瓴" },
+          { zh: "这篇书评对当代城市孤独感的剖析可谓___，令读者深感共鸣。", py: "Zhè piān shūpíng duì dāngdài chéngshì gūdúgǎn de pōuxī kěwèi ___, lìng dúzhě shēngǎn gòngmíng.", a: "鞭辟入里" },
+          { zh: "面对气候变化可能引发的粮食危机，各国必须___，提前建立储备机制。", py: "Miànduì qìhòu biànhuà kěnéng yǐnfā de liángshi wēijī, gèguó bìxū ___, tíqián jiànlì chǔbèi jīzhì.", a: "未雨绸缪" },
+          { zh: "古典园林的留白意境与现代极简建筑设计结合，往往能达到___的效果。", py: "Gǔdiǎn yuánlín de liúbái yìjìng yǔ xiàndài jíjiǎn jiànzhù shèjì jiéhé, wǎngwǎng néng dádào ___ de xiàoguǒ.", a: "相得益彰" },
+          { zh: "重大课题攻关不能仅靠个人单打独斗，唯有___方能突破难关。", py: "Zhòngdà kètí gōngguān bù néng jǐn kào gèrén dāndǎ dúdòu, wéiyǒu ___ fāng néng tūpò nánguān.", a: "集思广益" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "hsk79-reading",
+    no: "57",
+    title: "HSK 7–9 Reading: AI, Ethics & Cultural Heritage",
+    zh: "七至九级阅读：人工智能、伦理与文化遗产",
+    level: "HSK 7–9",
+    skill: "Reading",
+    minutes: 30,
+    eyebrow: "Paper 57 · HSK 7–9 · Reading",
+    summary: "Analyze an HSK 7–9 essay on balancing artificial intelligence, ethical boundaries, and the preservation of cultural heritage, followed by comprehension and translation tasks.",
+    sections: [
+      {
+        type: "reading",
+        title: "Read the essay and answer the questions",
+        instructions: "Read the passage closely, then answer the analytical questions and complete the translation section.",
+        passage: "生成式人工智能的迅猛发展，正在深刻重塑人类获取知识与创作表达的方式。在文化遗产保护领域，算法与高清数字建模不仅让濒临损毁的古籍善本与石窟壁画得以永久留存，还使跨语种文献检索与比对变得前所未有地高效。然而，技术赋能的背后亦潜藏着不容忽视的伦理隐忧。倘若过度依赖算法生成所谓‘复原’图像或标准化叙事，原本承载着地域记忆与工匠温度的文化细节便可能被悄然抹平，甚至引发真伪难辨的认知偏差。更值得深思的是，算法训练往往偏向主流语料，若缺乏审慎的伦理规范与学术把关，弱势群体的口述历史与非物质文化遗产极易在数字浪潮中被边缘化。因此，真正的智慧在于让技术始终服务于人文价值——在拥抱创新工具的同时，坚守真实性、透明度与文化多样性，方能使千年文脉在数字时代焕发持久生机。",
+        passagePy: "Shēngchéngshì réngōng zhìnéng de xùnměng fāzhǎn, zhèngzài shēnkè chóngsù rénlèi huòqǔ zhīshi yǔ chuàngzuò biǎodá de fāngshì. Zài wénhuà yíchǎn bǎohù lǐngyù, suànfǎ yǔ gāoqīng shùzì jiànmó bùjǐn ràng bīnlín sǔnhuǐ de gǔjí shànběn yǔ shíkū bìhuà déyǐ yǒngjiǔ liúcún, hái shǐ kuà yǔzhǒng wénxiàn jiǎnsuǒ yǔ bǐduì biànde qiánsuǒwèiyǒu de gāoxiào. Rán'ér, jìshù fùnéng de bèihòu yì qiáncáng zhe bù róng hūshì de lúnlǐ yǐnyōu. Tǎngruò guòdù yīlài suànfǎ shēngchéng suǒwèi 'fùyuán' túxiàng huò biāozhǔnhuà xùshì, yuánběn chéngzài zhe dìyù jìyì yǔ gōngjiàng wēndù de wénhuà xìjié biàn kěnéng bèi qiǎorán mǒpíng, shènzhì yǐnfā zhēnwěi nánbiàn de rènzhī piānchā. Gèng zhídé shēnsī de shì, suànfǎ xùnliàn wǎngwǎng piānxiàng zhǔliú yǔliào, ruò quēfá shěnshèn de lúnlǐ guīfàn yǔ xuéshù bǎguān, ruòshì qúntǐ de kǒushù lìshǐ yǔ fēiwùzhì wénhuà yíchǎn jíyì zài shùzì làngcháo zhōng bèi biānyuánhuà. Yīncǐ, zhēnzhèng de zhìhuì zàiyú ràng jìshù shǐzhōng fúwù yú rénwén jiàzhí — zài yōngbào chuàngxīn gōngjù de tóngshí, jiānshǒu zhēnshíxìng, tòumíngdù yǔ wénhuà duōyàngxìng, fāng néng shǐ qiānnián wénmài zài shùzì shídài huànfā chíjiǔ shēngjī.",
+        items: [
+          { q: "What two major benefits do algorithms and digital modeling bring to cultural heritage preservation?", a: "使濒临损毁的古籍善本与石窟壁画得以永久留存，并让跨语种文献检索与比对更加高效。 (They permanently preserve endangered rare books and grotto murals, and make cross-lingual document retrieval and comparison far more efficient.)" },
+          { q: "Why does the author warn against over-reliance on AI-generated 'restoration' images and standardized narratives?", a: "承载地域记忆与工匠温度的文化细节可能被抹平，甚至引发真伪难辨的认知偏差。 (Cultural details carrying local memory and artisan warmth may be erased, potentially causing cognitive bias where authenticity is hard to discern.)" },
+          { q: "Why are minority oral histories and intangible cultural heritage at risk of marginalization, and what principles must guide AI use?", a: "因为算法训练偏向主流语料；必须在拥抱技术的同时坚守真实性、透明度与文化多样性，让技术服务于人文价值。 (Because algorithm training favors mainstream corpora; we must uphold authenticity, transparency, and cultural diversity so technology serves humanistic values.)" }
+        ]
+      },
+      {
+        type: "translate",
+        title: "Translate into Chinese",
+        instructions: "Translate each sentence into academic HSK 7–9 Chinese.",
+        items: [
+          { q: "Behind technological empowerment lie ethical concerns that cannot be ignored.", a: "技术赋能的背后潜藏着不容忽视的伦理隐忧。" },
+          { q: "Without prudent ethical standards, minority cultures risk being marginalized in the digital wave.", a: "若缺乏审慎的伦理规范，弱势文化极易在数字浪潮中被边缘化。" },
+          { q: "True wisdom lies in ensuring that technology always serves humanistic values.", a: "真正的智慧在于让技术始终服务于人文价值。" }
+        ]
+      }
+    ]
   }
 ];
