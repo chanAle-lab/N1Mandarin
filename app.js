@@ -2831,9 +2831,6 @@
     setActiveNav("about");
     main.innerHTML = `<section class="narrow about">
       <h1>For teachers: how to use N1Mandarin</h1>
-      <h2>Classroom slide decks</h2>
-      <p>Use the interactive <b>Classroom Slide Decks</b> (Lessons 01–06) during live lessons. Every phrase has tap-to-hear audio, a live Pinyin Show/Hide toggle to test students on the projector, a Random Warm-Up spinner, and fullscreen Presenter Mode.</p>
-      <p><a class="btn" href="#/slides">Go to Classroom Slide Decks →</a></p>
       <h2>The learning path</h2>
       <p>The <a href="#/">Learn</a> page is written for English-speaking students. Work through it in order: 01 everyday phrase cards, 02 how written Chinese works (六书 & stroke order), 03 where the grammar differs, 04 sounds English doesn't have, 05 common English-speaker mistakes, 06 essential Chinese idioms (成语, curated with Finley Jennings), then 07 the quiz. Each section is formatted as a collapsible drop-down tab that can be expanded or closed at any time. Grammar, mistakes, idiom, and quiz sections all offer interactive pinyin toggles to practice reading with or without pinyin. Each section links to the worksheets that practise it, so you can set the matching paper as homework. The content lives in <code>learn.js</code>.</p>
       <h2>Worksheets in class</h2>
@@ -2848,6 +2845,8 @@
       <p>The <a href="#/generate">generator</a> picks words at random from HSK 1–9, or all levels. Every paper has a code: type the same code with the same settings to rebuild the identical paper, or copy the page link to share it.</p>
       <h2>Adding worksheets</h2>
       <p>Worksheet content lives in <code>papers.js</code> and the vocabulary in <code>hsk1.js</code>–<code>hsk6.js</code> and <code>hsk79.js</code>. Copy an existing paper object, give it a new <code>id</code>, and use the section types <code>tone</code>, <code>match</code>, <code>fill</code>, <code>translate</code>, <code>grid</code> or <code>reading</code>.</p>
+      <h2>Classroom slide decks</h2>
+      <p>Use the interactive <b>Classroom Slide Decks</b> (Lessons 01–06) during live lessons. Every phrase has tap-to-hear audio, a live Pinyin Show/Hide toggle to test students on the projector, a Random Warm-Up spinner, and fullscreen Presenter Mode.</p>
       <h2>Contact</h2>
       <p>Have questions, feedback, or suggestions? Feel free to reach out via email: <a href="mailto:chang8alex8@gmail.com">chang8alex8@gmail.com</a>.</p>
       <p style="display:flex;gap:var(--space-3);flex-wrap:wrap;"><a class="btn" href="#/papers">See the worksheets</a><a class="btn" href="#/slides">Go to Classroom Slide Decks →</a></p>
