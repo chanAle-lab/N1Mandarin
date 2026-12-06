@@ -1341,6 +1341,7 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
 
 /* Daily 10-Question Challenge */
 .daily-panel {
+  position: relative;
   background: var(--color-surface);
   border: 1px solid var(--color-line);
   border-top: 3px solid var(--color-accent);
@@ -1353,7 +1354,8 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
   margin-inline: auto;
 }
 .daily-panel[hidden] { display: none; }
-.daily-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+.daily-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); flex-wrap: wrap; padding-right: 2.5rem; }
+.daily-close { position: absolute; top: var(--space-4); right: var(--space-4); }
 .daily-streak-pill {
   display: inline-flex;
   align-items: center;

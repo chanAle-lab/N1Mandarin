@@ -771,9 +771,9 @@
         <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap;">
           ${levelSelect}
           <span class="daily-streak-pill">🔥 ${sk.count}d streak</span>
-          <button type="button" class="icon-btn" data-daily-close aria-label="Close daily challenge">✕</button>
         </div>
       </div>
+      <button type="button" class="icon-btn daily-close" data-daily-close aria-label="Close daily challenge">✕</button>
       <div style="display:flex;justify-content:space-between;font-size:var(--text-xs);color:var(--color-muted);">
         <span class="mono">Question ${dailyState.pos + 1} / ${qs.length}</span>
         <span class="mono">${right} / ${done} correct</span>
