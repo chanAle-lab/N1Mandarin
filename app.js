@@ -189,10 +189,28 @@
     </summary>`;
   const further = (items) => `<p class="further"><span>Go further</span>${items.filter(Boolean).join("")}</p>`;
 
-  function wordOfDay() {
-    const pool = shuffled(WORDS.filter((w) => w.lv <= 2 && w.group !== "Phrases" && w.syl.length), "wotd");
+  let wotdLevel = "all";
+  function wordOfDay(lv = wotdLevel) {
+    const base = levelWords(lv).filter((w) => w.en && w.group !== "Phrases" && w.syl.length);
+    const fallback = base.length ? base : levelWords(lv).filter((w) => w.en && w.syl.length);
+    const pool = shuffled(fallback.length ? fallback : WORDS.filter((w) => w.syl.length), "wotd-" + lv);
     const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
     return pool[day % pool.length];
+  }
+  function wotdHtml() {
+    const w = wordOfDay();
+    if (!w) return "";
+    const levelSelect = `<select class="daily-level-select" data-wotd-level aria-label="Word of the day HSK level">${DAILY_LEVELS.map(([v, label]) => `<option value="${v}" ${wotdLevel === v ? "selected" : ""}>${label}</option>`).join("")}</select>`;
+    return `
+      <div class="wotd-head">
+        <p class="eyebrow">Word of the day · 每日一词</p>
+        ${levelSelect}
+      </div>
+      <button class="wotd-word" data-say="${esc(w.zh)}" title="Listen"><span class="zh" lang="zh-Hans">${esc(w.zh)}</span>${canSpeak ? ICON_SOUND : ""}</button>
+      <p class="wotd-py lat">${esc(w.py)}</p>
+      <p class="wotd-en">${esc(shortEn(w.en))}</p>
+      <ul class="wotd-split">${w.syl.map((x) => `<li><span class="lat">${esc(x.text)}</span><small>${x.ini ? `<b>${esc(x.ini)}</b> + ` : ""}${esc(finLabel(x.fin))} · tone ${x.tone === 5 ? "neutral" : x.tone}</small></li>`).join("")}</ul>
+      <p class="wotd-meta"><span>${lvLabel(w.lv)}</span><span>${esc(w.pos.split(",")[0])}</span><button class="link" data-split="${esc(w.py)}">Hear each sound</button></p>`;
   }
 
   function phraseCards() {
@@ -370,14 +388,7 @@
             <button class="btn ghost" data-daily-toggle>🔥 Daily Challenge (${(store.streak && store.streak.count) || 0}d)</button>
           </div>
         </div>
-        ${w ? `<aside class="wotd" aria-label="Word of the day">
-          <p class="eyebrow">Word of the day · 每日一词</p>
-          <button class="wotd-word" data-say="${esc(w.zh)}" title="Listen"><span class="zh" lang="zh-Hans">${esc(w.zh)}</span>${canSpeak ? ICON_SOUND : ""}</button>
-          <p class="wotd-py lat">${esc(w.py)}</p>
-          <p class="wotd-en">${esc(shortEn(w.en))}</p>
-          <ul class="wotd-split">${w.syl.map((x) => `<li><span class="lat">${esc(x.text)}</span><small>${x.ini ? `<b>${esc(x.ini)}</b> + ` : ""}${esc(finLabel(x.fin))} · tone ${x.tone === 5 ? "neutral" : x.tone}</small></li>`).join("")}</ul>
-          <p class="wotd-meta"><span>HSK ${w.lv}</span><span>${esc(w.pos.split(",")[0])}</span><button class="link" data-split="${esc(w.py)}">Hear each sound</button></p>
-        </aside>` : ""}
+        ${w ? `<aside class="wotd" data-wotd aria-label="Word of the day">${wotdHtml()}</aside>` : ""}
       </section>
 
       <section class="daily-panel no-print" data-daily-panel ${dailyState.open ? "" : "hidden"}>${dailyState.open ? dailyChallengeHtml() : ""}</section>
@@ -571,8 +582,20 @@
       speechRate = +b.dataset.rate;
       main.querySelectorAll("[data-rate]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.rate === b.dataset.rate));
     }));
-    const split = main.querySelector("[data-split]");
-    if (split) split.addEventListener("click", () => { pyState.q = split.dataset.split; location.hash = "#/pinyin"; });
+    function wireWotd() {
+      const box = main.querySelector("[data-wotd]");
+      if (!box) return;
+      wireSpeak(box);
+      const split = box.querySelector("[data-split]");
+      if (split) split.addEventListener("click", () => { pyState.q = split.dataset.split; location.hash = "#/pinyin"; });
+      const sel = box.querySelector("[data-wotd-level]");
+      if (sel) sel.addEventListener("change", () => {
+        wotdLevel = sel.value;
+        box.innerHTML = wotdHtml();
+        wireWotd();
+      });
+    }
+    wireWotd();
     main.querySelectorAll("[data-topic]").forEach((b) => b.addEventListener("click", () => {
       learnState.topic = b.dataset.topic;
       main.querySelectorAll("[data-topic]").forEach((x) => x.setAttribute("aria-pressed", x === b));
