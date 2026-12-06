@@ -534,6 +534,7 @@
           <a class="tool" href="#/flashcards"><span class="tool-zh zh">卡</span><h3>Flashcards</h3><p>Flip through words by topic, hear each one, and sort them into "know it" and "still learning".</p></a>
           <a class="tool" href="#/papers"><span class="tool-zh zh">纸</span><h3>Worksheets</h3><p>${papers.length} printable papers with answer keys, from pinyin and tones to 把 and result complements.</p></a>
         </div>
+        <div class="progress-box no-print" data-progress-box>${progressBoxHtml()}</div>
         <p class="teacher-note">Teaching a class? Print any worksheet on A4, or use the <a href="#/generate">paper generator</a> to build a new HSK paper with an answer key. See <a href="#/about">For teachers</a>.</p>
       </section>`;
 
@@ -651,6 +652,86 @@
     wireIdioms();
     wireQuiz();
     wireSentenceBuilder();
+    wireProgressBox();
+  }
+
+  function progressBoxHtml() {
+    const now = Date.now();
+    const srsEntries = Object.values(store.srs || {});
+    const dueCount = srsEntries.filter((r) => !r.due || r.due <= now).length;
+    const sk = store.streak || { count: 0, best: 0 };
+    const totalWords = WORDS.length || 1;
+    const totalKnown = known.size;
+    const pct = Math.round((totalKnown / totalWords) * 100);
+    const rows = [1, 2, 3, 4, 5, 6, 7].map((lv) => {
+      const list = WORDS_BY_LEVEL[String(lv)] || [];
+      let k = 0;
+      for (let i = 0; i < list.length; i++) if (known.has(list[i].id)) k++;
+      const p = list.length ? Math.round((k / list.length) * 100) : 0;
+      return `
+        <div class="prog-row">
+          <span class="prog-lbl">${lvLabel(lv)}</span>
+          <div class="prog-track" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${lvLabel(lv)} progress">
+            <div class="prog-fill" style="width:${p}%"></div>
+          </div>
+          <span class="prog-num mono">${k} / ${list.length}</span>
+        </div>`;
+    }).join("");
+    return `
+      <div class="prog-head">
+        <div>
+          <h3>Your Progress &amp; Backup <span class="zh">学习进度</span></h3>
+          <p class="muted small" style="margin:0;">${totalKnown.toLocaleString()} / ${totalWords.toLocaleString()} words known (${pct}%) · ${dueCount} SRS due · 🔥 ${sk.count}d streak (Best: ${sk.best || 0}d)</p>
+        </div>
+        <div class="prog-actions">
+          <button type="button" class="btn small ghost" data-prog-export>⬇ Export JSON</button>
+          <button type="button" class="btn small ghost" data-prog-import-btn>⬆ Import JSON</button>
+          <input type="file" accept=".json,application/json" data-prog-import hidden />
+        </div>
+      </div>
+      <div class="prog-grid">${rows}</div>
+      <p class="muted small" data-prog-msg style="margin:0;" hidden></p>`;
+  }
+
+  function wireProgressBox() {
+    const box = main.querySelector("[data-progress-box]");
+    if (!box) return;
+    const expBtn = box.querySelector("[data-prog-export]");
+    const impBtn = box.querySelector("[data-prog-import-btn]");
+    const impFile = box.querySelector("[data-prog-import]");
+    const msg = box.querySelector("[data-prog-msg]");
+    if (expBtn) expBtn.addEventListener("click", () => {
+      const data = store.exportData ? store.exportData() : { known: [...known], srs: store.srs || {}, learn: store.learn || null, streak: store.streak || {} };
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `n1mandarin-progress-${localDayStr(0)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      if (msg) { msg.textContent = "Exported progress backup."; msg.hidden = false; }
+    });
+    if (impBtn && impFile) {
+      impBtn.addEventListener("click", () => impFile.click());
+      impFile.addEventListener("change", () => {
+        const f = impFile.files && impFile.files[0];
+        if (!f) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result || ""));
+            const ok = store.importData ? store.importData(parsed) : false;
+            if (!ok) throw new Error("Invalid format");
+            renderLearn();
+            const newMsg = main.querySelector("[data-prog-msg]");
+            if (newMsg) { newMsg.textContent = `Restored ${known.size} known words & streak.`; newMsg.hidden = false; }
+          } catch (e) {
+            if (msg) { msg.textContent = "Could not import file — please choose a valid N1Mandarin JSON backup."; msg.hidden = false; }
+          }
+        };
+        reader.readAsText(f);
+      });
+    }
   }
 
   /* ---------- Interactive Mini-Dialogues (Section 01) ---------- */

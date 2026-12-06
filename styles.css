@@ -1385,6 +1385,18 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
   transition: border-color .15s ease;
 }
 .daily-level-select:hover, .daily-level-select:focus-visible { border-color: var(--color-accent); outline: none; }
+
+/* Progress Dashboard & Backup */
+.progress-box { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius); padding: var(--space-5); margin-top: var(--space-6); display: grid; gap: var(--space-4); }
+.prog-head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); flex-wrap: wrap; }
+.prog-head h3 { margin: 0 0 var(--space-1); font-size: var(--text-base); }
+.prog-actions { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+.prog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-2) var(--space-6); }
+.prog-row { display: grid; grid-template-columns: 4.5rem 1fr auto; align-items: center; gap: var(--space-2); font-size: var(--text-xs); }
+.prog-lbl { font-weight: 600; color: var(--color-ink); }
+.prog-track { height: 7px; background: var(--color-line); border-radius: 99px; overflow: hidden; }
+.prog-fill { height: 100%; background: var(--color-answer); border-radius: 99px; transition: width .25s ease; }
+.prog-num { color: var(--color-muted); font-size: 0.72rem; }
 @media (max-width: 560px) {
   .listen-opts { grid-template-columns: 1fr; }
   .dlg-line { grid-template-columns: 1fr; gap: var(--space-2); }
