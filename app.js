@@ -419,7 +419,7 @@
           ${speedRow()}
           <div class="flip-grid" data-flips>${phraseCards()}</div>
           <div class="dlg-box${learnState.dlgPy ? "" : " hide-py"}${learnState.dlgEn ? "" : " hide-en"}" data-dialogues>${dialoguesHtml()}</div>
-          ${further([`<a href="#/flashcards">Flashcards: all 2,000 HSK 1–4 words</a>`, paperLink("greetings"), paperLink("food-drink"), paperLink("directions")])}
+          ${further([`<a href="#/flashcards">Flashcards: all 11,000 HSK 1–9 words</a>`, paperLink("greetings"), paperLink("food-drink"), paperLink("directions")])}
         </div>
       </details>
 
@@ -526,11 +526,11 @@
       <section class="toolkit learn-tools" aria-labelledby="tools">
         <div class="toolkit-head" id="tools">
           <h2>Keep studying <span class="zh">学习工具</span></h2>
-          <p>Built from the New HSK (3.0) lists: 300 Level 1, 200 Level 2, 500 Level 3 and 1,000 Level 4 words.</p>
+          <p>Built from the New HSK (3.0) lists: 11,000 words across Levels 1–9 (300 L1, 200 L2, 500 L3, 1,000 L4, 1,600 L5, 1,800 L6, 5,600 L7–9).</p>
         </div>
         <div class="tools">
           <a class="tool" href="#/pinyin"><span class="tool-zh zh">音</span><h3>Pinyin sounds</h3><p>Split any syllable into initial, final and tone. Hear every sound and find the HSK words that use it.</p></a>
-          <a class="tool" href="#/words"><span class="tool-zh zh">词</span><h3>Word list</h3><p>All 2,000 HSK 1–4 words with pinyin and meaning. Hide columns to test yourself and tick the words you know.</p></a>
+          <a class="tool" href="#/words"><span class="tool-zh zh">词</span><h3>Word list</h3><p>All 11,000 HSK 1–9 words with pinyin and meaning. Hide columns to test yourself and tick the words you know.</p></a>
           <a class="tool" href="#/flashcards"><span class="tool-zh zh">卡</span><h3>Flashcards</h3><p>Flip through words by topic, hear each one, and sort them into "know it" and "still learning".</p></a>
           <a class="tool" href="#/papers"><span class="tool-zh zh">纸</span><h3>Worksheets</h3><p>${papers.length} printable papers with answer keys, from pinyin and tones to 把 and result complements.</p></a>
         </div>
@@ -888,7 +888,7 @@
         <div class="wc-col">${rightSpokes.map(spokeBtn).join("")}</div>
       </div>
       <div class="wc-foot">
-        <button type="button" class="link" data-wc-filter="${esc(wc.root)}">Filter HSK 1–4 table to all ${totalMatches} words with "${esc(wc.root)}" →</button>
+        <button type="button" class="link" data-wc-filter="${esc(wc.root)}">Filter HSK 1–9 table to all ${totalMatches} words with "${esc(wc.root)}" →</button>
       </div>`;
   }
 
@@ -1801,7 +1801,7 @@
     for (const c of zhStr) {
       if (/[\u4e00-\u9fff]/.test(c)) {
         const ec = escRaw(c);
-        out += `<button type="button" class="char-explore-btn" data-explore-char="${ec}" title="Explore HSK 1–4 words with ${ec}">${ec}</button>`;
+        out += `<button type="button" class="char-explore-btn" data-explore-char="${ec}" title="Explore HSK 1–9 words with ${ec}">${ec}</button>`;
       } else {
         out += escRaw(c);
       }
@@ -1814,9 +1814,9 @@
     const matches = WORDS.filter((w) => w.zh.includes(ch))
       .sort((a, b) => a.lv - b.lv || a.zh.length - b.zh.length || a.n - b.n);
     const exact = matches.find((w) => w.zh === ch);
-    const byLv = [1, 2, 3, 4].map((lv) => {
+    const byLv = [1, 2, 3, 4, 5, 6, 7].map((lv) => {
       const c = matches.filter((w) => w.lv === lv).length;
-      return c ? `HSK ${lv}: ${c}` : "";
+      return c ? `${lvLabel(lv)}: ${c}` : "";
     }).filter(Boolean).join(" · ");
     const highlight = (word) => Array.from(word).map((c) => c === ch ? `<mark>${esc(c)}</mark>` : esc(c)).join("");
     return `
@@ -1825,10 +1825,10 @@
           <span class="char-exp-glyph zh" lang="zh-Hans">${esc(ch)}</span>
           <div class="char-exp-info">
             <div class="char-exp-title">
-              ${exact ? `<span class="char-exp-py lat">${esc(exact.py)}</span><span class="char-exp-en">${esc(exact.en)}</span><span class="char-exp-lv">HSK ${exact.lv}</span>` : `<span class="char-exp-en">Character in ${matches.length} HSK 1–4 word${matches.length === 1 ? "" : "s"}</span>`}
+              ${exact ? `<span class="char-exp-py lat">${esc(exact.py)}</span><span class="char-exp-en">${esc(exact.en)}</span><span class="char-exp-lv">${lvLabel(exact.lv)}</span>` : `<span class="char-exp-en">Character in ${matches.length} HSK 1–9 word${matches.length === 1 ? "" : "s"}</span>`}
               ${speakBtn(ch)}
             </div>
-            <p class="char-exp-counts">${matches.length} compound &amp; standalone word${matches.length === 1 ? "" : "s"} across HSK 1–4${byLv ? ` (${byLv})` : ""} · Tap any word to listen</p>
+            <p class="char-exp-counts">${matches.length} compound &amp; standalone word${matches.length === 1 ? "" : "s"} across HSK 1–9${byLv ? ` (${byLv})` : ""} · Tap any word to listen</p>
           </div>
         </div>
         <div class="char-exp-actions">
@@ -1902,7 +1902,7 @@
         <div class="draw-results-col">
           <div class="draw-results-head">
             <h3>Draw to lookup <span class="zh">手写查字</span></h3>
-            <p>Draw a Chinese character on the Tian Zi Ge pad, then tap a matching character below to filter the HSK 1–4 word list.</p>
+            <p>Draw a Chinese character on the Tian Zi Ge pad, then tap a matching character below to filter the HSK 1–9 word list.</p>
           </div>
           <div class="draw-candidates" data-draw-results>
             <p class="muted small">Start drawing a character on the left…</p>
@@ -2930,9 +2930,9 @@
     return w.syl.map((x) => test(x) ? `<mark>${esc(x.text)}</mark>` : esc(x.text)).join("");
   }
   function wordChips(found, test) {
-    if (!found.total) return `<p class="muted">No HSK 1–4 words use this sound.</p>`;
-    return `<ul class="py-words">${found.list.map((w) => `<li><button class="py-word" data-say="${esc(w.zh)}" title="Listen"><span class="zh" lang="zh-Hans">${esc(w.zh)}</span><span class="py">${pyMarked(w, test)}</span><span class="en">${esc(shortEn(w.en))}</span><span class="lv-tag">HSK ${w.lv}</span></button></li>`).join("")}</ul>
-      ${found.total > found.list.length ? `<p class="muted small">Showing ${found.list.length} of ${found.total} HSK 1–4 words with this sound.</p>` : ""}`;
+    if (!found.total) return `<p class="muted">No HSK 1–9 words use this sound.</p>`;
+    return `<ul class="py-words">${found.list.map((w) => `<li><button class="py-word" data-say="${esc(w.zh)}" title="Listen"><span class="zh" lang="zh-Hans">${esc(w.zh)}</span><span class="py">${pyMarked(w, test)}</span><span class="en">${esc(shortEn(w.en))}</span><span class="lv-tag">${lvLabel(w.lv)}</span></button></li>`).join("")}</ul>
+      ${found.total > found.list.length ? `<p class="muted small">Showing ${found.list.length} of ${found.total} HSK 1–9 words with this sound.</p>` : ""}`;
   }
 
   function sampleForInitial(ini) {
@@ -2957,7 +2957,7 @@
     if (!q.trim()) return `<p class="muted">Type some pinyin above.</p>`;
     const flat = q.normalize("NFC").toLowerCase().replace(/[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, "");
     const match = WORDS.find((w) => w.py.normalize("NFC").toLowerCase().replace(/[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, "") === flat);
-    return `${match ? `<p class="py-match">HSK ${match.lv} word: <button class="py-word inline" data-say="${esc(match.zh)}"><span class="zh" lang="zh-Hans">${esc(match.zh)}</span> <span class="en">${esc(shortEn(match.en))}</span> ${ICON_SOUND}</button></p>` : ""}
+    return `${match ? `<p class="py-match">${lvLabel(match.lv)} word: <button class="py-word inline" data-say="${esc(match.zh)}"><span class="zh" lang="zh-Hans">${esc(match.zh)}</span> <span class="en">${esc(shortEn(match.en))}</span> ${ICON_SOUND}</button></p>` : ""}
       <div class="syl-row">${parts.map((x) => {
         if (x.bad) return `<div class="syl bad"><p class="syl-big">${esc(x.bad)}</p><p class="muted small">Not a Mandarin syllable. Check the spelling.</p></div>`;
         const ini = x.ini || x.glide;
@@ -3049,7 +3049,7 @@
       </section>
       <section class="py-section no-print" aria-labelledby="listen-h">
         <h2 id="listen-h" class="py-h2">Listening &amp; Tone Trainer <span class="zh">听辨练习</span></h2>
-        <p class="muted">Train your ear on real HSK 1–4 words: distinguish Mandarin tones and tricky initial/final contrasts.</p>
+        <p class="muted">Train your ear on real HSK 1–9 words: distinguish Mandarin tones and tricky initial/final contrasts.</p>
         <div class="listen-box" data-listen-box></div>
       </section>
       <section class="py-section" aria-labelledby="ini-h">
@@ -3112,11 +3112,12 @@
   }
 
   /* ---------- Listening & Tone-Discrimination Trainer ---------- */
-  const listenState = { mode: "tones", q: null, picked: null, right: 0, total: 0 };
+  const listenState = { mode: "tones", level: "all", q: null, picked: null, right: 0, total: 0 };
   const TONE_NAMES = { 1: "1st (high)", 2: "2nd (rising)", 3: "3rd (dipping)", 4: "4th (falling)" };
 
   function nextListenQuestion() {
-    const valid = WORDS.filter((w) => w.syl && (w.syl.length === 1 || w.syl.length === 2) && w.syl.every((s) => s.tone >= 1 && s.tone <= 4));
+    const pool = levelWords(listenState.level).filter((w) => w.syl && (w.syl.length === 1 || w.syl.length === 2) && w.syl.every((s) => s.tone >= 1 && s.tone <= 4));
+    const valid = pool.length ? pool : WORDS.filter((w) => w.syl && (w.syl.length === 1 || w.syl.length === 2) && w.syl.every((s) => s.tone >= 1 && s.tone <= 4));
     if (listenState.mode === "tones") {
       const w = valid[Math.floor(Math.random() * valid.length)];
       const ans = w.syl.map((s) => s.tone).join(" + ");
@@ -3171,7 +3172,10 @@
             <button type="button" class="chip" data-lmode="tones" aria-pressed="${listenState.mode === "tones"}">Tone patterns</button>
             <button type="button" class="chip" data-lmode="traps" aria-pressed="${listenState.mode === "traps"}">Sound contrasts</button>
           </div>
-          <span class="mono small muted">${listenState.right} / ${listenState.total} correct</span>
+          <div style="display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap;">
+            <select class="daily-level-select" data-llevel aria-label="Ear trainer HSK level">${DAILY_LEVELS.map(([v, label]) => `<option value="${v}" ${listenState.level === v ? "selected" : ""}>${label}</option>`).join("")}</select>
+            <span class="mono small muted">${listenState.right} / ${listenState.total} correct</span>
+          </div>
         </div>
         <div class="listen-play-row">
           <button type="button" class="btn" data-lsay="${esc(q.w.zh)}">${ICON_SOUND} Play audio</button>
@@ -3189,6 +3193,12 @@
         speechRate = +b.dataset.rate;
         box.querySelectorAll("[data-rate]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.rate === b.dataset.rate));
       }));
+      const lSel = box.querySelector("[data-llevel]");
+      if (lSel) lSel.addEventListener("change", () => {
+        listenState.level = lSel.value;
+        nextListenQuestion();
+        render();
+      });
       box.querySelectorAll("[data-lmode]").forEach((b) => b.addEventListener("click", () => {
         listenState.mode = b.dataset.lmode;
         nextListenQuestion();
