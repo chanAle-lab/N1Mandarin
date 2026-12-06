@@ -2587,12 +2587,15 @@
     }
     return `
       <div class="slide-items-grid${slide.items.length === 4 ? " is-2x2" : ""}">
-        ${slide.items.map(([itemZh, itemPy, itemEn]) => `
-          <button type="button" class="slide-item-btn" data-say="${esc(itemZh)}" title="Listen">
+        ${slide.items.map(([itemZh, itemPy, itemEn]) => {
+          const sayText = itemZh.includes(" | ") && /[A-Za-z]/.test(itemZh.split(" | ")[0]) ? itemZh.split(" | ").slice(1).join(" | ") : itemZh;
+          return `
+          <button type="button" class="slide-item-btn" data-say="${esc(sayText)}" title="Listen">
             <span class="slide-item-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
             <span class="slide-py lat">${esc(itemPy)}</span>
             <span class="slide-en">${esc(itemEn)}</span>
-          </button>`).join("")}
+          </button>`;
+        }).join("")}
       </div>`;
   }
 

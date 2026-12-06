@@ -18533,10 +18533,10 @@ window.TEACHER_DECKS = [
         tip: "Remember the golden order: Subject + Time + Place + Action + Object!",
         teacher: "Have students move time words before or after the subject, but always before the verb.",
         items: [
-          ["主语 + 动词 + 宾语｜我喝茶。", "Zhǔyǔ + dòngcí + bīnyǔ | Wǒ hē chá.", "SVO order (no verb conjugation): I drink tea."],
-          ["主语 + 时间 + 动词｜我明天去北京。", "Zhǔyǔ + shíjiān + dòngcí | Wǒ míngtiān qù Běijīng.", "Time sits before the verb: I go to Beijing tomorrow."],
-          ["时间 + 主语 + 动词｜明天我去北京。", "Shíjiān + zhǔyǔ + dòngcí | Míngtiān wǒ qù Běijīng.", "Time can precede the subject for emphasis."],
-          ["主语 + 在 + 地点 + 动词｜我在家工作。", "Zhǔyǔ + zài + dìdiǎn + dòngcí | Wǒ zài jiā gōngzuò.", "Place with 在 goes before the action: I work at home."]
+          ["Subject + Verb + Object | 我喝茶。", "Wǒ hē chá.", "SVO order (no verb conjugation): I drink tea."],
+          ["Subject + Time + Verb | 我明天去北京。", "Wǒ míngtiān qù Běijīng.", "Time sits before the verb: I go to Beijing tomorrow."],
+          ["Time + Subject + Verb | 明天我去北京。", "Míngtiān wǒ qù Běijīng.", "Time can precede the subject for emphasis."],
+          ["Subject + 在 + Place + Verb | 我在家工作。", "Wǒ zài jiā gōngzuò.", "Place with 在 goes before the action: I work at home."]
         ]
       },
       {
@@ -18546,10 +18546,10 @@ window.TEACHER_DECKS = [
         tip: "是 only equates two nouns or noun phrases—never put 是 directly before a simple adjective!",
         teacher: "Point out tone sandhi on 不是: bù changes to 2nd tone bú before shì.",
         items: [
-          ["A + 是 + B｜我是学生。", "A + shì + B | Wǒ shì xuésheng.", "Links two nouns (equative 'to be'): I am a student."],
-          ["A + 不是 + B｜他不是老师。", "A + bú shì + B | Tā bú shì lǎoshī.", "Negates noun identity (bú shì): He is not a teacher."],
-          ["这是 / 那是 + 名词｜这是我的书。", "Zhè shì / Nà shì + míngcí | Zhè shì wǒ de shū.", "Identifies things or people: This is my book."],
-          ["还是 (选择)｜你是医生还是护士？", "háishì | Nǐ shì yīshēng háishì hùshi?", "A-or-B choice question: Are you a doctor or a nurse?"]
+          ["A + 是 + B | 我是学生。", "Wǒ shì xuésheng.", "Links two nouns (equative 'to be'): I am a student."],
+          ["A + 不是 + B | 他不是老师。", "Tā bú shì lǎoshī.", "Negates noun identity (bú shì): He is not a teacher."],
+          ["这是 / 那是 + Noun | 这是我的书。", "Zhè shì wǒ de shū.", "Identifies things or people: This is my book."],
+          ["A + 还是 + B (Choice) | 你是医生还是护士？", "Nǐ shì yīshēng háishì hùshi?", "A-or-B choice question: Are you a doctor or a nurse?"]
         ]
       },
       {
@@ -18559,10 +18559,10 @@ window.TEACHER_DECKS = [
         tip: "In affirmative sentences, 很 often acts as a neutral grammatical bridge—it doesn't always mean 'very'!",
         teacher: "Drill dropping 很 in negatives: 今天很热 -> 今天不热 (avoid 今天不很热).",
         items: [
-          ["主语 + 很 + 形容词｜今天很热。", "Zhǔyǔ + hěn + xíngróngcí | Jīntiān hěn rè.", "Links subject and adjective: Today is hot."],
-          ["不用“是”接形容词｜她很聪明。", "Bú yòng shì jiē xíngróngcí | Tā hěn cōngming.", "Use 很 instead of 是 before adjectives: She is smart."],
-          ["非常 / 真 / 太……了｜这里真安静！", "fēicháng / zhēn / tài...le | Zhèlǐ zhēn ānjìng!", "Stronger degree adverbs replace 很: It's really quiet here!"],
-          ["主语 + 不 + 形容词｜我不累。", "Zhǔyǔ + bù + xíngróngcí | Wǒ bú lèi.", "Drop 很 when negating an adjective: I am not tired."]
+          ["Subject + 很 + Adj | 今天很热。", "Jīntiān hěn rè.", "Links subject and adjective: Today is hot."],
+          ["Subject + 很 + Adj (No 是!) | 她很聪明。", "Tā hěn cōngming.", "Use 很 instead of 是 before adjectives: She is smart."],
+          ["非常 / 真 / 太 + Adj + 了 | 这里真安静！", "Zhèlǐ zhēn ānjìng!", "Stronger degree adverbs replace 很: It's really quiet here!"],
+          ["Subject + 不 + Adj | 我不累。", "Wǒ bú lèi.", "Drop 很 when negating an adjective: I am not tired."]
         ]
       },
       {
@@ -18572,10 +18572,10 @@ window.TEACHER_DECKS = [
         tip: "Location + 有 = 'there is/are'; Item + 在 + Location = 'the item is at...'",
         teacher: "Contrast 桌上有咖啡 (introducing new info) with 咖啡在桌上 (locating known item).",
         items: [
-          ["A + 有 + B｜我有一只猫。", "A + yǒu + B | Wǒ yǒu yì zhī māo.", "Possession: I have a cat. (Negate with 没有, never 不有!)"],
-          ["地点 + 有 + 名词｜桌上有咖啡。", "Dìdiǎn + yǒu + míngcí | Zhuō shàng yǒu kāfēi.", "Existence ('there is'): There is coffee on the table."],
-          ["主语 + 在 + 地点｜咖啡在桌上。", "Zhǔyǔ + zài + dìdiǎn | Kāfēi zài zhuō shàng.", "Location of a specific item: The coffee is on the table."],
-          ["话题 + 评论｜中文，我觉得很有意思。", "Huàtí + pínglùn | Zhōngwén, wǒ juéde hěn yǒuyìsi.", "Topic-comment structure: As for Chinese, I think it's interesting."]
+          ["A + 有 + B | 我有一只猫。", "Wǒ yǒu yì zhī māo.", "Possession: I have a cat. (Negate with 没有, never 不有!)"],
+          ["Place + 有 + Noun | 桌上有咖啡。", "Zhuō shàng yǒu kāfēi.", "Existence ('there is'): There is coffee on the table."],
+          ["Subject + 在 + Place | 咖啡在桌上。", "Kāfēi zài zhuō shàng.", "Location of a specific item: The coffee is on the table."],
+          ["Topic + Comment | 中文，我觉得很有意思。", "Zhōngwén, wǒ juéde hěn yǒuyìsi.", "Topic-comment structure: As for Chinese, I think it's interesting."]
         ]
       },
       {
@@ -18629,10 +18629,10 @@ window.TEACHER_DECKS = [
         tip: "Never combine an A-not-A question (去不去) with 吗 at the end!",
         teacher: "Practice quick A-not-A transformations: 是 -> 是不是, 有 -> 有没有, 喜欢 -> 喜不喜欢.",
         items: [
-          ["陈述句 + 吗？｜你喜欢喝茶吗？", "Chénshùjù + ma? | Nǐ xǐhuan hē chá ma?", "Add 吗 at the end for yes/no: Do you like drinking tea?"],
-          ["名词 + 呢？｜我很好，你呢？", "Míngcí + ne? | Wǒ hěn hǎo, nǐ ne?", "Follow-up 'how about...?': I'm great, and you?"],
-          ["动词 + 不 + 动词｜你去不去学校？", "Dòngcí + bù + dòngcí | Nǐ qù bu qù xuéxiào?", "A-not-A question (no 吗!): Are you going to school or not?"],
-          ["有没有 / 是不是｜你有没有时间？", "yǒu méiyǒu / shì bu shì | Nǐ yǒu méiyǒu shíjiān?", "A-not-A with 有 uses 没; 是不是 asks for confirmation."]
+          ["Statement + 吗？ | 你喜欢喝茶吗？", "Nǐ xǐhuan hē chá ma?", "Add 吗 at the end for yes/no: Do you like drinking tea?"],
+          ["Noun / Pronoun + 呢？ | 我很好，你呢？", "Wǒ hěn hǎo, nǐ ne?", "Follow-up 'how about...?': I'm great, and you?"],
+          ["Verb + 不 + Verb | 你去不去学校？", "Nǐ qù bu qù xuéxiào?", "A-not-A question (no 吗!): Are you going to school or not?"],
+          ["有没有 / 是不是 | 你有没有时间？", "Nǐ yǒu méiyǒu shíjiān?", "A-not-A with 有 uses 没; 是不是 asks for confirmation."]
         ]
       },
       {
@@ -18642,10 +18642,10 @@ window.TEACHER_DECKS = [
         tip: "Replace the missing piece of information with the question word—keep the rest of the word order identical!",
         teacher: "Show side-by-side Q&A pairs: 你吃什么？ -> 我吃面条。 / 他是谁？ -> 他是我的同学。",
         items: [
-          ["谁 / 什么｜他是谁？你吃什么？", "shéi / shénme | Tā shì shéi? Nǐ chī shénme?", "Question word stays in the answer slot: Who is he? What do you eat?"],
-          ["哪儿 / 哪里｜洗手间在哪儿？", "nǎr / nǎlǐ | Xǐshǒujiān zài nǎr?", "Where: keep Subject + 在 + 哪儿 order."],
-          ["什么时候 / 几点｜你什么时候回来？", "shénme shíhou / jǐ diǎn | Nǐ shénme shíhou huílái?", "Time question stays before the verb: When are you coming back?"],
-          ["怎么 / 为什么｜你怎么去？为什么不去？", "zěnme / wèishénme | Nǐ zěnme qù? Wèishénme bú qù?", "How (method) vs. Why (reason), both placed before the verb."]
+          ["谁 / 什么 (In-situ) | 他是谁？你吃什么？", "Tā shì shéi? Nǐ chī shénme?", "Question word stays in the answer slot: Who is he? What do you eat?"],
+          ["Subject + 在 + 哪儿 / 哪里 | 洗手间在哪儿？", "Xǐshǒujiān zài nǎr?", "Where: keep Subject + 在 + 哪儿 order."],
+          ["Subject + 什么时候 / 几点 + Verb | 你什么时候回来？", "Nǐ shénme shíhou huílái?", "Time question stays before the verb: When are you coming back?"],
+          ["怎么 / 为什么 + Verb | 你怎么去？为什么不去？", "Nǐ zěnme qù? Wèishénme bú qù?", "How (method) vs. Why (reason), both placed before the verb."]
         ]
       },
       {
@@ -18655,10 +18655,10 @@ window.TEACHER_DECKS = [
         tip: "Use 不 for habits, willingness, present states, adjectives, and future plans.",
         teacher: "Remind students of tone sandhi: 不 shifts to 2nd tone (bú) before 4th-tone syllables like 对, 是, 去.",
         items: [
-          ["不 + 习惯/意愿/现在｜我不喝咖啡。", "Bù + xíguàn/yìyuàn | Wǒ bù hē kāfēi.", "Negates habits, willingness, or future: I don't drink coffee."],
-          ["不 + 是 / 想 / 能｜我明天不能去。", "Bù + shì / xiǎng / néng | Wǒ míngtiān bù néng qù.", "Modal verbs and 是 always negate with 不."],
-          ["不 + 形容词｜今天不冷。", "Bù + xíngróngcí | Jīntiān bù lěng.", "Negates adjectives: Today isn't cold."],
-          ["“不”的变调｜不对 (búduì) / 不吃 (bùchī)", "Bù de biàndiào | búduì / bùchī", "Tone rule: 不 becomes bú before 4th-tone syllables."]
+          ["Subject + 不 + Verb (Habit / Will) | 我不喝咖啡。", "Wǒ bù hē kāfēi.", "Negates habits, willingness, or future: I don't drink coffee."],
+          ["不 + 是 / 想 / 能 | 我明天不能去。", "Wǒ míngtiān bù néng qù.", "Modal verbs and 是 always negate with 不."],
+          ["Subject + 不 + Adj | 今天不冷。", "Jīntiān bù lěng.", "Negates adjectives: Today isn't cold."],
+          ["不 Tone Change | 不对 / 不吃", "búduì / bùchī", "Tone rule: 不 becomes bú before 4th-tone syllables."]
         ]
       },
       {
@@ -18668,10 +18668,10 @@ window.TEACHER_DECKS = [
         tip: "Never use 没 with 是, adjectives, or future events—and never keep completion 了 after 没!",
         teacher: "Contrast 我昨天不去 (refusal/plan) vs 我昨天没去 (objective fact that it didn't happen).",
         items: [
-          ["没有 + 名词｜我今天没有课。", "Méiyǒu + míngcí | Wǒ jīntiān méiyǒu kè.", "Always negate possession or existence with 没(有), never 不有."],
-          ["没(有) + 过去动作｜我昨天没去上班。", "Méi(yǒu) + guòqù dòngcí | Wǒ zuótiān méi qù shàngbān.", "Negates completed past actions: I didn't go to work yesterday."],
-          ["还没……呢｜他还没吃饭呢。", "Hái méi... ne | Tā hái méi chīfàn ne.", "Not yet: He hasn't eaten yet."],
-          ["没 + 了 (不可同用)｜我没买。(错：我没买了)", "Méi + le (bù tóngyòng) | Wǒ méi mǎi.", "Never combine 没 with completion 了!"]
+          ["没有 + Noun | 我今天没有课。", "Wǒ jīntiān méiyǒu kè.", "Always negate possession or existence with 没(有), never 不有."],
+          ["没(有) + Past Verb | 我昨天没去上班。", "Wǒ zuótiān méi qù shàngbān.", "Negates completed past actions: I didn't go to work yesterday."],
+          ["还没 + Verb + 呢 | 他还没吃饭呢。", "Tā hái méi chīfàn ne.", "Not yet: He hasn't eaten yet."],
+          ["没 + Verb (Never add 了!) | 我没买。", "Wǒ méi mǎi.", "Never combine 没 with completion 了! (Wrong: 我没买了)"]
         ]
       },
       {
@@ -18725,10 +18725,10 @@ window.TEACHER_DECKS = [
         tip: "Verb-了 marks a bounded, completed action—not automatically 'past tense' (it works in future sequences too!).",
         teacher: "Show why 我买了两本书 needs the quantity 两本, or else the sentence sounds unfinished.",
         items: [
-          ["动词 + 了 + 数量宾语｜我买了两本书。", "Dòngcí + le + shùliàng bīnyǔ | Wǒ mǎi le liǎng běn shū.", "Verb + 了 shows completed action (with a quantified or specific object)."],
-          ["V1了……就V2｜我吃了饭就走。", "V1 le... jiù V2 | Wǒ chī le fàn jiù zǒu.", "Sequence (even in the future): Once I finish eating, I'll leave."],
-          ["否定用“没”｜我昨天没买书。", "Fǒudìng yòng méi | Wǒ zuótiān méi mǎi shū.", "Drop 了 when negating past completion with 没."],
-          ["习惯性动作不用“了”｜我每天喝水。", "Xíguàn bù yòng le | Wǒ měitiān hē shuǐ.", "Never use 了 for habitual or repeated actions."]
+          ["Verb + 了 + Quantity + Object | 我买了两本书。", "Wǒ mǎi le liǎng běn shū.", "Verb + 了 shows completed action (with a quantified or specific object)."],
+          ["Verb 1 + 了 + 就 + Verb 2 | 我吃了饭就走。", "Wǒ chī le fàn jiù zǒu.", "Sequence (even in the future): Once I finish eating, I'll leave."],
+          ["Negation: 没 + Verb (No 了) | 我昨天没买书。", "Wǒ zuótiān méi mǎi shū.", "Drop 了 when negating past completion with 没."],
+          ["Habitual Action (No 了) | 我每天喝水。", "Wǒ měitiān hē shuǐ.", "Never use 了 for habitual or repeated actions."]
         ]
       },
       {
@@ -18738,10 +18738,10 @@ window.TEACHER_DECKS = [
         tip: "Sentence-final 了 signals 'new situation now!'—even without a verb.",
         teacher: "Highlight double 了 (学了两年中文了) for actions that started earlier and continue right now.",
         items: [
-          ["新情况｜下雨了！/ 我饿了。", "Xīn qíngkuàng | Xià yǔ le! / Wǒ è le.", "Change of state ('now / it started'): It's raining now! / I'm hungry now."],
-          ["太 + 形容词 + 了｜太好了！", "Tài + xíngróngcí + le | Tài hǎo le!", "Exclamation pattern: That's great!"],
-          ["不 + 动词 + 了｜我不喝了，谢谢。", "Bù + dòngcí + le | Wǒ bù hē le, xièxie.", "No longer doing something: I'm not drinking anymore, thanks."],
-          ["双“了”表持续｜我学了两年中文了。", "Shuāng le | Wǒ xué le liǎng nián Zhōngwén le.", "Double 了 = ongoing duration up to now: I've studied Chinese for 2 years."]
+          ["New State + 了 | 下雨了！/ 我饿了。", "Xià yǔ le! / Wǒ è le.", "Change of state ('now / it started'): It's raining now! / I'm hungry now."],
+          ["太 + Adj + 了 | 太好了！", "Tài hǎo le!", "Exclamation pattern: That's great!"],
+          ["不 + Verb + 了 | 我不喝了，谢谢。", "Wǒ bù hē le, xièxie.", "No longer doing something: I'm not drinking anymore, thanks."],
+          ["Verb + 了 + Duration + 了 | 我学了两年中文了。", "Wǒ xué le liǎng nián Zhōngwén le.", "Double 了 = ongoing duration up to now: I've studied Chinese for 2 years."]
         ]
       },
       {
@@ -18751,10 +18751,10 @@ window.TEACHER_DECKS = [
         tip: "着 describes a continuous static state or background posture, whereas 在/正在 describes active motion.",
         teacher: "Demonstrate physically: 站着 (standing), 拿着 (holding), 笑着说话 (speaking while smiling).",
         items: [
-          ["动词 + 着 (静态持续)｜门开着呢。", "Dòngcí + zhe | Mén kāi zhe ne.", "Ongoing resultant state: The door is standing open."],
-          ["穿着 / 拿着 / 戴着｜他穿着蓝衬衫。", "chuān zhe / ná zhe / dài zhe | Tā chuān zhe lán chènshān.", "Describes posture or attire: He is wearing a blue shirt."],
-          ["V1着 + V2 (伴随)｜她笑着说再见。", "V1 zhe + V2 | Tā xiào zhe shuō zàijiàn.", "Simultaneous manner: She said goodbye while smiling."],
-          ["正在 + 动词 (进行)｜我在看书呢。", "Zhèngzài + dòngcí | Wǒ zài kànshū ne.", "Contrast: 在/正在 = active action; 着 = sustained state."]
+          ["Verb + 着 (Ongoing State) | 门开着呢。", "Mén kāi zhe ne.", "Ongoing resultant state: The door is standing open."],
+          ["穿着 / 拿着 / 戴着 + Object | 他穿着蓝衬衫。", "Tā chuān zhe lán chènshān.", "Describes posture or attire: He is wearing a blue shirt."],
+          ["Verb 1 + 着 + Verb 2 (Simultaneous) | 她笑着说再见。", "Tā xiào zhe shuō zàijiàn.", "Simultaneous manner: She said goodbye while smiling."],
+          ["在 / 正在 + Verb (In Progress) | 我在看书呢。", "Wǒ zài kànshū ne.", "Contrast: 在/正在 = active action; 着 = sustained state."]
         ]
       },
       {
@@ -18764,10 +18764,10 @@ window.TEACHER_DECKS = [
         tip: "Unlike 了, you MUST keep 过 when negating with 没: 我没去过！",
         teacher: "Contrast 他去过北京 (he's been there and is back) vs 他去了北京 (he went there / is there now).",
         items: [
-          ["动词 + 过｜我去过上海。", "Dòngcí + guo | Wǒ qù guo Shànghǎi.", "Life experience ('have ever'): I have been to Shanghai."],
-          ["没(有) + 动词 + 过｜我没吃过北京烤鸭。", "Méi(yǒu) + dòngcí + guo | Wǒ méi chī guo Běijīng kǎoyā.", "Negative experience ('never'): Keep 过 after 没!"],
-          ["动词 + 过 + 吗？｜你看过这部电影吗？", "Dòngcí + guo + ma? | Nǐ kàn guo zhè bù diànyǐng ma?", "Ask about experience: Have you ever seen this movie?"],
-          ["去过 vs 去了｜我去过 vs 他去了", "qù guo vs qù le | Wǒ qù guo vs Tā qù le", "过 stresses life experience; 了 stresses completion/departure."]
+          ["Verb + 过 | 我去过上海。", "Wǒ qù guo Shànghǎi.", "Life experience ('have ever'): I have been to Shanghai."],
+          ["没(有) + Verb + 过 | 我没吃过北京烤鸭。", "Wǒ méi chī guo Běijīng kǎoyā.", "Negative experience ('never'): Keep 过 after 没!"],
+          ["Verb + 过 + Object + 吗？ | 你看过这部电影吗？", "Nǐ kàn guo zhè bù diànyǐng ma?", "Ask about experience: Have you ever seen this movie?"],
+          ["Verb + 过 vs Verb + 了 | 我去过 vs 他去了", "Wǒ qù guo vs Tā qù le", "过 stresses life experience; 了 stresses completion/departure."]
         ]
       },
       {
@@ -18821,10 +18821,10 @@ window.TEACHER_DECKS = [
         tip: "Never put a number or 这/那 directly before a countable noun—always insert a measure word!",
         teacher: "Note tone sandhi on 一: yì before 4th-tone measure words (一张, 一次), yí before 4th-tone ones like 个/件 (一个, 一件).",
         items: [
-          ["数词 + 量词 + 名词｜三个人 / 这本书", "Shùcí + liàngcí + míngcí | sān ge rén / zhè běn shū", "Measure word sits between number/这/那 and noun."],
-          ["个 / 本 / 张｜一个问题 / 两本书 / 一张票", "gè / běn / zhāng | yí ge wèntí / liǎng běn shū / yì zhāng piào", "个 (general), 本 (books), 张 (flat objects: tickets, tables)."],
-          ["杯 / 瓶 / 件｜一杯茶 / 两瓶水 / 一件衣服", "bēi / píng / jiàn | yì bēi chá / liǎng píng shuǐ / yí jiàn yīfu", "杯 (cup), 瓶 (bottle), 件 (clothing, matters)."],
-          ["次 / 遍 (动量词)｜去过一次 / 再读一遍", "cì / biàn | qù guo yí cì / zài dú yí biàn", "Action measure words follow the verb: 次 (times), 遍 (start-to-finish)."]
+          ["Number + Measure + Noun | 三个人 / 这本书", "sān ge rén / zhè běn shū", "Measure word sits between number/这/那 and noun."],
+          ["个 / 本 / 张 + Noun | 一个问题 / 两本书 / 一张票", "yí ge wèntí / liǎng běn shū / yì zhāng piào", "个 (general), 本 (books), 张 (flat objects: tickets, tables)."],
+          ["杯 / 瓶 / 件 + Noun | 一杯茶 / 两瓶水 / 一件衣服", "yì bēi chá / liǎng píng shuǐ / yí jiàn yīfu", "杯 (cup), 瓶 (bottle), 件 (clothing, matters)."],
+          ["Verb + Number + 次 / 遍 (Action Measure) | 去过一次 / 再读一遍", "qù guo yí cì / zài dú yí biàn", "Action measure words follow the verb: 次 (times), 遍 (start-to-finish)."]
         ]
       },
       {
@@ -18834,10 +18834,10 @@ window.TEACHER_DECKS = [
         tip: "Use 两 before measure words (两个人, 两点), and 二 for counting, ordinals (第二), and 12/20!",
         teacher: "Drill grouping by 10,000 (万): 10,000 = 一万, 20,000 = 两万, 35,000 = 三万五千.",
         items: [
-          ["两 + 量词｜两个人 / 两点 / 两百", "Liǎng + liàngcí | liǎng ge rén / liǎng diǎn / liǎng bǎi", "Use 两 before measure words, 点 (o'clock), and 百/千/万."],
-          ["二 (计数/序数)｜第二 / 十二 / 二十", "Èr | dì-èr / shí'èr / èrshí", "Use 二 for counting, ordinals (第), teens (12), and tens (20)."],
-          ["万 (10,000)｜一万 / 三万五千", "wàn | yí wàn / sān wàn wǔ qiān", "Chinese groups by 10,000s (万): 35,000 = 3万5千."],
-          ["几 vs 多少｜几个人？/ 多少钱？", "jǐ vs duōshao | jǐ ge rén? / duōshao qián?", "几 expects under 10 (needs measure word); 多少 for any amount."]
+          ["两 + Measure | 两个人 / 两点 / 两百", "liǎng ge rén / liǎng diǎn / liǎng bǎi", "Use 两 before measure words, 点 (o'clock), and 百/千/万."],
+          ["二 (Counting / Ordinals) | 第二 / 十二 / 二十", "dì-èr / shí'èr / èrshí", "Use 二 for counting, ordinals (第), teens (12), and tens (20)."],
+          ["Number + 万 (10,000s) | 一万 / 三万五千", "yí wàn / sān wàn wǔ qiān", "Chinese groups by 10,000s (万): 35,000 = 3万5千."],
+          ["几 + Measure vs 多少 | 几个人？/ 多少钱？", "jǐ ge rén? / duōshao qián?", "几 expects under 10 (needs measure word); 多少 for any amount."]
         ]
       },
       {
@@ -18847,10 +18847,10 @@ window.TEACHER_DECKS = [
         tip: "Notice 个 is required for durations/months like 两个月 and 下个月, NEVER for 天 or 年!",
         teacher: "Highlight that Sunday is 星期天 or 星期日—never 星期七.",
         items: [
-          ["年 + 月 + 日/号｜2026年12月5号", "Nián + yuè + rì/hào | èr-líng-èr-liù nián shí'èr yuè wǔ hào", "Year (digit-by-digit) -> Month -> Day (号 spoken, 日 written)."],
-          ["星期 + 数字｜星期一 / 星期天(日)", "Xīngqī + shùzì | xīngqī yī / xīngqī tiān", "Mon=一 to Sat=六; Sunday = 星期天 or 星期日."],
-          ["上 / 这 / 下 + 周/个月｜下个月 / 上周三", "shàng / zhè / xià | xià ge yuè / shàng zhōusān", "上 = last, 这 = this, 下 = next (include 个 before 月!)."],
-          ["号 vs 天｜五月五号 vs 玩五天", "hào vs tiān | wǔ yuè wǔ hào vs wán wǔ tiān", "号/日 = calendar date; 天 = number of days (no 个 before 天!)."]
+          ["Year 年 + Month 月 + Day 日/号 | 2026年12月5号", "èr-líng-èr-liù nián shí'èr yuè wǔ hào", "Year (digit-by-digit) -> Month -> Day (号 spoken, 日 written)."],
+          ["星期 + Number | 星期一 / 星期天(日)", "xīngqī yī / xīngqī tiān", "Mon=一 to Sat=六; Sunday = 星期天 or 星期日."],
+          ["上 / 这 / 下 + 周 / 个月 | 下个月 / 上周三", "xià ge yuè / shàng zhōusān", "上 = last, 这 = this, 下 = next (include 个 before 月!)."],
+          ["Date (号) vs Days (天) | 五月五号 vs 玩五天", "wǔ yuè wǔ hào vs wán wǔ tiān", "号/日 = calendar date; 天 = number of days (no 个 before 天!)."]
         ]
       },
       {
@@ -18860,10 +18860,10 @@ window.TEACHER_DECKS = [
         tip: "Point in time goes BEFORE the verb (七点起床); duration goes AFTER the verb (睡八个小时)!",
         teacher: "Practice telling 8:15 (八点一刻), 8:30 (八点半), and 8:55 (差五分九点).",
         items: [
-          ["点 / 分 / 半 / 刻｜三点半 / 八点一刻", "diǎn / fēn / bàn / kè | sān diǎn bàn / bā diǎn yí kè", "点 (o'clock), 分 (minute), 半 (half), 刻 (15 minutes)."],
-          ["差 + 分 + 点｜差五分九点", "Chà + fēn + diǎn | chà wǔ fēn jiǔ diǎn", "Minutes before the hour: 5 minutes to 9 (8:55)."],
-          ["时刻在动词前｜我七点起床。", "Shíkè zài dòngcí qián | Wǒ qī diǎn qǐchuáng.", "Clock time sits BEFORE the verb: I get up at 7."],
-          ["时长在动词后｜我睡了八个小时。", "Shícháng zài dòngcí hòu | Wǒ shuì le bā ge xiǎoshí.", "Duration sits AFTER the verb: I slept for 8 hours."]
+          ["Hour 点 + Minute 分 / 半 / 刻 | 三点半 / 八点一刻", "sān diǎn bàn / bā diǎn yí kè", "点 (o'clock), 分 (minute), 半 (half), 刻 (15 minutes)."],
+          ["差 + Minutes 分 + Hour 点 | 差五分九点", "chà wǔ fēn jiǔ diǎn", "Minutes before the hour: 5 minutes to 9 (8:55)."],
+          ["Subject + Time + Verb | 我七点起床。", "Wǒ qī diǎn qǐchuáng.", "Clock time sits BEFORE the verb: I get up at 7."],
+          ["Subject + Verb + 了 + Duration | 我睡了八个小时。", "Wǒ shuì le bā ge xiǎoshí.", "Duration sits AFTER the verb: I slept for 8 hours."]
         ]
       },
       {
@@ -18917,10 +18917,10 @@ window.TEACHER_DECKS = [
         tip: "Everything before 的 describes the noun after 的—even whole clauses like 我买的菜!",
         teacher: "Point out that 的 can drop with close family/institutions (我妈妈, 我们学校) but stays for clauses.",
         items: [
-          ["名词/代词 + 的 + 名词｜我的手机 / 老师的书", "Míngcí + de + míngcí | wǒ de shǒujī / lǎoshī de shū", "Possession ('s): my phone / the teacher's book."],
-          ["形容词 + 的 + 名词｜漂亮的花 / 很长的路", "Xíngróngcí + de + míngcí | piàoliang de huā / hěn cháng de lù", "Multi-syllable or modified adjectives take 的 before a noun."],
-          ["动词短语 + 的 + 名词｜我买的菜", "Dòngcí duǎnyǔ + de + míngcí | wǒ mǎi de cài", "Relative clauses go BEFORE 的 + noun: the groceries I bought."],
-          ["名词省略（……的）｜红的是我的。", "Míngcí shěnglüè | Hóng de shì wǒ de.", "Replaces an understood noun: The red one is mine."]
+          ["Noun / Pronoun + 的 + Noun | 我的手机 / 老师的书", "wǒ de shǒujī / lǎoshī de shū", "Possession ('s): my phone / the teacher's book."],
+          ["Adj + 的 + Noun | 漂亮的花 / 很长的路", "piàoliang de huā / hěn cháng de lù", "Multi-syllable or modified adjectives take 的 before a noun."],
+          ["Clause + 的 + Noun | 我买的菜", "wǒ mǎi de cài", "Relative clauses go BEFORE 的 + noun: the groceries I bought."],
+          ["Adj / Pronoun + 的 (Omitted Noun) | 红的是我的。", "Hóng de shì wǒ de.", "Replaces an understood noun: The red one is mine."]
         ]
       },
       {
@@ -18930,10 +18930,10 @@ window.TEACHER_DECKS = [
         tip: "地 sits BEFORE a verb (高兴地说 = speak happily); 的 sits BEFORE a noun (高兴的人 = happy person).",
         teacher: "Remind students that true adverbs like 很, 常, 都, 也 never take 地.",
         items: [
-          ["形容词 + 地 + 动词｜他高兴地笑了。", "Xíngróngcí + de + dòngcí | Tā gāoxìng de xiào le.", "Turns an adjective into an adverb BEFORE the verb: He smiled happily."],
-          ["重叠形容词 + 地 + 动词｜慢慢地走 / 认真地听", "Chóngdié + de + dòngcí | mànmàn de zǒu / rènzhēn de tīng", "Describes the manner of an action: walk slowly / listen carefully."],
-          ["地 vs 的｜快乐地生活 vs 快乐的生活", "de (地) vs de (的) | kuàilè de shēnghuó", "地 modifies a verb ('live happily'); 的 modifies a noun ('a happy life')."],
-          ["真副词不用“地”｜他经常早起。", "Fùcí bù yòng de | Tā jīngcháng zǎoqǐ.", "Pure adverbs (很, 常, 都, 已经) never take 地."]
+          ["Adj + 地 + Verb | 他高兴地笑了。", "Tā gāoxìng de xiào le.", "Turns an adjective into an adverb BEFORE the verb: He smiled happily."],
+          ["Reduplicated Adj + 地 + Verb | 慢慢地走 / 认真地听", "mànmàn de zǒu / rènzhēn de tīng", "Describes the manner of an action: walk slowly / listen carefully."],
+          ["地 + Verb vs 的 + Noun | 快乐地生活 vs 快乐的生活", "kuàilè de shēnghuó", "地 modifies a verb ('live happily'); 的 modifies a noun ('a happy life')."],
+          ["Adv + Verb (No 地!) | 他经常早起。", "Tā jīngcháng zǎoqǐ.", "Pure adverbs (很, 常, 都, 已经) never take 地."]
         ]
       },
       {
@@ -18943,10 +18943,10 @@ window.TEACHER_DECKS = [
         tip: "得 ALWAYS follows a verb or adjective—if the verb has an object, repeat the verb (说中文说得很好)!",
         teacher: "Highlight negation: put 不 AFTER 得 (睡得不好), never before the verb.",
         items: [
-          ["动词 + 得 + 形容词｜她说得很好。", "Dòngcí + de + xíngróngcí | Tā shuō de hěn hǎo.", "Evaluates how an action is done (AFTER verb): She speaks very well."],
-          ["带宾语重复动词｜他写汉字写得很快。", "Chóngfù dòngcí | Tā xiě Hànzì xiě de hěn kuài.", "Repeat the verb when an object is present: V + O + V + 得 + Adj."],
-          ["否定：V + 得 + 不 + Adj｜我睡得不好。", "V + de + bù + Adj | Wǒ shuì de bù hǎo.", "Put 不 after 得 to negate quality: I didn't sleep well."],
-          ["V + 得/不 + 结果｜听得懂 / 看不清", "V + de/bu + jiéguǒ | tīngdedǒng / kànbuqīng", "Potential complement: able/unable to achieve result (understand / see clearly)."]
+          ["Verb + 得 + Adj | 她说得很好。", "Tā shuō de hěn hǎo.", "Evaluates how an action is done (AFTER verb): She speaks very well."],
+          ["Verb + Object + Verb + 得 + Adj | 他写汉字写得很快。", "Tā xiě Hànzì xiě de hěn kuài.", "Repeat the verb when an object is present: V + O + V + 得 + Adj."],
+          ["Verb + 得 + 不 + Adj | 我睡得不好。", "Wǒ shuì de bù hǎo.", "Put 不 after 得 to negate quality: I didn't sleep well."],
+          ["Verb + 得 / 不 + Result | 听得懂 / 看不清", "tīngdedǒng / kànbuqīng", "Potential complement: able/unable to achieve result (understand / see clearly)."]
         ]
       },
       {
@@ -18956,10 +18956,10 @@ window.TEACHER_DECKS = [
         tip: "Use 是……的 when everyone knows the past action happened, and you're spotlighting WHEN, WHERE, or HOW!",
         teacher: "Warn students: negate with 不是……的, NEVER 没是……的.",
         items: [
-          ["主语 + 是 + 方式/时间 + V + 的｜我是坐飞机来的。", "Shì... de | Wǒ shì zuò fēijī lái de.", "Focuses on HOW/WHEN/WHERE a known past event happened: I came by plane."],
-          ["强调地点/时间｜我们是在上海认识的。", "Qiángdiào dìdiǎn | Wǒmen shì zài Shànghǎi rènshi de.", "Spotlights the detail right after 是: It was in Shanghai that we met."],
-          ["否定：不是……的｜我不是昨天到的。", "Bú shì... de | Wǒ bú shì zuótiān dào de.", "Negate with 不是 before the focused detail (never 没是!)."],
-          ["宾语位置｜他是去年学的中文。", "Bīnyǔ wèizhi | Tā shì qùnián xué de Zhōngwén.", "Putting 的 before the object is natural in spoken Mandarin."]
+          ["Subject + 是 + Manner / Time + Verb + 的 | 我是坐飞机来的。", "Wǒ shì zuò fēijī lái de.", "Focuses on HOW/WHEN/WHERE a known past event happened: I came by plane."],
+          ["Subject + 是 + Place / Time + Verb + 的 | 我们是在上海认识的。", "Wǒmen shì zài Shànghǎi rènshi de.", "Spotlights the detail right after 是: It was in Shanghai that we met."],
+          ["Negation: 不是 + Detail + Verb + 的 | 我不是昨天到的。", "Wǒ bú shì zuótiān dào de.", "Negate with 不是 before the focused detail (never 没是!)."],
+          ["是 + Detail + Verb + 的 + Object | 他是去年学的中文。", "Tā shì qùnián xué de Zhōngwén.", "Putting 的 before the object is natural in spoken Mandarin."]
         ]
       },
       {
@@ -19013,10 +19013,10 @@ window.TEACHER_DECKS = [
         tip: "Any degree modifier (一点儿, 多了, 三岁) goes AFTER the adjective in a 比 sentence, never before it!",
         teacher: "Correct the classic error: 他比我很高 -> 他比我高 / 他比我高多了.",
         items: [
-          ["A + 比 + B + 形容词｜今天比昨天冷。", "A + bǐ + B + Adj | Jīntiān bǐ zuótiān lěng.", "Basic A > B comparison: Today is colder than yesterday."],
-          ["不可加“很/非常”｜苹果比香蕉贵。", "Bù jiā hěn | Píngguǒ bǐ xiāngjiāo guì.", "Never put 很, 非常, or 真 before the adjective in a 比 sentence!"],
-          ["加程度：一点儿 / 多了｜这件比那件贵多了。", "yìdiǎnr / duō le | Zhè jiàn bǐ nà jiàn guì duō le.", "Add degree AFTER the adjective: a little (一点儿) or much more (多了/得多)."],
-          ["加具体数量｜他比我大三岁。", "Jiā jùtǐ shùliàng | Tā bǐ wǒ dà sān suì.", "Exact difference goes AFTER the adjective: He is 3 years older than me."]
+          ["A + 比 + B + Adj | 今天比昨天冷。", "Jīntiān bǐ zuótiān lěng.", "Basic A > B comparison: Today is colder than yesterday."],
+          ["A + 比 + B + Adj (No 很 / 非常!) | 苹果比香蕉贵。", "Píngguǒ bǐ xiāngjiāo guì.", "Never put 很, 非常, or 真 before the adjective in a 比 sentence!"],
+          ["A + 比 + B + Adj + 一点儿 / 多了 | 这件比那件贵多了。", "Zhè jiàn bǐ nà jiàn guì duō le.", "Add degree AFTER the adjective: a little (一点儿) or much more (多了/得多)."],
+          ["A + 比 + B + Adj + Exact Amount | 他比我大三岁。", "Tā bǐ wǒ dà sān suì.", "Exact difference goes AFTER the adjective: He is 3 years older than me."]
         ]
       },
       {
@@ -19026,10 +19026,10 @@ window.TEACHER_DECKS = [
         tip: "A 没有 B (那么) + Adj = 'A is not as... as B'; A 跟 B 一样 = 'A is the same as B'.",
         teacher: "Contrast 没有 (clearly less than B) with 不比 (not greater than B, possibly equal).",
         items: [
-          ["A + 没有 + B + (那么) + Adj｜今天没有昨天冷。", "A + méiyǒu + B + Adj | Jīntiān méiyǒu zuótiān lěng.", "Not as... as: Today isn't as cold as yesterday."],
-          ["A + 不比 + B + 形容词｜我不比你高。", "A + bù bǐ + B + Adj | Wǒ bù bǐ nǐ gāo.", "Rebuttal ('not more than', maybe equal): I'm not taller than you."],
-          ["A + 跟/和 + B + 一样 (+ Adj)｜我和你一样高。", "A + gēn/hé + B + yíyàng | Wǒ hé nǐ yíyàng gāo.", "Equal comparison ('as... as'): I am as tall as you."],
-          ["A + 跟/和 + B + 不一样｜我的想法跟你不一样。", "A + gēn/hé + B + bù yíyàng | Wǒ de xiǎngfǎ gēn nǐ bù yíyàng.", "Different from: My idea is different from yours."]
+          ["A + 没有 + B + (那么) + Adj | 今天没有昨天冷。", "Jīntiān méiyǒu zuótiān lěng.", "Not as... as: Today isn't as cold as yesterday."],
+          ["A + 不比 + B + Adj | 我不比你高。", "Wǒ bù bǐ nǐ gāo.", "Rebuttal ('not more than', maybe equal): I'm not taller than you."],
+          ["A + 跟 / 和 + B + 一样 (+ Adj) | 我和你一样高。", "Wǒ hé nǐ yíyàng gāo.", "Equal comparison ('as... as'): I am as tall as you."],
+          ["A + 跟 / 和 + B + 不一样 | 我的想法跟你不一样。", "Wǒ de xiǎngfǎ gēn nǐ bù yíyàng.", "Different from: My idea is different from yours."]
         ]
       },
       {
@@ -19039,10 +19039,10 @@ window.TEACHER_DECKS = [
         tip: "Never put 很 with 越来越 (wrong: 很越来越好)! Use 越A越B to link two changing things.",
         teacher: "Drill action comparisons two ways: 她比我早到 vs 她比我到得早.",
         items: [
-          ["A + 比 + B + 早/晚/多 + V｜她比我早到十分钟。", "A + bǐ + B + zǎo/wǎn/duō + V | Tā bǐ wǒ zǎo dào shí fēnzhōng.", "Put 早/晚/多/少 before the verb (or use 得: 比我跑得快)."],
-          ["越来越 + 形容词｜天气越来越暖和了。", "Yuèláiyuè + Adj | Tiānqì yuèláiyuè nuǎnhuo le.", "Increasing over time ('more and more'): It's getting warmer and warmer."],
-          ["越A越B｜中文越学越有意思。", "Yuè A yuè B | Zhōngwén yuè xué yuè yǒuyìsi.", "Correlative ('the more..., the more...'): The more I study Chinese, the more fun it is."],
-          ["更 / 还 + 形容词｜那个好，这个更好！", "Gèng / Hái + Adj | Nàge hǎo, zhège gèng hǎo!", "Even more (implies a baseline): That one is good, this one is even better!"]
+          ["A + 比 + B + 早 / 晚 / 多 + Verb | 她比我早到十分钟。", "Tā bǐ wǒ zǎo dào shí fēnzhōng.", "Put 早/晚/多/少 before the verb (or use 得: 比我跑得快)."],
+          ["越来越 + Adj | 天气越来越暖和了。", "Tiānqì yuèláiyuè nuǎnhuo le.", "Increasing over time ('more and more'): It's getting warmer and warmer."],
+          ["越 + A + 越 + B | 中文越学越有意思。", "Zhōngwén yuè xué yuè yǒuyìsi.", "Correlative ('the more..., the more...'): The more I study Chinese, the more fun it is."],
+          ["更 / 还 + Adj | 那个好，这个更好！", "Nàge hǎo, zhège gèng hǎo!", "Even more (implies a baseline): That one is good, this one is even better!"]
         ]
       },
       {
@@ -19052,10 +19052,10 @@ window.TEACHER_DECKS = [
         tip: "Watch position: 有点儿 goes BEFORE the adjective (有点儿贵); 一点儿 goes AFTER (贵一点儿 / 慢一点儿)!",
         teacher: "Note that 有点儿 usually expresses a slight complaint or undesirable trait.",
         items: [
-          ["最 + 形容词/心理动词｜我最喜欢夏天。", "Zuì + Adj/V | Wǒ zuì xǐhuan xiàtiān.", "Superlative ('most / -est'): I like summer the most."],
-          ["太 + 形容词 + 了｜这双鞋太舒服了！", "Tài + Adj + le | Zhè shuāng xié tài shūfu le!", "Exclamatory or excessive ('so / too'): These shoes are so comfortable!"],
-          ["有点儿 + 形容词｜今天有点儿冷。", "Yǒudiǎnr + Adj | Jīntiān yǒudiǎnr lěng.", "A bit (usually undesirable) BEFORE the adjective: It's a bit cold today."],
-          ["形容词 + 一点儿｜请说慢一点儿。", "Adj + yìdiǎnr | Qǐng shuō màn yìdiǎnr.", "A little bit (requests/comparisons) AFTER the adjective: Please speak a bit slower."]
+          ["最 + Adj / Mental Verb | 我最喜欢夏天。", "Wǒ zuì xǐhuan xiàtiān.", "Superlative ('most / -est'): I like summer the most."],
+          ["太 + Adj + 了 | 这双鞋太舒服了！", "Zhè shuāng xié tài shūfu le!", "Exclamatory or excessive ('so / too'): These shoes are so comfortable!"],
+          ["有点儿 + Adj | 今天有点儿冷。", "Jīntiān yǒudiǎnr lěng.", "A bit (usually undesirable) BEFORE the adjective: It's a bit cold today."],
+          ["Adj + 一点儿 | 请说慢一点儿。", "Qǐng shuō màn yìdiǎnr.", "A little bit (requests/comparisons) AFTER the adjective: Please speak a bit slower."]
         ]
       },
       {
@@ -19109,10 +19109,10 @@ window.TEACHER_DECKS = [
         tip: "Place 来 (toward speaker) or 去 (away from speaker) right after motion verbs like 进, 出, 上, 下, 回, 过.",
         teacher: "Act out 进来 vs 进去 from inside and outside the classroom door.",
         items: [
-          ["V + 来 / 去 — 他刚走进来。", "tā gāng zǒu jìnlái.", "Motion toward/away from speaker: He just walked in (here)."],
-          ["V + 上 / 下 — 请把书拿下来。", "qǐng bǎ shū ná xiàlái.", "Upward/downward motion: Please bring the book down."],
-          ["V + 回 / 过 — 我们快跑过去吧。", "wǒmen kuài pǎo guòqù ba.", "Return/cross over: Let's hurry and run over there."],
-          ["V + 起 — 他站起来发言了。", "tā zhàn qǐlái fāyán le.", "Upward start (only with 来): He stood up to speak."]
+          ["Verb + 来 / 去 | 他刚走进来。", "tā gāng zǒu jìnlái.", "Motion toward/away from speaker: He just walked in (here)."],
+          ["Verb + 上 / 下 | 请把书拿下来。", "qǐng bǎ shū ná xiàlái.", "Upward/downward motion: Please bring the book down."],
+          ["Verb + 回 / 过 | 我们快跑过去吧。", "wǒmen kuài pǎo guòqù ba.", "Return/cross over: Let's hurry and run over there."],
+          ["Verb + 起 | 他站起来发言了。", "tā zhàn qǐlái fāyán le.", "Upward start (only with 来): He stood up to speak."]
         ]
       },
       {
@@ -19122,10 +19122,10 @@ window.TEACHER_DECKS = [
         tip: "If the object is a place, it MUST go before 来/去 (走进教室来). Regular objects can go before or after 来/去.",
         teacher: "Contrast literal 拿出来 with metaphorical 想起来 (remember) and 看上去 (seem).",
         items: [
-          ["V + 出来 — 她拿出一张照片来。", "tā ná chū yì zhāng zhàopiàn lái.", "Outward toward speaker: She took out a photo."],
-          ["V + 进 + Place + 去 — 大家走进礼堂去了。", "dàjiā zǒujìn lǐtáng qù le.", "Motion into a place away from speaker: Everyone walked into the auditorium."],
-          ["V + 起来 (fig.) — 这件事说起来很简单。", "zhè jiàn shì shuō qǐlái hěn jiǎndān.", "Action starts or perspective: Speaking of this matter, it's very simple."],
-          ["V + 下去 (fig.) — 你一定要坚持下去。", "nǐ yídìng yào jiānchí xiàqù.", "Continue an action: You must keep going / persevere."]
+          ["Verb + 出来 | 她拿出一张照片来。", "tā ná chū yì zhāng zhàopiàn lái.", "Outward toward speaker: She took out a photo."],
+          ["Verb + 进 + Place + 去 | 大家走进礼堂去了。", "dàjiā zǒujìn lǐtáng qù le.", "Motion into a place away from speaker: Everyone walked into the auditorium."],
+          ["Verb + 起来 (figurative) | 这件事说起来很简单。", "zhè jiàn shì shuō qǐlái hěn jiǎndān.", "Action starts or perspective: Speaking of this matter, it's very simple."],
+          ["Verb + 下去 (figurative) | 你一定要坚持下去。", "nǐ yídìng yào jiānchí xiàqù.", "Continue an action: You must keep going / persevere."]
         ]
       },
       {
@@ -19135,23 +19135,23 @@ window.TEACHER_DECKS = [
         tip: "Nothing can go between the verb and its resultative complement—了 and 过 always follow the complement.",
         teacher: "Drill the difference between 找 (try to find) and 找到 (successfully find).",
         items: [
-          ["V + 到 / 见 — 我终于找到钥匙了。", "wǒ zhōngyú zhǎodào yàoshi le.", "Achieving target or perception: I finally found the key."],
-          ["V + 完 / 好 — 作业我已经写好了。", "zuòyè wǒ yǐjīng xiěhǎo le.", "Completion or readiness: I have already finished writing the homework."],
-          ["V + 懂 / 清楚 — 你听清楚我的话了吗？", "nǐ tīng qīngchu wǒ de huà le ma?", "Comprehension or clarity: Did you hear my words clearly?"],
-          ["V + 错 / 对 — 不好意思，我打错电话了。", "bù hǎoyìsi, wǒ dǎcuò diànhuà le.", "Incorrect or correct result: Sorry, I dialed the wrong number."]
+          ["Verb + 到 / 见 | 我终于找到钥匙了。", "wǒ zhōngyú zhǎodào yàoshi le.", "Achieving target or perception: I finally found the key."],
+          ["Verb + 完 / 好 | 作业我已经写好了。", "zuòyè wǒ yǐjīng xiěhǎo le.", "Completion or readiness: I have already finished writing the homework."],
+          ["Verb + 懂 / 清楚 | 你听清楚我的话了吗？", "nǐ tīng qīngchu wǒ de huà le ma?", "Comprehension or clarity: Did you hear my words clearly?"],
+          ["Verb + 错 / 对 | 不好意思，我打错电话了。", "bù hǎoyìsi, wǒ dǎcuò diànhuà le.", "Incorrect or correct result: Sorry, I dialed the wrong number."]
         ]
       },
       {
         kind: "vocab",
         title: "Potential & Negation Forms",
         zh: "可能补语与否定",
-        tip: "Insert 得 (can) or 不 (cannot) between V and C: 看得懂 / 看不懂. Use 没(有) to negate past result: 没找到.",
+        tip: "Insert 得 (can) or 不 (cannot) between Verb and Complement: 看得懂 / 看不懂. Use 没(有) to negate past result: 没找到.",
         teacher: "Warn students: 没看懂 (didn't understand it) vs 看不懂 (unable to understand it).",
         items: [
-          ["V + 得/不 + C — 这本书我看不懂。", "zhè běn shū wǒ kàn bu dǒng.", "Ability/inability to achieve result: I can't understand this book."],
-          ["V + 得/不 + 了 (liǎo) — 今晚的工作我做不完，也吃不了。", "jīnwǎn de gōngzuò wǒ zuò bu wán, yě chī bu liǎo.", "Capability/feasibility: I can't finish tonight's work, nor can I eat it all."],
-          ["没(有) + V + C — 昨天太吵，我没睡好。", "zuótiān tài chǎo, wǒ méi shuìhǎo.", "Past unrealized result: Yesterday was too noisy; I didn't sleep well."],
-          ["V + 得/不 + 下来 — 这块石头搬不下来。", "zhè kuài shítou bān bu xiàlái.", "Potential with compound direction: This rock cannot be moved down."]
+          ["Verb + 得/不 + Result | 这本书我看不懂。", "zhè běn shū wǒ kàn bu dǒng.", "Ability/inability to achieve result: I can't understand this book."],
+          ["Verb + 得/不 + 了 (liǎo) | 今晚的工作我做不完，也吃不了。", "jīnwǎn de gōngzuò wǒ zuò bu wán, yě chī bu liǎo.", "Capability/feasibility: I can't finish tonight's work, nor can I eat it all."],
+          ["没(有) + Verb + Result | 昨天太吵，我没睡好。", "zuótiān tài chǎo, wǒ méi shuìhǎo.", "Past unrealized result: Yesterday was too noisy; I didn't sleep well."],
+          ["Verb + 得/不 + 下来 | 这块石头搬不下来。", "zhè kuài shítou bān bu xiàlái.", "Potential with compound direction: This rock cannot be moved down."]
         ]
       },
       {
@@ -19205,10 +19205,10 @@ window.TEACHER_DECKS = [
         tip: "Never use a bare verb after 把! Always add 了, 着, a complement, or another object (把书放在桌上).",
         teacher: "Have students transform SVO sentences like 我喝了茶 into 把 sentences (我把茶喝完了).",
         items: [
-          ["把 + O + V + 了/补语 — 请把灯关上。", "qǐng bǎ dēng guānshàng.", "Disposal with result: Please turn off the light."],
-          ["把 + O + V + 在/到/给 — 我把行李放到房间里了。", "wǒ bǎ xíngli fàngdào fángjiān lǐ le.", "Moving/transferring object: I put the luggage into the room."],
-          ["把 + A + 看作/当成 + B — 他把我当成老朋友了。", "tā bǎ wǒ dàngchéng lǎo péngyou le.", "Regarding A as B: He treats me as an old friend."],
-          ["把 + O + V + 一 + V — 你把桌上的纸整理一下。", "nǐ bǎ zhuōshàng de zhǐ zhěnglǐ yíxià.", "Brief handling of specific object: Tidy up the papers on the desk."]
+          ["把 + Object + Verb + 了/Result | 请把灯关上。", "qǐng bǎ dēng guānshàng.", "Disposal with result: Please turn off the light."],
+          ["把 + Object + Verb + 在/到/给 + Place | 我把行李放到房间里了。", "wǒ bǎ xíngli fàngdào fángjiān lǐ le.", "Moving/transferring object: I put the luggage into the room."],
+          ["把 + A + 看作/当成 + B | 他把我当成老朋友了。", "tā bǎ wǒ dàngchéng lǎo péngyou le.", "Regarding A as B: He treats me as an old friend."],
+          ["把 + Object + Verb + 一下 | 你把桌上的纸整理一下。", "nǐ bǎ zhuōshàng de zhǐ zhěnglǐ yíxià.", "Brief handling of specific object: Tidy up the papers on the desk."]
         ]
       },
       {
@@ -19218,10 +19218,10 @@ window.TEACHER_DECKS = [
         tip: "Negators (不, 没, 别) and modal verbs (想, 要, 可以, 应该) ALWAYS go BEFORE 把, never after!",
         teacher: "Correct the common error *我把作业没做完 -> 我没把作业做完.",
         items: [
-          ["没(有) + 把 + O + V + C — 我还没把那封信寄出去。", "wǒ hái méi bǎ nà fēng xìn jì chūqù.", "Past negation before 把: I haven't mailed that letter out yet."],
-          ["别 + 把 + O + V + C — 千万别把密码忘了。", "qiānwàn bié bǎ mìmǎ wàng le.", "Negative imperative: Be sure not to forget the password."],
-          ["Modal + 把 + O + V + C — 你应该把房间打扫干净。", "nǐ yīnggāi bǎ fángjiān dǎsǎo gānjìng.", "Modal verb before 把: You should clean the room thoroughly."],
-          ["不把 + O + V + 在眼里 — 他根本不把困难放在心上。", "tā gēnběn bù bǎ kùnnan fàng zài xīnshàng.", "Idiomatic refusal/attitude: He doesn't let difficulties bother him at all."]
+          ["没(有) + 把 + Object + Verb + Result | 我还没把那封信寄出去。", "wǒ hái méi bǎ nà fēng xìn jì chūqù.", "Past negation before 把: I haven't mailed that letter out yet."],
+          ["别 + 把 + Object + Verb + Result | 千万别把密码忘了。", "qiānwàn bié bǎ mìmǎ wàng le.", "Negative imperative: Be sure not to forget the password."],
+          ["Modal + 把 + Object + Verb + Result | 你应该把房间打扫干净。", "nǐ yīnggāi bǎ fángjiān dǎsǎo gānjìng.", "Modal verb before 把: You should clean the room thoroughly."],
+          ["不把 + Object + 放在心上/眼里 | 他根本不把困难放在心上。", "tā gēnběn bù bǎ kùnnan fàng zài xīnshàng.", "Idiomatic refusal/attitude: He doesn't let difficulties bother him at all."]
         ]
       },
       {
@@ -19231,10 +19231,10 @@ window.TEACHER_DECKS = [
         tip: "被 can omit the agent (被偷了), while spoken 叫 and 让 MUST name the agent (让弟弟吃了).",
         teacher: "Remind learners that Mandarin uses passive mostly for unfortunate or notable events, not for every English passive.",
         items: [
-          ["S + 被 + (Agent) + V + C — 我的手机被偷走了。", "wǒ de shǒujī bèi tōuzǒu le.", "Formal/neutral passive (agent optional): My phone was stolen."],
-          ["S + 叫/让 + Agent + V + C — 蛋糕让猫吃光了。", "dàngāo ràng māo chīguāng le.", "Colloquial passive (agent required): The cake was eaten up by the cat."],
-          ["S + 被 + Agent + 给 + V + 了 — 钥匙被他给弄丢了。", "yàoshi bèi tā gěi nòngdiū le.", "Emphatic spoken passive: The key got lost by him."],
-          ["没(有) / Modal + 被 — 这件事不能被别人知道。", "zhè jiàn shì bù néng bèi biérén zhīdào.", "Negation/modal before 被: This matter cannot be known by others."]
+          ["Subject + 被 + (Agent) + Verb + Result | 我的手机被偷走了。", "wǒ de shǒujī bèi tōuzǒu le.", "Formal/neutral passive (agent optional): My phone was stolen."],
+          ["Subject + 叫/让 + Agent + Verb + Result | 蛋糕让猫吃光了。", "dàngāo ràng māo chīguāng le.", "Colloquial passive (agent required): The cake was eaten up by the cat."],
+          ["Subject + 被 + Agent + 给 + Verb + 了 | 钥匙被他给弄丢了。", "yàoshi bèi tā gěi nòngdiū le.", "Emphatic spoken passive: The key got lost by him."],
+          ["没(有) / Modal + 被 + (Agent) + Verb | 这件事不能被别人知道。", "zhè jiàn shì bù néng bèi biérén zhīdào.", "Negation/modal before 被: This matter cannot be known by others."]
         ]
       },
       {
@@ -19244,10 +19244,10 @@ window.TEACHER_DECKS = [
         tip: "When an inanimate subject clearly receives the action (信寄出去了), you don't even need 被!",
         teacher: "Practice converting active 把 into passive 被: 弟弟打破了杯子 -> 弟弟把杯子打破了 -> 杯子被弟弟打破了.",
         items: [
-          ["Inanimate S + V + C — 晚饭已经做好了。", "wǎnfàn yǐjīng zuòhǎo le.", "Notional passive (no 被 needed): Dinner is already cooked."],
-          ["受 / 受到 + N — 他的作品受到大家欢迎。", "tā de zuòpǐn shòudào dàjiā huānyíng.", "Positive passive with 受到: His work is welcomed by everyone."],
-          ["由 + Agent + V — 这次会议由王经理主持。", "zhè cì huìyì yóu Wáng jīnglǐ zhǔchí.", "Agent responsibility: This meeting is hosted by Manager Wang."],
-          ["把 ↔ 被 Conversion — 快递员把包裹送到了 -> 包裹被送到了。", "kuàidìyuán bǎ bāoguǒ sòngdào le -> bāoguǒ bèi sòngdào le.", "Shift focus from doer to receiver: The courier delivered the package -> It was delivered."]
+          ["Inanimate Subject + Verb + Result | 晚饭已经做好了。", "wǎnfàn yǐjīng zuòhǎo le.", "Notional passive (no 被 needed): Dinner is already cooked."],
+          ["受 / 受到 + Noun | 他的作品受到大家欢迎。", "tā de zuòpǐn shòudào dàjiā huānyíng.", "Positive passive with 受到: His work is welcomed by everyone."],
+          ["由 + Agent + Verb | 这次会议由王经理主持。", "zhè cì huìyì yóu Wáng jīnglǐ zhǔchí.", "Agent responsibility: This meeting is hosted by Manager Wang."],
+          ["把 ↔ 被 Conversion | 快递员把包裹送到了 -> 包裹被送到了。", "kuàidìyuán bǎ bāoguǒ sòngdào le -> bāoguǒ bèi sòngdào le.", "Shift focus from doer to receiver: The courier delivered the package -> It was delivered."]
         ]
       },
       {
@@ -19299,12 +19299,12 @@ window.TEACHER_DECKS = [
         title: "Location & Direction: 在, 往, 从, 到",
         zh: "处所与方向介词",
         tip: "往/朝/向 face a direction, while 从 marks the starting point and 到 marks the destination.",
-        teacher: "Contrast 在 + Place + V (action location) with V + 在 + Place (result location).",
+        teacher: "Contrast 在 + Place + Verb (action location) with Verb + 在 + Place (result location).",
         items: [
-          ["在 + Place + V — 我们在图书馆复习。", "wǒmen zài túshūguǎn fùxí.", "Action location before verb: We review at the library."],
-          ["从 + A + 到 + B — 从地铁站到公司要十分钟。", "cóng dìtiězhàn dào gōngsī yào shí fēnzhōng.", "Origin to destination: From the subway station to the company takes ten minutes."],
-          ["往 / 朝 + Direction + V — 往前走两百米就到了。", "wǎng qián zǒu liǎngbǎi mǐ jiù dào le.", "Direction of movement: Walk forward 200 meters and you're there."],
-          ["沿着 + Path + V — 沿着这条河一直走。", "yánzhe zhè tiáo hé yìzhí zǒu.", "Following a line/path: Walk straight along this river."]
+          ["在 + Place + Verb | 我们在图书馆复习。", "wǒmen zài túshūguǎn fùxí.", "Action location before verb: We review at the library."],
+          ["从 + Place A + 到 + Place B | 从地铁站到公司要十分钟。", "cóng dìtiězhàn dào gōngsī yào shí fēnzhōng.", "Origin to destination: From the subway station to the company takes ten minutes."],
+          ["往 / 朝 + Direction + Verb | 往前走两百米就到了。", "wǎng qián zǒu liǎngbǎi mǐ jiù dào le.", "Direction of movement: Walk forward 200 meters and you're there."],
+          ["沿着 + Path + Verb | 沿着这条河一直走。", "yánzhe zhè tiáo hé yìzhí zǒu.", "Following a line/path: Walk straight along this river."]
         ]
       },
       {
@@ -19314,10 +19314,10 @@ window.TEACHER_DECKS = [
         tip: "对 expresses attitude toward someone/something; 向 expresses direction of an action like asking or apologizing.",
         teacher: "Contrast 对我很好 (attitude toward me) with 为我着想 (for my sake).",
         items: [
-          ["给 + Person + V — 我给你发了一张地图。", "wǒ gěi nǐ fā le yì zhāng dìtú.", "Recipient/beneficiary: I sent you a map."],
-          ["为 + Someone/Goal + V — 大家都在为比赛做准备。", "dàjiā dōu zài wèi bǐsài zuò zhǔnbèi.", "For the sake of/purpose: Everyone is preparing for the match."],
-          ["对 + Target + Adj/V — 多喝水对身体有好处。", "duō hē shuǐ duì shēntǐ yǒu hǎochu.", "Target of attitude or effect: Drinking more water is good for health."],
-          ["向 + Target + V — 他向老师请教了一个问题。", "tā xiàng lǎoshī qǐngjiào le yí ge wèntí.", "Directed action (ask/learn/apologize): He asked the teacher for advice."]
+          ["给 + Person + Verb | 我给你发了一张地图。", "wǒ gěi nǐ fā le yì zhāng dìtú.", "Recipient/beneficiary: I sent you a map."],
+          ["为 + Person/Goal + Verb | 大家都在为比赛做准备。", "dàjiā dōu zài wèi bǐsài zuò zhǔnbèi.", "For the sake of/purpose: Everyone is preparing for the match."],
+          ["对 + Target + Adj/Verb | 多喝水对身体有好处。", "duō hē shuǐ duì shēntǐ yǒu hǎochu.", "Target of attitude or effect: Drinking more water is good for health."],
+          ["向 + Target + Verb | 他向老师请教了一个问题。", "tā xiàng lǎoshī qǐngjiào le yí ge wèntí.", "Directed action (ask/learn/apologize): He asked the teacher for advice."]
         ]
       },
       {
@@ -19327,10 +19327,10 @@ window.TEACHER_DECKS = [
         tip: "关于 introduces a topic (can be a book title or clause starter); 对于 introduces a target you are commenting on.",
         teacher: "Have students start two sentences about climate change using 关于 and 对于.",
         items: [
-          ["关于 + Topic — 关于这个计划，我还有建议。", "guānyú zhège jìhuà, wǒ hái yǒu jiànyì.", "Concerning a topic: Regarding this plan, I still have suggestions."],
-          ["对于 + Target — 对于年轻人来说，经验很重要。", "duìyú niánqīngrén láishuō, jīngyàn hěn zhòngyào.", "As for/regarding a subject: For young people, experience is very important."],
-          ["根据 + Source — 根据天气预报，明天会下雨。", "gēnjù tiānqì yùbào, míngtiān huì xiàyǔ.", "Based on evidence/source: According to the weather forecast, it will rain tomorrow."],
-          ["按照 + Rule/Order — 请按照要求填写表格。", "qǐng ànzhào yāoqiú tiánxiě biǎogé.", "In accordance with rules/steps: Please fill out the form as required."]
+          ["关于 + Topic | 关于这个计划，我还有建议。", "guānyú zhège jìhuà, wǒ hái yǒu jiànyì.", "Concerning a topic: Regarding this plan, I still have suggestions."],
+          ["对于 + Target | 对于年轻人来说，经验很重要。", "duìyú niánqīngrén láishuō, jīngyàn hěn zhòngyào.", "As for/regarding a subject: For young people, experience is very important."],
+          ["根据 + Source | 根据天气预报，明天会下雨。", "gēnjù tiānqì yùbào, míngtiān huì xiàyǔ.", "Based on evidence/source: According to the weather forecast, it will rain tomorrow."],
+          ["按照 + Rule/Order | 请按照要求填写表格。", "qǐng ànzhào yāoqiú tiánxiě biǎogé.", "In accordance with rules/steps: Please fill out the form as required."]
         ]
       },
       {
@@ -19340,10 +19340,10 @@ window.TEACHER_DECKS = [
         tip: "Remember: a common noun needs a localizer after 在 (在桌子上, not *在桌子). Place names like 北京 don't take 里.",
         teacher: "Practice distinguishing 在...上/里/旁/对面/中间 with classroom objects.",
         items: [
-          ["在 + N + 上/下/里/外 — 钥匙就在包里。", "yàoshi jiù zài bāo lǐ.", "Basic spatial frame: The key is right inside the bag."],
-          ["在 + A + 和 + B + 中间 — 邮局在银行和超市中间。", "yóujú zài yínháng hé chāoshì zhōngjiān.", "Between two landmarks: The post office is between the bank and supermarket."],
-          ["在 + N + 对面 / 旁边 — 咖啡馆就在学校对面。", "kāfēiguǎn jiù zài xuéxiào duìmiàn.", "Opposite/beside: The cafe is right across from the school."],
-          ["Place + 有 + N (Existential) — 墙上挂着一幅画。", "qiáng shàng guàzhe yì fú huà.", "Locative inversion (Place + V着 + O): A painting is hanging on the wall."]
+          ["在 + Noun + 上/下/里/外 | 钥匙就在包里。", "yàoshi jiù zài bāo lǐ.", "Basic spatial frame: The key is right inside the bag."],
+          ["在 + Place A + 和 + Place B + 中间 | 邮局在银行和超市中间。", "yóujú zài yínháng hé chāoshì zhōngjiān.", "Between two landmarks: The post office is between the bank and supermarket."],
+          ["在 + Place + 对面 / 旁边 | 咖啡馆就在学校对面。", "kāfēiguǎn jiù zài xuéxiào duìmiàn.", "Opposite/beside: The cafe is right across from the school."],
+          ["Place + Verb + 着 + Noun (Existential) | 墙上挂着一幅画。", "qiáng shàng guàzhe yì fú huà.", "Locative inversion (Place + Verb着 + Object): A painting is hanging on the wall."]
         ]
       },
       {
@@ -19397,10 +19397,10 @@ window.TEACHER_DECKS = [
         tip: "会 = learned skill or future likelihood; 能 = physical ability or circumstances; 可以 = permission or suitability.",
         teacher: "Test with 'Can you swim?' (会) vs 'My leg hurts so I can't swim today' (不能) vs 'Can I borrow your pen?' (可以).",
         items: [
-          ["会 + V (Skill/Future) — 我会说一点儿中文。", "wǒ huì shuō yìdiǎnr Zhōngwén.", "Acquired skill or likelihood: I can speak a little Chinese."],
-          ["能 + V (Ability/Condition) — 他一分钟能游一百米。", "tā yì fēnzhōng néng yóu yìbǎi mǐ.", "Capability or condition: He can swim 100 meters in one minute."],
-          ["可以 + V (Permission) — 这儿可以拍照吗？", "zhèr kěyǐ pāizhào ma?", "Permission or option: Can I take photos here?"],
-          ["不能 vs 不可以 — 开车的时候不能喝酒。", "kāichē de shíhou bù néng hējiǔ.", "Strong prohibition (不能 is stronger than 不可以): You must not drink while driving."]
+          ["会 + Verb (Skill/Future) | 我会说一点儿中文。", "wǒ huì shuō yìdiǎnr Zhōngwén.", "Acquired skill or likelihood: I can speak a little Chinese."],
+          ["能 + Verb (Ability/Condition) | 他一分钟能游一百米。", "tā yì fēnzhōng néng yóu yìbǎi mǐ.", "Capability or condition: He can swim 100 meters in one minute."],
+          ["可以 + Verb (Permission) | 这儿可以拍照吗？", "zhèr kěyǐ pāizhào ma?", "Permission or option: Can I take photos here?"],
+          ["不能 vs 不可以 | 开车的时候不能喝酒。", "kāichē de shíhou bù néng hējiǔ.", "Strong prohibition (不能 is stronger than 不可以): You must not drink while driving."]
         ]
       },
       {
@@ -19410,23 +19410,23 @@ window.TEACHER_DECKS = [
         tip: "The opposite of 得 (děi, must) or 必须 is 不用 or 不必 (need not), NOT *不得!",
         teacher: "Remind students of the two pronunciations of 得: děi (must) vs de (structural particle).",
         items: [
-          ["想 vs 要 — 我想休息，但是还要加班。", "wǒ xiǎng xiūxi, dànshì hái yào jiābān.", "Wish vs intention/need: I'd like to rest, but I still have to work overtime."],
-          ["应该 / 应当 — 你应该早点儿告诉他。", "nǐ yīnggāi zǎodiǎnr gàosu tā.", "Advice or moral duty: You ought to tell him earlier."],
-          ["必须 / 得 (děi) — 明天八点前我得赶到。", "míngtiān bā diǎn qián wǒ děi gǎndào.", "Strong necessity (spoken 得): I have to get there before 8 tomorrow."],
-          ["不用 / 不必 — 你不用担心，一切都会好的。", "nǐ búyòng dānxīn, yíqiè dōu huì hǎo de.", "Absence of obligation: You don't need to worry; everything will be fine."]
+          ["想 vs 要 | 我想休息，但是还要加班。", "wǒ xiǎng xiūxi, dànshì hái yào jiābān.", "Wish vs intention/need: I'd like to rest, but I still have to work overtime."],
+          ["应该 / 应当 + Verb | 你应该早点儿告诉他。", "nǐ yīnggāi zǎodiǎnr gàosu tā.", "Advice or moral duty: You ought to tell him earlier."],
+          ["必须 / 得 (děi) + Verb | 明天八点前我得赶到。", "míngtiān bā diǎn qián wǒ děi gǎndào.", "Strong necessity (spoken 得): I have to get there before 8 tomorrow."],
+          ["不用 / 不必 + Verb | 你不用担心，一切都会好的。", "nǐ búyòng dānxīn, yíqiè dōu huì hǎo de.", "Absence of obligation: You don't need to worry; everything will be fine."]
         ]
       },
       {
         kind: "vocab",
         title: "Monosyllabic Verb Reduplication",
         zh: "单音节动词重叠",
-        tip: "VV and V一V mean 'do something briefly/casually'; V了V is for a past brief action. Never use 着/过 with VV!",
-        teacher: "Point out that the second syllable in VV is pronounced in a neutral tone (kànkan, xiǎngxiang).",
+        tip: "Verb+Verb and Verb一Verb mean 'do something briefly/casually'; Verb了Verb is for a past brief action. Never use 着/过 with Verb+Verb!",
+        teacher: "Point out that the second syllable in Verb+Verb is pronounced in a neutral tone (kànkan, xiǎngxiang).",
         items: [
-          ["V + V — 进来坐坐，喝杯茶吧。", "jìnlái zuòzuo, hē bēi chá ba.", "Casual brief action: Come in, sit for a bit, and have a cup of tea."],
-          ["V + 一 + V — 让我仔细想一想。", "ràng wǒ zǐxì xiǎng yi xiǎng.", "Tentative/deliberate brief action: Let me think about it for a moment."],
-          ["V + 了 + V — 他看了看表，起身走了。", "tā kàn le kàn biǎo, qǐshēn zǒu le.", "Completed brief action: He glanced at his watch and stood up to leave."],
-          ["V + 一下 — 麻烦你帮我看一下这个句子。", "máfan nǐ bāng wǒ kàn yíxià zhège jùzi.", "Polite softener (works with any action verb): Could you help check this sentence?"]
+          ["Verb + Verb | 进来坐坐，喝杯茶吧。", "jìnlái zuòzuo, hē bēi chá ba.", "Casual brief action: Come in, sit for a bit, and have a cup of tea."],
+          ["Verb + 一 + Verb | 让我仔细想一想。", "ràng wǒ zǐxì xiǎng yi xiǎng.", "Tentative/deliberate brief action: Let me think about it for a moment."],
+          ["Verb + 了 + Verb | 他看了看表，起身走了。", "tā kàn le kàn biǎo, qǐshēn zǒu le.", "Completed brief action: He glanced at his watch and stood up to leave."],
+          ["Verb + 一下 | 麻烦你帮我看一下这个句子。", "máfan nǐ bāng wǒ kàn yíxià zhège jùzi.", "Polite softener (works with any action verb): Could you help check this sentence?"]
         ]
       },
       {
@@ -19436,10 +19436,10 @@ window.TEACHER_DECKS = [
         tip: "Two-syllable verbs repeat as ABAB (讨论讨论), whereas adjectives repeat as AABB (高高兴兴). Separable verbs repeat AAB (散散步)!",
         teacher: "Drill ABAB vs AAB: 休息休息 (ABAB) vs 聊聊天, 游游泳 (AAB).",
         items: [
-          ["ABAB (Disyllabic V) — 周末我想好好休息休息。", "zhōumò wǒ xiǎng hǎohǎo xiūxi xiūxi.", "Casual two-syllable verb: On the weekend I want to get some good rest."],
-          ["ABAB (Mental/Social V) — 我们再商量商量细节吧。", "wǒmen zài shāngliang shāngliang xìjié ba.", "Softened suggestion: Let's discuss the details a bit more."],
-          ["AAB (Separable V-O) — 吃完饭去公园散散步吧。", "chīwán fàn qù gōngyuán sànsanbù ba.", "Only the first syllable (verb) repeats: Let's take a walk in the park after dinner."],
-          ["V + 不 + V? — 你要不要先尝尝这个菜？", "nǐ yào bu yào xiān chángchang zhège cài?", "Modal + reduplicated verb: Do you want to try a bite of this dish first?"]
+          ["ABAB (2-syllable Verb) | 周末我想好好休息休息。", "zhōumò wǒ xiǎng hǎohǎo xiūxi xiūxi.", "Casual two-syllable verb: On the weekend I want to get some good rest."],
+          ["ABAB (Mental/Social Verb) | 我们再商量商量细节吧。", "wǒmen zài shāngliang shāngliang xìjié ba.", "Softened suggestion: Let's discuss the details a bit more."],
+          ["AAB (Separable Verb-Object) | 吃完饭去公园散散步吧。", "chīwán fàn qù gōngyuán sànsanbù ba.", "Only the first syllable (verb) repeats: Let's take a walk in the park after dinner."],
+          ["Modal + Verb + Verb | 你要不要先尝尝这个菜？", "nǐ yào bu yào xiān chángchang zhège cài?", "Modal + reduplicated verb: Do you want to try a bite of this dish first?"]
         ]
       },
       {
@@ -19493,10 +19493,10 @@ window.TEACHER_DECKS = [
         tip: "Unlike English, Mandarin uses BOTH 虽然 and 但是/可是 together, and puts 尽管/即使 before hypothetical or real concessions.",
         teacher: "Contrast 即使...也 (even if, hypothetical) with 虽然...但是 (although, factual).",
         items: [
-          ["虽然...但是... — 虽然天气冷，但是太阳很暖和。", "suīrán tiānqì lěng, dànshì tàiyáng hěn nuǎnhuo.", "Factual contrast (although... yet): Although it's cold, the sun is warm."],
-          ["尽管...还是... — 尽管很难，他还是坚持做完了。", "jǐnguǎn hěn nán, tā háishi jiānchí zuòwán le.", "Stronger concession (even though... still): Even though it was hard, he still persisted and finished."],
-          ["即使...也... — 即使下雨，比赛也会照常举行。", "jíshǐ xiàyǔ, bǐsài yě huì zhàocháng jǔxíng.", "Hypothetical concession (even if... still): Even if it rains, the match will still be held as usual."],
-          ["不仅...而且... — 这家店不仅便宜，而且味道好。", "bùjǐn piányi, érqiě wèidào hǎo.", "Progressive addition (not only... but also): This shop is not only cheap, but also delicious."]
+          ["虽然 + Clause A，但是 + Clause B | 虽然天气冷，但是太阳很暖和。", "suīrán tiānqì lěng, dànshì tàiyáng hěn nuǎnhuo.", "Factual contrast (although... yet): Although it's cold, the sun is warm."],
+          ["尽管 + Clause A，还是 + Clause B | 尽管很难，他还是坚持做完了。", "jǐnguǎn hěn nán, tā háishi jiānchí zuòwán le.", "Stronger concession (even though... still): Even though it was hard, he still persisted and finished."],
+          ["即使 + Clause A，也 + Clause B | 即使下雨，比赛也会照常举行。", "jíshǐ xiàyǔ, bǐsài yě huì zhàocháng jǔxíng.", "Hypothetical concession (even if... still): Even if it rains, the match will still be held as usual."],
+          ["不仅 + Clause A，而且 + Clause B | 这家店不仅便宜，而且味道好。", "bùjǐn piányi, érqiě wèidào hǎo.", "Progressive addition (not only... but also): This shop is not only cheap, but also delicious."]
         ]
       },
       {
@@ -19506,10 +19506,10 @@ window.TEACHER_DECKS = [
         tip: "只要...就... = sufficient condition ('as long as'); 只有...才... = necessary condition ('only if').",
         teacher: "Emphasize that 无论/不管 MUST be followed by a question word or A不A choice, plus 都/也 in the second clause.",
         items: [
-          ["只要...就... — 只要每天练习，口语就会进步。", "zhǐyào měitiān liànxí, kǒuyǔ jiù huì jìnbù.", "Sufficient condition (as long as): As long as you practice daily, your speaking will improve."],
-          ["只有...才... — 只有提前预约，才能进去参观。", "zhǐyǒu tíqián yùyuē, cái néng jìnqù cānguān.", "Necessary condition (only if): Only if you book in advance can you enter to visit."],
-          ["除非...否则/才... — 除非下暴雨，否则活动不取消。", "chúfēi xià bàoyǔ, fǒuzé huódòng bù qǔxiāo.", "Exception/sole condition (unless): Unless it pours, the event won't be canceled."],
-          ["无论/不管...都... — 不管结果如何，我都支持你。", "bùguǎn jiéguǒ rúhé, wǒ dōu zhīchí nǐ.", "Unconditional (no matter...): No matter what the result is, I support you."]
+          ["只要 + Clause A，就 + Clause B | 只要每天练习，口语就会进步。", "zhǐyào měitiān liànxí, kǒuyǔ jiù huì jìnbù.", "Sufficient condition (as long as): As long as you practice daily, your speaking will improve."],
+          ["只有 + Clause A，才 + Clause B | 只有提前预约，才能进去参观。", "zhǐyǒu tíqián yùyuē, cái néng jìnqù cānguān.", "Necessary condition (only if): Only if you book in advance can you enter to visit."],
+          ["除非 + Clause A，否则/才 + Clause B | 除非下暴雨，否则活动不取消。", "chúfēi xià bàoyǔ, fǒuzé huódòng bù qǔxiāo.", "Exception/sole condition (unless): Unless it pours, the event won't be canceled."],
+          ["无论/不管 + Clause A，都 + Clause B | 不管结果如何，我都支持你。", "bùguǎn jiéguǒ rúhé, wǒ dōu zhīchí nǐ.", "Unconditional (no matter...): No matter what the result is, I support you."]
         ]
       },
       {
@@ -19519,10 +19519,10 @@ window.TEACHER_DECKS = [
         tip: "既然 introduces a known premise ('since/now that'), unlike 因为 which explains a new cause.",
         teacher: "Drill 与其...不如... ('rather than A, better B') with everyday lifestyle choices.",
         items: [
-          ["既然...就... — 既然你来了，就多坐一会儿吧。", "jìrán nǐ lái le, jiù duō zuò yíhuìr ba.", "Known premise (since/now that): Since you're already here, stay a bit longer."],
-          ["之所以...是因为... — 他之所以成功，是因为从不放弃。", "tā zhīsuǒyǐ chénggōng, shì yīnwèi cóngbú fàngqì.", "Effect-then-cause emphasis: The reason he succeeded is because he never gave up."],
-          ["与其...不如... — 与其抱怨，不如马上行动。", "yǔqí bàoyuàn, bùrú mǎshàng xíngdòng.", "Preference (rather than A, better B): Rather than complaining, it's better to act right away."],
-          ["宁可...也不... — 他宁可自己辛苦，也不愿麻烦别人。", "tā nìngkě zìjǐ xīnkǔ, yě búyuàn máfan biérén.", "Firm choice (would rather... than): He'd rather work hard himself than trouble others."]
+          ["既然 + Clause A，就 + Clause B | 既然你来了，就多坐一会儿吧。", "jìrán nǐ lái le, jiù duō zuò yíhuìr ba.", "Known premise (since/now that): Since you're already here, stay a bit longer."],
+          ["之所以 + Effect，是因为 + Cause | 他之所以成功，是因为从不放弃。", "tā zhīsuǒyǐ chénggōng, shì yīnwèi cóngbú fàngqì.", "Effect-then-cause emphasis: The reason he succeeded is because he never gave up."],
+          ["与其 + Option A，不如 + Option B | 与其抱怨，不如马上行动。", "yǔqí bàoyuàn, bùrú mǎshàng xíngdòng.", "Preference (rather than A, better B): Rather than complaining, it's better to act right away."],
+          ["宁可 + Option A，也不 + Option B | 他宁可自己辛苦，也不愿麻烦别人。", "tā nìngkě zìjǐ xīnkǔ, yě búyuàn máfan biérén.", "Firm choice (would rather... than): He'd rather work hard himself than trouble others."]
         ]
       },
       {
@@ -19532,10 +19532,10 @@ window.TEACHER_DECKS = [
         tip: "一边...一边... works for simultaneous actions; 一方面...另一方面... works for two aspects of one situation.",
         teacher: "Warn students against using 一边...一边... for states; use 又...又... for adjectives instead.",
         items: [
-          ["一边...一边... — 她喜欢一边喝咖啡一边看书。", "tā xǐhuan yìbiān hē kāfēi yìbiān kànshū.", "Simultaneous actions: She likes reading while drinking coffee."],
-          ["一方面...另一方面... — 搬家一方面省钱，另一方面离公司近。", "bānjiā yìfāngmiàn shěngqián, lìngyìfāngmiàn lí gōngsī jìn.", "Two parallel aspects: Moving saves money on one hand, and is close to work on the other."],
-          ["一...就... — 他一回到家就开始做饭。", "tā yì huídào jiā jiù kāishǐ zuòfàn.", "Immediate sequence (as soon as): As soon as he got home, he started cooking."],
-          ["既...又... — 这套房子既宽敞又安静。", "zhè tào fángzi jì kuānchang yòu ānjìng.", "Two coexisting qualities: This apartment is both spacious and quiet."]
+          ["一边 + Action A + 一边 + Action B | 她喜欢一边喝咖啡一边看书。", "tā xǐhuan yìbiān hē kāfēi yìbiān kànshū.", "Simultaneous actions: She likes reading while drinking coffee."],
+          ["一方面 + Aspect A，另一方面 + Aspect B | 搬家一方面省钱，另一方面离公司近。", "bānjiā yìfāngmiàn shěngqián, lìngyìfāngmiàn lí gōngsī jìn.", "Two parallel aspects: Moving saves money on one hand, and is close to work on the other."],
+          ["一 + Action A + 就 + Action B | 他一回到家就开始做饭。", "tā yì huídào jiā jiù kāishǐ zuòfàn.", "Immediate sequence (as soon as): As soon as he got home, he started cooking."],
+          ["既 + Quality A + 又 + Quality B | 这套房子既宽敞又安静。", "zhè tào fángzi jì kuānchang yòu ānjìng.", "Two coexisting qualities: This apartment is both spacious and quiet."]
         ]
       },
       {
@@ -19589,10 +19589,10 @@ window.TEACHER_DECKS = [
         tip: "Many formal words replace two-syllable spoken ones: 以 (using/in order to), 于 (at/in/than), 并 (and/actually).",
         teacher: "Show how 将 replaces 把 and 于 replaces 在 in formal notices and news reports.",
         items: [
-          ["将 + O + V (Formal 把) — 我校将于下周举办讲座。", "wǒ xiào jiāng yú xià zhōu jǔbàn jiǎngzuò.", "Formal future/disposal: Our school will hold a lecture next week."],
-          ["以 + Means / Purpose — 他以实际行动证明了自己。", "tā yǐ shíjì xíngdòng zhèngmíng le zìjǐ.", "By means of / in order to: He proved himself through concrete actions."],
-          ["加以 + V — 这个问题必须加以重视。", "zhège wèntí bìxū jiāyǐ zhòngshì.", "Apply action to formal noun-verb: This issue must be given serious attention."],
-          ["予以 + V — 警方对违法行为予以严厉打击。", "jǐngfāng duì wéifǎ xíngwéi yǔyǐ yánlì dǎjī.", "Administer/grant formal action: Police cracked down strictly on illegal acts."]
+          ["将 + Object + Verb (Formal 把) | 我校将于下周举办讲座。", "wǒ xiào jiāng yú xià zhōu jǔbàn jiǎngzuò.", "Formal future/disposal: Our school will hold a lecture next week."],
+          ["以 + Means / Purpose + Verb | 他以实际行动证明了自己。", "tā yǐ shíjì xíngdòng zhèngmíng le zìjǐ.", "By means of / in order to: He proved himself through concrete actions."],
+          ["加以 + Verb | 这个问题必须加以重视。", "zhège wèntí bìxū jiāyǐ zhòngshì.", "Apply action to formal noun-verb: This issue must be given serious attention."],
+          ["予以 + Verb | 警方对违法行为予以严厉打击。", "jǐngfāng duì wéifǎ xíngwéi yǔyǐ yánlì dǎjī.", "Administer/grant formal action: Police cracked down strictly on illegal acts."]
         ]
       },
       {
@@ -19602,23 +19602,23 @@ window.TEACHER_DECKS = [
         tip: "难道...吗？ and 何必...呢？ express strong rhetorical force—no literal answer is expected!",
         teacher: "Have students practice shifting tone from genuine inquiry to rhetorical disbelief.",
         items: [
-          ["难道...吗？ — 难道你忘了吗？", "nándào nǐ wàng le ma?", "Rhetorical surprise (could it be that...?): Don't tell me you forgot?"],
-          ["何必...呢？ — 事情已经过去，何必再提呢？", "shìqing yǐjīng guòqù, hébì zài tí ne?", "Why bother (no need): It's already in the past; why bring it up again?"],
-          ["非...不可 — 今天的任务非完成不可。", "jīntiān de rènwu fēi wánchéng bùkě.", "Double-negative necessity (must): Today's task simply must be completed."],
-          ["连...都/也... — 连小孩子都懂这个道理。", "lián xiǎoháizi dōu dǒng zhège dàolǐ.", "Extreme example emphasis (even): Even a child understands this principle."]
+          ["难道 + Clause + 吗？ | 难道你忘了吗？", "nándào nǐ wàng le ma?", "Rhetorical surprise (could it be that...?): Don't tell me you forgot?"],
+          ["何必 + Clause + 呢？ | 事情已经过去，何必再提呢？", "shìqing yǐjīng guòqù, hébì zài tí ne?", "Why bother (no need): It's already in the past; why bring it up again?"],
+          ["非 + Verb + 不可 | 今天的任务非完成不可。", "jīntiān de rènwu fēi wánchéng bùkě.", "Double-negative necessity (must): Today's task simply must be completed."],
+          ["连 + Noun + 都/也 + Verb | 连小孩子都懂这个道理。", "lián xiǎoháizi dōu dǒng zhège dàolǐ.", "Extreme example emphasis (even): Even a child understands this principle."]
         ]
       },
       {
         kind: "vocab",
         title: "Classical Frames in Modern Prose",
         zh: "现代汉语中的文言句式",
-        tip: "之 functions like 的 or 它; 所 + V turns a verb into 'that which is V-ed' (所说的话, 所需要的).",
+        tip: "之 functions like 的 or 它; 所 + Verb turns a verb into 'that which is Verb-ed' (所说的话, 所需要的).",
         teacher: "Point out common pairings: 除此之外 (besides this), 由此可见 (from this we can see).",
         items: [
-          ["所 + V + (的) + N — 我完全理解你所担心的事情。", "wǒ wánquán lǐjiě nǐ suǒ dānxīn de shìqing.", "Nominalizer (that which): I fully understand what you are worried about."],
-          ["V + 之 + 极 / 甚 — 听到这个消息，大家惊喜之极。", "tīngdào zhège xiāoxi, dàjiā jīngxǐ zhī jí.", "Degree emphasis (extremely): Hearing the news, everyone was overjoyed."],
-          ["无...不... — 在场的人无不深受感动。", "zàichǎng de rén wú bù shēnshòu gǎndòng.", "Universal double negative (none not): Everyone present was deeply moved."],
-          ["由此可见 — 由此可见，沟通十分关键。", "yóucǐ kějiàn, gōutōng shífēn guānjiàn.", "Logical conclusion (thus it can be seen): From this, it's clear communication is crucial."]
+          ["所 + Verb + (的) + Noun | 我完全理解你所担心的事情。", "wǒ wánquán lǐjiě nǐ suǒ dānxīn de shìqing.", "Nominalizer (that which): I fully understand what you are worried about."],
+          ["Adj/Verb + 之 + 极 / 甚 | 听到这个消息，大家惊喜之极。", "tīngdào zhège xiāoxi, dàjiā jīngxǐ zhī jí.", "Degree emphasis (extremely): Hearing the news, everyone was overjoyed."],
+          ["无 + Noun + 不 + Verb | 在场的人无不深受感动。", "zàichǎng de rén wú bù shēnshòu gǎndòng.", "Universal double negative (none not): Everyone present was deeply moved."],
+          ["由此可见 + Clause | 由此可见，沟通十分关键。", "yóucǐ kějiàn, gōutōng shífēn guānjiàn.", "Logical conclusion (thus it can be seen): From this, it's clear communication is crucial."]
         ]
       },
       {
@@ -19628,10 +19628,10 @@ window.TEACHER_DECKS = [
         tip: "Use 鉴于 ('in view of'), 不仅如此 ('not only that'), and 综上所述 ('to sum up') to give speeches a crisp structure.",
         teacher: "Challenge students to summarize a current news topic in 3 sentences using at least two of these frames.",
         items: [
-          ["鉴于 + Situation — 鉴于目前形势，我们决定推迟会议。", "jiànyú mùqián xíngshì, wǒmen juédìng tuīchí huìyì.", "In view of / given: Given the current situation, we decided to postpone the meeting."],
-          ["换言之 — 换言之，质量比速度更重要。", "huànyánzhī, zhìliàng bǐ sùdù gèng zhòngyào.", "In other words: In other words, quality matters more than speed."],
-          ["不可否认 — 不可否认，科技改变了生活方式。", "bùkě fǒurèn, kējì gǎibiàn le shēnghuó fāngshì.", "Undeniably: It cannot be denied that tech has changed lifestyles."],
-          ["综上所述 — 综上所述，该方案切实可行。", "zōngshàng suǒshù, gāi fāng'àn qièshí kěxíng.", "To summarize the above: In summary, this proposal is practical and feasible."]
+          ["鉴于 + Situation | 鉴于目前形势，我们决定推迟会议。", "jiànyú mùqián xíngshì, wǒmen juédìng tuīchí huìyì.", "In view of / given: Given the current situation, we decided to postpone the meeting."],
+          ["换言之 + Clause | 换言之，质量比速度更重要。", "huànyánzhī, zhìliàng bǐ sùdù gèng zhòngyào.", "In other words: In other words, quality matters more than speed."],
+          ["不可否认 + Clause | 不可否认，科技改变了生活方式。", "bùkě fǒurèn, kējì gǎibiàn le shēnghuó fāngshì.", "Undeniably: It cannot be denied that tech has changed lifestyles."],
+          ["综上所述 + Clause | 综上所述，该方案切实可行。", "zōngshàng suǒshù, gāi fāng'àn qièshí kěxíng.", "To summarize the above: In summary, this proposal is practical and feasible."]
         ]
       },
       {
