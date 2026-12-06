@@ -699,30 +699,33 @@
   }
 
   /* ---------- Daily 10-Question Challenge & Streak ---------- */
-  const dailyState = { open: false, qs: null, pos: 0, answers: {}, date: "" };
+  const DAILY_LEVELS = [["all", "All (HSK 1–9)"], ["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["6", "HSK 6"], ["7", "HSK 7–9"]];
+  const dailyLevelLabel = (lv = dailyState.level) => (DAILY_LEVELS.find((x) => x[0] === lv) || DAILY_LEVELS[0])[1];
+  const dailyState = { open: false, qs: null, pos: 0, answers: {}, date: "", level: "all", builtLevel: "" };
   function localDayStr(offsetDays = 0) {
     const d = new Date(Date.now() + offsetDays * 86400000);
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   }
   function buildDailyQuestions() {
     const today = localDayStr(0);
-    if (dailyState.qs && dailyState.date === today) return dailyState.qs;
+    if (dailyState.qs && dailyState.date === today && dailyState.builtLevel === dailyState.level) return dailyState.qs;
     // Prefer words with English meanings not yet marked known
-    const withEn = WORDS.filter((w) => w.en);
+    const withEn = levelWords(dailyState.level).filter((w) => w.en);
     const unlearned = withEn.filter((w) => !known.has(w.id));
     const pool = unlearned.length >= 20 ? unlearned : withEn;
-    const picked = shuffled(pool, "daily-" + today).slice(0, 10);
+    const seedKey = `${today}-${dailyState.level}`;
+    const picked = shuffled(pool, "daily-" + seedKey).slice(0, 10);
     const qs = picked.map((w, idx) => {
       const mode = idx % 3; // 0: zh -> en, 1: en -> zh, 2: py -> zh
-      const distractors = shuffled(withEn.filter((x) => x.id !== w.id && x.group === w.group), `d-${today}-${idx}`).slice(0, 3);
+      const distractors = shuffled(withEn.filter((x) => x.id !== w.id && x.group === w.group), `d-${seedKey}-${idx}`).slice(0, 3);
       while (distractors.length < 3) distractors.push(withEn[(idx * 17 + distractors.length) % withEn.length]);
-      const opts = shuffled([w, ...distractors], `o-${today}-${idx}`);
+      const opts = shuffled([w, ...distractors], `o-${seedKey}-${idx}`);
       const ok = opts.indexOf(w);
       if (mode === 0) return { prompt: w.zh, sub: `HSK ${w.lv} · ${w.py}`, zhAudio: w.zh, opts: opts.map((x) => shortEn(x.en)), ok, ansText: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
       if (mode === 1) return { prompt: `Which Chinese word means "${shortEn(w.en)}"?`, sub: `HSK ${w.lv}`, zhAudio: w.zh, opts: opts.map((x) => x.zh), ok, ansText: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
       return { prompt: `Which word is pronounced "${w.py}"?`, sub: `HSK ${w.lv}`, zhAudio: w.zh, opts: opts.map((x) => x.zh), ok, ansText: `${w.zh} (${w.py}) — ${shortEn(w.en)}` };
     });
-    dailyState.qs = qs; dailyState.date = today; dailyState.pos = 0; dailyState.answers = {};
+    dailyState.qs = qs; dailyState.date = today; dailyState.builtLevel = dailyState.level; dailyState.pos = 0; dailyState.answers = {};
     return qs;
   }
   function recordDailyCompletion() {
@@ -742,6 +745,7 @@
     const sk = store.streak || { count: 0, best: 0, lastDate: "" };
     const done = Object.keys(dailyState.answers).length;
     const right = qs.filter((q, i) => dailyState.answers[i] === q.ok).length;
+    const levelChips = `<div class="chip-row" role="group" aria-label="Daily challenge HSK level" style="margin:0;">${DAILY_LEVELS.map(([v, label]) => `<button type="button" class="chip" data-daily-level="${v}" aria-pressed="${dailyState.level === v}">${label}</button>`).join("")}</div>`;
     if (dailyState.pos >= qs.length) {
       recordDailyCompletion();
       return `
@@ -749,7 +753,8 @@
           <h3>Daily Challenge Complete! <span class="zh">今日挑战完成</span></h3>
           <span class="daily-streak-pill">🔥 ${store.streak.count} day streak (Best: ${store.streak.best}d)</span>
         </div>
-        <p style="margin:0;">You scored <b>${right} / ${qs.length}</b> on today's HSK 1–4 mixed challenge.</p>
+        ${levelChips}
+        <p style="margin:0;">You scored <b>${right} / ${qs.length}</b> on today's ${esc(dailyLevelLabel())} challenge.</p>
         <div style="display:flex;gap:var(--space-2);flex-wrap:wrap;">
           <button type="button" class="btn small" data-daily-retry>Practice again</button>
           <button type="button" class="btn small ghost" data-daily-close>Close</button>
@@ -766,6 +771,7 @@
           <button type="button" class="icon-btn" data-daily-close aria-label="Close daily challenge">✕</button>
         </div>
       </div>
+      ${levelChips}
       <div style="display:flex;justify-content:space-between;font-size:var(--text-xs);color:var(--color-muted);">
         <span class="mono">Question ${dailyState.pos + 1} / ${qs.length}</span>
         <span class="mono">${right} / ${done} correct</span>
@@ -801,6 +807,11 @@
         if (dailyState.open) { redraw(); panel.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
       });
     }
+    panel.querySelectorAll("[data-daily-level]").forEach((b) => b.addEventListener("click", () => {
+      dailyState.level = b.dataset.dailyLevel;
+      dailyState.qs = null;
+      redraw();
+    }));
     panel.querySelectorAll("[data-daily-close]").forEach((b) => b.addEventListener("click", () => {
       dailyState.open = false; panel.hidden = true;
     }));
