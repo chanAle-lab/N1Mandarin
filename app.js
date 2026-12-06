@@ -745,15 +745,17 @@
     const sk = store.streak || { count: 0, best: 0, lastDate: "" };
     const done = Object.keys(dailyState.answers).length;
     const right = qs.filter((q, i) => dailyState.answers[i] === q.ok).length;
-    const levelChips = `<div class="chip-row" role="group" aria-label="Daily challenge HSK level" style="margin:0;">${DAILY_LEVELS.map(([v, label]) => `<button type="button" class="chip" data-daily-level="${v}" aria-pressed="${dailyState.level === v}">${label}</button>`).join("")}</div>`;
+    const levelSelect = `<select class="daily-level-select" data-daily-level aria-label="Daily challenge HSK level">${DAILY_LEVELS.map(([v, label]) => `<option value="${v}" ${dailyState.level === v ? "selected" : ""}>${label}</option>`).join("")}</select>`;
     if (dailyState.pos >= qs.length) {
       recordDailyCompletion();
       return `
         <div class="daily-head">
           <h3>Daily Challenge Complete! <span class="zh">今日挑战完成</span></h3>
-          <span class="daily-streak-pill">🔥 ${store.streak.count} day streak (Best: ${store.streak.best}d)</span>
+          <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap;">
+            ${levelSelect}
+            <span class="daily-streak-pill">🔥 ${store.streak.count} day streak (Best: ${store.streak.best}d)</span>
+          </div>
         </div>
-        ${levelChips}
         <p style="margin:0;">You scored <b>${right} / ${qs.length}</b> on today's ${esc(dailyLevelLabel())} challenge.</p>
         <div style="display:flex;gap:var(--space-2);flex-wrap:wrap;">
           <button type="button" class="btn small" data-daily-retry>Practice again</button>
@@ -766,12 +768,12 @@
     return `
       <div class="daily-head">
         <h3>Daily 10-Question Challenge <span class="zh">每日十题</span></h3>
-        <div style="display:flex;align-items:center;gap:var(--space-2);">
+        <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap;">
+          ${levelSelect}
           <span class="daily-streak-pill">🔥 ${sk.count}d streak</span>
           <button type="button" class="icon-btn" data-daily-close aria-label="Close daily challenge">✕</button>
         </div>
       </div>
-      ${levelChips}
       <div style="display:flex;justify-content:space-between;font-size:var(--text-xs);color:var(--color-muted);">
         <span class="mono">Question ${dailyState.pos + 1} / ${qs.length}</span>
         <span class="mono">${right} / ${done} correct</span>
@@ -807,11 +809,12 @@
         if (dailyState.open) { redraw(); panel.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
       });
     }
-    panel.querySelectorAll("[data-daily-level]").forEach((b) => b.addEventListener("click", () => {
-      dailyState.level = b.dataset.dailyLevel;
+    const lvlSel = panel.querySelector("[data-daily-level]");
+    if (lvlSel) lvlSel.addEventListener("change", () => {
+      dailyState.level = lvlSel.value;
       dailyState.qs = null;
       redraw();
-    }));
+    });
     panel.querySelectorAll("[data-daily-close]").forEach((b) => b.addEventListener("click", () => {
       dailyState.open = false; panel.hidden = true;
     }));
