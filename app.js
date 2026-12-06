@@ -128,7 +128,7 @@
   /* ---------- Learn (home): a path for English speakers ---------- */
   const L = window.LEARN || { sounds: [], phrases: {}, characters: { types: [], rules: [] }, grammar: [], mistakes: [], idioms: [], quiz: [] };
   const IDIOM_CATS = ["All", "Wisdom & Perspective", "Learning & Perseverance", "Daily Life & Culture", "Strategy & Action"];
-  const learnState = { topic: Object.keys(L.phrases)[0], dlgIdx: 0, dlgPy: true, dlgEn: true, wcIdx: 0, wcPy: true, answers: {}, charDeck: null, charPos: 0, charStatus: {}, soundDeck: null, soundPos: 0, soundStatus: {}, grammarPy: true, gramDeck: null, gramPos: 0, gramStatus: {}, mistakesPy: true, fixDeck: null, fixPos: 0, fixStatus: {}, idiomCat: "All", idiomPy: true, idiomDeck: null, idiomPos: 0, idiomStatus: {}, quizPy: false, quizDeck: null, quizPos: 0, quizStatus: {}, sbIdx: 0, sbPicked: [], sbChecked: null, sbShuffled: null };
+  const learnState = { topic: Object.keys(L.phrases)[0], dlgIdx: 0, dlgPy: true, dlgEn: true, wcIdx: 0, wcPy: true, answers: {}, charDeck: null, charPos: 0, charStatus: {}, soundDeck: null, soundPos: 0, soundStatus: {}, grammarPy: true, gramDeck: null, gramPos: 0, gramStatus: {}, mistakesPy: true, fixDeck: null, fixPos: 0, fixStatus: {}, idiomCat: "All", idiomPy: true, idiomDeck: null, idiomPos: 0, idiomStatus: {}, quizPy: false, quizDeck: null, quizPos: 0, quizStatus: {}, sbIdx: 0, sbPicked: [], sbChecked: null, sbShuffled: null, sbTopic: "All", sbSolved: {} };
   if (store.learn && typeof store.learn === "object") {
     const sl = store.learn;
     ["answers", "charDeck", "charPos", "charStatus", "soundDeck", "soundPos", "soundStatus", "gramDeck", "gramPos", "gramStatus", "fixDeck", "fixPos", "fixStatus", "idiomCat", "idiomDeck", "idiomPos", "idiomStatus", "quizDeck", "quizPos", "quizStatus"].forEach((k) => {
@@ -1265,26 +1265,37 @@
     });
   }
 
+  function sbItems() {
+    const all = L.sentenceBuilder || [];
+    return learnState.sbTopic === "All" ? all : all.filter((x) => x.topic === learnState.sbTopic);
+  }
   function sentenceBuilderHtml() {
-    const items = L.sentenceBuilder || [];
+    const all = L.sentenceBuilder || [];
+    const items = sbItems();
     if (!items.length) return "";
+    const topics = ["All", ...new Set(all.map((x) => x.topic).filter(Boolean))];
     const idx = ((learnState.sbIdx % items.length) + items.length) % items.length;
     const item = items[idx];
-    if (!learnState.sbShuffled || learnState.sbShuffledIdx !== idx) {
+    const shufKey = `${learnState.sbTopic}-${idx}-${item.zh}`;
+    if (!learnState.sbShuffled || learnState.sbShuffledKey !== shufKey) {
       const indices = item.tokens.map((_, i) => i);
-      let shuf = shuffled(indices, `sb-${idx}-${item.zh}`);
+      let shuf = shuffled(indices, `sb-${shufKey}`);
       // Ensure it is actually scrambled when possible
       if (shuf.length > 1 && shuf.every((v, i) => v === i)) shuf = [...shuf.slice(1), shuf[0]];
       learnState.sbShuffled = shuf;
-      learnState.sbShuffledIdx = idx;
+      learnState.sbShuffledKey = shufKey;
     }
     const picked = learnState.sbPicked;
     const remaining = learnState.sbShuffled.filter((i) => !picked.includes(i));
     const trayClass = learnState.sbChecked === true ? "is-right" : (learnState.sbChecked === false ? "is-wrong" : "");
+    const solvedCount = items.filter((x) => learnState.sbSolved[x.zh]).length;
     return `
       <div class="sb-head">
         <h3>Sentence Word-Order Builder <span class="zh">组句练习</span></h3>
-        <span class="sb-progress mono">${idx + 1} / ${items.length}</span>
+        <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap;">
+          <select class="daily-level-select" data-sb-topic aria-label="Filter grammar topic">${topics.map((t) => `<option value="${esc(t)}" ${learnState.sbTopic === t ? "selected" : ""}>${t === "All" ? `All topics (${all.length})` : esc(t)}</option>`).join("")}</select>
+          <span class="sb-progress mono">${idx + 1} / ${items.length} · ${solvedCount}✓</span>
+        </div>
       </div>
       <div>
         <span class="sb-rule-tag">${esc(item.rule)}</span>
@@ -1322,13 +1333,22 @@
   function wireSentenceBuilder() {
     const box = main.querySelector("[data-sb]");
     if (!box) return;
-    const items = L.sentenceBuilder || [];
+    const items = sbItems();
     if (!items.length) return;
     const redraw = () => {
       box.innerHTML = sentenceBuilderHtml();
       wireSpeak(box);
       wireSentenceBuilder();
     };
+    const topicSel = box.querySelector("[data-sb-topic]");
+    if (topicSel) topicSel.addEventListener("change", () => {
+      learnState.sbTopic = topicSel.value;
+      learnState.sbIdx = 0;
+      learnState.sbPicked = [];
+      learnState.sbChecked = null;
+      learnState.sbShuffled = null;
+      redraw();
+    });
     box.querySelectorAll("[data-sb-add]").forEach((b) => b.addEventListener("click", () => {
       learnState.sbPicked.push(+b.dataset.sbAdd);
       learnState.sbChecked = null;
@@ -1341,11 +1361,12 @@
     }));
     const chk = box.querySelector("[data-sb-check]");
     if (chk) chk.addEventListener("click", () => {
-      const item = items[learnState.sbIdx];
+      const idx = ((learnState.sbIdx % items.length) + items.length) % items.length;
+      const item = items[idx];
       const built = learnState.sbPicked.map((ti) => item.tokens[ti][0]).join("");
       const target = item.tokens.map((t) => t[0]).join("");
       learnState.sbChecked = built === target;
-      if (learnState.sbChecked) speak(item.zh);
+      if (learnState.sbChecked) { learnState.sbSolved[item.zh] = true; speak(item.zh); }
       redraw();
     });
     const rst = box.querySelector("[data-sb-reset]");
