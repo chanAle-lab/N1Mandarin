@@ -3023,7 +3023,7 @@
     ["默想", "mòxiǎng", "Worship & Ministry", "meditate"]
   ];
   const elfVocabState = { q: "", cat: "All", hidePy: false, hideEn: false };
-  const elfFcState = { open: false, cat: "All", front: "zh", idx: 0, flipped: false, deck: null };
+  const elfFcState = { open: false, cat: "All", mode: "browse", front: "zh", skipKnown: false, idx: 0, flipped: false, deck: null };
   function getElfVocabList() {
     const base = ELF_VOCAB.map(([zhW, py, cat, en], i) => ({ n: i + 1, zh: zhW, py, pyPlain: plainPy(py), cat, en, enLow: en.toLowerCase() }));
     const bibleDecks = (window.TEACHER_DECKS || []).filter((d) => d.id === "elf-02" || d.id === "elf-03");
@@ -3066,15 +3066,7 @@
       </section>
       <div data-slides-wrap>${renderSlidesStudio("elf")}</div>
       <details class="learn-sec no-print" id="elf-flashcards" style="margin-top:var(--space-8);" ${elfFcState.open ? "open" : ""}>
-        <summary>
-          <span class="sec-head-text">
-            <span class="sec-title">Spiritual Words Flashcards <span class="zh">属灵词汇闪卡</span></span>
-            <span class="sec-sub">Open this drop-down to quiz yourself on spiritual terms and Bible books with tap-to-flip cards and audio.</span>
-          </span>
-          <span class="sec-chev" aria-hidden="true">
-            <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-9"/></svg>
-          </span>
-        </summary>
+        ${secHead("卡", "elf-flashcards", "Spiritual Words Flashcards", "属灵词汇闪卡", "Tap the card to flip. Rate with Again / Hard / Good / Easy to schedule spaced-repetition reviews.")}
         <div class="sec-body" data-elf-fc></div>
       </details>
       <section class="elf-vocab-section" style="margin-top:var(--space-8);" aria-labelledby="elf-vocab-h">
@@ -3153,12 +3145,22 @@
     }));
     main.querySelector("[data-elf-print]").addEventListener("click", () => window.print());
 
-    /* Spiritual Words Flashcards (drop-down before vocab list) */
+    /* Spiritual Words Flashcards (drop-down before vocab list, matching main Flashcards tab) */
     const fcDetails = main.querySelector("#elf-flashcards");
     const fcBox = main.querySelector("[data-elf-fc]");
+    const elfId = (w) => `elf-${w.n}`;
     const buildElfDeck = (doShuffle = false) => {
-      const filtered = allVocab.filter((w) => elfFcState.cat === "All" || w.cat === elfFcState.cat);
-      elfFcState.deck = doShuffle ? shuffleWith(filtered, Math.random) : filtered;
+      const now = Date.now();
+      let pool = allVocab.filter((w) => elfFcState.cat === "All" || w.cat === elfFcState.cat);
+      if (elfFcState.mode === "srs") {
+        pool = pool.filter((w) => {
+          const rec = (store.srs || {})[elfId(w)];
+          return !rec || !rec.due || rec.due <= now;
+        });
+      } else if (elfFcState.skipKnown) {
+        pool = pool.filter((w) => !known.has(elfId(w)));
+      }
+      elfFcState.deck = doShuffle ? shuffleWith(pool, Math.random) : pool;
       elfFcState.idx = 0;
       elfFcState.flipped = false;
     };
@@ -3166,72 +3168,132 @@
       if (!fcBox) return;
       if (!elfFcState.deck) buildElfDeck(false);
       const deck = elfFcState.deck;
-      const w = deck[elfFcState.idx];
-      const catSel = `<select class="daily-level-select" data-elf-fc-cat aria-label="Flashcard category">${cats.map((c) => `<option value="${esc(c)}" ${elfFcState.cat === c ? "selected" : ""}>${c === "All" ? `All (${allVocab.length})` : esc(c)}</option>`).join("")}</select>`;
-      if (!w) {
-        fcBox.innerHTML = `<div class="fc-controls">${catSel}</div><p class="empty">No cards in this category.</p>`;
-        return;
-      }
-      const frontHtml = elfFcState.front === "zh"
-        ? `<span class="fc-zh zh" lang="zh-Hans">${escRaw(w.zh)}</span>`
-        : `<span class="fc-en-front">${escRaw(w.en)}</span>`;
-      const backHtml = `
-        <span class="fc-zh zh" lang="zh-Hans">${escRaw(w.zh)}</span>
-        <span class="fc-py">${escRaw(w.py)}</span>
-        <span class="fc-en">${escRaw(w.en)}</span>
-        <span class="fc-pos">${escRaw(w.cat)} · No. ${w.n}</span>`;
-      fcBox.innerHTML = `
-        <div class="fc-controls" style="margin-bottom:var(--space-3);">
-          <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap;">
-            ${catSel}
-            <button type="button" class="btn small ghost" data-elf-fc-front>Front: ${elfFcState.front === "zh" ? "Chinese" : "English"}</button>
+      const controlsHtml = `
+        <div class="fc-controls">
+          ${chipRow("Category", cats, elfFcState.cat, "data-elf-fc-cat")}
+          <div class="toggles">
+            <label class="switch"><span>Mode</span>
+              <select class="daily-level-select" data-elf-fc-mode>
+                <option value="browse" ${elfFcState.mode === "browse" ? "selected" : ""}>Browse all</option>
+                <option value="srs" ${elfFcState.mode === "srs" ? "selected" : ""}>SRS Due &amp; New</option>
+              </select></label>
+            <label class="switch"><span>Front</span>
+              <select class="daily-level-select" data-elf-fc-front>
+                <option value="zh" ${elfFcState.front === "zh" ? "selected" : ""}>Characters</option>
+                <option value="en" ${elfFcState.front === "en" ? "selected" : ""}>English</option>
+                <option value="py" ${elfFcState.front === "py" ? "selected" : ""}>Pinyin</option>
+              </select></label>
+            <label class="switch"><input type="checkbox" data-elf-fc-skip ${elfFcState.skipKnown ? "checked" : ""}/> <span>Skip known</span></label>
             <button type="button" class="btn small ghost" data-elf-fc-shuffle>Shuffle</button>
           </div>
-          <span class="mono small muted">Card ${elfFcState.idx + 1} / ${deck.length}</span>
-        </div>
-        <div class="fc-bar"><span style="width:${((elfFcState.idx + 1) / deck.length) * 100}%"></span></div>
-        <button type="button" class="fc-card ${elfFcState.flipped ? "flipped" : ""}" data-elf-flip aria-label="Flashcard. Tap to flip.">
-          <span class="fc-face fc-front">${frontHtml}<span class="fc-hint">Tap to flip</span></span>
-          <span class="fc-face fc-back">${backHtml}</span>
-        </button>
-        <div class="fc-actions">
-          <button type="button" class="btn small ghost" data-elf-prev aria-label="Previous card">← Prev</button>
-          ${canSpeak ? `<button type="button" class="btn small ghost" data-say="${escRaw(w.zh)}">${ICON_SOUND} Listen</button>` : ""}
-          <button type="button" class="btn small" data-elf-flip-btn>Flip</button>
-          <button type="button" class="btn small ghost" data-elf-next aria-label="Next card">Next →</button>
         </div>`;
+      if (!deck.length) {
+        fcBox.innerHTML = `${controlsHtml}<div class="fc-stage"><div class="fc-empty">${
+          elfFcState.mode === "srs"
+            ? `<p>All caught up! No cards due for review right now.</p><button type="button" class="btn small" data-elf-browse>Browse all cards</button>`
+            : `<p>No cards left in this set. You've marked them all as known.</p><button type="button" class="btn small" data-elf-reset>Reset known words</button>`
+        }</div></div>`;
+      } else {
+        const w = deck[elfFcState.idx];
+        const kid = elfId(w);
+        const rec = (store.srs || {})[kid];
+        const faces = {
+          zh: `<span class="fc-big zh" lang="zh-Hans">${escRaw(w.zh)}</span>`,
+          en: `<span class="fc-en-front">${escRaw(w.en)}</span>`,
+          py: `<span class="fc-py-front">${escRaw(w.py)}</span>`
+        };
+        const backHtml = `
+          <span class="fc-mid zh" lang="zh-Hans">${escRaw(w.zh)}</span>
+          <span class="fc-py">${escRaw(w.py)}</span>
+          <span class="fc-en">${escRaw(w.en)}</span>
+          <span class="fc-pos">${escRaw(w.cat)} · No. ${w.n}</span>`;
+        const done = deck.filter((x) => known.has(elfId(x))).length;
+        fcBox.innerHTML = `${controlsHtml}
+          <div class="fc-stage" style="margin-bottom:var(--space-6);">
+            <div class="fc-progress"><span>Card ${elfFcState.idx + 1} of ${deck.length}</span><span>${done} known in this set</span></div>
+            <div class="fc-bar"><span style="width:${((elfFcState.idx + 1) / deck.length) * 100}%"></span></div>
+            <button type="button" class="fc-card ${elfFcState.flipped ? "flipped" : ""} ${known.has(kid) ? "is-known" : ""}" data-elf-flip aria-label="Flashcard. Activate to flip.">
+              <span class="fc-face fc-front">${faces[elfFcState.front]}<span class="fc-hint">Tap to flip</span></span>
+              <span class="fc-face fc-back">${backHtml}</span>
+            </button>
+            <div class="fc-actions">
+              <button type="button" class="btn small ghost" data-elf-prev aria-label="Previous card">←</button>
+              ${canSpeak ? `<button type="button" class="btn small ghost" data-say="${escRaw(w.zh)}">${ICON_SOUND} Listen</button>` : ""}
+              <div class="fc-srs-btns">
+                <button type="button" class="fc-srs-btn again" data-elf-srs="1"><b>Again</b><small>${srsLabel(rec, 1)}</small></button>
+                <button type="button" class="fc-srs-btn hard" data-elf-srs="2"><b>Hard</b><small>${srsLabel(rec, 2)}</small></button>
+                <button type="button" class="fc-srs-btn good" data-elf-srs="3"><b>Good</b><small>${srsLabel(rec, 3)}</small></button>
+                <button type="button" class="fc-srs-btn easy" data-elf-srs="4"><b>Easy</b><small>${srsLabel(rec, 4)}</small></button>
+              </div>
+              <button type="button" class="btn small ghost" data-elf-next aria-label="Next card">→</button>
+            </div>
+          </div>`;
+      }
       wireSpeak(fcBox);
-      fcBox.querySelector("[data-elf-fc-cat]").addEventListener("change", (e) => {
-        elfFcState.cat = e.target.value;
+      fcBox.querySelectorAll("[data-elf-fc-cat]").forEach((b) => b.addEventListener("click", () => {
+        elfFcState.cat = b.dataset.elfFcCat;
+        buildElfDeck(false);
+        renderElfFc();
+      }));
+      fcBox.querySelector("[data-elf-fc-mode]").addEventListener("change", (e) => {
+        elfFcState.mode = e.target.value;
         buildElfDeck(false);
         renderElfFc();
       });
-      fcBox.querySelector("[data-elf-fc-front]").addEventListener("click", () => {
-        elfFcState.front = elfFcState.front === "zh" ? "en" : "zh";
+      fcBox.querySelector("[data-elf-fc-front]").addEventListener("change", (e) => {
+        elfFcState.front = e.target.value;
         elfFcState.flipped = false;
+        renderElfFc();
+      });
+      fcBox.querySelector("[data-elf-fc-skip]").addEventListener("change", (e) => {
+        elfFcState.skipKnown = e.target.checked;
+        buildElfDeck(false);
         renderElfFc();
       });
       fcBox.querySelector("[data-elf-fc-shuffle]").addEventListener("click", () => {
         buildElfDeck(true);
         renderElfFc();
       });
-      const toggleFlip = () => {
+      const br = fcBox.querySelector("[data-elf-browse]");
+      if (br) br.addEventListener("click", () => { elfFcState.mode = "browse"; buildElfDeck(false); renderElfFc(); });
+      const rst = fcBox.querySelector("[data-elf-reset]");
+      if (rst) rst.addEventListener("click", () => { allVocab.forEach((x) => known.delete(elfId(x))); store.save(); buildElfDeck(false); renderElfFc(); });
+      const flipBtn = fcBox.querySelector("[data-elf-flip]");
+      if (flipBtn) flipBtn.addEventListener("click", () => {
         elfFcState.flipped = !elfFcState.flipped;
-        const card = fcBox.querySelector("[data-elf-flip]");
-        if (card) card.classList.toggle("flipped", elfFcState.flipped);
-      };
-      fcBox.querySelector("[data-elf-flip]").addEventListener("click", toggleFlip);
-      fcBox.querySelector("[data-elf-flip-btn]").addEventListener("click", toggleFlip);
-      fcBox.querySelector("[data-elf-prev]").addEventListener("click", () => {
+        flipBtn.classList.toggle("flipped", elfFcState.flipped);
+      });
+      const prevBtn = fcBox.querySelector("[data-elf-prev]");
+      if (prevBtn) prevBtn.addEventListener("click", () => {
         elfFcState.idx = (elfFcState.idx - 1 + deck.length) % deck.length;
         elfFcState.flipped = false;
         renderElfFc();
       });
-      fcBox.querySelector("[data-elf-next]").addEventListener("click", () => {
+      const nextBtn = fcBox.querySelector("[data-elf-next]");
+      if (nextBtn) nextBtn.addEventListener("click", () => {
         elfFcState.idx = (elfFcState.idx + 1) % deck.length;
         elfFcState.flipped = false;
         renderElfFc();
       });
+      fcBox.querySelectorAll("[data-elf-srs]").forEach((b) => b.addEventListener("click", () => {
+        const w = deck[elfFcState.idx];
+        if (!w) return;
+        const kid = elfId(w);
+        if (!store.srs) store.srs = {};
+        store.srs[kid] = srsNext(store.srs[kid], +b.dataset.elfSrs);
+        const isKnown = +b.dataset.elfSrs >= 3;
+        isKnown ? known.add(kid) : known.delete(kid);
+        store.save();
+        if (elfFcState.mode === "srs" || (isKnown && elfFcState.skipKnown)) {
+          deck.splice(elfFcState.idx, 1);
+          if (elfFcState.idx >= deck.length) elfFcState.idx = 0;
+          elfFcState.flipped = false;
+        } else {
+          elfFcState.idx = (elfFcState.idx + 1) % deck.length;
+          elfFcState.flipped = false;
+        }
+        renderElfFc();
+      }));
     };
     if (fcDetails) {
       fcDetails.addEventListener("toggle", () => {
