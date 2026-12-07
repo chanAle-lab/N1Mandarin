@@ -902,6 +902,162 @@ window.LEARN = {
         ["秋天", "qiūtiān", "autumn"],
         ["天气", "tiānqì", "weather"]
       ]
+    },
+    {
+      root: "水", py: "shuǐ", en: "water / liquid",
+      note: "Combine 水 with temperature, fruit, or fragrance to describe drinks, produce, and even skill level.",
+      spokes: [
+        ["水果", "shuǐguǒ", "fruit"],
+        ["开水", "kāishuǐ", "boiled water"],
+        ["热水", "rèshuǐ", "hot water"],
+        ["冰水", "bīngshuǐ", "ice water"],
+        ["水平", "shuǐpíng", "level / standard"],
+        ["香水", "xiāngshuǐ", "perfume"]
+      ]
+    },
+    {
+      root: "火", py: "huǒ", en: "fire / steam / temper",
+      note: "From steam-powered trains to hotpot and losing your temper, 火 carries heat and energy.",
+      spokes: [
+        ["火车", "huǒchē", "train"],
+        ["火车站", "huǒchēzhàn", "train station"],
+        ["火锅", "huǒguō", "hotpot"],
+        ["火腿", "huǒtuǐ", "ham"],
+        ["发火", "fāhuǒ", "lose one's temper"],
+        ["灭火", "mièhuǒ", "put out a fire"]
+      ]
+    },
+    {
+      root: "心", py: "xīn", en: "heart / mind / feeling",
+      note: "Mandarin locates emotions and attention in the heart (心)—just add an adjective in front.",
+      spokes: [
+        ["开心", "kāixīn", "happy / joyful"],
+        ["小心", "xiǎoxīn", "be careful"],
+        ["关心", "guānxīn", "care about"],
+        ["放心", "fàngxīn", "feel relieved"],
+        ["耐心", "nàixīn", "patient / patience"],
+        ["热心", "rèxīn", "enthusiastic / helpful"]
+      ]
+    },
+    {
+      root: "学", py: "xué", en: "study / learn / -ology",
+      note: "Attach 学 to people, places, or subjects to build the entire vocabulary of school and science.",
+      spokes: [
+        ["学习", "xuéxí", "to study / learn"],
+        ["学生", "xuésheng", "student"],
+        ["学校", "xuéxiào", "school"],
+        ["大学", "dàxué", "university"],
+        ["同学", "tóngxué", "classmate"],
+        ["科学", "kēxué", "science"]
+      ]
+    },
+    {
+      root: "生", py: "shēng", en: "life / birth / grow",
+      note: "生 appears in words for living, birthdays, professions, and things that happen or arise.",
+      spokes: [
+        ["生活", "shēnghuó", "life / live"],
+        ["生日", "shēngrì", "birthday"],
+        ["医生", "yīshēng", "doctor"],
+        ["先生", "xiānsheng", "Mr. / husband"],
+        ["发生", "fāshēng", "happen / occur"],
+        ["生气", "shēngqì", "get angry"]
+      ]
+    },
+    {
+      root: "家", py: "jiā", en: "home / family / specialist",
+      note: "家 means home or family, and at the end of a noun it means an expert ('-ist' / '-er').",
+      spokes: [
+        ["家人", "jiārén", "family members"],
+        ["回家", "huíjiā", "go home"],
+        ["大家", "dàjiā", "everyone"],
+        ["国家", "guójiā", "country / nation"],
+        ["作家", "zuòjiā", "writer / author"],
+        ["画家", "huàjiā", "painter / artist"]
+      ]
+    },
+    {
+      root: "车", py: "chē", en: "vehicle / wheeled",
+      note: "Any wheeled transport—cars, trains, bikes, taxis—ends in 车.",
+      spokes: [
+        ["汽车", "qìchē", "car / automobile"],
+        ["火车", "huǒchē", "train"],
+        ["自行车", "zìxíngchē", "bicycle"],
+        ["出租车", "chūzūchē", "taxi"],
+        ["车站", "chēzhàn", "station / bus stop"],
+        ["开车", "kāichē", "drive a car"]
+      ]
+    },
+    {
+      root: "机", py: "jī", en: "machine / opportunity",
+      note: "机 builds modern devices (phones, planes, appliances) as well as 'chance' (机会).",
+      spokes: [
+        ["手机", "shǒujī", "mobile phone"],
+        ["飞机", "fēijī", "airplane"],
+        ["机场", "jīchǎng", "airport"],
+        ["电视机", "diànshìjī", "TV set"],
+        ["洗衣机", "xǐyījī", "washing machine"],
+        ["机会", "jīhuì", "opportunity / chance"]
+      ]
+    },
+    {
+      root: "开", py: "kāi", en: "open / start / operate",
+      note: "开 means to open, start, hold a meeting, or drive—and pairs with result complements.",
+      spokes: [
+        ["开始", "kāishǐ", "begin / start"],
+        ["打开", "dǎkāi", "open / turn on"],
+        ["开门", "kāimén", "open the door"],
+        ["开会", "kāihuì", "have a meeting"],
+        ["开车", "kāichē", "drive a car"],
+        ["离开", "líkāi", "leave / depart"]
+      ]
+    },
+    {
+      root: "工", py: "gōng", en: "work / labor / craft",
+      note: "工 connects jobs, factories, tools, and wages into one clear word family.",
+      spokes: [
+        ["工作", "gōngzuò", "work / job"],
+        ["工人", "gōngrén", "worker"],
+        ["工厂", "gōngchǎng", "factory"],
+        ["工具", "gōngjù", "tool"],
+        ["工资", "gōngzī", "salary / wages"],
+        ["人工", "réngōng", "artificial / labor"]
+      ]
+    },
+    {
+      root: "人", py: "rén", en: "person / people",
+      note: "Add a country, age, or role before 人 to name nationalities, groups, and humanity.",
+      spokes: [
+        ["中国人", "Zhōngguórén", "Chinese person"],
+        ["大人", "dàrén", "adult"],
+        ["别人", "biérén", "other people"],
+        ["客人", "kèrén", "guest / customer"],
+        ["人口", "rénkǒu", "population"],
+        ["人类", "rénlèi", "humanity"]
+      ]
+    },
+    {
+      root: "好", py: "hǎo", en: "good / pleasant to...",
+      note: "Put 好 in front of a sense verb (eat, look, listen, play) to mean 'tasty / pretty / catchy / fun'.",
+      spokes: [
+        ["好吃", "hǎochī", "delicious"],
+        ["好看", "hǎokàn", "good-looking"],
+        ["好听", "hǎotīng", "pleasant to hear"],
+        ["好玩", "hǎowán", "fun to play"],
+        ["好像", "hǎoxiàng", "seem / be like"],
+        ["好处", "hǎochu", "benefit / advantage"]
+      ]
+    },
+    {
+      root: "年", py: "nián", en: "year / age",
+      note: "年 anchors relative years (this/next/last), holidays, and age.",
+      spokes: [
+        ["今年", "jīnnián", "this year"],
+        ["明年", "míngnián", "next year"],
+        ["去年", "qùnián", "last year"],
+        ["年轻人", "niánqīngrén", "young people"],
+        ["过年", "guònián", "celebrate New Year"],
+        ["年龄", "niánlíng", "age"]
+      ]
     }
   ]
 };
