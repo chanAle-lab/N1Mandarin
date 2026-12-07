@@ -118,10 +118,10 @@
     document.querySelectorAll(".site-header nav a").forEach((a) => a.classList.toggle("active", a.dataset.nav === key));
   }
 
-  function chipRow(label, values, current, attr) {
+  function chipRow(label, values, current, attr, extra = "") {
     return `<div class="chip-row" role="group" aria-label="${label}">
       <span class="chip-label">${label}</span>
-      ${values.map((v) => `<button class="chip" ${attr}="${esc(v)}" aria-pressed="${current === v}">${esc(v)}</button>`).join("")}
+      ${values.map((v) => `<button class="chip" ${attr}="${esc(v)}" aria-pressed="${current === v}">${esc(v)}</button>`).join("")}${extra}
     </div>`;
   }
 
@@ -1990,7 +1990,6 @@
         <div class="search-row">
           <label class="search"><span class="sr">Search words</span><input type="search" placeholder="Search 爱, ai, love…" value="${esc(wl.q)}" data-wsearch /></label>
           <button class="btn small ghost draw-toggle-btn" type="button" data-draw-toggle aria-expanded="${wl.drawOpen}">✍ Draw character</button>
-          <button class="btn small ghost draw-toggle-btn" type="button" data-wc-toggle aria-expanded="${wl.wcOpen}">☁ Word clouds</button>
         </div>
         <div class="toggles">
           <label class="switch"><input type="checkbox" data-w="hidePy" ${wl.hidePy ? "checked" : ""}/> <span>Hide pinyin</span></label>
@@ -2022,7 +2021,7 @@
       </section>
       <section class="wc-box no-print${learnState.wcPy ? "" : " hide-py"}" data-wc ${wl.wcOpen ? "" : "hidden"}>${wl.wcOpen ? wordCloudHtml() : ""}</section>
       <section class="char-explorer-panel no-print" data-char-explorer ${wl.exploreChar ? "" : "hidden"}>${wl.exploreChar ? charExplorerHtml(wl.exploreChar) : ""}</section>
-      <div class="no-print">${levelRow("data-wlevel")}${chipRow("Type", GROUPS, wl.group, "data-group")}</div>
+      <div class="no-print">${levelRow("data-wlevel")}${chipRow("Type", GROUPS, wl.group, "data-group", `<button class="chip" type="button" data-wc-toggle aria-expanded="${wl.wcOpen}" aria-pressed="${wl.wcOpen}">☁ Word clouds</button>`)}</div>
       <p class="count no-print" data-count></p>
       <div class="table-wrap">
         <table class="words ${wl.hidePy ? "hide-py" : ""} ${wl.hideEn ? "hide-en" : ""}">
@@ -2312,6 +2311,7 @@
         wl.wcOpen = !wl.wcOpen;
         wcPanel.hidden = !wl.wcOpen;
         wcToggle.setAttribute("aria-expanded", String(wl.wcOpen));
+        wcToggle.setAttribute("aria-pressed", String(wl.wcOpen));
         if (wl.wcOpen) {
           wcPanel.innerHTML = wordCloudHtml();
           wireSpeak(wcPanel);
