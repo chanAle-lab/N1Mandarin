@@ -3023,6 +3023,7 @@
     ["默想", "mòxiǎng", "Worship & Ministry", "meditate"]
   ];
   const elfVocabState = { q: "", cat: "All", hidePy: false, hideEn: false };
+  const elfFcState = { open: false, cat: "All", front: "zh", idx: 0, flipped: false, deck: null };
   function getElfVocabList() {
     const base = ELF_VOCAB.map(([zhW, py, cat, en], i) => ({ n: i + 1, zh: zhW, py, pyPlain: plainPy(py), cat, en, enLow: en.toLowerCase() }));
     const bibleDecks = (window.TEACHER_DECKS || []).filter((d) => d.id === "elf-02" || d.id === "elf-03");
@@ -3064,7 +3065,19 @@
         <p class="lede">Spiritual terms and ministry conversation slides with native audio, Pinyin &amp; English toggles, and Presenter Mode.</p>
       </section>
       <div data-slides-wrap>${renderSlidesStudio("elf")}</div>
-      <section class="elf-vocab-section" style="margin-top:var(--space-10);" aria-labelledby="elf-vocab-h">
+      <details class="learn-sec no-print" id="elf-flashcards" style="margin-top:var(--space-8);" ${elfFcState.open ? "open" : ""}>
+        <summary>
+          <span class="sec-head-text">
+            <span class="sec-title">Spiritual Words Flashcards <span class="zh">属灵词汇闪卡</span></span>
+            <span class="sec-sub">Open this drop-down to quiz yourself on spiritual terms and Bible books with tap-to-flip cards and audio.</span>
+          </span>
+          <span class="sec-chev" aria-hidden="true">
+            <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-9"/></svg>
+          </span>
+        </summary>
+        <div class="sec-body" data-elf-fc></div>
+      </details>
+      <section class="elf-vocab-section" style="margin-top:var(--space-8);" aria-labelledby="elf-vocab-h">
         <div class="page-head" style="padding-top:0;">
           <h2 id="elf-vocab-h">Spiritual Terms Vocabulary List <span class="zh">属灵词汇表</span></h2>
           <p class="muted">Tap any word to hear it, hide pinyin or meanings to test yourself, or filter by category.</p>
@@ -3139,6 +3152,94 @@
       tableEl.classList.toggle("hide-en", elfVocabState.hideEn);
     }));
     main.querySelector("[data-elf-print]").addEventListener("click", () => window.print());
+
+    /* Spiritual Words Flashcards (drop-down before vocab list) */
+    const fcDetails = main.querySelector("#elf-flashcards");
+    const fcBox = main.querySelector("[data-elf-fc]");
+    const buildElfDeck = (doShuffle = false) => {
+      const filtered = allVocab.filter((w) => elfFcState.cat === "All" || w.cat === elfFcState.cat);
+      elfFcState.deck = doShuffle ? shuffleWith(filtered, Math.random) : filtered;
+      elfFcState.idx = 0;
+      elfFcState.flipped = false;
+    };
+    const renderElfFc = () => {
+      if (!fcBox) return;
+      if (!elfFcState.deck) buildElfDeck(false);
+      const deck = elfFcState.deck;
+      const w = deck[elfFcState.idx];
+      const catSel = `<select class="daily-level-select" data-elf-fc-cat aria-label="Flashcard category">${cats.map((c) => `<option value="${esc(c)}" ${elfFcState.cat === c ? "selected" : ""}>${c === "All" ? `All (${allVocab.length})` : esc(c)}</option>`).join("")}</select>`;
+      if (!w) {
+        fcBox.innerHTML = `<div class="fc-controls">${catSel}</div><p class="empty">No cards in this category.</p>`;
+        return;
+      }
+      const frontHtml = elfFcState.front === "zh"
+        ? `<span class="fc-zh zh" lang="zh-Hans">${escRaw(w.zh)}</span>`
+        : `<span class="fc-en-front">${escRaw(w.en)}</span>`;
+      const backHtml = `
+        <span class="fc-zh zh" lang="zh-Hans">${escRaw(w.zh)}</span>
+        <span class="fc-py">${escRaw(w.py)}</span>
+        <span class="fc-en">${escRaw(w.en)}</span>
+        <span class="fc-pos">${escRaw(w.cat)} · No. ${w.n}</span>`;
+      fcBox.innerHTML = `
+        <div class="fc-controls" style="margin-bottom:var(--space-3);">
+          <div style="display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap;">
+            ${catSel}
+            <button type="button" class="btn small ghost" data-elf-fc-front>Front: ${elfFcState.front === "zh" ? "Chinese" : "English"}</button>
+            <button type="button" class="btn small ghost" data-elf-fc-shuffle>Shuffle</button>
+          </div>
+          <span class="mono small muted">Card ${elfFcState.idx + 1} / ${deck.length}</span>
+        </div>
+        <div class="fc-bar"><span style="width:${((elfFcState.idx + 1) / deck.length) * 100}%"></span></div>
+        <button type="button" class="fc-card ${elfFcState.flipped ? "flipped" : ""}" data-elf-flip aria-label="Flashcard. Tap to flip.">
+          <span class="fc-face fc-front">${frontHtml}<span class="fc-hint">Tap to flip</span></span>
+          <span class="fc-face fc-back">${backHtml}</span>
+        </button>
+        <div class="fc-actions">
+          <button type="button" class="btn small ghost" data-elf-prev aria-label="Previous card">← Prev</button>
+          ${canSpeak ? `<button type="button" class="btn small ghost" data-say="${escRaw(w.zh)}">${ICON_SOUND} Listen</button>` : ""}
+          <button type="button" class="btn small" data-elf-flip-btn>Flip</button>
+          <button type="button" class="btn small ghost" data-elf-next aria-label="Next card">Next →</button>
+        </div>`;
+      wireSpeak(fcBox);
+      fcBox.querySelector("[data-elf-fc-cat]").addEventListener("change", (e) => {
+        elfFcState.cat = e.target.value;
+        buildElfDeck(false);
+        renderElfFc();
+      });
+      fcBox.querySelector("[data-elf-fc-front]").addEventListener("click", () => {
+        elfFcState.front = elfFcState.front === "zh" ? "en" : "zh";
+        elfFcState.flipped = false;
+        renderElfFc();
+      });
+      fcBox.querySelector("[data-elf-fc-shuffle]").addEventListener("click", () => {
+        buildElfDeck(true);
+        renderElfFc();
+      });
+      const toggleFlip = () => {
+        elfFcState.flipped = !elfFcState.flipped;
+        const card = fcBox.querySelector("[data-elf-flip]");
+        if (card) card.classList.toggle("flipped", elfFcState.flipped);
+      };
+      fcBox.querySelector("[data-elf-flip]").addEventListener("click", toggleFlip);
+      fcBox.querySelector("[data-elf-flip-btn]").addEventListener("click", toggleFlip);
+      fcBox.querySelector("[data-elf-prev]").addEventListener("click", () => {
+        elfFcState.idx = (elfFcState.idx - 1 + deck.length) % deck.length;
+        elfFcState.flipped = false;
+        renderElfFc();
+      });
+      fcBox.querySelector("[data-elf-next]").addEventListener("click", () => {
+        elfFcState.idx = (elfFcState.idx + 1) % deck.length;
+        elfFcState.flipped = false;
+        renderElfFc();
+      });
+    };
+    if (fcDetails) {
+      fcDetails.addEventListener("toggle", () => {
+        elfFcState.open = fcDetails.open;
+        if (fcDetails.open) renderElfFc();
+      });
+      if (elfFcState.open) renderElfFc();
+    }
   }
 
   function renderAbout() {
