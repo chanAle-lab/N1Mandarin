@@ -750,7 +750,8 @@ select, input[type="number"] { font: var(--text-sm) var(--font-body); padding: v
 .home-hero h1 { max-width: 18ch; font-size: clamp(2.5rem, 1rem + 3.6vw, 4.25rem); }
 .hero-zh { font-size: var(--text-lg); color: var(--color-accent); margin-top: var(--space-4); }
 .home-hero .lede { margin-top: var(--space-4); }
-.wotd { background: var(--color-surface); border: 1px solid var(--color-line); border-top: 3px solid var(--color-accent); border-radius: var(--radius); padding: var(--space-6); display: grid; gap: var(--space-2); }
+.wotd { background: var(--color-surface); border: 1px solid var(--color-line); border-top: 3px solid var(--color-accent); border-radius: var(--radius); padding: var(--space-6); display: grid; gap: var(--space-2); cursor: pointer; transition: border-color .15s ease; }
+.wotd:hover { border-color: var(--color-accent); }
 .wotd-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
 .wotd .eyebrow { margin-bottom: 0; }
 .wotd-word { display: flex; align-items: center; gap: var(--space-3); background: none; border: 0; padding: 0; cursor: pointer; color: var(--color-ink); justify-self: start; }

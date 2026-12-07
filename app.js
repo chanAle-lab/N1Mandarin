@@ -201,6 +201,7 @@
     const w = wordOfDay();
     if (!w) return "";
     const levelSelect = `<select class="daily-level-select" data-wotd-level aria-label="Word of the day HSK level">${DAILY_LEVELS.map(([v, label]) => `<option value="${v}" ${wotdLevel === v ? "selected" : ""}>${label}</option>`).join("")}</select>`;
+    const wordHref = `#/words?L=${w.lv}&q=${encodeURIComponent(w.zh)}`;
     return `
       <div class="wotd-head">
         <p class="eyebrow">Word of the day · 每日一词</p>
@@ -210,7 +211,7 @@
       <p class="wotd-py lat">${esc(w.py)}</p>
       <p class="wotd-en">${esc(shortEn(w.en))}</p>
       <ul class="wotd-split">${w.syl.map((x) => `<li><span class="lat">${esc(x.text)}</span><small>${x.ini ? `<b>${esc(x.ini)}</b> + ` : ""}${esc(finLabel(x.fin))} · tone ${x.tone === 5 ? "neutral" : x.tone}</small></li>`).join("")}</ul>
-      <p class="wotd-meta"><span>${lvLabel(w.lv)}</span><span>${esc(w.pos.split(",")[0])}</span><button class="link" data-split="${esc(w.py)}">Hear each sound</button></p>`;
+      <p class="wotd-meta"><span>${lvLabel(w.lv)}</span><span>${esc(w.pos.split(",")[0])}</span><button class="link" data-split="${esc(w.py)}">Hear each sound</button><a class="link" href="${wordHref}">In word list →</a></p>`;
   }
 
   function phraseCards() {
@@ -595,6 +596,14 @@
         box.innerHTML = wotdHtml();
         wireWotd();
       });
+      if (!box._wiredWotdClick) {
+        box._wiredWotdClick = true;
+        box.addEventListener("click", (e) => {
+          if (e.target.closest("button, select, a")) return;
+          const w = wordOfDay();
+          if (w) location.hash = `#/words?L=${w.lv}&q=${encodeURIComponent(w.zh)}`;
+        });
+      }
     }
     wireWotd();
     main.querySelectorAll("[data-topic]").forEach((b) => b.addEventListener("click", () => {
@@ -3939,10 +3948,13 @@
       if (qs) {
         const params = new URLSearchParams(qs);
         const qVal = params.get("q");
-        if (qVal) {
+        const lVal = params.get("L");
+        if (qVal !== null) {
           wl.q = qVal;
           wl.group = "All";
-          level = "all";
+          level = lVal && WORDS_BY_LEVEL[lVal] ? lVal : "all";
+        } else if (lVal && WORDS_BY_LEVEL[lVal]) {
+          level = lVal;
         }
       }
       renderWords();
