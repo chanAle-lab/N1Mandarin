@@ -2957,12 +2957,103 @@
     wireSlidesStudio();
   }
 
+  const ELF_VOCAB = [
+    // Names & Scripture
+    ["耶和华", "Yēhéhuá", "Names & Scripture", "Jehovah"],
+    ["上帝", "Shàngdì", "Names & Scripture", "God"],
+    ["耶稣基督", "Yēsū Jīdū", "Names & Scripture", "Jesus Christ"],
+    ["神圣的力量", "shénshèng de lìliang", "Names & Scripture", "Holy Spirit"],
+    ["圣经", "Shèngjīng", "Names & Scripture", "the Bible"],
+    ["新世界译本", "Xīn Shìjiè Yìběn", "Names & Scripture", "New World Translation"],
+    ["经文", "jīngwén", "Names & Scripture", "scripture / verse"],
+    ["章节", "zhāngjié", "Names & Scripture", "chapter and verse"],
+    ["预言", "yùyán", "Names & Scripture", "prophecy"],
+    ["比喻", "bǐyù", "Names & Scripture", "parable / illustration"],
+    ["先知", "xiānzhī", "Names & Scripture", "prophet"],
+    ["使徒", "shǐtú", "Names & Scripture", "apostle"],
+    ["门徒", "méntú", "Names & Scripture", "disciple"],
+    ["天使", "tiānshǐ", "Names & Scripture", "angel"],
+    // Qualities & Concepts
+    ["属灵", "shǔlíng", "Qualities & Concepts", "spiritual"],
+    ["原则", "yuánzé", "Qualities & Concepts", "principle"],
+    ["真理", "zhēnlǐ", "Qualities & Concepts", "truth"],
+    ["信心", "xìnxīn", "Qualities & Concepts", "faith"],
+    ["希望", "xīwàng", "Qualities & Concepts", "hope"],
+    ["爱心", "àixīn", "Qualities & Concepts", "love"],
+    ["喜乐", "xǐlè", "Qualities & Concepts", "joy"],
+    ["和平", "hépíng", "Qualities & Concepts", "peace"],
+    ["忍耐", "rěnnài", "Qualities & Concepts", "patience / endurance"],
+    ["仁慈", "réncí", "Qualities & Concepts", "kindness"],
+    ["良善", "liángshàn", "Qualities & Concepts", "goodness"],
+    ["忠信", "zhōngxìn", "Qualities & Concepts", "faithfulness / loyalty"],
+    ["温和", "wēnhé", "Qualities & Concepts", "mildness / gentleness"],
+    ["节制", "jiézhì", "Qualities & Concepts", "self-control"],
+    ["谦卑", "qiānbēi", "Qualities & Concepts", "humility"],
+    ["正义", "zhèngyì", "Qualities & Concepts", "righteousness / justice"],
+    ["王国", "Wángguó", "Qualities & Concepts", "Kingdom"],
+    ["永生", "yǒngshēng", "Qualities & Concepts", "everlasting life"],
+    ["乐园", "lèyuán", "Qualities & Concepts", "paradise"],
+    ["救赎", "jiùshú", "Qualities & Concepts", "ransom / salvation"],
+    ["复活", "fùhuó", "Qualities & Concepts", "resurrection"],
+    ["创造", "chuàngzào", "Qualities & Concepts", "creation / create"],
+    ["悔改", "huǐgǎi", "Qualities & Concepts", "repent"],
+    ["祝福", "zhùfú", "Qualities & Concepts", "blessing"],
+    // Worship & Ministry
+    ["祷告", "dǎogào", "Worship & Ministry", "to pray / prayer"],
+    ["崇拜", "chóngbài", "Worship & Ministry", "worship"],
+    ["传道", "chuándào", "Worship & Ministry", "preaching / ministry"],
+    ["好消息", "hǎo xiāoxi", "Worship & Ministry", "good news"],
+    ["见证", "jiànzhèng", "Worship & Ministry", "witness / testimony"],
+    ["聚会", "jùhuì", "Worship & Ministry", "meeting / congregation gathering"],
+    ["聚会所", "jùhuìsuǒ", "Worship & Ministry", "Kingdom Hall"],
+    ["会众", "huìzhòng", "Worship & Ministry", "congregation"],
+    ["演讲", "yǎnjiǎng", "Worship & Ministry", "public talk / discourse"],
+    ["诗歌", "shīgē", "Worship & Ministry", "song / hymn"],
+    ["守望台", "Shǒuwàngtái", "Worship & Ministry", "The Watchtower"],
+    ["大会", "dàhuì", "Worship & Ministry", "assembly / convention"],
+    ["长老", "zhǎnglǎo", "Worship & Ministry", "elder"],
+    ["先驱", "xiānqū", "Worship & Ministry", "pioneer"],
+    ["受浸", "shòujìn", "Worship & Ministry", "baptism / get baptized"],
+    ["圣经课程", "Shèngjīng kèchéng", "Worship & Ministry", "Bible study / course"],
+    ["家庭崇拜", "jiātíng chóngbài", "Worship & Ministry", "family worship"],
+    ["个人研读", "gèrén yándú", "Worship & Ministry", "personal study"],
+    ["探访", "tànfǎng", "Worship & Ministry", "return visit"],
+    ["目标", "mùbiāo", "Worship & Ministry", "spiritual goal"],
+    ["感恩", "gǎn'ēn", "Worship & Ministry", "gratitude / thanksgiving"],
+    ["默想", "mòxiǎng", "Worship & Ministry", "meditate"]
+  ];
+  const elfVocabState = { q: "", cat: "All", hidePy: false, hideEn: false };
+  function getElfVocabList() {
+    const base = ELF_VOCAB.map(([zhW, py, cat, en], i) => ({ n: i + 1, zh: zhW, py, pyPlain: plainPy(py), cat, en, enLow: en.toLowerCase() }));
+    const bibleDecks = (window.TEACHER_DECKS || []).filter((d) => d.id === "elf-02" || d.id === "elf-03");
+    let n = base.length;
+    bibleDecks.forEach((deck) => {
+      (deck.slides || []).forEach((sl) => {
+        if (sl.kind !== "vocab") return;
+        (sl.items || []).forEach(([zhs, pys, ens]) => {
+          const zParts = zhs.split(/\s*\/\s*/);
+          const pParts = pys.split(/\s*\/\s*/);
+          const eParts = ens.split(/\s*\/\s*/);
+          zParts.forEach((z, idx) => {
+            n++;
+            const py = (pParts[idx] || "").trim();
+            const en = (eParts[idx] || "").trim();
+            base.push({ n, zh: z.trim(), py, pyPlain: plainPy(py), cat: "Bible Books", en, enLow: en.toLowerCase() });
+          });
+        });
+      });
+    });
+    return base;
+  }
+
   function renderEnjoyLifeForeverPage() {
     document.title = "Enjoy Life Forever — N1Mandarin";
     setActiveNav("about");
     slideState.deckIdx = 0;
     slideState.slideIdx = 0;
     slideState.warmup = null;
+    const allVocab = getElfVocabList();
+    const cats = ["All", "Names & Scripture", "Qualities & Concepts", "Worship & Ministry", "Bible Books"];
     main.innerHTML = `
       <div class="toolbar no-print">
         <a class="back" href="#/slides">← Back to Classroom Slide Decks</a>
@@ -2972,9 +3063,82 @@
         <h1>Enjoy Life Forever <span class="zh">永远享受美好的生命</span></h1>
         <p class="lede">Spiritual terms and ministry conversation slides with native audio, Pinyin &amp; English toggles, and Presenter Mode.</p>
       </section>
-      <div data-slides-wrap>${renderSlidesStudio("elf")}</div>`;
+      <div data-slides-wrap>${renderSlidesStudio("elf")}</div>
+      <section class="elf-vocab-section" style="margin-top:var(--space-10);" aria-labelledby="elf-vocab-h">
+        <div class="page-head" style="padding-top:0;">
+          <h2 id="elf-vocab-h">Spiritual Terms Vocabulary List <span class="zh">属灵词汇表</span></h2>
+          <p class="muted">Tap any word to hear it, hide pinyin or meanings to test yourself, or filter by category.</p>
+        </div>
+        <div class="words-tools no-print">
+          <div class="search-row">
+            <label class="search"><span class="sr">Search spiritual terms</span><input type="search" placeholder="Search 祷告, daogao, pray…" value="${esc(elfVocabState.q)}" data-elf-search /></label>
+          </div>
+          <div class="toggles">
+            <label class="switch"><input type="checkbox" data-elf-t="hidePy" ${elfVocabState.hidePy ? "checked" : ""}/> <span>Hide pinyin</span></label>
+            <label class="switch"><input type="checkbox" data-elf-t="hideEn" ${elfVocabState.hideEn ? "checked" : ""}/> <span>Hide meaning</span></label>
+            <button class="btn small" type="button" data-elf-print>Print list</button>
+          </div>
+        </div>
+        <div class="no-print">${chipRow("Category", cats, elfVocabState.cat, "data-elf-cat")}</div>
+        <p class="count no-print" data-elf-count></p>
+        <div class="table-wrap">
+          <table class="words ${elfVocabState.hidePy ? "hide-py" : ""} ${elfVocabState.hideEn ? "hide-en" : ""}" data-elf-table>
+            <thead><tr><th class="num">No.</th><th>Word</th><th>Pinyin</th><th class="w-pos">Category</th><th>Meaning</th><th class="no-print"><span class="sr">Listen</span></th></tr></thead>
+            <tbody data-elf-rows></tbody>
+          </table>
+        </div>
+      </section>`;
     wireSpeak(main);
     wireSlidesStudio("elf");
+
+    const tbody = main.querySelector("[data-elf-rows]");
+    const countEl = main.querySelector("[data-elf-count]");
+    const tableEl = main.querySelector("[data-elf-table]");
+    const refreshVocab = () => {
+      const q = elfVocabState.q.trim().toLowerCase();
+      const qPy = q ? plainPy(q) : "";
+      const list = allVocab.filter((w) =>
+        (elfVocabState.cat === "All" || w.cat === elfVocabState.cat) &&
+        (!q || w.zh.includes(q) || w.pyPlain.includes(qPy) || w.enLow.includes(q))
+      );
+      countEl.textContent = `Showing ${list.length} of ${allVocab.length} spiritual terms & Bible books`;
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="6" class="empty">No terms match. Try a different search or category.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = list.map((w) => `
+        <tr>
+          <td class="num">${w.n}</td>
+          <td class="w-zh"><span class="zh" lang="zh-Hans">${escRaw(w.zh)}</span></td>
+          <td class="w-py"><span class="cover">${escRaw(w.py)}</span></td>
+          <td class="w-pos">${escRaw(w.cat)}</td>
+          <td class="w-en"><span class="cover">${escRaw(w.en)}</span></td>
+          <td class="w-act no-print">${speakBtn(w.zh)}</td>
+        </tr>`).join("");
+    };
+    refreshVocab();
+
+    tbody.addEventListener("click", (e) => {
+      const sayBtn = e.target.closest("[data-say]");
+      if (sayBtn) { e.stopPropagation(); speak(sayBtn.dataset.say, sayBtn); return; }
+      const cover = e.target.closest(".cover");
+      if (cover) cover.classList.toggle("peek");
+    });
+    main.querySelector("[data-elf-search]").addEventListener("input", (e) => {
+      elfVocabState.q = e.target.value;
+      refreshVocab();
+    });
+    main.querySelectorAll("[data-elf-cat]").forEach((b) => b.addEventListener("click", () => {
+      elfVocabState.cat = b.dataset.elfCat;
+      main.querySelectorAll("[data-elf-cat]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      refreshVocab();
+    }));
+    main.querySelectorAll("[data-elf-t]").forEach((c) => c.addEventListener("change", () => {
+      elfVocabState[c.dataset.elfT] = c.checked;
+      tableEl.classList.toggle("hide-py", elfVocabState.hidePy);
+      tableEl.classList.toggle("hide-en", elfVocabState.hideEn);
+    }));
+    main.querySelector("[data-elf-print]").addEventListener("click", () => window.print());
   }
 
   function renderAbout() {
