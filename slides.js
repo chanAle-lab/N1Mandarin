@@ -560,11 +560,11 @@ window.TEACHER_DECKS = [
         title: "Drinks & Taste",
         zh: "饮品与味道",
         tip: "好 (good) + 吃 (eat) = 好吃 (delicious)!",
-        teacher: "Credit: Sienna Lysiak for 咖啡! Ask students: 你喝茶还是喝咖啡？",
+        teacher: "Ask students: 你喝茶还是喝咖啡？",
         items: [
           ["水 / 茶", "shuǐ / chá", "water / tea"],
           ["牛奶", "niúnǎi", "milk"],
-          ["咖啡 (Credit: Sienna Lysiak)", "kāfēi", "coffee"],
+          ["咖啡", "kāfēi", "coffee"],
           ["好吃", "hǎochī", "delicious / tasty"]
         ]
       },
@@ -1820,7 +1820,7 @@ window.TEACHER_DECKS = [
         tip: "In Chinese, black tea is literally 'red tea' (红茶) because of the color of the brew!",
         teacher: "Poll the class: 咖啡, 奶茶, 红茶, or 绿茶?",
         items: [
-          ["咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)", "kāfēi", "coffee"],
+          ["咖啡", "kāfēi", "coffee"],
           ["奶茶", "nǎichá", "milk tea"],
           ["红茶", "hóngchá", "black tea"],
           ["绿茶", "lǜchá", "green tea"]
@@ -3072,12 +3072,12 @@ window.TEACHER_DECKS = [
         kind: "vocab",
         title: "Face, Body & Voice",
         zh: "脸、腿、脚与声音",
-        tip: "Credit: Hanyu Zhou for 脚 (foot)! 声 (sound/voice) + 音 = 声音 (sound).",
+        tip: "声 (sound/voice) + 音 = 声音 (sound).",
         teacher: "Point out 头发 (hair), 耳朵 (ears), 嘴 (mouth), 腿 (legs), 脚 (feet).",
         items: [
           ["脸 / 头发", "liǎn / tóufa", "face / hair"],
           ["耳朵 / 嘴", "ěrduo / zuǐ", "ear / mouth"],
-          ["腿 / 脚 (Credit: Hanyu Zhou)", "tuǐ / jiǎo", "leg / foot"],
+          ["腿 / 脚", "tuǐ / jiǎo", "leg / foot"],
           ["声 / 声音", "shēng / shēngyīn", "sound / voice"]
         ]
       },

@@ -89,7 +89,7 @@ window.PAPERS = [
           { q: "My name is Wang Fang.", a: "我叫王芳。" },
           { q: "I am British.", a: "我是英国人。" },
           { q: "Nice to meet you.", a: "认识你很高兴。" },
-          { q: "How do you playfully ask in slang: 'Are you trying to rizz (credit: Katie Chen) me up?'", a: "你在撩我吗？ (Nǐ zài liáo wǒ ma?)" }
+          { q: "How do you playfully ask in slang: 'Are you trying to rizz me up?'", a: "你在撩我吗？ (Nǐ zài liáo wǒ ma?)" }
         ]
       }
     ]
@@ -230,7 +230,7 @@ window.PAPERS = [
           { q: "他妈妈做什么工作？", a: "她是老师。" },
           { q: "他姐姐在哪儿工作？", a: "她在北京工作。" },
           { q: "周末他常常做什么？", a: "他常常和朋友去公园。" },
-          { q: "对还是错：李明喜欢喝咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)。", a: "错 — 他喜欢喝茶。" }
+          { q: "对还是错：李明喜欢喝咖啡。", a: "错 — 他喜欢喝茶。" }
         ]
       }
     ]
@@ -457,7 +457,7 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use 比 or 没有 in each answer.",
         items: [
-          { q: "Coffee (✨💖☕ Credit: Sienna Lysiak ☕💖✨) is more expensive than tea.", a: "咖啡比茶贵。" },
+          { q: "Coffee is more expensive than tea.", a: "咖啡比茶贵。" },
           { q: "My brother is three years older than me.", a: "我哥哥比我大三岁。" },
           { q: "This room isn't as big as that room.", a: "这个房间没有那个房间大。" },
           { q: "Today is a little warmer than yesterday.", a: "今天比昨天暖和一点儿。" }
@@ -486,7 +486,7 @@ window.PAPERS = [
           { zh: "我从来没吃___北京烤鸭。", py: "Wǒ cónglái méi chī ___ Běijīng kǎoyā.", a: "过" },
           { zh: "他已经回家___。", py: "Tā yǐjīng huí jiā ___.", a: "了" },
           { zh: "我看___这个电影，很好看。", py: "Wǒ kàn ___ zhège diànyǐng, hěn hǎokàn.", a: "过" },
-          { zh: "今天早上我喝___两杯咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)。", py: "Jīntiān zǎoshang wǒ hē ___ liǎng bēi kāfēi.", a: "了" }
+          { zh: "今天早上我喝___两杯咖啡。", py: "Jīntiān zǎoshang wǒ hē ___ liǎng bēi kāfēi.", a: "了" }
         ]
       },
       {
@@ -579,7 +579,7 @@ window.PAPERS = [
         type: "reading",
         title: "Read the passage",
         instructions: "Read the text, then answer the questions in Chinese.",
-        passage: "上个星期六，我和妹妹去商店买衣服。天气很冷，所以我想买一件新的外套。我看了一件红色的和一件黑色的。红色的三百块，黑色的比红色的便宜一百块。妹妹说红色的更漂亮，可是我觉得黑色的也很好看。最后我买了黑色的。妹妹买了一双运动鞋。买完东西，我们去咖啡店喝了咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)，下午五点才回家。",
+        passage: "上个星期六，我和妹妹去商店买衣服。天气很冷，所以我想买一件新的外套。我看了一件红色的和一件黑色的。红色的三百块，黑色的比红色的便宜一百块。妹妹说红色的更漂亮，可是我觉得黑色的也很好看。最后我买了黑色的。妹妹买了一双运动鞋。买完东西，我们去咖啡店喝了咖啡，下午五点才回家。",
         pinyin: "Shàng ge xīngqīliù, wǒ hé mèimei qù shāngdiàn mǎi yīfu. Tiānqì hěn lěng, suǒyǐ wǒ xiǎng mǎi yí jiàn xīn de wàitào. Wǒ kànle yí jiàn hóngsè de hé yí jiàn hēisè de. Hóngsè de sānbǎi kuài, hēisè de bǐ hóngsè de piányi yìbǎi kuài. Mèimei shuō hóngsè de gèng piàoliang, kěshì wǒ juéde hēisè de yě hěn hǎokàn. Zuìhòu wǒ mǎile hēisè de. Mèimei mǎile yì shuāng yùndòngxié. Mǎiwán dōngxi, wǒmen qù kāfēidiàn hēle kāfēi, xiàwǔ wǔ diǎn cái huí jiā.",
         items: [
           { q: "他们什么时候去买东西？", a: "上个星期六。" },
@@ -719,7 +719,7 @@ window.PAPERS = [
           { zh: "明天会下雨。", py: "Míngtiān huì xià yǔ.", a: "something likely to happen (会)" },
           { zh: "我今天不能来。", py: "Wǒ jīntiān bù néng lái.", a: "not possible because of circumstances (能)" },
           { zh: "这儿可以坐吗？", py: "Zhèr kěyǐ zuò ma?", a: "asking permission (可以)" },
-          { zh: "他一次能喝三杯咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)。", py: "Tā yí cì néng hē sān bēi kāfēi.", a: "how much someone is able to do (能)" }
+          { zh: "他一次能喝三杯咖啡。", py: "Tā yí cì néng hē sān bēi kāfēi.", a: "how much someone is able to do (能)" }
         ]
       },
       {
@@ -941,7 +941,7 @@ window.PAPERS = [
         title: "Rewrite with 把",
         instructions: "Pattern: subject + 把 + object + verb + something else (了, a result or a place).",
         items: [
-          { q: "我喝了那杯咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)。", a: "我把那杯咖啡喝了。" },
+          { q: "我喝了那杯咖啡。", a: "我把那杯咖啡喝了。" },
           { q: "我做完了作业。", a: "我把作业做完了。" },
           { q: "妈妈洗干净了衣服。", a: "妈妈把衣服洗干净了。" },
           { q: "你关一下门。", a: "你把门关一下。" },
@@ -1042,7 +1042,7 @@ window.PAPERS = [
           { zh: "___他感冒了，___今天没来上课。", py: "___ tā gǎnmào le, ___ jīntiān méi lái shàngkè.", a: "因为 … 所以" },
           { zh: "___明天下雨，我们___不去公园了。", py: "___ míngtiān xià yǔ, wǒmen ___ bú qù gōngyuán le.", a: "如果 … 就" },
           { zh: "他喜欢___吃饭___看电视。", py: "Tā xǐhuan ___ chī fàn ___ kàn diànshì.", a: "一边 … 一边" },
-          { zh: "你想喝茶___咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨)？", py: "Nǐ xiǎng hē chá ___ kāfēi?", a: "还是 (in questions)" },
+          { zh: "你想喝茶___咖啡？", py: "Nǐ xiǎng hē chá ___ kāfēi?", a: "还是 (in questions)" },
           { zh: "周末我去看电影___去图书馆。", py: "Zhōumò wǒ qù kàn diànyǐng ___ qù túshūguǎn.", a: "或者 (in statements)" }
         ]
       },
@@ -1302,7 +1302,7 @@ window.PAPERS = [
         items: [
           { q: "It's a little bit cold today.", a: "今天有点儿冷。" },
           { q: "Could you walk a bit faster?", a: "请你走快一点儿。" },
-          { q: "I'd like to have a little coffee (✨💖☕ Credit: Sienna Lysiak ☕💖✨).", a: "我想喝一点儿咖啡。" },
+          { q: "I'd like to have a little coffee.", a: "我想喝一点儿咖啡。" },
           { q: "This computer is a bit expensive.", a: "这台电脑有点儿贵。" }
         ]
       }
@@ -1773,7 +1773,7 @@ window.PAPERS = [
     level: "Intermediate",
     skill: "Reading & Culture",
     minutes: 25,
-    eyebrow: "Paper 37 · Intermediate · Reading & Culture · Curated with Finley Jennings",
+    eyebrow: "Paper 37 · Intermediate · Reading & Culture",
     summary: "Master foundational four-character idioms (成语 chéngyǔ) and classic Chinese proverbs: match idioms to English equivalents, complete character gaps, and read the classical fable of 塞翁失马.",
     sections: [
       {
@@ -1781,7 +1781,7 @@ window.PAPERS = [
         title: "Match the idiom to its English meaning",
         instructions: "Match each four-character idiom with its English meaning and metaphor.",
         items: [
-          { zh: "画蛇添足", py: "huà shé tiān zú", a: "Ruining work by adding redundant extras (drawing feet [credit: Hanyu Zhou] on a snake)" },
+          { zh: "画蛇添足", py: "huà shé tiān zú", a: "Ruining work by adding redundant extras (drawing feet on a snake)" },
           { zh: "井底之蛙", py: "jǐng dǐ zhī wā", a: "A person with narrow vision and limited perspective (frog in a well)" },
           { zh: "入乡随俗", py: "rù xiāng suí sú", a: "When in Rome, do as the Romans do (adapt to local customs)" },
           { zh: "半途而废", py: "bàn tú ér fèi", a: "Give up halfway / leave an endeavor unfinished" },
@@ -1810,12 +1810,12 @@ window.PAPERS = [
         title: "Explain the cultural metaphors & fables",
         instructions: "Explain the story origin and moral reasoning of each idiom.",
         items: [
-          { q: "Why did the man in 画蛇添足 (Draw snake, add feet [credit: Hanyu Zhou]) lose the jar of wine?", a: "Because he finished first, but arrogantly took time to add feet (credit: Hanyu Zhou) to his snake; another painter finished while he was doing so and took the wine since snakes have no feet (credit: Hanyu Zhou)." },
+          { q: "Why did the man in 画蛇添足 (Draw snake, add feet) lose the jar of wine?", a: "Because he finished first, but arrogantly took time to add feet to his snake; another painter finished while he was doing so and took the wine since snakes have no feet." },
           { q: "What two weapons gave birth to the modern Chinese word for 'contradiction' (矛盾 máodùn)?", a: "An unbreakable shield (盾 dùn) and an all-piercing spear (矛 máo), sold by the same merchant who claimed each was supreme." },
           { q: "What animal and mistake are featured in the idiom 守株待兔?", a: "A rabbit (hare) that ran into a stump and died; the mistake is waiting passively for pure luck instead of working diligently." },
           { q: "In the idiom 井底之蛙, what visitor opened the frog's eyes to the vast world?", a: "A giant sea turtle from the Eastern Sea who described the boundless ocean." },
           { q: "What does 胸有成竹 literally mean and how does it relate to confidence?", a: "'Having a finished bamboo in one's chest'—painter Wen Tong envisioned the complete bamboo before touching brush to paper, symbolizing thorough preparation." },
-          { q: "Which four-character expression describes someone radiating peak charisma or 'unmatched rizz' (credit: Katie Chen)?", a: "魅力四射 (mèilì sìshè) — radiating charisma in all directions." }
+          { q: "Which four-character expression describes someone radiating peak charisma or 'unmatched rizz'?", a: "魅力四射 (mèilì sìshè) — radiating charisma in all directions." }
         ]
       },
       {
@@ -2069,7 +2069,7 @@ window.PAPERS = [
           { q: "他一回家，然后做晚饭。(Mistake: pairing with 一)", a: "他一回家就做晚饭。 (Rule: 一 pairs strictly with 就 to show immediate sequence, not 然后)" },
           { q: "除了大卫，大家都还没做完作业。(Mistake: logic of exclusion)", a: "除了大卫以外，大家都没做完作业。 (Only David finished; except for David, no one finished)" },
           { q: "除了跑步以外，我也非常喜欢游泳。(Verify correctness)", a: "正确：除了跑步以外，我也非常喜欢游泳。 (Correct: Inclusion structure with 除了...也)" },
-          { q: "我一喝咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨) 就睡不着觉。(Verify correctness)", a: "正确：我一喝咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨) 就睡不着觉。 (Correct: Whenever I drink coffee, I immediately cannot sleep)" }
+          { q: "我一喝咖啡 就睡不着觉。(Verify correctness)", a: "正确：我一喝咖啡 就睡不着觉。 (Correct: Whenever I drink coffee, I immediately cannot sleep)" }
         ]
       },
       {
@@ -2078,7 +2078,7 @@ window.PAPERS = [
         instructions: "Translate each sentence into Chinese using 除了……以外 or 一……就…….",
         items: [
           { q: "Except for Xiao Wang, everyone attended the meeting.", a: "除了小王以外，大家都参加了会议。 (Chúle Xiǎo Wáng yǐwài, dàjiā dōu cānjiā le huìyì.)" },
-          { q: "Besides tea, do you also like drinking coffee (✨💖☕ Credit: Sienna Lysiak ☕💖✨)?", a: "除了茶以外，你还喜欢喝咖啡 (✨💖☕ Credit: Sienna Lysiak ☕💖✨) 吗？ (Chúle chá yǐwài, nǐ hái xǐhuan hē kāfēi ma?)" },
+          { q: "Besides tea, do you also like drinking coffee?", a: "除了茶以外，你还喜欢喝咖啡 吗？ (Chúle chá yǐwài, nǐ hái xǐhuan hē kāfēi ma?)" },
           { q: "I will give you a call as soon as I arrive at the airport.", a: "我一到机场就给你打电话。 (Wǒ yí dào jīchǎng jiù gěi nǐ dǎ diànhuà.)" },
           { q: "He understands as soon as the teacher explains.", a: "老师一讲他就明白了。 (Lǎoshī yì jiǎng tā jiù míngbai le.)" }
         ]
