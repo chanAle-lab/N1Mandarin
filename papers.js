@@ -225,12 +225,12 @@ window.PAPERS = [
         passage: "我叫李明，今年二十岁，是大学生。我家有四口人：爸爸、妈妈、姐姐和我。我爸爸是医生，妈妈是老师。我姐姐在北京工作。我喜欢喝茶，也喜欢打篮球。周末我常常和朋友去公园。",
         pinyin: "Wǒ jiào Lǐ Míng, jīnnián èrshí suì, shì dàxuéshēng. Wǒ jiā yǒu sì kǒu rén: bàba, māma, jiějie hé wǒ. Wǒ bàba shì yīshēng, māma shì lǎoshī. Wǒ jiějie zài Běijīng gōngzuò. Wǒ xǐhuan hē chá, yě xǐhuan dǎ lánqiú. Zhōumò wǒ chángcháng hé péngyou qù gōngyuán.",
         items: [
-          { q: "李明今年多大？", a: "他今年二十岁。" },
-          { q: "他家有几口人？", a: "他家有四口人。" },
-          { q: "他妈妈做什么工作？", a: "她是老师。" },
-          { q: "他姐姐在哪儿工作？", a: "她在北京工作。" },
-          { q: "周末他常常做什么？", a: "他常常和朋友去公园。" },
-          { q: "对还是错：李明喜欢喝咖啡。", a: "错 — 他喜欢喝茶。" }
+          { q: "李明今年多大？", py: "Lǐ Míng jīnnián duō dà?", a: "他今年二十岁。" },
+          { q: "他家有几口人？", py: "Tā jiā yǒu jǐ kǒu rén?", a: "他家有四口人。" },
+          { q: "他妈妈做什么工作？", py: "Tā māma zuò shénme gōngzuò?", a: "她是老师。" },
+          { q: "他姐姐在哪儿工作？", py: "Tā jiějie zài nǎr gōngzuò?", a: "她在北京工作。" },
+          { q: "周末他常常做什么？", py: "Zhōumò tā chángcháng zuò shénme?", a: "他常常和朋友去公园。" },
+          { q: "对还是错：李明喜欢喝咖啡。", py: "Duì háishi cuò: Lǐ Míng xǐhuan hē kāfēi.", a: "错 — 他喜欢喝茶。" }
         ]
       }
     ]
@@ -357,12 +357,12 @@ window.PAPERS = [
         passage: "我叫王小雨，是中学生。我每天早上七点起床，七点半吃早饭。我坐公共汽车去学校。上午我们有四节课，我最喜欢汉语课。中午我和同学在学校吃饭。下午四点我回家。晚上我看书，也看一会儿电视。我十点睡觉。",
         pinyin: "Wǒ jiào Wáng Xiǎoyǔ, shì zhōngxuéshēng. Wǒ měi tiān zǎoshang qī diǎn qǐchuáng, qī diǎn bàn chī zǎofàn. Wǒ zuò gōnggòng qìchē qù xuéxiào. Shàngwǔ wǒmen yǒu sì jié kè, wǒ zuì xǐhuan Hànyǔ kè. Zhōngwǔ wǒ hé tóngxué zài xuéxiào chī fàn. Xiàwǔ sì diǎn wǒ huí jiā. Wǎnshang wǒ kàn shū, yě kàn yíhuìr diànshì. Wǒ shí diǎn shuìjiào.",
         items: [
-          { q: "王小雨几点起床？", a: "她七点起床。" },
-          { q: "她怎么去学校？", a: "她坐公共汽车去学校。" },
-          { q: "她最喜欢什么课？", a: "她最喜欢汉语课。" },
-          { q: "中午她在哪儿吃饭？", a: "她在学校吃饭。" },
-          { q: "她几点回家？", a: "她下午四点回家。" },
-          { q: "对还是错：王小雨晚上十一点睡觉。", a: "错 — 她十点睡觉。" }
+          { q: "王小雨几点起床？", py: "Wáng Xiǎoyǔ jǐ diǎn qǐchuáng?", a: "她七点起床。" },
+          { q: "她怎么去学校？", py: "Tā zěnme qù xuéxiào?", a: "她坐公共汽车去学校。" },
+          { q: "她最喜欢什么课？", py: "Tā zuì xǐhuan shénme kè?", a: "她最喜欢汉语课。" },
+          { q: "中午她在哪儿吃饭？", py: "Zhōngwǔ tā zài nǎr chīfàn?", a: "她在学校吃饭。" },
+          { q: "她几点回家？", py: "Tā jǐ diǎn huíjiā?", a: "她下午四点回家。" },
+          { q: "对还是错：王小雨晚上十一点睡觉。", py: "Duì háishi cuò: Wáng Xiǎoyǔ wǎnshang shíyī diǎn shuìjiào.", a: "错 — 她十点睡觉。" }
         ]
       },
       {
@@ -370,9 +370,9 @@ window.PAPERS = [
         title: "Your day",
         instructions: "Answer about yourself in a full Chinese sentence.",
         items: [
-          { q: "你每天几点起床？", a: "Model: 我每天早上七点起床。" },
-          { q: "你怎么去学校 / 工作？", a: "Model: 我坐地铁去学校。" },
-          { q: "晚上你做什么？", a: "Model: 晚上我看书。" }
+          { q: "你每天几点起床？", py: "Nǐ měitiān jǐ diǎn qǐchuáng?", a: "Model: 我每天早上七点起床。" },
+          { q: "你怎么去学校 / 工作？", py: "Nǐ zěnme qù xuéxiào / gōngzuò?", a: "Model: 我坐地铁去学校。" },
+          { q: "晚上你做什么？", py: "Wǎnshang nǐ zuò shénme?", a: "Model: 晚上我看书。" }
         ]
       }
     ]
@@ -582,12 +582,12 @@ window.PAPERS = [
         passage: "上个星期六，我和妹妹去商店买衣服。天气很冷，所以我想买一件新的外套。我看了一件红色的和一件黑色的。红色的三百块，黑色的比红色的便宜一百块。妹妹说红色的更漂亮，可是我觉得黑色的也很好看。最后我买了黑色的。妹妹买了一双运动鞋。买完东西，我们去咖啡店喝了咖啡，下午五点才回家。",
         pinyin: "Shàng ge xīngqīliù, wǒ hé mèimei qù shāngdiàn mǎi yīfu. Tiānqì hěn lěng, suǒyǐ wǒ xiǎng mǎi yí jiàn xīn de wàitào. Wǒ kànle yí jiàn hóngsè de hé yí jiàn hēisè de. Hóngsè de sānbǎi kuài, hēisè de bǐ hóngsè de piányi yìbǎi kuài. Mèimei shuō hóngsè de gèng piàoliang, kěshì wǒ juéde hēisè de yě hěn hǎokàn. Zuìhòu wǒ mǎile hēisè de. Mèimei mǎile yì shuāng yùndòngxié. Mǎiwán dōngxi, wǒmen qù kāfēidiàn hēle kāfēi, xiàwǔ wǔ diǎn cái huí jiā.",
         items: [
-          { q: "他们什么时候去买东西？", a: "上个星期六。" },
-          { q: "为什么“我”想买外套？", a: "因为天气很冷。" },
-          { q: "黑色的外套多少钱？", a: "两百块。" },
-          { q: "妹妹觉得哪件更漂亮？", a: "她觉得红色的更漂亮。" },
-          { q: "妹妹买了什么？", a: "她买了一双运动鞋。" },
-          { q: "对还是错：他们中午就回家了。", a: "错 — 他们下午五点才回家。" }
+          { q: "他们什么时候去买东西？", py: "Tāmen shénme shíhou qù mǎi dōngxi?", a: "上个星期六。" },
+          { q: "为什么“我”想买外套？", py: "Wèishénme \"wǒ\" xiǎng mǎi wàitào?", a: "因为天气很冷。" },
+          { q: "黑色的外套多少钱？", py: "Hēisè de wàitào duōshao qián?", a: "两百块。" },
+          { q: "妹妹觉得哪件更漂亮？", py: "Mèimei juéde nǎ jiàn gèng piàoliang?", a: "她觉得红色的更漂亮。" },
+          { q: "妹妹买了什么？", py: "Mèimei mǎi le shénme?", a: "她买了一双运动鞋。" },
+          { q: "对还是错：他们中午就回家了。", py: "Duì háishi cuò: Tāmen zhōngwǔ jiù huíjiā le.", a: "错 — 他们下午五点才回家。" }
         ]
       },
       {
@@ -595,9 +595,9 @@ window.PAPERS = [
         title: "Answer about yourself",
         instructions: "Answer in a full Chinese sentence.",
         items: [
-          { q: "你喜欢什么颜色的衣服？", a: "Model: 我喜欢蓝色的衣服。" },
-          { q: "周末你常常去哪儿买东西？", a: "Model: 周末我常常去商店买东西。" },
-          { q: "你最近买了什么？多少钱？", a: "Model: 我最近买了一本书，五十块。" }
+          { q: "你喜欢什么颜色的衣服？", py: "Nǐ xǐhuan shénme yánsè de yīfu?", a: "Model: 我喜欢蓝色的衣服。" },
+          { q: "周末你常常去哪儿买东西？", py: "Zhōumò nǐ chángcháng qù nǎr mǎi dōngxi?", a: "Model: 周末我常常去商店买东西。" },
+          { q: "你最近买了什么？多少钱？", py: "Nǐ zuìjìn mǎi le shénme? Duōshao qián?", a: "Model: 我最近买了一本书，五十块。" }
         ]
       }
     ]
@@ -1076,13 +1076,13 @@ window.PAPERS = [
         passage: "上个周末，我的邻居王阿姨请我去她家做客。我买了一些水果送给她。王阿姨很热情，做了很多菜，她的菜又好吃又健康。吃饭的时候，她的爱人李叔叔给我讲了很多中国的文化和节日。我以前不太了解中国的节日，现在知道了很多。吃完饭，我想帮他们洗碗，可是王阿姨说：“你是客人，不用洗。”我们一直聊天，晚上九点我才回家。我打算下个月请他们来我家吃饭。",
         pinyin: "Shàng ge zhōumò, wǒ de línjū Wáng āyí qǐng wǒ qù tā jiā zuòkè. Wǒ mǎile yìxiē shuǐguǒ sòng gěi tā. Wáng āyí hěn rèqíng, zuòle hěn duō cài, tā de cài yòu hǎochī yòu jiànkāng. Chī fàn de shíhou, tā de àiren Lǐ shūshu gěi wǒ jiǎngle hěn duō Zhōngguó de wénhuà hé jiérì. Wǒ yǐqián bú tài liǎojiě Zhōngguó de jiérì, xiànzài zhīdaole hěn duō. Chīwán fàn, wǒ xiǎng bāng tāmen xǐ wǎn, kěshì Wáng āyí shuō: “Nǐ shì kèrén, búyòng xǐ.” Wǒmen yìzhí liáotiān, wǎnshang jiǔ diǎn wǒ cái huí jiā. Wǒ dǎsuàn xià ge yuè qǐng tāmen lái wǒ jiā chī fàn.",
         items: [
-          { q: "谁请“我”去做客？", a: "邻居王阿姨。" },
-          { q: "“我”送给王阿姨什么？", a: "一些水果。" },
-          { q: "王阿姨的菜怎么样？", a: "又好吃又健康。" },
-          { q: "李叔叔给“我”讲了什么？", a: "中国的文化和节日。" },
-          { q: "王阿姨为什么不让“我”洗碗？", a: "因为“我”是客人。" },
-          { q: "对还是错：“我”晚上八点就回家了。", a: "错 — 九点才回家。" },
-          { q: "“我”下个月打算做什么？", a: "请他们来家里吃饭。" }
+          { q: "谁请“我”去做客？", py: "Shéi qǐng \"wǒ\" qù zuòkè?", a: "邻居王阿姨。" },
+          { q: "“我”送给王阿姨什么？", py: "\"Wǒ\" sòng gěi Wáng āyí shénme?", a: "一些水果。" },
+          { q: "王阿姨的菜怎么样？", py: "Wáng āyí de cài zěnmeyàng?", a: "又好吃又健康。" },
+          { q: "李叔叔给“我”讲了什么？", py: "Lǐ shūshu gěi \"wǒ\" jiǎng le shénme?", a: "中国的文化和节日。" },
+          { q: "王阿姨为什么不让“我”洗碗？", py: "Wáng āyí wèishénme bú ràng \"wǒ\" xǐ wǎn?", a: "因为“我”是客人。" },
+          { q: "对还是错：“我”晚上八点就回家了。", py: "Duì háishi cuò: \"Wǒ\" wǎnshang bā diǎn jiù huíjiā le.", a: "错 — 九点才回家。" },
+          { q: "“我”下个月打算做什么？", py: "\"Wǒ\" xià ge yuè dǎsuàn zuò shénme?", a: "请他们来家里吃饭。" }
         ]
       }
     ]
@@ -1680,10 +1680,10 @@ window.PAPERS = [
         passage: "星期五晚上，马克和中国朋友李华去一家有名的中国餐馆吃饭。服务员热情地拿来菜单。马克喜欢吃肉，但是不能吃太辣的菜；李华喜欢吃清淡的蔬菜。他们点了一份酸甜可口的糖醋里脊、一份少辣的宫保鸡丁和一盘新鲜的炒青菜，还点了一大碗西红柿鸡蛋汤。服务员问：“两位喝点儿什么？”马克要了一壶热绿茶。菜很快就上齐了，色香味俱全。马克高兴地说：“中国菜真的太好吃了，以后我要经常来！”最后，李华主动去前台买单，马克说：“下次一定要让我请客！”",
         pinyin: "Xīngqīwǔ wǎnshang, Mǎkè hé Zhōngguó péngyou Lǐ Huá qù yì jiā yǒumíng de Zhōngguó cānguǎn chīfàn. Fúwùyuán rèqíng de nálái càidān. Mǎkè xǐhuan chī ròu, dànshì bù néng chī tài là de cài; Lǐ Huá xǐhuan chī qīngdàn de shūcài. Tāmen diǎnle yí fèn suāntián kěkǒu de tángcù lǐji, yí fèn shǎo là de gōngbǎo jīdīng hé yì pán xīnxiān de chǎo qīngcài, hái diǎnle yí dà wǎn xīhóngshì jīdàntāng. Fúwùyuán wèn: “Liǎng wèi hē diǎnr shénme?” Mǎkè yàole yì hú rè lǜchá. Cài kuài jiù shàng qí le, sèxiāngwèi jùquán. Mǎkè gāoxìng de shuō: “Zhōngguó cài zhēnde tài hǎochī le, yǐhòu wǒ yào jīngcháng lái!” Zuìhòu, Lǐ Huá zhǔdòng qù qiántái mǎidān, Mǎkè shuō: “Xià cì yídìng yào ràng wǒ qǐngkè!”",
         items: [
-          { q: "马克和李华一共点了几个菜和一个汤？", a: "三个菜和一个汤 (糖醋里脊、宫保鸡丁、炒青菜，西红柿鸡蛋汤)" },
-          { q: "马克为什么不点特辣的菜？", a: "因为他不能吃太辣的菜。" },
-          { q: "他们点了什么热饮？", a: "一壶热绿茶。" },
-          { q: "最后是谁去买单的？", a: "李华买单的。 (马克说下次让他请客)" }
+          { q: "马克和李华一共点了几个菜和一个汤？", py: "Mǎkè hé Lǐ Huá yígòng diǎn le jǐ ge cài hé yí ge tāng?", a: "三个菜和一个汤 (糖醋里脊、宫保鸡丁、炒青菜，西红柿鸡蛋汤)" },
+          { q: "马克为什么不点特辣的菜？", py: "Mǎkè wèishénme bù diǎn tè là de cài?", a: "因为他不能吃太辣的菜。" },
+          { q: "他们点了什么热饮？", py: "Tāmen diǎn le shénme rèyǐn?", a: "一壶热绿茶。" },
+          { q: "最后是谁去买单的？", py: "Zuìhòu shì shéi qù mǎidān de?", a: "李华买单的。 (马克说下次让他请客)" }
         ]
       },
       {

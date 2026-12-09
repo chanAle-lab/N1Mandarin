@@ -273,6 +273,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(var(--space-4), 
 .hide-chars .passage-ruby rb { display: none; }
 .hide-chars .passage-ruby rt { font-size: 0.95em; color: var(--color-ink); }
 .hide-chars .passage-ruby rt::after { content: " "; }
+.hide-chars .prompt:has(.py) .zh { display: none; }
 .hide-chars.hide-pinyin .passage-ruby::after { content: "(Both Pinyin and Characters are hidden)"; font-family: var(--font-body); font-size: var(--text-sm); color: var(--color-muted); }
 
 .next { text-align: center; padding: var(--space-10) 0 var(--space-20); font-size: var(--text-sm); }

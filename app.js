@@ -1641,7 +1641,7 @@
     reading: (s) => `<div class="passage">
         ${readingPassageHtml(s.passage, s.pinyin || s.passagePy || "")}
       </div>
-      <ol class="items items-reading">${s.items.map((it) => `<li><span class="prompt">${zh(it.q)}</span>${line}${ans(it.a)}</li>`).join("")}</ol>`
+      <ol class="items items-reading">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a)}</li>`).join("")}</ol>`
   };
 
   function sheetHtml(p) {
