@@ -272,6 +272,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(var(--space-4), 
 .passage-ruby, .ruby-inline { line-height: 2.5; }
 .passage-ruby ruby, .ruby-inline ruby { ruby-position: over; ruby-align: center; margin-inline: 1px; }
 .passage-ruby rt, .ruby-inline rt { font-family: var(--font-body); font-size: 0.65em; font-weight: 500; color: var(--color-accent); letter-spacing: 0.01em; padding-inline: 2px; }
+.answer .ruby-inline rt { color: inherit; }
 .hide-pinyin .passage-ruby, .hide-pinyin .ruby-inline { line-height: 2; }
 .py-only { display: none; }
 .hide-chars .passage-ruby, .hide-chars .ruby-inline { display: none; }
