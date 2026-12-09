@@ -2,7 +2,7 @@
   const main = document.getElementById("main");
   const papers = window.PAPERS || [];
   const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-  const state = { level: "All", skill: "All", q: "", answers: false, pinyin: true };
+  const state = { level: "All", skill: "All", q: "", answers: false, pinyin: true, chars: true };
 
   /* ---------- HSK 1 data ---------- */
   const GROUPS = ["All", "Nouns", "Verbs", "Adjectives", "Pronouns", "Numbers & measures", "Phrases", "Other"];
@@ -1584,6 +1584,38 @@
   /* ---------- Paper sheet (shared by library papers and generator) ---------- */
   const ans = (a) => `<span class="answer">${latin(esc(a))}</span>`;
   const line = `<span class="write-line"></span>`;
+  function readingPassageHtml(passage, pyStr) {
+    if (!pyStr) return `<p class="zh passage-zh" lang="zh-Hans">${esc(passage)}</p>`;
+    const splitClauses = (str, re) => {
+      const parts = str.split(re);
+      const out = [];
+      for (let i = 0; i < parts.length; i += 2) {
+        if (parts[i] || parts[i + 1]) out.push([parts[i] || "", parts[i + 1] || ""]);
+      }
+      return out;
+    };
+    const zhClauses = splitClauses(passage, /([，。？！；：、‘’“”（）\n]+)/);
+    const pyClauses = splitClauses(pyStr, /([,.?!;:''"()\n]+)/);
+    const renderClause = (zhC, pyC) => {
+      const hanzi = [...zhC].filter((c) => /[\u4e00-\u9fff]/.test(c));
+      const syls = PY && pyC ? PY.split(pyC).filter((x) => !x.bad) : [];
+      if (hanzi.length && hanzi.length === syls.length) {
+        let si = 0;
+        return [...zhC].map((c) => /[\u4e00-\u9fff]/.test(c)
+          ? `<ruby><rb>${esc(c)}</rb><rt class="py">${esc(syls[si++].text)}</rt></ruby>`
+          : esc(c)).join("");
+      }
+      if (!zhC.trim()) return esc(zhC);
+      return pyC.trim()
+        ? `<ruby class="ruby-clause"><rb>${esc(zhC)}</rb><rt class="py">${esc(pyC.trim())}</rt></ruby>`
+        : esc(zhC);
+    };
+    if (zhClauses.length === pyClauses.length) {
+      return `<p class="zh passage-zh passage-ruby" lang="zh-Hans">${zhClauses.map(([zc, zp], i) => renderClause(zc, pyClauses[i][0]) + esc(zp)).join("")}</p>`;
+    }
+    return `<p class="zh passage-zh passage-ruby" lang="zh-Hans">${renderClause(passage, pyStr)}</p>`;
+  }
+
   const promptOf = (it) => `<span class="prompt">${hasZh(it.q) ? zh(it.q) : esc(it.q)}${it.py ? ` <span class="py">${esc(it.py)}</span>` : ""}</span>`;
 
   const sectionRenderers = {
@@ -1607,14 +1639,13 @@
         </div>
       </div>`).join("")}</div>`,
     reading: (s) => `<div class="passage">
-        <p class="zh passage-zh" lang="zh-Hans">${esc(s.passage)}</p>
-        ${s.pinyin ? `<p class="py passage-py">${esc(s.pinyin)}</p>` : ""}
+        ${readingPassageHtml(s.passage, s.pinyin || s.passagePy || "")}
       </div>
       <ol class="items items-reading">${s.items.map((it) => `<li><span class="prompt">${zh(it.q)}</span>${line}${ans(it.a)}</li>`).join("")}</ol>`
   };
 
   function sheetHtml(p) {
-    return `<article class="sheet ${state.answers ? "show-answers" : ""} ${state.pinyin ? "" : "hide-pinyin"}">
+    return `<article class="sheet ${state.answers ? "show-answers" : ""} ${state.pinyin ? "" : "hide-pinyin"} ${state.chars ? "" : "hide-chars"}">
         <header class="sheet-head">
           <div>
             <p class="eyebrow">${p.eyebrow || `Paper ${p.no} · ${esc(p.level)} · ${esc(p.skill)} · ${p.minutes} min`}</p>
@@ -1641,6 +1672,7 @@
         <a href="${backHref}" class="back">← ${backLabel}</a>
         <div class="toggles">
           <label class="switch"><input type="checkbox" data-t="pinyin" ${state.pinyin ? "checked" : ""}/> <span>Pinyin</span></label>
+          <label class="switch"><input type="checkbox" data-t="chars" ${state.chars ? "checked" : ""}/> <span>Characters</span></label>
           <label class="switch"><input type="checkbox" data-t="answers" ${state.answers ? "checked" : ""}/> <span>Answer key</span></label>
           <button class="btn small" data-print>Print / Save PDF</button>
         </div>
@@ -1653,6 +1685,7 @@
       const sheet = main.querySelector(".sheet");
       sheet.classList.toggle("show-answers", state.answers);
       sheet.classList.toggle("hide-pinyin", !state.pinyin);
+      sheet.classList.toggle("hide-chars", !state.chars);
     }));
     main.querySelector("[data-print]").addEventListener("click", () => window.print());
   }

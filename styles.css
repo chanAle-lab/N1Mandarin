@@ -266,6 +266,14 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(var(--space-4), 
 .passage { padding: var(--space-6); background: var(--color-bg); border-left: 3px solid var(--color-accent); border-radius: 0 var(--radius) var(--radius) 0; margin-bottom: var(--space-6); }
 .passage-zh { font-size: var(--text-lg); line-height: 2; }
 .passage-py { margin-top: var(--space-4); line-height: 1.7; }
+.passage-ruby { line-height: 2.6; }
+.passage-ruby ruby { ruby-position: over; ruby-align: center; margin-inline: 1px; }
+.passage-ruby rt { font-family: var(--font-body); font-size: 0.65em; font-weight: 500; color: var(--color-accent); letter-spacing: 0.01em; padding-inline: 2px; }
+.hide-pinyin .passage-ruby { line-height: 2; }
+.hide-chars .passage-ruby rb { display: none; }
+.hide-chars .passage-ruby rt { font-size: 0.95em; color: var(--color-ink); }
+.hide-chars .passage-ruby rt::after { content: " "; }
+.hide-chars.hide-pinyin .passage-ruby::after { content: "(Both Pinyin and Characters are hidden)"; font-family: var(--font-body); font-size: var(--text-sm); color: var(--color-muted); }
 
 .next { text-align: center; padding: var(--space-10) 0 var(--space-20); font-size: var(--text-sm); }
 .next a { color: var(--color-accent); }
