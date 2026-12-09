@@ -270,11 +270,12 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(var(--space-4), 
 .passage-ruby ruby, .ruby-inline ruby { ruby-position: over; ruby-align: center; margin-inline: 1px; }
 .passage-ruby rt, .ruby-inline rt { font-family: var(--font-body); font-size: 0.65em; font-weight: 500; color: var(--color-accent); letter-spacing: 0.01em; padding-inline: 2px; }
 .hide-pinyin .passage-ruby, .hide-pinyin .ruby-inline { line-height: 2; }
-.hide-chars .passage-ruby rb, .hide-chars .ruby-inline rb { display: none; }
-.hide-chars .passage-ruby rt, .hide-chars .ruby-inline rt { font-size: 0.95em; color: var(--color-ink); }
-.hide-chars .passage-ruby rt::after, .hide-chars .ruby-inline rt::after { content: " "; }
-.hide-chars .prompt:has(.py) .zh { display: none; }
-.hide-chars.hide-pinyin .passage-ruby::after { content: "(Both Pinyin and Characters are hidden)"; font-family: var(--font-body); font-size: var(--text-sm); color: var(--color-muted); }
+.py-only { display: none; }
+.hide-chars .passage-ruby, .hide-chars .ruby-inline { display: none; }
+.hide-chars .py-only { display: inline; color: var(--color-ink); }
+.hide-chars .passage .py-only { display: block; margin-top: 0; font-size: var(--text-base); line-height: 1.8; }
+.hide-chars.hide-pinyin .py-only { display: none !important; }
+.hide-chars.hide-pinyin .passage::after { content: "(Both Pinyin and Characters are hidden)"; font-family: var(--font-body); font-size: var(--text-sm); color: var(--color-muted); }
 
 .next { text-align: center; padding: var(--space-10) 0 var(--space-20); font-size: var(--text-sm); }
 .next a { color: var(--color-accent); }

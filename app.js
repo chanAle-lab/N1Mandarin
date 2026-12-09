@@ -1621,7 +1621,7 @@
   }
 
   const promptOf = (it) => {
-    if (hasZh(it.q) && it.py) return `<span class="prompt zh ruby-inline" lang="zh-Hans">${rubyTextHtml(it.q, it.py)}</span>`;
+    if (hasZh(it.q) && it.py) return `<span class="prompt zh ruby-inline" lang="zh-Hans">${rubyTextHtml(it.q, it.py)}</span><span class="prompt py py-only">${esc(it.py)}</span>`;
     return `<span class="prompt">${hasZh(it.q) ? zh(it.q) : esc(it.q)}${it.py ? ` <span class="py">${esc(it.py)}</span>` : ""}</span>`;
   };
 
@@ -1631,7 +1631,7 @@
     match: (s, p, i) => {
       const opts = shuffled(s.items.map((it) => it.a), p.id + i);
       return `<div class="match">
-        <ol class="items items-match">${s.items.map((it) => `<li><span class="prompt zh ruby-inline" lang="zh-Hans">${rubyTextHtml(it.zh, it.py)}</span><span class="box-ans"></span>${ans(LETTERS[opts.indexOf(it.a)])}</li>`).join("")}</ol>
+        <ol class="items items-match">${s.items.map((it) => `<li><span class="prompt zh ruby-inline" lang="zh-Hans">${rubyTextHtml(it.zh, it.py)}</span><span class="prompt py py-only">${esc(it.py)}</span><span class="box-ans"></span>${ans(LETTERS[opts.indexOf(it.a)])}</li>`).join("")}</ol>
         <ul class="options">${opts.map((o, k) => `<li><b>${LETTERS[k]}</b> ${esc(o)}</li>`).join("")}</ul>
       </div>`;
     },
@@ -1645,10 +1645,14 @@
           ${'<span class="tzg"></span>'.repeat(5)}
         </div>
       </div>`).join("")}</div>`,
-    reading: (s) => `<div class="passage">
-        ${readingPassageHtml(s.passage, s.pinyin || s.passagePy || "")}
+    reading: (s) => {
+      const pyStr = s.pinyin || s.passagePy || "";
+      return `<div class="passage">
+        ${readingPassageHtml(s.passage, pyStr)}
+        ${pyStr ? `<p class="py py-only passage-py">${esc(pyStr)}</p>` : ""}
       </div>
-      <ol class="items items-reading">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a)}</li>`).join("")}</ol>`
+      <ol class="items items-reading">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a)}</li>`).join("")}</ol>`;
+    }
   };
 
   function sheetHtml(p) {
