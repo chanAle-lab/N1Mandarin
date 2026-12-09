@@ -2,7 +2,7 @@
   const main = document.getElementById("main");
   const papers = window.PAPERS || [];
   const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-  const state = { level: "All", skill: "All", q: "", answers: false, pinyin: true, chars: true };
+  const state = { level: "All", skill: "All", q: "", answers: false, pinyin: true, chars: true, ansLang: "zh" };
 
   /* ---------- HSK 1 data ---------- */
   const GROUPS = ["All", "Nouns", "Verbs", "Adjectives", "Pronouns", "Numbers & measures", "Phrases", "Other"];
@@ -1582,7 +1582,12 @@
   }
 
   /* ---------- Paper sheet (shared by library papers and generator) ---------- */
-  const ans = (a) => `<span class="answer">${latin(esc(a))}</span>`;
+  const ans = (a, it) => {
+    if (it && it.aEn && it.aPy) {
+      return `<span class="answer ans-zh" lang="zh-Hans"><span class="zh ruby-inline">${rubyTextHtml(it.a, it.aPy)}</span><span class="py py-only">${esc(it.aPy)}</span></span><span class="answer ans-en">${esc(it.aEn)}</span>`;
+    }
+    return `<span class="answer">${latin(esc(a))}</span>`;
+  };
   const line = `<span class="write-line"></span>`;
   function rubyTextHtml(zhStr, pyStr) {
     if (!pyStr) return zh(zhStr);
@@ -1626,8 +1631,8 @@
   };
 
   const sectionRenderers = {
-    tone: (s) => `<ol class="items two-col">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a)}</li>`).join("")}</ol>`,
-    translate: (s) => `<ol class="items">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a)}</li>`).join("")}</ol>`,
+    tone: (s) => `<ol class="items two-col">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a, it)}</li>`).join("")}</ol>`,
+    translate: (s) => `<ol class="items">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a, it)}</li>`).join("")}</ol>`,
     match: (s, p, i) => {
       const opts = shuffled(s.items.map((it) => it.a), p.id + i);
       return `<div class="match">
@@ -1651,12 +1656,15 @@
         ${readingPassageHtml(s.passage, pyStr)}
         ${pyStr ? `<p class="py py-only passage-py">${esc(pyStr)}</p>` : ""}
       </div>
-      <ol class="items items-reading">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a)}</li>`).join("")}</ol>`;
+      <ol class="items items-reading">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a, it)}</li>`).join("")}</ol>`;
     }
   };
 
+  function sheetHasAltAnswers(p) {
+    return (p.sections || []).some((s) => (s.items || []).some((it) => it && it.aEn));
+  }
   function sheetHtml(p) {
-    return `<article class="sheet ${state.answers ? "show-answers" : ""} ${state.pinyin ? "" : "hide-pinyin"} ${state.chars ? "" : "hide-chars"}">
+    return `<article class="sheet ${state.answers ? "show-answers" : ""} ${state.pinyin ? "" : "hide-pinyin"} ${state.chars ? "" : "hide-chars"} ${state.ansLang === "en" ? "ans-en-mode" : ""}">
         <header class="sheet-head">
           <div>
             <p class="eyebrow">${p.eyebrow || `Paper ${p.no} · ${esc(p.level)} · ${esc(p.skill)} · ${p.minutes} min`}</p>
@@ -1678,13 +1686,14 @@
       </article>`;
   }
 
-  function toolbarHtml(backHref, backLabel) {
+  function toolbarHtml(backHref, backLabel, hasAltAnswers = false) {
     return `<div class="toolbar no-print">
         <a href="${backHref}" class="back">← ${backLabel}</a>
         <div class="toggles">
           <label class="switch"><input type="checkbox" data-t="pinyin" ${state.pinyin ? "checked" : ""}/> <span>Pinyin</span></label>
           <label class="switch"><input type="checkbox" data-t="chars" ${state.chars ? "checked" : ""}/> <span>Characters</span></label>
           <label class="switch"><input type="checkbox" data-t="answers" ${state.answers ? "checked" : ""}/> <span>Answer key</span></label>
+          ${hasAltAnswers ? `<select class="daily-level-select" data-ans-lang aria-label="Answer language"><option value="zh" ${state.ansLang === "zh" ? "selected" : ""}>Answers: Chinese</option><option value="en" ${state.ansLang === "en" ? "selected" : ""}>Answers: English</option></select>` : ""}
           <button class="btn small" data-print>Print / Save PDF</button>
         </div>
       </div>`;
@@ -1698,6 +1707,12 @@
       sheet.classList.toggle("hide-pinyin", !state.pinyin);
       sheet.classList.toggle("hide-chars", !state.chars);
     }));
+    const ansSel = main.querySelector("[data-ans-lang]");
+    if (ansSel) ansSel.addEventListener("change", () => {
+      state.ansLang = ansSel.value;
+      const sheet = main.querySelector(".sheet");
+      if (sheet) sheet.classList.toggle("ans-en-mode", state.ansLang === "en");
+    });
     main.querySelector("[data-print]").addEventListener("click", () => window.print());
   }
 
@@ -1707,7 +1722,7 @@
     if (!p) { main.innerHTML = `<section class="narrow"><h1>Paper not found</h1><p><a href="#/papers">Back to the worksheets</a></p></section>`; return; }
     document.title = `${p.title} — N1Mandarin`;
     const next = papers[(papers.indexOf(p) + 1) % papers.length];
-    main.innerHTML = toolbarHtml("#/papers", "Worksheets") + sheetHtml(p) +
+    main.innerHTML = toolbarHtml("#/papers", "Worksheets", sheetHasAltAnswers(p)) + sheetHtml(p) +
       `<nav class="next no-print"><a href="#/paper/${next.id}">Next paper: ${esc(next.title)} →</a></nav>`;
     wireSheet();
   }

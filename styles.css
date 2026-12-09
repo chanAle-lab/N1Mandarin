@@ -245,6 +245,9 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(var(--space-4), 
 .gap { display: inline-block; width: 2.6em; border-bottom: 1.5px solid var(--color-ink); margin: 0 .15em; height: 1em; vertical-align: -.1em; }
 .answer { display: none; color: var(--color-answer); font-weight: 700; font-size: var(--text-sm); font-family: var(--font-zh), var(--font-body); }
 .show-answers .answer { display: inline; }
+.show-answers .ans-en { display: none; }
+.show-answers.ans-en-mode .ans-zh { display: none; }
+.show-answers.ans-en-mode .ans-en { display: inline; }
 .hide-pinyin .py:not(.grid-info .py) { display: none; }
 
 .match { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--space-8); }
