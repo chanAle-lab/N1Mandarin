@@ -1634,9 +1634,12 @@
     }
     return `${gapZh(zhStr)} <span class="py">${gap(pyStr)}</span>`;
   }
-  const bankItem = (w) => {
-    const found = WORDS.find((x) => x.zh === w);
-    if (found && found.py) return `<span class="bank-word"><span class="zh ruby-inline" lang="zh-Hans">${rubyTextHtml(w, found.py)}</span><span class="py py-only">${esc(found.py)}</span></span>`;
+  const BANK_PY = { "杯": "bēi", "多了": "duō le", "没": "méi", "多喝": "duō hē", "氵": "sān diǎn shuǐ", "讠": "yán zì páng", "兔": "tù", "竹": "zhú", "越来越": "yuèláiyuè", "莫过于": "mò guò yú", "权衡利弊": "quánhéng lìbì", "标本兼治": "biāoběn jiānzhì", "滞后性": "zhìhòuxìng", "前瞻性": "qiánzhānxìng", "高屋建瓴": "gāowū jiànlíng", "鞭辟入里": "biānpì rùlǐ", "未雨绸缪": "wèiyǔ chóumóu", "相得益彰": "xiāngdé yìzhāng" };
+  const bankItem = (w, s) => {
+    const fromItem = s && (s.items || []).find((it) => it.a === w && it.aPy);
+    const found = !fromItem && WORDS.find((x) => x.zh === w);
+    const py = (fromItem && fromItem.aPy) || (found && found.py) || BANK_PY[w] || "";
+    if (py) return `<span class="bank-word"><span class="zh ruby-inline" lang="zh-Hans">${rubyTextHtml(w, py)}</span><span class="py py-only">${esc(py)}</span></span>`;
     return zh(w);
   };
   const promptOf = (it) => {
@@ -1654,7 +1657,7 @@
         <ul class="options">${opts.map((o, k) => `<li><b>${LETTERS[k]}</b> ${esc(o)}</li>`).join("")}</ul>
       </div>`;
     },
-    fill: (s) => `${s.bank ? `<div class="bank" aria-label="Word box">${s.bank.map(bankItem).join("")}</div>` : ""}
+    fill: (s) => `${s.bank ? `<div class="bank" aria-label="Word box">${s.bank.map((w) => bankItem(w, s)).join("")}</div>` : ""}
       <ol class="items items-fill">${s.items.map((it) => `<li><span class="prompt zh ruby-inline" lang="zh-Hans">${gapRubyHtml(it.zh, it.py)}</span><span class="prompt py py-only">${gap(it.py)}</span>${ans(it.a, it)}</li>`).join("")}</ol>`,
     grid: (s) => `<div class="grid-sheet">${s.items.map((it) => `
       <div class="grid-row">
