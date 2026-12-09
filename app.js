@@ -1584,8 +1584,8 @@
   /* ---------- Paper sheet (shared by library papers and generator) ---------- */
   const ans = (a) => `<span class="answer">${latin(esc(a))}</span>`;
   const line = `<span class="write-line"></span>`;
-  function readingPassageHtml(passage, pyStr) {
-    if (!pyStr) return `<p class="zh passage-zh" lang="zh-Hans">${esc(passage)}</p>`;
+  function rubyTextHtml(zhStr, pyStr) {
+    if (!pyStr) return zh(zhStr);
     const splitClauses = (str, re) => {
       const parts = str.split(re);
       const out = [];
@@ -1594,7 +1594,7 @@
       }
       return out;
     };
-    const zhClauses = splitClauses(passage, /([，。？！；：、‘’“”（）\n]+)/);
+    const zhClauses = splitClauses(zhStr, /([，。？！；：、‘’“”（）\n]+)/);
     const pyClauses = splitClauses(pyStr, /([,.?!;:''"()\n]+)/);
     const renderClause = (zhC, pyC) => {
       const hanzi = [...zhC].filter((c) => /[\u4e00-\u9fff]/.test(c));
@@ -1611,12 +1611,19 @@
         : esc(zhC);
     };
     if (zhClauses.length === pyClauses.length) {
-      return `<p class="zh passage-zh passage-ruby" lang="zh-Hans">${zhClauses.map(([zc, zp], i) => renderClause(zc, pyClauses[i][0]) + esc(zp)).join("")}</p>`;
+      return zhClauses.map(([zc, zp], i) => renderClause(zc, pyClauses[i][0]) + esc(zp)).join("");
     }
-    return `<p class="zh passage-zh passage-ruby" lang="zh-Hans">${renderClause(passage, pyStr)}</p>`;
+    return renderClause(zhStr, pyStr);
+  }
+  function readingPassageHtml(passage, pyStr) {
+    if (!pyStr) return `<p class="zh passage-zh" lang="zh-Hans">${esc(passage)}</p>`;
+    return `<p class="zh passage-zh passage-ruby" lang="zh-Hans">${rubyTextHtml(passage, pyStr)}</p>`;
   }
 
-  const promptOf = (it) => `<span class="prompt">${hasZh(it.q) ? zh(it.q) : esc(it.q)}${it.py ? ` <span class="py">${esc(it.py)}</span>` : ""}</span>`;
+  const promptOf = (it) => {
+    if (hasZh(it.q) && it.py) return `<span class="prompt zh ruby-inline" lang="zh-Hans">${rubyTextHtml(it.q, it.py)}</span>`;
+    return `<span class="prompt">${hasZh(it.q) ? zh(it.q) : esc(it.q)}${it.py ? ` <span class="py">${esc(it.py)}</span>` : ""}</span>`;
+  };
 
   const sectionRenderers = {
     tone: (s) => `<ol class="items two-col">${s.items.map((it) => `<li>${promptOf(it)}${line}${ans(it.a)}</li>`).join("")}</ol>`,
@@ -1624,7 +1631,7 @@
     match: (s, p, i) => {
       const opts = shuffled(s.items.map((it) => it.a), p.id + i);
       return `<div class="match">
-        <ol class="items items-match">${s.items.map((it) => `<li><span class="prompt">${zh(it.zh)} <span class="py">${esc(it.py)}</span></span><span class="box-ans"></span>${ans(LETTERS[opts.indexOf(it.a)])}</li>`).join("")}</ol>
+        <ol class="items items-match">${s.items.map((it) => `<li><span class="prompt zh ruby-inline" lang="zh-Hans">${rubyTextHtml(it.zh, it.py)}</span><span class="box-ans"></span>${ans(LETTERS[opts.indexOf(it.a)])}</li>`).join("")}</ol>
         <ul class="options">${opts.map((o, k) => `<li><b>${LETTERS[k]}</b> ${esc(o)}</li>`).join("")}</ul>
       </div>`;
     },
