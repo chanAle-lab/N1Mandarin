@@ -32,12 +32,12 @@ window.PAPERS = [
         title: "Tone changes (sandhi)",
         instructions: "Write how each phrase is actually pronounced in speech.",
         items: [
-          { q: "你好 nǐ + hǎo", a: "ní hǎo (3rd + 3rd → 2nd + 3rd)" },
-          { q: "很好 hěn + hǎo", a: "hén hǎo" },
-          { q: "不是 bù + shì", a: "bú shì (不 before 4th → 2nd)" },
-          { q: "不好 bù + hǎo", a: "bù hǎo (no change)" },
-          { q: "一个 yī + gè", a: "yí gè (一 before 4th → 2nd)" },
-          { q: "一天 yī + tiān", a: "yì tiān (一 before 1st/2nd/3rd → 4th)" }
+          { q: "你好 nǐ + hǎo", a: "ní hǎo (3rd + 3rd → 2nd + 3rd)", py: "nǐ hǎo" },
+          { q: "很好 hěn + hǎo", a: "hén hǎo", py: "hěn hǎo" },
+          { q: "不是 bù + shì", a: "bú shì (不 before 4th → 2nd)", py: "bù shì", aPy: "bú shì", aEn: "not / is not (不 before 4th tone → 2nd tone)" },
+          { q: "不好 bù + hǎo", a: "bù hǎo (no change)", py: "bù hǎo" },
+          { q: "一个 yī + gè", a: "yí gè (一 before 4th → 2nd)", py: "yī gè", aPy: "yí gè", aEn: "one / a (一 before 4th tone → 2nd tone)" },
+          { q: "一天 yī + tiān", a: "yì tiān (一 before 1st/2nd/3rd → 4th)", py: "yī tiān", aPy: "yì tiān", aEn: "one day (一 before 1st/2nd/3rd tone → 4th tone)" }
         ]
       }
     ]
@@ -73,11 +73,11 @@ window.PAPERS = [
         instructions: "Fill each gap with one word from the box.",
         bank: ["叫", "是", "国", "不", "也"],
         items: [
-          { zh: "你___什么名字？", py: "Nǐ ___ shénme míngzi?", a: "叫" },
-          { zh: "我___英国人。", py: "Wǒ ___ Yīngguó rén.", a: "是" },
-          { zh: "你是哪___人？", py: "Nǐ shì nǎ ___ rén?", a: "国" },
-          { zh: "我___是老师，我是学生。", py: "Wǒ ___ shì lǎoshī, wǒ shì xuésheng.", a: "不" },
-          { zh: "我是学生，他___是学生。", py: "Wǒ shì xuésheng, tā ___ shì xuésheng.", a: "也" }
+          { zh: "你___什么名字？", py: "Nǐ ___ shénme míngzi?", a: "叫", aPy: "jiào", aEn: "to be called" },
+          { zh: "我___英国人。", py: "Wǒ ___ Yīngguó rén.", a: "是", aPy: "shì", aEn: "to be" },
+          { zh: "你是哪___人？", py: "Nǐ shì nǎ ___ rén?", a: "国", aPy: "guó", aEn: "country; nation" },
+          { zh: "我___是老师，我是学生。", py: "Wǒ ___ shì lǎoshī, wǒ shì xuésheng.", a: "不", aPy: "bù", aEn: "not; no" },
+          { zh: "我是学生，他___是学生。", py: "Wǒ shì xuésheng, tā ___ shì xuésheng.", a: "也", aPy: "yě", aEn: "also; too" }
         ]
       },
       {
@@ -85,11 +85,11 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Write your answer in characters. Add pinyin if you are not sure of a character.",
         items: [
-          { q: "What is your name?", a: "你叫什么名字？" },
-          { q: "My name is Wang Fang.", a: "我叫王芳。" },
-          { q: "I am British.", a: "我是英国人。" },
-          { q: "Nice to meet you.", a: "认识你很高兴。" },
-          { q: "How do you playfully ask in slang: 'Are you trying to rizz me up?'", a: "你在撩我吗？ (Nǐ zài liáo wǒ ma?)" }
+          { q: "What is your name?", a: "你叫什么名字？", aPy: "Nǐ jiào shénme míngzi?", aEn: "What is your name?" },
+          { q: "My name is Wang Fang.", a: "我叫王芳。", aPy: "Wǒ jiào Wáng Fāng.", aEn: "My name is Wang Fang." },
+          { q: "I am British.", a: "我是英国人。", aPy: "Wǒ shì Yīngguórén.", aEn: "I am British." },
+          { q: "Nice to meet you.", a: "认识你很高兴。", aPy: "Rènshi nǐ hěn gāoxìng.", aEn: "Nice to meet you." },
+          { q: "How do you playfully ask in slang: 'Are you trying to rizz me up?'", a: "你在撩我吗？ (Nǐ zài liáo wǒ ma?)", aPy: "Nǐ zài liáo wǒ ma?", aEn: "Are you flirting with me?" }
         ]
       }
     ]
@@ -109,11 +109,11 @@ window.PAPERS = [
         title: "Write the numbers in characters",
         instructions: "Example: 12 → 十二",
         items: [
-          { q: "15", a: "十五" },
-          { q: "28", a: "二十八" },
-          { q: "99", a: "九十九" },
-          { q: "100", a: "一百" },
-          { q: "the year 2026", a: "二零二六年" }
+          { q: "15", a: "十五", aPy: "shíwǔ", aEn: "fifteen (15)" },
+          { q: "28", a: "二十八", aPy: "èrshíbā", aEn: "twenty-eight (28)" },
+          { q: "99", a: "九十九", aPy: "jiǔshíjiǔ", aEn: "ninety-nine (99)" },
+          { q: "100", a: "一百", aPy: "yìbǎi", aEn: "one hundred (100)" },
+          { q: "the year 2026", a: "二零二六年", aPy: "èr líng èr liù nián", aEn: "the year 2026" }
         ]
       },
       {
@@ -121,9 +121,9 @@ window.PAPERS = [
         title: "Dates",
         instructions: "Write each date in Chinese. Order: month → day → weekday.",
         items: [
-          { q: "Tuesday 10 November", a: "十一月十号，星期二" },
-          { q: "Sunday 1 March", a: "三月一号，星期天" },
-          { q: "Friday 25 December", a: "十二月二十五号，星期五" }
+          { q: "Tuesday 10 November", a: "十一月十号，星期二", aPy: "Shíyī yuè shí hào, xīngqī'èr", aEn: "Tuesday, November 10" },
+          { q: "Sunday 1 March", a: "三月一号，星期天", aPy: "Sān yuè yī hào, xīngqītiān", aEn: "Sunday, March 1" },
+          { q: "Friday 25 December", a: "十二月二十五号，星期五", aPy: "Shí'èr yuè èrshíwǔ hào, xīngqīwǔ", aEn: "Friday, December 25" }
         ]
       },
       {
@@ -131,11 +131,11 @@ window.PAPERS = [
         title: "What time is it?",
         instructions: "Write the time in Chinese characters.",
         items: [
-          { q: "3:00", a: "三点" },
-          { q: "3:30", a: "三点半" },
-          { q: "8:15", a: "八点一刻 / 八点十五分" },
-          { q: "2:00", a: "两点 (not 二点)" },
-          { q: "11:45", a: "十一点三刻 / 十一点四十五分" }
+          { q: "3:00", a: "三点", aPy: "sān diǎn", aEn: "three o'clock (3:00)" },
+          { q: "3:30", a: "三点半", aPy: "sān diǎn bàn", aEn: "half past three (3:30)" },
+          { q: "8:15", a: "八点一刻 / 八点十五分", aPy: "bā diǎn yí kè / bā diǎn shíwǔ fēn", aEn: "quarter past eight (8:15)" },
+          { q: "2:00", a: "两点 (not 二点)", aPy: "liǎng diǎn", aEn: "two o'clock (2:00; use 两, not 二)" },
+          { q: "11:45", a: "十一点三刻 / 十一点四十五分", aPy: "shíyī diǎn sān kè / shíyī diǎn sìshíwǔ fēn", aEn: "quarter to twelve / eleven forty-five (11:45)" }
         ]
       }
     ]
@@ -185,14 +185,14 @@ window.PAPERS = [
         instructions: "Fill each gap with a measure word from the box. Each word is used once.",
         bank: ["个", "本", "只", "杯", "张", "辆", "件", "条"],
         items: [
-          { zh: "一___人", py: "yí ___ rén — one person", a: "个" },
-          { zh: "两___书", py: "liǎng ___ shū — two books", a: "本" },
-          { zh: "三___猫", py: "sān ___ māo — three cats", a: "只" },
-          { zh: "一___水", py: "yì ___ shuǐ — a glass of water", a: "杯" },
-          { zh: "四___纸", py: "sì ___ zhǐ — four sheets of paper", a: "张" },
-          { zh: "一___车", py: "yí ___ chē — one car", a: "辆" },
-          { zh: "五___衣服", py: "wǔ ___ yīfu — five items of clothing", a: "件" },
-          { zh: "一___鱼", py: "yì ___ yú — one fish", a: "条" }
+          { zh: "一___人", py: "yí ___ rén — one person", a: "个", aPy: "gè", aEn: "general measure word (for people, general objects)" },
+          { zh: "两___书", py: "liǎng ___ shū — two books", a: "本", aPy: "běn", aEn: "measure word for books, notebooks" },
+          { zh: "三___猫", py: "sān ___ māo — three cats", a: "只", aPy: "zhī", aEn: "measure word for animals, birds, or one of a pair" },
+          { zh: "一___水", py: "yì ___ shuǐ — a glass of water", a: "杯", aPy: "bēi", aEn: "measure word for cups/glasses of liquid" },
+          { zh: "四___纸", py: "sì ___ zhǐ — four sheets of paper", a: "张", aPy: "zhāng", aEn: "measure word for flat objects (paper, tables, tickets)" },
+          { zh: "一___车", py: "yí ___ chē — one car", a: "辆", aPy: "liàng", aEn: "measure word for wheeled vehicles (cars, bikes)" },
+          { zh: "五___衣服", py: "wǔ ___ yīfu — five items of clothing", a: "件", aPy: "jiàn", aEn: "measure word for upper-body clothes, matters, luggage" },
+          { zh: "一___鱼", py: "yì ___ yú — one fish", a: "条", aPy: "tiáo", aEn: "measure word for long, narrow things (pants, fish, roads)" }
         ]
       },
       {
@@ -200,10 +200,10 @@ window.PAPERS = [
         title: "两 or 二?",
         instructions: "Correct the phrase if it is wrong. Write ✓ if it is already correct.",
         items: [
-          { q: "二个人", a: "两个人" },
-          { q: "十二本书", a: "✓" },
-          { q: "二杯茶", a: "两杯茶" },
-          { q: "第二课", a: "✓" }
+          { q: "二个人", a: "两个人", py: "èr gè rén", aPy: "liǎng gè rén", aEn: "two people" },
+          { q: "十二本书", a: "✓", py: "shí'èr běn shū" },
+          { q: "二杯茶", a: "两杯茶", py: "èr bēi chá", aPy: "liǎng bēi chá", aEn: "two cups of tea" },
+          { q: "第二课", a: "✓", py: "dì-èr kè" }
         ]
       }
     ]
@@ -266,12 +266,12 @@ window.PAPERS = [
         instructions: "Fill each gap with a question word from the box. Each word is used once.",
         bank: ["谁", "哪儿", "几", "多少", "什么", "吗"],
         items: [
-          { zh: "他是___？他是我的老师。", py: "Tā shì ___? Tā shì wǒ de lǎoshī.", a: "谁" },
-          { zh: "你去___？我去学校。", py: "Nǐ qù ___? Wǒ qù xuéxiào.", a: "哪儿" },
-          { zh: "你家有___口人？", py: "Nǐ jiā yǒu ___ kǒu rén?", a: "几" },
-          { zh: "这个杯子___钱？", py: "Zhège bēizi ___ qián?", a: "多少" },
-          { zh: "你想喝___？", py: "Nǐ xiǎng hē ___?", a: "什么" },
-          { zh: "你是中国人___？", py: "Nǐ shì Zhōngguó rén ___?", a: "吗" }
+          { zh: "他是___？他是我的老师。", py: "Tā shì ___? Tā shì wǒ de lǎoshī.", a: "谁", aPy: "shéi", aEn: "who" },
+          { zh: "你去___？我去学校。", py: "Nǐ qù ___? Wǒ qù xuéxiào.", a: "哪儿", aPy: "nǎr", aEn: "where" },
+          { zh: "你家有___口人？", py: "Nǐ jiā yǒu ___ kǒu rén?", a: "几", aPy: "jǐ", aEn: "how many (usually under 10); which (in dates/time)" },
+          { zh: "这个杯子___钱？", py: "Zhège bēizi ___ qián?", a: "多少", aPy: "duōshao", aEn: "how many; how much" },
+          { zh: "你想喝___？", py: "Nǐ xiǎng hē ___?", a: "什么", aPy: "shénme", aEn: "what" },
+          { zh: "你是中国人___？", py: "Nǐ shì Zhōngguó rén ___?", a: "吗", aPy: "ma", aEn: "yes/no question particle" }
         ]
       },
       {
@@ -279,11 +279,11 @@ window.PAPERS = [
         title: "Ask the question",
         instructions: "Write a Chinese question that gets each answer. Keep the question word where the answer goes.",
         items: [
-          { q: "我叫王月。", a: "你叫什么名字？" },
-          { q: "我在饭店工作。", a: "你在哪儿工作？" },
-          { q: "现在三点。", a: "现在几点？" },
-          { q: "我坐出租车去。", a: "你怎么去？" },
-          { q: "她是我妈妈。", a: "她是谁？" }
+          { q: "我叫王月。", a: "你叫什么名字？", py: "Wǒ jiào Wáng Yuè.", aPy: "Nǐ jiào shénme míngzi?", aEn: "What is your name?" },
+          { q: "我在饭店工作。", a: "你在哪儿工作？", py: "Wǒ zài fàndiàn gōngzuò.", aPy: "Nǐ zài nǎr gōngzuò?", aEn: "Where do you work?" },
+          { q: "现在三点。", a: "现在几点？", py: "Xiànzài sān diǎn.", aPy: "Xiànzài jǐ diǎn?", aEn: "What time is it now?" },
+          { q: "我坐出租车去。", a: "你怎么去？", py: "Wǒ zuò chūzūchē qù.", aPy: "Nǐ zěnme qù?", aEn: "How are you going?" },
+          { q: "她是我妈妈。", a: "她是谁？", py: "Tā shì wǒ māma.", aPy: "Tā shì shéi?", aEn: "Who is she?" }
         ]
       }
     ]
@@ -319,12 +319,12 @@ window.PAPERS = [
         instructions: "Fill each gap with a word from the box. Each word is used once.",
         bank: ["想", "要", "杯", "碗", "好吃", "饭店"],
         items: [
-          { zh: "我们去___吃饭吧。", py: "Wǒmen qù ___ chī fàn ba.", a: "饭店" },
-          { zh: "你___吃什么？", py: "Nǐ ___ chī shénme?", a: "想" },
-          { zh: "我___一碗面条。", py: "Wǒ ___ yì wǎn miàntiáo.", a: "要" },
-          { zh: "请给我一___茶。", py: "Qǐng gěi wǒ yì ___ chá.", a: "杯" },
-          { zh: "他吃了两___米饭。", py: "Tā chīle liǎng ___ mǐfàn.", a: "碗" },
-          { zh: "这个菜很___！", py: "Zhège cài hěn ___!", a: "好吃" }
+          { zh: "我们去___吃饭吧。", py: "Wǒmen qù ___ chī fàn ba.", a: "饭店", aPy: "fàndiàn", aEn: "restaurant; hotel" },
+          { zh: "你___吃什么？", py: "Nǐ ___ chī shénme?", a: "想", aPy: "xiǎng", aEn: "to want to; would like to; to think" },
+          { zh: "我___一碗面条。", py: "Wǒ ___ yì wǎn miàntiáo.", a: "要", aPy: "yào", aEn: "to want; to order; need to" },
+          { zh: "请给我一___茶。", py: "Qǐng gěi wǒ yì ___ chá.", a: "杯", aPy: "bēi", aEn: "cup; glass" },
+          { zh: "他吃了两___米饭。", py: "Tā chīle liǎng ___ mǐfàn.", a: "碗", aPy: "wǎn", aEn: "bowl" },
+          { zh: "这个菜很___！", py: "Zhège cài hěn ___!", a: "好吃", aPy: "hǎochī", aEn: "delicious; tasty" }
         ]
       },
       {
@@ -332,10 +332,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Write your answer in characters.",
         items: [
-          { q: "I would like to drink some water.", a: "我想喝水。" },
-          { q: "Do you like eating fruit?", a: "你喜欢吃水果吗？" },
-          { q: "I don't eat eggs.", a: "我不吃鸡蛋。" },
-          { q: "How much is one cup of milk?", a: "一杯牛奶多少钱？" }
+          { q: "I would like to drink some water.", a: "我想喝水。", aPy: "Wǒ xiǎng hē shuǐ.", aEn: "I want to drink water." },
+          { q: "Do you like eating fruit?", a: "你喜欢吃水果吗？", aPy: "Nǐ xǐhuan chī shuǐguǒ ma?", aEn: "Do you like eating fruit?" },
+          { q: "I don't eat eggs.", a: "我不吃鸡蛋。", aPy: "Wǒ bù chī jīdàn.", aEn: "I don't eat eggs." },
+          { q: "How much is one cup of milk?", a: "一杯牛奶多少钱？", aPy: "Yì bēi niúnǎi duōshao qián?", aEn: "How much is a glass of milk?" }
         ]
       }
     ]
@@ -409,11 +409,11 @@ window.PAPERS = [
         title: "Build a word",
         instructions: "Write the two-character word using a character from above.",
         items: [
-          { q: "today (今 + ?)", a: "今天" },
-          { q: "student (学 + ?)", a: "学生" },
-          { q: "Japan (? + 本)", a: "日本" },
-          { q: "fruit (? + 果)", a: "水果" },
-          { q: "train (? + 车)", a: "火车" }
+          { q: "today (今 + ?)", a: "今天", py: "jīn", aPy: "jīntiān", aEn: "today" },
+          { q: "student (学 + ?)", a: "学生", py: "xué", aPy: "xuésheng", aEn: "student" },
+          { q: "Japan (? + 本)", a: "日本", py: "běn", aPy: "Rìběn", aEn: "Japan" },
+          { q: "fruit (? + 果)", a: "水果", py: "guǒ", aPy: "shuǐguǒ", aEn: "fruit" },
+          { q: "train (? + 车)", a: "火车", py: "chē", aPy: "huǒchē", aEn: "train" }
         ]
       }
     ]
@@ -434,11 +434,11 @@ window.PAPERS = [
         instructions: "Fill each gap with a word from the box. Each word is used once.",
         bank: ["比", "没有", "一点儿", "多了", "更"],
         items: [
-          { zh: "哥哥___我高。", py: "Gēge ___ wǒ gāo.", a: "比" },
-          { zh: "今天比昨天冷___。", py: "Jīntiān bǐ zuótiān lěng ___.", a: "一点儿" },
-          { zh: "北京比我的城市大___。", py: "Běijīng bǐ wǒ de chéngshì dà ___.", a: "多了" },
-          { zh: "我的汉语___他的好。", py: "Wǒ de Hànyǔ ___ tā de hǎo.", a: "没有" },
-          { zh: "火车很快，飞机___快。", py: "Huǒchē hěn kuài, fēijī ___ kuài.", a: "更" }
+          { zh: "哥哥___我高。", py: "Gēge ___ wǒ gāo.", a: "比", aPy: "bǐ", aEn: "than (comparison marker)" },
+          { zh: "今天比昨天冷___。", py: "Jīntiān bǐ zuótiān lěng ___.", a: "一点儿", aPy: "yìdiǎnr", aEn: "a little bit" },
+          { zh: "北京比我的城市大___。", py: "Běijīng bǐ wǒ de chéngshì dà ___.", a: "多了", aPy: "duō le", aEn: "much more (after an adjective in comparisons)" },
+          { zh: "我的汉语___他的好。", py: "Wǒ de Hànyǔ ___ tā de hǎo.", a: "没有", aPy: "méiyǒu", aEn: "not as ... as (negative comparison)" },
+          { zh: "火车很快，飞机___快。", py: "Huǒchē hěn kuài, fēijī ___ kuài.", a: "更", aPy: "gèng", aEn: "even more" }
         ]
       },
       {
@@ -446,10 +446,10 @@ window.PAPERS = [
         title: "Find the mistake",
         instructions: "Each sentence has one mistake. Write the correct sentence.",
         items: [
-          { q: "我比他很高。", a: "我比他高。 (no 很 in a 比 sentence)" },
-          { q: "这本书比那本书不贵。", a: "这本书没有那本书贵。 (use 没有 for the negative)" },
-          { q: "他比我大两岁多了。", a: "他比我大两岁。" },
-          { q: "我妹妹比我非常漂亮。", a: "我妹妹比我漂亮。" }
+          { q: "我比他很高。", a: "我比他高。 (no 很 in a 比 sentence)", py: "Wǒ bǐ tā hěn gāo.", aPy: "Wǒ bǐ tā gāo.", aEn: "I am taller than him. (no 很 in a 比 sentence)" },
+          { q: "这本书比那本书不贵。", a: "这本书没有那本书贵。 (use 没有 for the negative)", py: "Zhè běn shū bǐ nà běn shū bú guì.", aPy: "Zhè běn shū méiyǒu nà běn shū guì.", aEn: "This book is not as expensive as that book. (use 没有 for the negative)" },
+          { q: "他比我大两岁多了。", a: "他比我大两岁。", py: "Tā bǐ wǒ dà liǎng suì duō le.", aPy: "Tā bǐ wǒ dà liǎng suì.", aEn: "He is two years older than me." },
+          { q: "我妹妹比我非常漂亮。", a: "我妹妹比我漂亮。", py: "Wǒ mèimei bǐ wǒ fēicháng piàoliang.", aPy: "Wǒ mèimei bǐ wǒ piàoliang.", aEn: "My younger sister is prettier than me." }
         ]
       },
       {
@@ -457,10 +457,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use 比 or 没有 in each answer.",
         items: [
-          { q: "Coffee is more expensive than tea.", a: "咖啡比茶贵。" },
-          { q: "My brother is three years older than me.", a: "我哥哥比我大三岁。" },
-          { q: "This room isn't as big as that room.", a: "这个房间没有那个房间大。" },
-          { q: "Today is a little warmer than yesterday.", a: "今天比昨天暖和一点儿。" }
+          { q: "Coffee is more expensive than tea.", a: "咖啡比茶贵。", aPy: "Kāfēi bǐ chá guì.", aEn: "Coffee is more expensive than tea." },
+          { q: "My brother is three years older than me.", a: "我哥哥比我大三岁。", aPy: "Wǒ gēge bǐ wǒ dà sān suì.", aEn: "My older brother is three years older than me." },
+          { q: "This room isn't as big as that room.", a: "这个房间没有那个房间大。", aPy: "Zhège fángjiān méiyǒu nàge fángjiān dà.", aEn: "This room is not as big as that room." },
+          { q: "Today is a little warmer than yesterday.", a: "今天比昨天暖和一点儿。", aPy: "Jīntiān bǐ zuótiān nuǎnhuo yìdiǎnr.", aEn: "Today is a little warmer than yesterday." }
         ]
       }
     ]
@@ -481,12 +481,12 @@ window.PAPERS = [
         instructions: "Fill each gap with 了 or 过.",
         bank: ["了", "过"],
         items: [
-          { zh: "昨天我买___一件衣服。", py: "Zuótiān wǒ mǎi ___ yí jiàn yīfu.", a: "了" },
-          { zh: "你去___中国吗？", py: "Nǐ qù ___ Zhōngguó ma?", a: "过" },
-          { zh: "我从来没吃___北京烤鸭。", py: "Wǒ cónglái méi chī ___ Běijīng kǎoyā.", a: "过" },
-          { zh: "他已经回家___。", py: "Tā yǐjīng huí jiā ___.", a: "了" },
-          { zh: "我看___这个电影，很好看。", py: "Wǒ kàn ___ zhège diànyǐng, hěn hǎokàn.", a: "过" },
-          { zh: "今天早上我喝___两杯咖啡。", py: "Jīntiān zǎoshang wǒ hē ___ liǎng bēi kāfēi.", a: "了" }
+          { zh: "昨天我买___一件衣服。", py: "Zuótiān wǒ mǎi ___ yí jiàn yīfu.", a: "了", aPy: "le", aEn: "completed action / change of state particle (le)" },
+          { zh: "你去___中国吗？", py: "Nǐ qù ___ Zhōngguó ma?", a: "过", aPy: "guo", aEn: "past experience particle (guo)" },
+          { zh: "我从来没吃___北京烤鸭。", py: "Wǒ cónglái méi chī ___ Běijīng kǎoyā.", a: "过", aPy: "guo", aEn: "past experience particle (guo)" },
+          { zh: "他已经回家___。", py: "Tā yǐjīng huí jiā ___.", a: "了", aPy: "le", aEn: "completed action / change of state particle (le)" },
+          { zh: "我看___这个电影，很好看。", py: "Wǒ kàn ___ zhège diànyǐng, hěn hǎokàn.", a: "过", aPy: "guo", aEn: "past experience particle (guo)" },
+          { zh: "今天早上我喝___两杯咖啡。", py: "Jīntiān zǎoshang wǒ hē ___ liǎng bēi kāfēi.", a: "了", aPy: "le", aEn: "completed action / change of state particle (le)" }
         ]
       },
       {
@@ -494,10 +494,10 @@ window.PAPERS = [
         title: "Make it negative",
         instructions: "Rewrite each sentence in the negative. Remember: use 没, and drop 了 (but keep 过).",
         items: [
-          { q: "我吃了早饭。", a: "我没吃早饭。" },
-          { q: "他去过上海。", a: "他没去过上海。" },
-          { q: "妈妈买了水果。", a: "妈妈没买水果。" },
-          { q: "我学过日语。", a: "我没学过日语。" }
+          { q: "我吃了早饭。", a: "我没吃早饭。", py: "Wǒ chī le zǎofàn.", aPy: "Wǒ méi chī zǎofàn.", aEn: "I didn't eat breakfast." },
+          { q: "他去过上海。", a: "他没去过上海。", py: "Tā qù guo Shànghǎi.", aPy: "Tā méi qù guo Shànghǎi.", aEn: "He hasn't been to Shanghai." },
+          { q: "妈妈买了水果。", a: "妈妈没买水果。", py: "Māma mǎi le shuǐguǒ.", aPy: "Māma méi mǎi shuǐguǒ.", aEn: "Mom didn't buy fruit." },
+          { q: "我学过日语。", a: "我没学过日语。", py: "Wǒ xué guo Rìyǔ.", aPy: "Wǒ méi xué guo Rìyǔ.", aEn: "I haven't studied Japanese before." }
         ]
       },
       {
@@ -505,10 +505,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Write your answer in characters.",
         items: [
-          { q: "Have you ever been to Beijing?", a: "你去过北京吗？" },
-          { q: "I bought two books yesterday.", a: "我昨天买了两本书。" },
-          { q: "He has never ridden a horse.", a: "他从来没骑过马。" },
-          { q: "Did you watch TV last night?", a: "你昨天晚上看电视了吗？" }
+          { q: "Have you ever been to Beijing?", a: "你去过北京吗？", aPy: "Nǐ qù guo Běijīng ma?", aEn: "Have you ever been to Beijing?" },
+          { q: "I bought two books yesterday.", a: "我昨天买了两本书。", aPy: "Wǒ zuótiān mǎi le liǎng běn shū.", aEn: "I bought two books yesterday." },
+          { q: "He has never ridden a horse.", a: "他从来没骑过马。", aPy: "Tā cónglái méi qí guo mǎ.", aEn: "He has never ridden a horse." },
+          { q: "Did you watch TV last night?", a: "你昨天晚上看电视了吗？", aPy: "Nǐ zuótiān wǎnshang kàn diànshì le ma?", aEn: "Did you watch TV last night?" }
         ]
       }
     ]
@@ -544,12 +544,12 @@ window.PAPERS = [
         instructions: "Fill each gap with a word from the box. Each word is used once.",
         bank: ["怎么", "往", "离", "远", "到", "在"],
         items: [
-          { zh: "请问，去火车站___走？", py: "Qǐngwèn, qù huǒchēzhàn ___ zǒu?", a: "怎么" },
-          { zh: "一直___前走，然后往左。", py: "Yìzhí ___ qián zǒu, ránhòu wǎng zuǒ.", a: "往" },
-          { zh: "火车站___这儿远吗？", py: "Huǒchēzhàn ___ zhèr yuǎn ma?", a: "离" },
-          { zh: "不___，走五分钟就到了。", py: "Bù ___, zǒu wǔ fēnzhōng jiù dào le.", a: "远" },
-          { zh: "医院___银行旁边。", py: "Yīyuàn ___ yínháng pángbiān.", a: "在" },
-          { zh: "坐地铁___机场要一个小时。", py: "Zuò dìtiě ___ jīchǎng yào yí ge xiǎoshí.", a: "到" }
+          { zh: "请问，去火车站___走？", py: "Qǐngwèn, qù huǒchēzhàn ___ zǒu?", a: "怎么", aPy: "zěnme", aEn: "how" },
+          { zh: "一直___前走，然后往左。", py: "Yìzhí ___ qián zǒu, ránhòu wǎng zuǒ.", a: "往", aPy: "wǎng", aEn: "toward; in the direction of" },
+          { zh: "火车站___这儿远吗？", py: "Huǒchēzhàn ___ zhèr yuǎn ma?", a: "离", aPy: "lí", aEn: "away from (distance)" },
+          { zh: "不___，走五分钟就到了。", py: "Bù ___, zǒu wǔ fēnzhōng jiù dào le.", a: "远", aPy: "yuǎn", aEn: "far" },
+          { zh: "医院___银行旁边。", py: "Yīyuàn ___ yínháng pángbiān.", a: "在", aPy: "zài", aEn: "at; in; on (location)" },
+          { zh: "坐地铁___机场要一个小时。", py: "Zuò dìtiě ___ jīchǎng yào yí ge xiǎoshí.", a: "到", aPy: "dào", aEn: "to; until; to arrive at" }
         ]
       },
       {
@@ -557,10 +557,10 @@ window.PAPERS = [
         title: "Where is it?",
         instructions: "Write a Chinese sentence using 在 and a position word.",
         items: [
-          { q: "The shop is opposite the school.", a: "商店在学校对面。" },
-          { q: "The cat is under the table.", a: "猫在桌子下边。" },
-          { q: "My home is next to the park.", a: "我家在公园旁边。" },
-          { q: "The bank is on the left of the hospital.", a: "银行在医院左边。" }
+          { q: "The shop is opposite the school.", a: "商店在学校对面。", aPy: "Shāngdiàn zài xuéxiào duìmiàn.", aEn: "The store is across from the school." },
+          { q: "The cat is under the table.", a: "猫在桌子下边。", aPy: "Māo zài zhuōzi xiàbian.", aEn: "The cat is under the table." },
+          { q: "My home is next to the park.", a: "我家在公园旁边。", aPy: "Wǒ jiā zài gōngyuán pángbiān.", aEn: "My home is next to the park." },
+          { q: "The bank is on the left of the hospital.", a: "银行在医院左边。", aPy: "Yínháng zài yīyuàn zuǒbiān.", aEn: "The bank is to the left of the hospital." }
         ]
       }
     ]
@@ -618,13 +618,13 @@ window.PAPERS = [
         instructions: "Write 的 in the gap, or ✗ if it is normally left out. 的 is often dropped with close family and 家.",
         bank: ["的", "✗"],
         items: [
-          { zh: "这是我___书。", py: "Zhè shì wǒ ___ shū.", a: "的" },
-          { zh: "我___妈妈是医生。", py: "Wǒ ___ māma shì yīshēng.", a: "✗ (的 is possible but usually dropped)" },
-          { zh: "老师___电脑很新。", py: "Lǎoshī ___ diànnǎo hěn xīn.", a: "的" },
-          { zh: "我___家在北京。", py: "Wǒ ___ jiā zài Běijīng.", a: "✗ (我家)" },
-          { zh: "这是谁___杯子？", py: "Zhè shì shéi ___ bēizi?", a: "的" },
-          { zh: "我有一个很好___朋友。", py: "Wǒ yǒu yí ge hěn hǎo ___ péngyou.", a: "的 (很 + adjective needs 的)" },
-          { zh: "他是中国___老师。", py: "Tā shì Zhōngguó ___ lǎoshī.", a: "✗ (中国老师 = Chinese teacher)" }
+          { zh: "这是我___书。", py: "Zhè shì wǒ ___ shū.", a: "的", aPy: "de", aEn: "possessive / modifier particle (de)" },
+          { zh: "我___妈妈是医生。", py: "Wǒ ___ māma shì yīshēng.", a: "✗ (的 is possible but usually dropped)", aPy: "de", aEn: "not needed (的 is possible but usually dropped)" },
+          { zh: "老师___电脑很新。", py: "Lǎoshī ___ diànnǎo hěn xīn.", a: "的", aPy: "de", aEn: "possessive / modifier particle (de)" },
+          { zh: "我___家在北京。", py: "Wǒ ___ jiā zài Běijīng.", a: "✗ (我家)", aPy: "wǒ jiā", aEn: "not needed (我家, my home/family)" },
+          { zh: "这是谁___杯子？", py: "Zhè shì shéi ___ bēizi?", a: "的", aPy: "de", aEn: "possessive / modifier particle (de)" },
+          { zh: "我有一个很好___朋友。", py: "Wǒ yǒu yí ge hěn hǎo ___ péngyou.", a: "的 (很 + adjective needs 的)", aPy: "de", aEn: "的 is required (很 + adjective needs 的)" },
+          { zh: "他是中国___老师。", py: "Tā shì Zhōngguó ___ lǎoshī.", a: "✗ (中国老师 = Chinese teacher)", aPy: "Zhōngguó lǎoshī", aEn: "not needed (中国老师 = Chinese teacher)" }
         ]
       },
       {
@@ -632,10 +632,10 @@ window.PAPERS = [
         title: "Put the words in order",
         instructions: "Write a correct sentence using all the words.",
         items: [
-          { q: "的 / 这 / 我 / 是 / 手机", a: "这是我的手机。" },
-          { q: "衣服 / 漂亮 / 你 / 的 / 很", a: "你的衣服很漂亮。" },
-          { q: "是 / 那 / 的 / 本 / 书 / 老师", a: "那本书是老师的。" },
-          { q: "好吃 / 很 / 菜 / 的 / 这是", a: "这是很好吃的菜。" }
+          { q: "的 / 这 / 我 / 是 / 手机", a: "这是我的手机。", py: "de / zhè / wǒ / shì / shǒujī", aPy: "Zhè shì wǒ de shǒujī.", aEn: "This is my cell phone." },
+          { q: "衣服 / 漂亮 / 你 / 的 / 很", a: "你的衣服很漂亮。", py: "yīfu / piàoliang / nǐ / de / hěn", aPy: "Nǐ de yīfu hěn piàoliang.", aEn: "Your clothes are very pretty." },
+          { q: "是 / 那 / 的 / 本 / 书 / 老师", a: "那本书是老师的。", py: "shì / nà / de / běn / shū / lǎoshī", aPy: "Nà běn shū shì lǎoshī de.", aEn: "That book is the teacher's." },
+          { q: "好吃 / 很 / 菜 / 的 / 这是", a: "这是很好吃的菜。", py: "hǎochī / hěn / cài / de / zhè shì", aPy: "Zhè shì hěn hǎochī de cài.", aEn: "This is very delicious food." }
         ]
       },
       {
@@ -643,11 +643,11 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Write your answer in characters.",
         items: [
-          { q: "my teacher's book", a: "我老师的书" },
-          { q: "This is mine.", a: "这是我的。" },
-          { q: "a very big room", a: "很大的房间" },
-          { q: "Whose phone is this?", a: "这是谁的手机？" },
-          { q: "the person who is reading", a: "看书的人" }
+          { q: "my teacher's book", a: "我老师的书", aPy: "wǒ lǎoshī de shū", aEn: "my teacher's book" },
+          { q: "This is mine.", a: "这是我的。", aPy: "Zhè shì wǒ de.", aEn: "This is mine." },
+          { q: "a very big room", a: "很大的房间", aPy: "hěn dà de fángjiān", aEn: "a very big room" },
+          { q: "Whose phone is this?", a: "这是谁的手机？", aPy: "Zhè shì shéi de shǒujī?", aEn: "Whose cell phone is this?" },
+          { q: "the person who is reading", a: "看书的人", aPy: "kànshū de rén", aEn: "the person reading a book" }
         ]
       }
     ]
@@ -667,12 +667,12 @@ window.PAPERS = [
         title: "What is 在 doing?",
         instructions: "Write A (to be at a place), B (place before the verb) or C (action in progress).",
         items: [
-          { q: "我在家。", a: "A" },
-          { q: "我在家看书。", a: "B" },
-          { q: "他在看书。", a: "C" },
-          { q: "妈妈正在做饭。", a: "C" },
-          { q: "学校在医院旁边。", a: "A" },
-          { q: "我们在饭店吃饭。", a: "B" }
+          { q: "我在家。", a: "A", py: "Wǒ zài jiā." },
+          { q: "我在家看书。", a: "B", py: "Wǒ zài jiā kànshū." },
+          { q: "他在看书。", a: "C", py: "Tā zài kànshū." },
+          { q: "妈妈正在做饭。", a: "C", py: "Māma zhèngzài zuòfàn." },
+          { q: "学校在医院旁边。", a: "A", py: "Xuéxiào zài yīyuàn pángbiān." },
+          { q: "我们在饭店吃饭。", a: "B", py: "Wǒmen zài fàndiàn chīfàn." }
         ]
       },
       {
@@ -680,10 +680,10 @@ window.PAPERS = [
         title: "Fix the word order",
         instructions: "In Chinese the place comes before the verb. Rewrite each sentence correctly.",
         items: [
-          { q: "我吃饭在饭店。", a: "我在饭店吃饭。" },
-          { q: "他工作在北京。", a: "他在北京工作。" },
-          { q: "她看电视在。", a: "她在看电视。" },
-          { q: "我们学习汉语在学校。", a: "我们在学校学习汉语。" }
+          { q: "我吃饭在饭店。", a: "我在饭店吃饭。", py: "Wǒ chīfàn zài fàndiàn.", aPy: "Wǒ zài fàndiàn chīfàn.", aEn: "I eat at the restaurant." },
+          { q: "他工作在北京。", a: "他在北京工作。", py: "Tā gōngzuò zài Běijīng.", aPy: "Tā zài Běijīng gōngzuò.", aEn: "He works in Beijing." },
+          { q: "她看电视在。", a: "她在看电视。", py: "Tā kàn diànshì zài.", aPy: "Tā zài kàn diànshì.", aEn: "She is watching TV." },
+          { q: "我们学习汉语在学校。", a: "我们在学校学习汉语。", py: "Wǒmen xuéxí Hànyǔ zài xuéxiào.", aPy: "Wǒmen zài xuéxiào xuéxí Hànyǔ.", aEn: "We study Chinese at school." }
         ]
       },
       {
@@ -691,11 +691,11 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use 在 in each answer.",
         items: [
-          { q: "I am studying Chinese (right now).", a: "我在学汉语。 / 我正在学汉语。" },
-          { q: "Where do you work?", a: "你在哪儿工作？" },
-          { q: "My phone is on the table.", a: "我的手机在桌子上。" },
-          { q: "Dad isn't at home.", a: "爸爸不在家。" },
-          { q: "What are you doing?", a: "你在做什么？" }
+          { q: "I am studying Chinese (right now).", a: "我在学汉语。 / 我正在学汉语。", aPy: "Wǒ zài xué Hànyǔ. / Wǒ zhèngzài xué Hànyǔ.", aEn: "I am studying Chinese." },
+          { q: "Where do you work?", a: "你在哪儿工作？", aPy: "Nǐ zài nǎr gōngzuò?", aEn: "Where do you work?" },
+          { q: "My phone is on the table.", a: "我的手机在桌子上。", aPy: "Wǒ de shǒujī zài zhuōzi shàng.", aEn: "My cell phone is on the table." },
+          { q: "Dad isn't at home.", a: "爸爸不在家。", aPy: "Bàba bú zài jiā.", aEn: "Dad is not at home." },
+          { q: "What are you doing?", a: "你在做什么？", aPy: "Nǐ zài zuò shénme?", aEn: "What are you doing?" }
         ]
       }
     ]
@@ -715,11 +715,11 @@ window.PAPERS = [
         title: "Match the use",
         instructions: "Write the letter of the best explanation next to each sentence.",
         items: [
-          { zh: "我会游泳。", py: "Wǒ huì yóuyǒng.", a: "a skill I have learned (会)" },
-          { zh: "明天会下雨。", py: "Míngtiān huì xià yǔ.", a: "something likely to happen (会)" },
-          { zh: "我今天不能来。", py: "Wǒ jīntiān bù néng lái.", a: "not possible because of circumstances (能)" },
-          { zh: "这儿可以坐吗？", py: "Zhèr kěyǐ zuò ma?", a: "asking permission (可以)" },
-          { zh: "他一次能喝三杯咖啡。", py: "Tā yí cì néng hē sān bēi kāfēi.", a: "how much someone is able to do (能)" }
+          { zh: "我会游泳。", py: "Wǒ huì yóuyǒng.", a: "a skill I have learned (会)", aPy: "huì", aEn: "a skill I have learned (会)" },
+          { zh: "明天会下雨。", py: "Míngtiān huì xià yǔ.", a: "something likely to happen (会)", aPy: "huì", aEn: "something likely to happen (会)" },
+          { zh: "我今天不能来。", py: "Wǒ jīntiān bù néng lái.", a: "not possible because of circumstances (能)", aPy: "néng", aEn: "not possible because of circumstances (能)" },
+          { zh: "这儿可以坐吗？", py: "Zhèr kěyǐ zuò ma?", a: "asking permission (可以)", aPy: "kěyǐ", aEn: "asking permission (can / may)" },
+          { zh: "他一次能喝三杯咖啡。", py: "Tā yí cì néng hē sān bēi kāfēi.", a: "how much someone is able to do (能)", aPy: "néng", aEn: "how much someone is able to do (can / be able to)" }
         ]
       },
       {
@@ -728,13 +728,13 @@ window.PAPERS = [
         instructions: "Fill each gap with 会, 能 or 可以. Words can be used more than once.",
         bank: ["会", "能", "可以"],
         items: [
-          { zh: "我___说一点儿汉语。", py: "Wǒ ___ shuō yìdiǎnr Hànyǔ.", a: "会" },
-          { zh: "我妹妹三岁，还不___写字。", py: "Wǒ mèimei sān suì, hái bú ___ xiě zì.", a: "会" },
-          { zh: "老师，我___进来吗？", py: "Lǎoshī, wǒ ___ jìnlai ma?", a: "可以 (能 is also heard)" },
-          { zh: "我今天很忙，不___去看电影。", py: "Wǒ jīntiān hěn máng, bù ___ qù kàn diànyǐng.", a: "能" },
-          { zh: "你看，天阴了，下午___下雨。", py: "Nǐ kàn, tiān yīn le, xiàwǔ ___ xià yǔ.", a: "会" },
-          { zh: "你___帮我一下吗？", py: "Nǐ ___ bāng wǒ yíxià ma?", a: "能 / 可以" },
-          { zh: "他喝酒了，不___开车。", py: "Tā hē jiǔ le, bù ___ kāichē.", a: "能" }
+          { zh: "我___说一点儿汉语。", py: "Wǒ ___ shuō yìdiǎnr Hànyǔ.", a: "会", aPy: "huì", aEn: "can (learned skill) / will" },
+          { zh: "我妹妹三岁，还不___写字。", py: "Wǒ mèimei sān suì, hái bú ___ xiě zì.", a: "会", aPy: "huì", aEn: "can (learned skill) / will" },
+          { zh: "老师，我___进来吗？", py: "Lǎoshī, wǒ ___ jìnlai ma?", a: "可以 (能 is also heard)", aPy: "kěyǐ / néng", aEn: "can / may ('able to' is also heard)" },
+          { zh: "我今天很忙，不___去看电影。", py: "Wǒ jīntiān hěn máng, bù ___ qù kàn diànyǐng.", a: "能", aPy: "néng", aEn: "can / be able to" },
+          { zh: "你看，天阴了，下午___下雨。", py: "Nǐ kàn, tiān yīn le, xiàwǔ ___ xià yǔ.", a: "会", aPy: "huì", aEn: "can (learned skill) / will" },
+          { zh: "你___帮我一下吗？", py: "Nǐ ___ bāng wǒ yíxià ma?", a: "能 / 可以", aPy: "néng / kěyǐ", aEn: "can / may" },
+          { zh: "他喝酒了，不___开车。", py: "Tā hē jiǔ le, bù ___ kāichē.", a: "能", aPy: "néng", aEn: "can / be able to" }
         ]
       },
       {
@@ -742,10 +742,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Choose 会, 能 or 可以 carefully.",
         items: [
-          { q: "I can drive (I learned how).", a: "我会开车。" },
-          { q: "May I use your phone?", a: "我可以用你的手机吗？" },
-          { q: "Will it rain tomorrow?", a: "明天会下雨吗？" },
-          { q: "I'm ill, so I can't go to school today.", a: "我病了，今天不能去学校。" }
+          { q: "I can drive (I learned how).", a: "我会开车。", aPy: "Wǒ huì kāichē.", aEn: "I can drive." },
+          { q: "May I use your phone?", a: "我可以用你的手机吗？", aPy: "Wǒ kěyǐ yòng nǐ de shǒujī ma?", aEn: "May I use your phone?" },
+          { q: "Will it rain tomorrow?", a: "明天会下雨吗？", aPy: "Míngtiān huì xiàyǔ ma?", aEn: "Will it rain tomorrow?" },
+          { q: "I'm ill, so I can't go to school today.", a: "我病了，今天不能去学校。", aPy: "Wǒ bìng le, jīntiān bù néng qù xuéxiào.", aEn: "I am sick; I cannot go to school today." }
         ]
       }
     ]
@@ -782,10 +782,10 @@ window.PAPERS = [
         title: "Opposites",
         instructions: "Write the character with the opposite meaning.",
         items: [
-          { q: "左 left ↔ ?", a: "右" },
-          { q: "远 far ↔ ?", a: "近" },
-          { q: "快 fast ↔ ?", a: "慢" },
-          { q: "长 long ↔ ?", a: "短" }
+          { q: "左 left ↔ ?", a: "右", py: "zuǒ", aPy: "yòu", aEn: "right" },
+          { q: "远 far ↔ ?", a: "近", py: "yuǎn", aPy: "jìn", aEn: "near / close" },
+          { q: "快 fast ↔ ?", a: "慢", py: "kuài", aPy: "màn", aEn: "slow" },
+          { q: "长 long ↔ ?", a: "短", py: "cháng", aPy: "duǎn", aEn: "short" }
         ]
       },
       {
@@ -793,10 +793,10 @@ window.PAPERS = [
         title: "Build a word",
         instructions: "Write the two-character word using a character from above.",
         items: [
-          { q: "aeroplane (? + 机)", a: "飞机" },
-          { q: "on the left (? + 边)", a: "左边" },
-          { q: "doorway (? + 口)", a: "门口" },
-          { q: "recently (最 + ?)", a: "最近" }
+          { q: "aeroplane (? + 机)", a: "飞机", py: "jī", aPy: "fēijī", aEn: "aeroplane / airplane" },
+          { q: "on the left (? + 边)", a: "左边", py: "biān", aPy: "zuǒbiān", aEn: "on the left / left side" },
+          { q: "doorway (? + 口)", a: "门口", py: "kǒu", aPy: "ménkǒu", aEn: "doorway / entrance" },
+          { q: "recently (最 + ?)", a: "最近", py: "zuì", aPy: "zuìjìn", aEn: "recently" }
         ]
       }
     ]
@@ -816,18 +816,18 @@ window.PAPERS = [
         title: "Split the syllable",
         instructions: "Write the initial, the final and the tone number. Example: hǎo → h + ao, 3.",
         items: [
-          { q: "bā 八", a: "b + a, 1" },
-          { q: "mén 门", a: "m + en, 2" },
-          { q: "gěi 给", a: "g + ei, 3" },
-          { q: "tīng 听", a: "t + ing, 1" },
-          { q: "jiā 家", a: "j + ia, 1" },
-          { q: "qù 去", a: "q + ü, 4 (written u after q)" },
-          { q: "xué 学", a: "x + üe, 2 (written ue after x)" },
-          { q: "zhōng 中", a: "zh + ong, 1" },
-          { q: "shuō 说", a: "sh + uo, 1" },
-          { q: "chī 吃", a: "ch + -i (buzz), 1" },
-          { q: "duì 对", a: "d + ui (uei), 4" },
-          { q: "yǒu 有", a: "no initial: iou (y is a spelling letter), 3" }
+          { q: "bā 八", a: "b + a, 1", py: "bā" },
+          { q: "mén 门", a: "m + en, 2", py: "mén" },
+          { q: "gěi 给", a: "g + ei, 3", py: "gěi" },
+          { q: "tīng 听", a: "t + ing, 1", py: "tīng" },
+          { q: "jiā 家", a: "j + ia, 1", py: "jiā" },
+          { q: "qù 去", a: "q + ü, 4 (written u after q)", py: "qù" },
+          { q: "xué 学", a: "x + üe, 2 (written ue after x)", py: "xué" },
+          { q: "zhōng 中", a: "zh + ong, 1", py: "zhōng" },
+          { q: "shuō 说", a: "sh + uo, 1", py: "shuō" },
+          { q: "chī 吃", a: "ch + -i (buzz), 1", py: "chī" },
+          { q: "duì 对", a: "d + ui (uei), 4", py: "duì" },
+          { q: "yǒu 有", a: "no initial: iou (y is a spelling letter), 3", py: "yǒu" }
         ]
       },
       {
@@ -914,14 +914,14 @@ window.PAPERS = [
         title: "Which spelling is right?",
         instructions: "Circle or write the correct pinyin. Remember: j, q and x are only followed by i or ü.",
         items: [
-          { q: "学 xué or shué?", a: "xué" },
-          { q: "说 xuō or shuō?", a: "shuō" },
-          { q: "去 qù or chù?", a: "qù" },
-          { q: "吃 qī or chī?", a: "chī" },
-          { q: "家 jiā or zhiā?", a: "jiā" },
-          { q: "中 jōng or zhōng?", a: "zhōng" },
-          { q: "女 nǚ or lǚ?", a: "nǚ" },
-          { q: "绿 nǜ or lǜ?", a: "lǜ" }
+          { q: "学 xué or shué?", a: "xué", py: "xué" },
+          { q: "说 xuō or shuō?", a: "shuō", py: "shuō" },
+          { q: "去 qù or chù?", a: "qù", py: "qù" },
+          { q: "吃 qī or chī?", a: "chī", py: "chī" },
+          { q: "家 jiā or zhiā?", a: "jiā", py: "jiā" },
+          { q: "中 jōng or zhōng?", a: "zhōng", py: "zhōng" },
+          { q: "女 nǚ or lǚ?", a: "nǚ", py: "nǚ" },
+          { q: "绿 nǜ or lǜ?", a: "lǜ", py: "lǜ" }
         ]
       }
     ]
@@ -941,11 +941,11 @@ window.PAPERS = [
         title: "Rewrite with 把",
         instructions: "Pattern: subject + 把 + object + verb + something else (了, a result or a place).",
         items: [
-          { q: "我喝了那杯咖啡。", a: "我把那杯咖啡喝了。" },
-          { q: "我做完了作业。", a: "我把作业做完了。" },
-          { q: "妈妈洗干净了衣服。", a: "妈妈把衣服洗干净了。" },
-          { q: "你关一下门。", a: "你把门关一下。" },
-          { q: "他放了书在桌子上。 (correct it with 把)", a: "他把书放在桌子上了。" }
+          { q: "我喝了那杯咖啡。", a: "我把那杯咖啡喝了。", py: "Wǒ hē le nà bēi kāfēi.", aPy: "Wǒ bǎ nà bēi kāfēi hē le.", aEn: "I drank that cup of coffee." },
+          { q: "我做完了作业。", a: "我把作业做完了。", py: "Wǒ zuòwán le zuòyè.", aPy: "Wǒ bǎ zuòyè zuòwán le.", aEn: "I finished doing the homework." },
+          { q: "妈妈洗干净了衣服。", a: "妈妈把衣服洗干净了。", py: "Māma xǐ gānjìng le yīfu.", aPy: "Māma bǎ yīfu xǐ gānjìng le.", aEn: "Mom washed the clothes clean." },
+          { q: "你关一下门。", a: "你把门关一下。", py: "Nǐ guān yíxià mén.", aPy: "Nǐ bǎ mén guān yíxià.", aEn: "Please close the door." },
+          { q: "他放了书在桌子上。 (correct it with 把)", a: "他把书放在桌子上了。", py: "Tā fàng le shū zài zhuōzi shàng. (bǎ)", aPy: "Tā bǎ shū fàng zài zhuōzi shàng le.", aEn: "He put the book on the table." }
         ]
       },
       {
@@ -953,10 +953,10 @@ window.PAPERS = [
         title: "Find the mistake",
         instructions: "Each sentence has one mistake. Write the correct sentence.",
         items: [
-          { q: "我把书看。", a: "我把书看完了。 (the verb needs something after it)" },
-          { q: "他把一本书放在桌子上。", a: "他把那本书放在桌子上。 (the object must be specific)" },
-          { q: "我把作业没做完。", a: "我没把作业做完。 (没 / 不 go before 把)" },
-          { q: "我把这个问题懂了。", a: "我懂了这个问题。 (懂 can't be used with 把)" }
+          { q: "我把书看。", a: "我把书看完了。 (the verb needs something after it)", py: "Wǒ bǎ shū kàn.", aPy: "Wǒ bǎ shū kànwán le.", aEn: "I finished reading the book. (the verb needs something after it)" },
+          { q: "他把一本书放在桌子上。", a: "他把那本书放在桌子上。 (the object must be specific)", py: "Tā bǎ yì běn shū fàng zài zhuōzi shàng.", aPy: "Tā bǎ nà běn shū fàng zài zhuōzi shàng.", aEn: "He put that book on the table. (the object must be specific)" },
+          { q: "我把作业没做完。", a: "我没把作业做完。 (没 / 不 go before 把)", py: "Wǒ bǎ zuòyè méi zuòwán.", aPy: "Wǒ méi bǎ zuòyè zuòwán. (méi / bù; bǎ)", aEn: "I didn't finish the homework. (méi / bù go before bǎ)" },
+          { q: "我把这个问题懂了。", a: "我懂了这个问题。 (懂 can't be used with 把)", py: "Wǒ bǎ zhège wèntí dǒng le.", aPy: "Wǒ dǒng le zhège wèntí. (dǒng; bǎ)", aEn: "I understood this question. (dǒng can't be used with bǎ)" }
         ]
       },
       {
@@ -964,10 +964,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use 把 in each answer.",
         items: [
-          { q: "Please put the bag on the chair.", a: "请把包放在椅子上。" },
-          { q: "I lost my passport.", a: "我把护照丢了。" },
-          { q: "Have you finished your homework?", a: "你把作业做完了吗？" },
-          { q: "Take the umbrella with you.", a: "把伞带上。" }
+          { q: "Please put the bag on the chair.", a: "请把包放在椅子上。", aPy: "Qǐng bǎ bāo fàng zài yǐzi shàng.", aEn: "Please put the bag on the chair." },
+          { q: "I lost my passport.", a: "我把护照丢了。", aPy: "Wǒ bǎ hùzhào diū le.", aEn: "I lost my passport." },
+          { q: "Have you finished your homework?", a: "你把作业做完了吗？", aPy: "Nǐ bǎ zuòyè zuòwán le ma?", aEn: "Have you finished doing your homework?" },
+          { q: "Take the umbrella with you.", a: "把伞带上。", aPy: "Bǎ sǎn dài shàng.", aEn: "Bring the umbrella with you." }
         ]
       }
     ]
@@ -988,14 +988,14 @@ window.PAPERS = [
         instructions: "Fill each gap with a word from the box. Each word is used once.",
         bank: ["完", "好", "到", "懂", "见", "错", "干净", "清楚"],
         items: [
-          { zh: "我已经吃___饭了。", py: "Wǒ yǐjīng chī ___ fàn le.", a: "完" },
-          { zh: "老师说的话你听___了吗？", py: "Lǎoshī shuō de huà nǐ tīng ___ le ma?", a: "懂" },
-          { zh: "我找___我的手机了。", py: "Wǒ zhǎo ___ wǒ de shǒujī le.", a: "到" },
-          { zh: "对不起，我写___了一个字。", py: "Duìbuqǐ, wǒ xiě ___ le yí ge zì.", a: "错" },
-          { zh: "你看___我的猫了吗？", py: "Nǐ kàn ___ wǒ de māo le ma?", a: "见" },
-          { zh: "他把房间打扫___了。", py: "Tā bǎ fángjiān dǎsǎo ___ le.", a: "干净" },
-          { zh: "你能说___一点儿吗？", py: "Nǐ néng shuō ___ yìdiǎnr ma?", a: "清楚" },
-          { zh: "饭做___了，快来吃吧！", py: "Fàn zuò ___ le, kuài lái chī ba!", a: "好" }
+          { zh: "我已经吃___饭了。", py: "Wǒ yǐjīng chī ___ fàn le.", a: "完", aPy: "wán", aEn: "to finish" },
+          { zh: "老师说的话你听___了吗？", py: "Lǎoshī shuō de huà nǐ tīng ___ le ma?", a: "懂", aPy: "dǒng", aEn: "to understand" },
+          { zh: "我找___我的手机了。", py: "Wǒ zhǎo ___ wǒ de shǒujī le.", a: "到", aPy: "dào", aEn: "to succeed in / reach / get" },
+          { zh: "对不起，我写___了一个字。", py: "Duìbuqǐ, wǒ xiě ___ le yí ge zì.", a: "错", aPy: "cuò", aEn: "wrong / mistakenly" },
+          { zh: "你看___我的猫了吗？", py: "Nǐ kàn ___ wǒ de māo le ma?", a: "见", aPy: "jiàn", aEn: "to see / perceive (resultative complement)" },
+          { zh: "他把房间打扫___了。", py: "Tā bǎ fángjiān dǎsǎo ___ le.", a: "干净", aPy: "gānjìng", aEn: "clean" },
+          { zh: "你能说___一点儿吗？", py: "Nǐ néng shuō ___ yìdiǎnr ma?", a: "清楚", aPy: "qīngchu", aEn: "clear" },
+          { zh: "饭做___了，快来吃吧！", py: "Fàn zuò ___ le, kuài lái chī ba!", a: "好", aPy: "hǎo", aEn: "well / properly / ready" }
         ]
       },
       {
@@ -1003,10 +1003,10 @@ window.PAPERS = [
         title: "Make it negative",
         instructions: "Use 没 before the verb and drop 了.",
         items: [
-          { q: "我看完了这本书。", a: "我没看完这本书。" },
-          { q: "他听懂了。", a: "他没听懂。" },
-          { q: "我买到了票。", a: "我没买到票。" },
-          { q: "她洗干净了碗。", a: "她没洗干净碗。 / 她没把碗洗干净。" }
+          { q: "我看完了这本书。", a: "我没看完这本书。", py: "Wǒ kànwán le zhè běn shū.", aPy: "Wǒ méi kànwán zhè běn shū.", aEn: "I haven't finished reading this book." },
+          { q: "他听懂了。", a: "他没听懂。", py: "Tā tīngdǒng le.", aPy: "Tā méi tīngdǒng.", aEn: "He didn't understand (what he heard)." },
+          { q: "我买到了票。", a: "我没买到票。", py: "Wǒ mǎidào le piào.", aPy: "Wǒ méi mǎidào piào.", aEn: "I didn't manage to buy a ticket." },
+          { q: "她洗干净了碗。", a: "她没洗干净碗。 / 她没把碗洗干净。", py: "Tā xǐ gānjìng le wǎn.", aPy: "Tā méi xǐ gānjìng wǎn. / Tā méi bǎ wǎn xǐ gānjìng.", aEn: "She didn't wash the bowls clean." }
         ]
       },
       {
@@ -1014,10 +1014,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use a result complement in each answer.",
         items: [
-          { q: "I didn't hear clearly.", a: "我没听清楚。" },
-          { q: "Have you finished writing?", a: "你写完了吗？" },
-          { q: "I bought the wrong ticket.", a: "我买错票了。" },
-          { q: "Did you understand?", a: "你听懂了吗？ / 你看懂了吗？" }
+          { q: "I didn't hear clearly.", a: "我没听清楚。", aPy: "Wǒ méi tīng qīngchu.", aEn: "I didn't hear clearly." },
+          { q: "Have you finished writing?", a: "你写完了吗？", aPy: "Nǐ xiěwán le ma?", aEn: "Have you finished writing?" },
+          { q: "I bought the wrong ticket.", a: "我买错票了。", aPy: "Wǒ mǎicuò piào le.", aEn: "I bought the wrong ticket." },
+          { q: "Did you understand?", a: "你听懂了吗？ / 你看懂了吗？", aPy: "Nǐ tīngdǒng le ma? / Nǐ kàndǒng le ma?", aEn: "Did you understand (listening)? / Did you understand (reading)?" }
         ]
       }
     ]
@@ -1038,12 +1038,12 @@ window.PAPERS = [
         instructions: "Fill the gaps with words from the box. Some sentences need two words.",
         bank: ["虽然", "但是", "因为", "所以", "如果", "就", "一边", "还是", "或者"],
         items: [
-          { zh: "___天气不好，___我们还是去了公园。", py: "___ tiānqì bù hǎo, ___ wǒmen háishi qùle gōngyuán.", a: "虽然 … 但是" },
-          { zh: "___他感冒了，___今天没来上课。", py: "___ tā gǎnmào le, ___ jīntiān méi lái shàngkè.", a: "因为 … 所以" },
-          { zh: "___明天下雨，我们___不去公园了。", py: "___ míngtiān xià yǔ, wǒmen ___ bú qù gōngyuán le.", a: "如果 … 就" },
-          { zh: "他喜欢___吃饭___看电视。", py: "Tā xǐhuan ___ chī fàn ___ kàn diànshì.", a: "一边 … 一边" },
-          { zh: "你想喝茶___咖啡？", py: "Nǐ xiǎng hē chá ___ kāfēi?", a: "还是 (in questions)" },
-          { zh: "周末我去看电影___去图书馆。", py: "Zhōumò wǒ qù kàn diànyǐng ___ qù túshūguǎn.", a: "或者 (in statements)" }
+          { zh: "___天气不好，___我们还是去了公园。", py: "___ tiānqì bù hǎo, ___ wǒmen háishi qùle gōngyuán.", a: "虽然 … 但是", aPy: "suīrán … dànshì", aEn: "although ... (yet / but)" },
+          { zh: "___他感冒了，___今天没来上课。", py: "___ tā gǎnmào le, ___ jīntiān méi lái shàngkè.", a: "因为 … 所以", aPy: "yīnwèi … suǒyǐ", aEn: "because ... therefore / so" },
+          { zh: "___明天下雨，我们___不去公园了。", py: "___ míngtiān xià yǔ, wǒmen ___ bú qù gōngyuán le.", a: "如果 … 就", aPy: "rúguǒ … jiù", aEn: "if ... then" },
+          { zh: "他喜欢___吃饭___看电视。", py: "Tā xǐhuan ___ chī fàn ___ kàn diànshì.", a: "一边 … 一边", aPy: "yìbiān … yìbiān", aEn: "while ... (doing two things at the same time)" },
+          { zh: "你想喝茶___咖啡？", py: "Nǐ xiǎng hē chá ___ kāfēi?", a: "还是 (in questions)", aPy: "háishi", aEn: "or (in questions)" },
+          { zh: "周末我去看电影___去图书馆。", py: "Zhōumò wǒ qù kàn diànyǐng ___ qù túshūguǎn.", a: "或者 (in statements)", aPy: "huòzhě", aEn: "or (in statements)" }
         ]
       },
       {
@@ -1051,10 +1051,10 @@ window.PAPERS = [
         title: "Join the sentences",
         instructions: "Join each pair into one sentence using the words in brackets.",
         items: [
-          { q: "我很累。我想早点儿睡觉。(因为…所以)", a: "因为我很累，所以我想早点儿睡觉。" },
-          { q: "你有时间。我们一起去吃饭。(如果…就)", a: "如果你有时间，我们就一起去吃饭。" },
-          { q: "她听音乐。她做作业。(一边…一边)", a: "她一边听音乐，一边做作业。" },
-          { q: "中文很难。我很喜欢学。(虽然…但是)", a: "虽然中文很难，但是我很喜欢学。" }
+          { q: "我很累。我想早点儿睡觉。(因为…所以)", a: "因为我很累，所以我想早点儿睡觉。", py: "Wǒ hěn lèi. Wǒ xiǎng zǎodiǎnr shuìjiào. (yīnwèi…suǒyǐ)", aPy: "Yīnwèi wǒ hěn lèi, suǒyǐ wǒ xiǎng zǎodiǎnr shuìjiào.", aEn: "Because I am very tired, I want to go to bed a bit earlier." },
+          { q: "你有时间。我们一起去吃饭。(如果…就)", a: "如果你有时间，我们就一起去吃饭。", py: "Nǐ yǒu shíjiān. Wǒmen yìqǐ qù chīfàn. (rúguǒ…jiù)", aPy: "Rúguǒ nǐ yǒu shíjiān, wǒmen jiù yìqǐ qù chīfàn.", aEn: "If you have time, let's go eat together." },
+          { q: "她听音乐。她做作业。(一边…一边)", a: "她一边听音乐，一边做作业。", py: "Tā tīng yīnyuè. Tā zuò zuòyè. (yìbiān…yìbiān)", aPy: "Tā yìbiān tīng yīnyuè, yìbiān zuò zuòyè.", aEn: "She listens to music while doing her homework." },
+          { q: "中文很难。我很喜欢学。(虽然…但是)", a: "虽然中文很难，但是我很喜欢学。", py: "Zhōngwén hěn nán. Wǒ hěn xǐhuan xué. (suīrán…dànshì)", aPy: "Suīrán Zhōngwén hěn nán, dànshì wǒ hěn xǐhuan xué.", aEn: "Although Chinese is difficult, I really like learning it." }
         ]
       }
     ]
@@ -1118,12 +1118,12 @@ window.PAPERS = [
         instructions: "Fill the gaps with words from the box. One sentence needs two words.",
         bank: ["季节", "冷", "热", "凉快", "伞", "晴", "下雨"],
         items: [
-          { zh: "一年有四个___。", py: "Yì nián yǒu sì ge ___.", a: "季节" },
-          { zh: "北京的冬天很___。", py: "Běijīng de dōngtiān hěn ___.", a: "冷" },
-          { zh: "夏天太___了，我不想出去。", py: "Xiàtiān tài ___ le, wǒ bù xiǎng chūqu.", a: "热" },
-          { zh: "秋天不冷也不热，很___。", py: "Qiūtiān bù lěng yě bú rè, hěn ___.", a: "凉快" },
-          { zh: "外边在___，别忘了带___。", py: "Wàibian zài ___, bié wàngle dài ___.", a: "下雨 … 伞" },
-          { zh: "明天是___天，我们去公园吧。", py: "Míngtiān shì ___ tiān, wǒmen qù gōngyuán ba.", a: "晴" }
+          { zh: "一年有四个___。", py: "Yì nián yǒu sì ge ___.", a: "季节", aPy: "jìjié", aEn: "season" },
+          { zh: "北京的冬天很___。", py: "Běijīng de dōngtiān hěn ___.", a: "冷", aPy: "lěng", aEn: "cold" },
+          { zh: "夏天太___了，我不想出去。", py: "Xiàtiān tài ___ le, wǒ bù xiǎng chūqu.", a: "热", aPy: "rè", aEn: "hot" },
+          { zh: "秋天不冷也不热，很___。", py: "Qiūtiān bù lěng yě bú rè, hěn ___.", a: "凉快", aPy: "liángkuai", aEn: "cool (pleasantly cool)" },
+          { zh: "外边在___，别忘了带___。", py: "Wàibian zài ___, bié wàngle dài ___.", a: "下雨 … 伞", aPy: "xiàyǔ … sǎn", aEn: "to rain ... umbrella" },
+          { zh: "明天是___天，我们去公园吧。", py: "Míngtiān shì ___ tiān, wǒmen qù gōngyuán ba.", a: "晴", aPy: "qíng", aEn: "sunny / clear" }
         ]
       },
       {
@@ -1131,10 +1131,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Write your answer in characters.",
         items: [
-          { q: "Which season do you like best?", a: "你最喜欢哪个季节？" },
-          { q: "It's sunny today, but it will rain tomorrow.", a: "今天是晴天，但是明天会下雨。" },
-          { q: "In summer I often go swimming.", a: "夏天我常常去游泳。" },
-          { q: "What's the weather like in your city in winter?", a: "你们城市的冬天天气怎么样？" }
+          { q: "Which season do you like best?", a: "你最喜欢哪个季节？", aPy: "Nǐ zuì xǐhuan nǎge jìjié?", aEn: "Which season do you like best?" },
+          { q: "It's sunny today, but it will rain tomorrow.", a: "今天是晴天，但是明天会下雨。", aPy: "Jīntiān shì qíngtiān, dànshì míngtiān huì xiàyǔ.", aEn: "Today is sunny, but it will rain tomorrow." },
+          { q: "In summer I often go swimming.", a: "夏天我常常去游泳。", aPy: "Xiàtiān wǒ chángcháng qù yóuyǒng.", aEn: "In summer I often go swimming." },
+          { q: "What's the weather like in your city in winter?", a: "你们城市的冬天天气怎么样？", aPy: "Nǐmen chéngshì de dōngtiān tiānqì zěnmeyàng?", aEn: "How is the winter weather in your city?" }
         ]
       }
     ]
@@ -1171,8 +1171,8 @@ window.PAPERS = [
         title: "Spot the radical",
         instructions: "Which characters above have the water radical 氵? Which one has the grass radical 艹?",
         items: [
-          { q: "water 氵", a: "河, 海 (冰 has 冫, the ice radical)" },
-          { q: "grass 艹", a: "草 (and 茶, 菜 from earlier papers)" }
+          { q: "water 氵", a: "河, 海 (冰 has 冫, the ice radical)", py: "sāndiǎnshuǐ", aPy: "hé, hǎi (bīng; liǎngdiǎnshuǐ)", aEn: "river, sea (bīng 'ice' has the ice radical)" },
+          { q: "grass 艹", a: "草 (and 茶, 菜 from earlier papers)", py: "cǎozìtóu", aPy: "cǎo (chá, cài)", aEn: "grass (and tea, dish/vegetable from earlier papers)" }
         ]
       },
       {
@@ -1180,10 +1180,10 @@ window.PAPERS = [
         title: "Build a word",
         instructions: "Write the two-character word using a character from above.",
         items: [
-          { q: "thing (? + 西)", a: "东西" },
-          { q: "the south (? + 方)", a: "南方" },
-          { q: "ice water (? + 水)", a: "冰水" },
-          { q: "Beijing (? + 京)", a: "北京" }
+          { q: "thing (? + 西)", a: "东西", py: "xī", aPy: "dōngxi", aEn: "thing" },
+          { q: "the south (? + 方)", a: "南方", py: "fāng", aPy: "nánfāng", aEn: "the south" },
+          { q: "ice water (? + 水)", a: "冰水", py: "shuǐ", aPy: "bīngshuǐ", aEn: "ice water" },
+          { q: "Beijing (? + 京)", a: "北京", py: "jīng", aPy: "Běijīng", aEn: "Beijing" }
         ]
       }
     ]
@@ -1204,11 +1204,11 @@ window.PAPERS = [
         instructions: "Pattern: Receiver + 被 (+ Doer) + Verb + other element. Fill each blank with the right word from the box.",
         bank: ["被", "没", "叫", "让"],
         items: [
-          { zh: "我的手机___小偷偷走了。", py: "Wǒ de shǒujī ___ xiǎotōu tōu zǒu le.", a: "被" },
-          { zh: "桌子上的蛋糕___弟弟吃了。", py: "Zhuōzi shang de dàngāo ___ dìdi chī le.", a: "被" },
-          { zh: "那张电影票___被他拿走，还在我这儿。", py: "Nà zhāng diànyǐng piào ___ bèi tā ná zǒu, hái zài wǒ zhèr.", a: "没" },
-          { zh: "自行车被大雨淋___了。", py: "Zìxíngchē bèi dàyǔ lín ___ le.", a: "湿" },
-          { zh: "我的杯子不知被谁弄___了。", py: "Wǒ de bēizi bù zhī bèi shéi nòng ___ le.", a: "坏" }
+          { zh: "我的手机___小偷偷走了。", py: "Wǒ de shǒujī ___ xiǎotōu tōu zǒu le.", a: "被", aPy: "bèi", aEn: "by (passive marker)" },
+          { zh: "桌子上的蛋糕___弟弟吃了。", py: "Zhuōzi shang de dàngāo ___ dìdi chī le.", a: "被", aPy: "bèi", aEn: "by (passive marker)" },
+          { zh: "那张电影票___被他拿走，还在我这儿。", py: "Nà zhāng diànyǐng piào ___ bèi tā ná zǒu, hái zài wǒ zhèr.", a: "没", aPy: "méi", aEn: "not / did not" },
+          { zh: "自行车被大雨淋___了。", py: "Zìxíngchē bèi dàyǔ lín ___ le.", a: "湿", aPy: "shī", aEn: "wet" },
+          { zh: "我的杯子不知被谁弄___了。", py: "Wǒ de bēizi bù zhī bèi shéi nòng ___ le.", a: "坏", aPy: "huài", aEn: "broken / bad" }
         ]
       },
       {
@@ -1216,11 +1216,11 @@ window.PAPERS = [
         title: "Rewrite into a 被 sentence",
         instructions: "Turn the active or 把 sentence into a passive sentence with 被.",
         items: [
-          { q: "小偷偷走了他的钱包。", a: "他的钱包被小偷偷走了。" },
-          { q: "大雨淋湿了我们的衣服。", a: "我们的衣服被大雨淋湿了。" },
-          { q: "猫吃了桌子上的鱼。", a: "桌子上的鱼被猫吃了。" },
-          { q: "我把那杯牛奶喝光了。", a: "那杯牛奶被我喝光了。" },
-          { q: "他没打破那个花瓶。", a: "那个花瓶没被他打破。 (没 goes before 被)" }
+          { q: "小偷偷走了他的钱包。", a: "他的钱包被小偷偷走了。", py: "Xiǎotōu tōuzǒu le tā de qiánbāo.", aPy: "Tā de qiánbāo bèi xiǎotōu tōuzǒu le.", aEn: "His wallet was stolen by a thief." },
+          { q: "大雨淋湿了我们的衣服。", a: "我们的衣服被大雨淋湿了。", py: "Dàyǔ línshī le wǒmen de yīfu.", aPy: "Wǒmen de yīfu bèi dàyǔ línshī le.", aEn: "Our clothes were drenched by the heavy rain." },
+          { q: "猫吃了桌子上的鱼。", a: "桌子上的鱼被猫吃了。", py: "Māo chī le zhuōzi shàng de yú.", aPy: "Zhuōzi shàng de yú bèi māo chī le.", aEn: "The fish on the table was eaten by the cat." },
+          { q: "我把那杯牛奶喝光了。", a: "那杯牛奶被我喝光了。", py: "Wǒ bǎ nà bēi niúnǎi hēguāng le.", aPy: "Nà bēi niúnǎi bèi wǒ hēguāng le.", aEn: "That glass of milk was drunk up by me." },
+          { q: "他没打破那个花瓶。", a: "那个花瓶没被他打破。 (没 goes before 被)", py: "Tā méi dǎpò nàge huāpíng.", aPy: "Nàge huāpíng méi bèi tā dǎpò. (méi, bèi)", aEn: "That vase wasn't broken by him. (méi goes before bèi)" }
         ]
       },
       {
@@ -1228,10 +1228,10 @@ window.PAPERS = [
         title: "Spot the mistake",
         instructions: "Each sentence has one common mistake. Write the corrected sentence.",
         items: [
-          { q: "我的自行车被偷。", a: "我的自行车被偷了。 (the verb needs an ending like 了 or a complement)" },
-          { q: "衣服被我没弄脏。", a: "衣服没被我弄脏。 (negation 没 must go before 被)" },
-          { q: "蛋糕被吃了我。", a: "蛋糕被我吃了。 (pattern: 被 + doer + verb, not verb + doer)" },
-          { q: "今天早上我被他听见了这首歌。", a: "这首歌被他听见了。 (verbs of perception like 听见 / 看见 take the object as subject)" }
+          { q: "我的自行车被偷。", a: "我的自行车被偷了。 (the verb needs an ending like 了 or a complement)", py: "Wǒ de zìxíngchē bèi tōu.", aPy: "Wǒ de zìxíngchē bèi tōu le. (le)", aEn: "My bicycle was stolen. (the verb needs an ending like le or a complement)" },
+          { q: "衣服被我没弄脏。", a: "衣服没被我弄脏。 (negation 没 must go before 被)", py: "Yīfu bèi wǒ méi nòngzāng.", aPy: "Yīfu méi bèi wǒ nòngzāng. (méi, bèi)", aEn: "The clothes weren't dirtied by me. (negation méi must go before bèi)" },
+          { q: "蛋糕被吃了我。", a: "蛋糕被我吃了。 (pattern: 被 + doer + verb, not verb + doer)", py: "Dàngāo bèi chī le wǒ.", aPy: "Dàngāo bèi wǒ chī le. (bèi)", aEn: "The cake was eaten by me. (pattern: bèi + doer + verb, not verb + doer)" },
+          { q: "今天早上我被他听见了这首歌。", a: "这首歌被他听见了。 (verbs of perception like 听见 / 看见 take the object as subject)", py: "Jīntiān zǎoshang wǒ bèi tā tīngjiàn le zhè shǒu gē.", aPy: "Zhè shǒu gē bèi tā tīngjiàn le. (tīngjiàn / kànjiàn)", aEn: "This song was overheard by him. (verbs of perception like tīngjiàn / kànjiàn take the object as subject)" }
         ]
       },
       {
@@ -1239,10 +1239,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use a 被 sentence for each translation.",
         items: [
-          { q: "My keys were taken away by someone.", a: "我的钥匙被别人拿走了。" },
-          { q: "The apple was eaten by the dog.", a: "苹果被狗吃了。" },
-          { q: "His glasses were broken by his younger brother.", a: "他的眼镜被弟弟弄坏了 / 打破了。" },
-          { q: "The luggage wasn't lost by the airline.", a: "行李没被弄丢。" }
+          { q: "My keys were taken away by someone.", a: "我的钥匙被别人拿走了。", aPy: "Wǒ de yàoshi bèi biérén názǒu le.", aEn: "My keys were taken away by someone else." },
+          { q: "The apple was eaten by the dog.", a: "苹果被狗吃了。", aPy: "Píngguǒ bèi gǒu chī le.", aEn: "The apple was eaten by the dog." },
+          { q: "His glasses were broken by his younger brother.", a: "他的眼镜被弟弟弄坏了 / 打破了。", aPy: "Tā de yǎnjìng bèi dìdi nònghuài le / dǎpò le.", aEn: "His glasses were broken by his younger brother." },
+          { q: "The luggage wasn't lost by the airline.", a: "行李没被弄丢。", aPy: "Xíngli méi bèi nòngdiū.", aEn: "The luggage wasn't lost." }
         ]
       }
     ]
@@ -1263,12 +1263,12 @@ window.PAPERS = [
         instructions: "Fill in each gap with 有点儿 (before negative adjective) or 一点儿 (after verb or adjective).",
         bank: ["有点儿", "一点儿"],
         items: [
-          { zh: "今天外边___冷，多穿件衣服吧。", py: "Jīntiān wàibian ___ lěng, duō chuān jiàn yīfu ba.", a: "有点儿" },
-          { zh: "请你说慢___，我听不懂。", py: "Qǐng nǐ shuō màn ___, wǒ tīng bù dǒng.", a: "一点儿" },
-          { zh: "这件毛衣___贵，有没有便宜___的？", py: "Zhè jiàn máoyī ___ guì, yǒu méiyǒu piányi ___ de?", a: "有点儿 … 一点儿" },
-          { zh: "我嗓子疼，想喝___热水。", py: "Wǒ sǎngzi téng, xiǎng hē ___ rèshuǐ.", a: "一点儿" },
-          { zh: "我今天___累，晚上不想去看电影了。", py: "Wǒ jīntiān ___ lèi, wǎnshang bù xiǎng qù kàn diànyǐng le.", a: "有点儿" },
-          { zh: "快___，我们快要迟到了！", py: "Kuài ___, wǒmen kuàiyào chídào le!", a: "一点儿" }
+          { zh: "今天外边___冷，多穿件衣服吧。", py: "Jīntiān wàibian ___ lěng, duō chuān jiàn yīfu ba.", a: "有点儿", aPy: "yǒudiǎnr", aEn: "a bit / somewhat (before adjectives)" },
+          { zh: "请你说慢___，我听不懂。", py: "Qǐng nǐ shuō màn ___, wǒ tīng bù dǒng.", a: "一点儿", aPy: "yìdiǎnr", aEn: "a little / a bit" },
+          { zh: "这件毛衣___贵，有没有便宜___的？", py: "Zhè jiàn máoyī ___ guì, yǒu méiyǒu piányi ___ de?", a: "有点儿 … 一点儿", aPy: "yǒudiǎnr … yìdiǎnr", aEn: "a bit (before adj) ... a little more (after adj)" },
+          { zh: "我嗓子疼，想喝___热水。", py: "Wǒ sǎngzi téng, xiǎng hē ___ rèshuǐ.", a: "一点儿", aPy: "yìdiǎnr", aEn: "a little / a bit" },
+          { zh: "我今天___累，晚上不想去看电影了。", py: "Wǒ jīntiān ___ lèi, wǎnshang bù xiǎng qù kàn diànyǐng le.", a: "有点儿", aPy: "yǒudiǎnr", aEn: "a bit / somewhat" },
+          { zh: "快___，我们快要迟到了！", py: "Kuài ___, wǒmen kuàiyào chídào le!", a: "一点儿", aPy: "yìdiǎnr", aEn: "a little / a bit" }
         ]
       },
       {
@@ -1289,10 +1289,10 @@ window.PAPERS = [
         title: "Fix the mistake",
         instructions: "Correct the misplaced 有点儿 or 一点儿 in each sentence.",
         items: [
-          { q: "我今天一点儿累。 (I'm a bit tired today)", a: "我今天有点儿累。 (有点儿 goes before adjectives)" },
-          { q: "请说一点儿慢。 (Please speak a bit slower)", a: "请说慢一点儿。 (一点儿 goes after the adjective to mean 'a bit more')" },
-          { q: "这个菜好吃有点儿。 (This dish is a bit delicious)", a: "这个菜很好吃。 (有点儿 is usually for negative feelings, not compliments!)" },
-          { q: "我要买有点儿面包。 (I want to buy a little bread)", a: "我要买一点儿面包。 (verb + 一点儿 + noun)" }
+          { q: "我今天一点儿累。 (I'm a bit tired today)", a: "我今天有点儿累。 (有点儿 goes before adjectives)", py: "Wǒ jīntiān yìdiǎnr lèi.", aPy: "Wǒ jīntiān yǒudiǎnr lèi. (yǒudiǎnr)", aEn: "I'm a bit tired today. (yǒudiǎnr goes before adjectives)" },
+          { q: "请说一点儿慢。 (Please speak a bit slower)", a: "请说慢一点儿。 (一点儿 goes after the adjective to mean 'a bit more')", py: "Qǐng shuō yìdiǎnr màn.", aPy: "Qǐng shuō màn yìdiǎnr. (yìdiǎnr)", aEn: "Please speak a bit slower. (yìdiǎnr goes after the adjective to mean 'a bit more')" },
+          { q: "这个菜好吃有点儿。 (This dish is a bit delicious)", a: "这个菜很好吃。 (有点儿 is usually for negative feelings, not compliments!)", py: "Zhège cài hǎochī yǒudiǎnr.", aPy: "Zhège cài hěn hǎochī. (yǒudiǎnr)", aEn: "This dish is very delicious. (yǒudiǎnr is usually for negative feelings, not compliments!)" },
+          { q: "我要买有点儿面包。 (I want to buy a little bread)", a: "我要买一点儿面包。 (verb + 一点儿 + noun)", py: "Wǒ yào mǎi yǒudiǎnr miànbāo.", aPy: "Wǒ yào mǎi yìdiǎnr miànbāo. (yìdiǎnr)", aEn: "I want to buy a little bread. (verb + yìdiǎnr + noun)" }
         ]
       },
       {
@@ -1300,10 +1300,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use either 有点儿 or 一点儿 correctly.",
         items: [
-          { q: "It's a little bit cold today.", a: "今天有点儿冷。" },
-          { q: "Could you walk a bit faster?", a: "请你走快一点儿。" },
-          { q: "I'd like to have a little coffee.", a: "我想喝一点儿咖啡。" },
-          { q: "This computer is a bit expensive.", a: "这台电脑有点儿贵。" }
+          { q: "It's a little bit cold today.", a: "今天有点儿冷。", aPy: "Jīntiān yǒudiǎnr lěng.", aEn: "It's a bit cold today." },
+          { q: "Could you walk a bit faster?", a: "请你走快一点儿。", aPy: "Qǐng nǐ zǒu kuài yìdiǎnr.", aEn: "Please walk a bit faster." },
+          { q: "I'd like to have a little coffee.", a: "我想喝一点儿咖啡。", aPy: "Wǒ xiǎng hē yìdiǎnr kāfēi.", aEn: "I want to drink a little coffee." },
+          { q: "This computer is a bit expensive.", a: "这台电脑有点儿贵。", aPy: "Zhè tái diànnǎo yǒudiǎnr guì.", aEn: "This computer is a bit expensive." }
         ]
       }
     ]
@@ -1336,10 +1336,10 @@ window.PAPERS = [
         title: "Rewrite with 是……的",
         instructions: "Rewrite each sentence using 是……的 to emphasize the underlined detail in brackets.",
         items: [
-          { q: "他去年九月来中国。 (emphasize: 去年九月)", a: "他是去年九月来中国的。" },
-          { q: "我在网上买了这个包。 (emphasize: 在网上)", a: "这个包我是在网上买的。 / 我是在网上买这个包的。" },
-          { q: "他们坐飞机去上海。 (emphasize: 坐飞机)", a: "他们是坐飞机去上海的。" },
-          { q: "谁写的这个汉字？ (emphasize: 谁)", a: "这个汉字是谁写的？" }
+          { q: "他去年九月来中国。 (emphasize: 去年九月)", a: "他是去年九月来中国的。", py: "Tā qùnián jiǔyuè lái Zhōngguó. (qùnián jiǔyuè)", aPy: "Tā shì qùnián jiǔyuè lái Zhōngguó de.", aEn: "It was last September that he came to China." },
+          { q: "我在网上买了这个包。 (emphasize: 在网上)", a: "这个包我是在网上买的。 / 我是在网上买这个包的。", py: "Wǒ zài wǎngshàng mǎi le zhège bāo. (zài wǎngshàng)", aPy: "Zhège bāo wǒ shì zài wǎngshàng mǎi de. / Wǒ shì zài wǎngshàng mǎi zhège bāo de.", aEn: "It was online that I bought this bag." },
+          { q: "他们坐飞机去上海。 (emphasize: 坐飞机)", a: "他们是坐飞机去上海的。", py: "Tāmen zuò fēijī qù Shànghǎi. (zuò fēijī)", aPy: "Tāmen shì zuò fēijī qù Shànghǎi de.", aEn: "It was by plane that they went to Shanghai." },
+          { q: "谁写的这个汉字？ (emphasize: 谁)", a: "这个汉字是谁写的？", py: "Shéi xiě de zhège Hànzì? (shéi)", aPy: "Zhège Hànzì shì shéi xiě de?", aEn: "Who was it that wrote this Chinese character?" }
         ]
       },
       {
@@ -1347,10 +1347,10 @@ window.PAPERS = [
         title: "Find the mistake",
         instructions: "Find and fix the error in each 是……的 sentence.",
         items: [
-          { q: "我是昨天来了学校的。", a: "我是昨天来学校的。 (never put 了 inside 是……的)" },
-          { q: "你什么时候是来的？", a: "你是什么时候来的？ (是 must go right in front of the emphasized phrase)" },
-          { q: "他不是坐火车来。", a: "他不是坐火车来的。 (don't forget 的 at the end)" },
-          { q: "我明天是去看电影的。", a: "我明天去看电影。 (是……的 is for past completed actions, not tomorrow)" }
+          { q: "我是昨天来了学校的。", a: "我是昨天来学校的。 (never put 了 inside 是……的)", py: "Wǒ shì zuótiān lái le xuéxiào de.", aPy: "Wǒ shì zuótiān lái xuéxiào de. (le; shì……de)", aEn: "I came to school yesterday. (never put le inside shì...de)" },
+          { q: "你什么时候是来的？", a: "你是什么时候来的？ (是 must go right in front of the emphasized phrase)", py: "Nǐ shénme shíhou shì lái de?", aPy: "Nǐ shì shénme shíhou lái de? (shì)", aEn: "When did you arrive? (shì must go right in front of the emphasized phrase)" },
+          { q: "他不是坐火车来。", a: "他不是坐火车来的。 (don't forget 的 at the end)", py: "Tā bú shì zuò huǒchē lái.", aPy: "Tā bú shì zuò huǒchē lái de. (de)", aEn: "He didn't come by train. (don't forget de at the end)" },
+          { q: "我明天是去看电影的。", a: "我明天去看电影。 (是……的 is for past completed actions, not tomorrow)", py: "Wǒ míngtiān shì qù kàn diànyǐng de.", aPy: "Wǒ míngtiān qù kàn diànyǐng. (shì……de)", aEn: "I'm going to see a movie tomorrow. (shì...de is for past completed actions, not tomorrow)" }
         ]
       },
       {
@@ -1358,10 +1358,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use the 是……的 structure for each translation.",
         items: [
-          { q: "I came to London in 2020.", a: "我是2020年来伦敦的。" },
-          { q: "Where did you buy this coat?", a: "你这件大衣是在哪儿买的？" },
-          { q: "How did you get here? — I came by bike.", a: "你是在怎么来的？ — 我是骑自行车来的。" },
-          { q: "This cake was made by my mom.", a: "这个蛋糕是我妈妈做的。" }
+          { q: "I came to London in 2020.", a: "我是2020年来伦敦的。", aPy: "Wǒ shì 2020 nián lái Lúndūn de.", aEn: "I came to London in 2020." },
+          { q: "Where did you buy this coat?", a: "你这件大衣是在哪儿买的？", aPy: "Nǐ zhè jiàn dàyī shì zài nǎr mǎi de?", aEn: "Where did you buy this coat?" },
+          { q: "How did you get here? — I came by bike.", a: "你是在怎么来的？ — 我是骑自行车来的。", aPy: "Nǐ shì zài zěnme lái de? — Wǒ shì qí zìxíngchē lái de.", aEn: "How did you get here? — I came by bicycle." },
+          { q: "This cake was made by my mom.", a: "这个蛋糕是我妈妈做的。", aPy: "Zhège dàngāo shì wǒ māma zuò de.", aEn: "This cake was made by my mom." }
         ]
       }
     ]
@@ -1397,12 +1397,12 @@ window.PAPERS = [
         instructions: "Fill each gap from the box. Golden rule: location nouns must go between the verb and 来/去 (e.g. 回家去, 进教室来).",
         bank: ["来", "去", "出来", "进去", "起", "下"],
         items: [
-          { zh: "外面太冷了，快进屋子___吧！ (speaker is in the room)", py: "Wàimiàn tài lěng le, kuài jìn wūzi ___ ba!", a: "来" },
-          { zh: "天黑了，我们快回宿舍___吧。 (speakers are outside)", py: "Tiān hēi le, wǒmen kuài huí sùshè ___ ba.", a: "去" },
-          { zh: "他从书包里拿___一本新词典。", py: "Tā cóng shūbāo li ná ___ yì běn xīn cídiǎn.", a: "出来" },
-          { zh: "老师走进教室___，大家马上安静了。", py: "Lǎoshī zǒu jìn jiàoshì ___, dàjiā mǎshàng ānjìng le.", a: "来" },
-          { zh: "请大家站___来，我们一起唱首歌。", py: "Qǐng dàjiā zhàn ___ lái, wǒmen yìqǐ chàng shǒu gē.", a: "起" },
-          { zh: "走累了吧？我们在树下坐___来休息会儿。", py: "Zǒu lèi le ba? Wǒmen zài shù xià zuò ___ lái xiūxi huìr.", a: "下" }
+          { zh: "外面太冷了，快进屋子___吧！ (speaker is in the room)", py: "Wàimiàn tài lěng le, kuài jìn wūzi ___ ba!", a: "来", aPy: "lái", aEn: "to come (toward the speaker)" },
+          { zh: "天黑了，我们快回宿舍___吧。 (speakers are outside)", py: "Tiān hēi le, wǒmen kuài huí sùshè ___ ba.", a: "去", aPy: "qù", aEn: "to go (away from the speaker)" },
+          { zh: "他从书包里拿___一本新词典。", py: "Tā cóng shūbāo li ná ___ yì běn xīn cídiǎn.", a: "出来", aPy: "chūlái", aEn: "to come out" },
+          { zh: "老师走进教室___，大家马上安静了。", py: "Lǎoshī zǒu jìn jiàoshì ___, dàjiā mǎshàng ānjìng le.", a: "来", aPy: "lái", aEn: "to come (toward the speaker)" },
+          { zh: "请大家站___来，我们一起唱首歌。", py: "Qǐng dàjiā zhàn ___ lái, wǒmen yìqǐ chàng shǒu gē.", a: "起", aPy: "qǐ", aEn: "up / to rise (directional complement)" },
+          { zh: "走累了吧？我们在树下坐___来休息会儿。", py: "Zǒu lèi le ba? Wǒmen zài shù xià zuò ___ lái xiūxi huìr.", a: "下", aPy: "xià", aEn: "down / to go down (directional complement)" }
         ]
       },
       {
@@ -1410,10 +1410,10 @@ window.PAPERS = [
         title: "Spot the mistake: Golden Rule of Place",
         instructions: "Rewrite each sentence fixing the word order mistake.",
         items: [
-          { q: "我们回去家吧。", a: "我们回家去吧。 (location nouns like 家 must sit between the verb and 去/来)" },
-          { q: "他走进去图书馆了。", a: "他走进图书馆去了。 (图书馆 sits between 进 and 去)" },
-          { q: "请站起你来。", a: "请你站起来。 (pronouns go in front of the verb phrase)" },
-          { q: "快上车去，车要开走了！ (speaker is on the train)", a: "快上车来，车要开走了！ (use 来 because speaker is already on board)" }
+          { q: "我们回去家吧。", a: "我们回家去吧。 (location nouns like 家 must sit between the verb and 去/来)", py: "Wǒmen huí qù jiā ba.", aPy: "Wǒmen huí jiā qù ba. (jiā)", aEn: "Let's go home. (Location nouns like 'home' must sit between the verb and qù/lái.)" },
+          { q: "他走进去图书馆了。", a: "他走进图书馆去了。 (图书馆 sits between 进 and 去)", py: "Tā zǒu jìn qù túshūguǎn le.", aPy: "Tā zǒu jìn túshūguǎn qù le. (túshūguǎn; jìn; qù)", aEn: "He walked into the library. (The location 'library' sits between jìn and qù.)" },
+          { q: "请站起你来。", a: "请你站起来。 (pronouns go in front of the verb phrase)", py: "Qǐng zhàn qǐ nǐ lái.", aPy: "Qǐng nǐ zhàn qǐlái.", aEn: "Please stand up. (Pronouns go in front of the verb phrase.)" },
+          { q: "快上车去，车要开走了！ (speaker is on the train)", a: "快上车来，车要开走了！ (use 来 because speaker is already on board)", py: "Kuài shàngchē qù, chē yào kāizǒu le!", aPy: "Kuài shàngchē lái, chē yào kāizǒu le! (lái)", aEn: "Hurry and get on the train, it's about to leave! (Use lái because the speaker is already on board.)" }
         ]
       },
       {
@@ -1421,10 +1421,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Pay close attention to speaker perspective (come vs go) and place noun order.",
         items: [
-          { q: "Please come in! (speaker is inside the room)", a: "请进来！" },
-          { q: "He took out his mobile phone from his coat.", a: "他从大衣里拿出了手机。" },
-          { q: "I am going back home now. (speaker is at the office)", a: "我现在回家去了。" },
-          { q: "The teacher asked the students to stand up.", a: "老师让学生们站起来。" }
+          { q: "Please come in! (speaker is inside the room)", a: "请进来！", aPy: "Qǐng jìnlái!", aEn: "Please come in!" },
+          { q: "He took out his mobile phone from his coat.", a: "他从大衣里拿出了手机。", aPy: "Tā cóng dàyī lǐ náchū le shǒujī.", aEn: "He took his mobile phone out of his coat." },
+          { q: "I am going back home now. (speaker is at the office)", a: "我现在回家去了。", aPy: "Wǒ xiànzài huí jiā qù le.", aEn: "I'm going home now." },
+          { q: "The teacher asked the students to stand up.", a: "老师让学生们站起来。", aPy: "Lǎoshī ràng xuéshengmen zhàn qǐlái.", aEn: "The teacher asked the students to stand up." }
         ]
       }
     ]
@@ -1458,12 +1458,12 @@ window.PAPERS = [
         instructions: "When an action has an object, repeat the verb: Verb + Obj + Verb + 了 + Duration.",
         bank: ["学", "看", "次", "遍", "天", "年"],
         items: [
-          { zh: "他学汉语___了三年。", py: "Tā xué Hànyǔ ___ le sān nián.", a: "学" },
-          { zh: "我看书___了一个小时，眼睛有点儿累。", py: "Wǒ kàn shū ___ le yí ge xiǎoshí, yǎnjing yǒudiǎnr lèi.", a: "看" },
-          { zh: "这本书很有意思，我已经看了三___了。", py: "Zhè běn shū hěn yǒu yìsi, wǒ yǐjīng kànle sān ___ le.", a: "遍" },
-          { zh: "我去年去过一___上海。", py: "Wǒ qùnián qùguo yí ___ Shànghǎi.", a: "次" },
-          { zh: "我们在北京住了五___，非常喜欢那里。", py: "Wǒmen zài Běijīng zhùle wǔ ___, fēicháng xǐhuan nàlǐ.", a: "年" },
-          { zh: "他病了，在床上躺了整整两___。", py: "Tā bìng le, zài chuáng shang tǎngle zhěngzhěng liǎng ___.", a: "天" }
+          { zh: "他学汉语___了三年。", py: "Tā xué Hànyǔ ___ le sān nián.", a: "学", aPy: "xué", aEn: "to study / to learn" },
+          { zh: "我看书___了一个小时，眼睛有点儿累。", py: "Wǒ kàn shū ___ le yí ge xiǎoshí, yǎnjing yǒudiǎnr lèi.", a: "看", aPy: "kàn", aEn: "to watch / to read / to look" },
+          { zh: "这本书很有意思，我已经看了三___了。", py: "Zhè běn shū hěn yǒu yìsi, wǒ yǐjīng kànle sān ___ le.", a: "遍", aPy: "biàn", aEn: "time (measure word for a complete action from start to finish)" },
+          { zh: "我去年去过一___上海。", py: "Wǒ qùnián qùguo yí ___ Shànghǎi.", a: "次", aPy: "cì", aEn: "time (measure word for occurrences or visits)" },
+          { zh: "我们在北京住了五___，非常喜欢那里。", py: "Wǒmen zài Běijīng zhùle wǔ ___, fēicháng xǐhuan nàlǐ.", a: "年", aPy: "nián", aEn: "year" },
+          { zh: "他病了，在床上躺了整整两___。", py: "Tā bìng le, zài chuáng shang tǎngle zhěngzhěng liǎng ___.", a: "天", aPy: "tiān", aEn: "day" }
         ]
       },
       {
@@ -1471,10 +1471,10 @@ window.PAPERS = [
         title: "Spot the mistake: Expressing duration and frequency",
         instructions: "Each sentence violates Chinese duration or frequency grammar. Fix it.",
         items: [
-          { q: "我学中文三年了。 (pattern: repeat the verb)", a: "我学中文学了三年了。 / 我学了三年中文了。" },
-          { q: "他去过中国两遍。 (遍 is for processes from beginning to end)", a: "他去过中国两次。 (use 次 for visits/events)" },
-          { q: "我游泳两个小时昨天。 (time and duration order)", a: "我昨天游了两个小时泳。 / 我昨天游泳游了两个小时。" },
-          { q: "我等了三个小时他。 (pronoun placement)", a: "我等了他三个小时。 (pronouns like 他/你 go directly after the verb, before duration)" }
+          { q: "我学中文三年了。 (pattern: repeat the verb)", a: "我学中文学了三年了。 / 我学了三年中文了。", py: "Wǒ xué Zhōngwén sān nián le.", aPy: "Wǒ xué Zhōngwén xué le sān nián le. / Wǒ xué le sān nián Zhōngwén le.", aEn: "I have been studying Chinese for three years." },
+          { q: "他去过中国两遍。 (遍 is for processes from beginning to end)", a: "他去过中国两次。 (use 次 for visits/events)", py: "Tā qù guo Zhōngguó liǎng biàn. (biàn)", aPy: "Tā qù guo Zhōngguó liǎng cì. (cì)", aEn: "He has been to China twice. (Use cì for visits/events.)" },
+          { q: "我游泳两个小时昨天。 (time and duration order)", a: "我昨天游了两个小时泳。 / 我昨天游泳游了两个小时。", py: "Wǒ yóuyǒng liǎng gè xiǎoshí zuótiān.", aPy: "Wǒ zuótiān yóu le liǎng gè xiǎoshí yǒng. / Wǒ zuótiān yóuyǒng yóu le liǎng gè xiǎoshí.", aEn: "Yesterday I swam for two hours." },
+          { q: "我等了三个小时他。 (pronoun placement)", a: "我等了他三个小时。 (pronouns like 他/你 go directly after the verb, before duration)", py: "Wǒ děng le sān gè xiǎoshí tā.", aPy: "Wǒ děng le tā sān gè xiǎoshí. (tā / nǐ)", aEn: "I waited for him for three hours. (Pronouns like 'he'/'you' go directly after the verb, before duration.)" }
         ]
       },
       {
@@ -1482,10 +1482,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Translate using duration and frequency structures.",
         items: [
-          { q: "I have lived in Beijing for two years.", a: "我在北京住了两年。" },
-          { q: "I have been to China twice.", a: "我去过两次中国。" },
-          { q: "She practiced piano for an hour yesterday.", a: "她昨天练琴练了一个小时。 / 她昨天练了一个小时琴。" },
-          { q: "Please listen to this audio one more time.", a: "请把这段录音再听一遍。" }
+          { q: "I have lived in Beijing for two years.", a: "我在北京住了两年。", aPy: "Wǒ zài Běijīng zhù le liǎng nián.", aEn: "I lived in Beijing for two years." },
+          { q: "I have been to China twice.", a: "我去过两次中国。", aPy: "Wǒ qù guo liǎng cì Zhōngguó.", aEn: "I have been to China twice." },
+          { q: "She practiced piano for an hour yesterday.", a: "她昨天练琴练了一个小时。 / 她昨天练了一个小时琴。", aPy: "Tā zuótiān liànqín liàn le yī gè xiǎoshí. / Tā zuótiān liàn le yī gè xiǎoshí qín.", aEn: "She practiced the piano/instrument for an hour yesterday." },
+          { q: "Please listen to this audio one more time.", a: "请把这段录音再听一遍。", aPy: "Qǐng bǎ zhè duàn lùyīn zài tīng yī biàn.", aEn: "Please listen to this recording one more time." }
         ]
       }
     ]
@@ -1521,11 +1521,11 @@ window.PAPERS = [
         instructions: "Fill each blank with 得 (affirmative) or 不 (negative).",
         bank: ["得", "不"],
         items: [
-          { zh: "字太小了，我看不___，请戴上眼镜。", py: "Zì tài xiǎo le, wǒ kàn bu ___, qǐng dài shang yǎnjìng.", a: "清" },
-          { zh: "这里的菜太多了，我们两个人吃___完吗？", py: "Zhèlǐ de cài tài duō le, wǒmen liǎng ge rén chī ___ wán ma?", a: "得" },
-          { zh: "后排的同学，你们听___见老师说话吗？", py: "Hòupái de tóngxué, nǐmen tīng ___ jiàn lǎoshī shuōhuà ma?", a: "得" },
-          { zh: "今天的作业实在太多了，我一个人做___完。", py: "Jīntiān de zuòyè shízài tài duō le, wǒ yí ge rén zuò ___ wán.", a: "不" },
-          { zh: "明天的火车票太抢手了，我根本买___到。", py: "Míngtiān de huǒchē piào tài qiǎngshǒu le, wǒ gēnběn mǎi ___ dào.", a: "不" }
+          { zh: "字太小了，我看不___，请戴上眼镜。", py: "Zì tài xiǎo le, wǒ kàn bu ___, qǐng dài shang yǎnjìng.", a: "清", aPy: "qīng", aEn: "clear (potential complement for seeing/hearing clearly)" },
+          { zh: "这里的菜太多了，我们两个人吃___完吗？", py: "Zhèlǐ de cài tài duō le, wǒmen liǎng ge rén chī ___ wán ma?", a: "得", aPy: "de", aEn: "can / able to (affirmative potential complement particle)" },
+          { zh: "后排的同学，你们听___见老师说话吗？", py: "Hòupái de tóngxué, nǐmen tīng ___ jiàn lǎoshī shuōhuà ma?", a: "得", aPy: "de", aEn: "can / able to (affirmative potential complement particle)" },
+          { zh: "今天的作业实在太多了，我一个人做___完。", py: "Jīntiān de zuòyè shízài tài duō le, wǒ yí ge rén zuò ___ wán.", a: "不", aPy: "bù", aEn: "cannot / unable to (negative potential complement particle)" },
+          { zh: "明天的火车票太抢手了，我根本买___到。", py: "Míngtiān de huǒchē piào tài qiǎngshǒu le, wǒ gēnběn mǎi ___ dào.", a: "不", aPy: "bù", aEn: "cannot / unable to (negative potential complement particle)" }
         ]
       },
       {
@@ -1533,10 +1533,10 @@ window.PAPERS = [
         title: "Spot the mistake: Avoid overusing 能/不能",
         instructions: "English speakers often say 我不能懂 instead of natural Chinese. Rewrite each sentence.",
         items: [
-          { q: "我不能懂这个汉字。", a: "我看不懂这个汉字。 (use 看不懂 for comprehension of text)" },
-          { q: "你能听见吗？ — 我不听见。", a: "我听不见。 (negative potential is 听不见, not 不听见)" },
-          { q: "菜太多，我吃不了完。", a: "菜太多，我吃不完。 (pattern: verb + 不 + complement, no 了)" },
-          { q: "他跑得太快了，我跑不跟他。", a: "他跑得太快了，我跑不过他。 / 我跟不上他。" }
+          { q: "我不能懂这个汉字。", a: "我看不懂这个汉字。 (use 看不懂 for comprehension of text)", py: "Wǒ bù néng dǒng zhège Hànzì.", aPy: "Wǒ kàn bù dǒng zhège Hànzì. (kàn bù dǒng)", aEn: "I can't understand this Chinese character. (Use kàn bù dǒng for reading comprehension.)" },
+          { q: "你能听见吗？ — 我不听见。", a: "我听不见。 (negative potential is 听不见, not 不听见)", py: "Nǐ néng tīngjiàn ma? — Wǒ bù tīngjiàn.", aPy: "Wǒ tīng bù jiàn. (tīng bù jiàn; bù tīngjiàn)", aEn: "I can't hear it. (The negative potential form is tīng bù jiàn, not bù tīngjiàn.)" },
+          { q: "菜太多，我吃不了完。", a: "菜太多，我吃不完。 (pattern: verb + 不 + complement, no 了)", py: "Cài tài duō, wǒ chī bù liǎo wán.", aPy: "Cài tài duō, wǒ chī bù wán. (bù; le)", aEn: "There is too much food; I can't finish it. (Pattern: verb + bù + complement, without le.)" },
+          { q: "他跑得太快了，我跑不跟他。", a: "他跑得太快了，我跑不过他。 / 我跟不上他。", py: "Tā pǎo de tài kuài le, wǒ pǎo bù gēn tā.", aPy: "Tā pǎo de tài kuài le, wǒ pǎo bù guò tā. / Wǒ gēn bù shàng tā.", aEn: "He runs too fast; I can't outrun him. / I can't keep up with him." }
         ]
       },
       {
@@ -1544,10 +1544,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use potential complements in your answers.",
         items: [
-          { q: "Can you understand this Chinese menu?", a: "你看得懂这份中文菜单吗？" },
-          { q: "Please speak a bit louder, I can't hear you.", a: "请大声一点儿，我听不见。" },
-          { q: "There are so many dishes, we can't finish them.", a: "菜太多了，我们吃不完。" },
-          { q: "I couldn't buy the train ticket.", a: "我买不到火车票。" }
+          { q: "Can you understand this Chinese menu?", a: "你看得懂这份中文菜单吗？", aPy: "Nǐ kàn de dǒng zhè fèn Zhōngwén càidān ma?", aEn: "Can you read and understand this Chinese menu?" },
+          { q: "Please speak a bit louder, I can't hear you.", a: "请大声一点儿，我听不见。", aPy: "Qǐng dàshēng yīdiǎnr, wǒ tīng bù jiàn.", aEn: "Please speak a little louder; I can't hear you." },
+          { q: "There are so many dishes, we can't finish them.", a: "菜太多了，我们吃不完。", aPy: "Cài tài duō le, wǒmen chī bù wán.", aEn: "There is too much food; we can't finish it." },
+          { q: "I couldn't buy the train ticket.", a: "我买不到火车票。", aPy: "Wǒ mǎi bù dào huǒchēpiào.", aEn: "I can't buy a train ticket." }
         ]
       }
     ]
@@ -1581,11 +1581,11 @@ window.PAPERS = [
         instructions: "Fill each gap with 在 (active progress) or 着 (resulting state).",
         bank: ["在", "着"],
         items: [
-          { zh: "外边风很大，房间的窗户关___呢。", py: "Wàibian fēng hěn dà, fángjiān de chuānghu guān ___ ne.", a: "着" },
-          { zh: "快下雨了，妈妈正___关阳台的窗户。", py: "Kuài xiàyǔ le, māma zhèng ___ guān yángtái de chuānghu.", a: "在" },
-          { zh: "桌子上放___三本中文课本和一个水杯。", py: "Zhuōzi shang fàng ___ sān běn Zhōngwén kèběn hé yí ge shuǐbēi.", a: "着" },
-          { zh: "老师笑___对大家说：“请同学们坐下。”", py: "Lǎoshī xiào ___ duì dàjiā shuō: “Qǐng tóngxuémen zuòxia.”", a: "着" },
-          { zh: "黑板上写___明天的考试时间。", py: "Hēibǎn shang xiě ___ míngtiān de kǎoshì shíjiān.", a: "着" }
+          { zh: "外边风很大，房间的窗户关___呢。", py: "Wàibian fēng hěn dà, fángjiān de chuānghu guān ___ ne.", a: "着", aPy: "zhe", aEn: "continuous state particle (attached after a verb)" },
+          { zh: "快下雨了，妈妈正___关阳台的窗户。", py: "Kuài xiàyǔ le, māma zhèng ___ guān yángtái de chuānghu.", a: "在", aPy: "zài", aEn: "in the middle of doing (progressive action marker)" },
+          { zh: "桌子上放___三本中文课本和一个水杯。", py: "Zhuōzi shang fàng ___ sān běn Zhōngwén kèběn hé yí ge shuǐbēi.", a: "着", aPy: "zhe", aEn: "continuous state particle (attached after a verb)" },
+          { zh: "老师笑___对大家说：“请同学们坐下。”", py: "Lǎoshī xiào ___ duì dàjiā shuō: “Qǐng tóngxuémen zuòxia.”", a: "着", aPy: "zhe", aEn: "continuous state particle (attached after a verb)" },
+          { zh: "黑板上写___明天的考试时间。", py: "Hēibǎn shang xiě ___ míngtiān de kǎoshì shíjiān.", a: "着", aPy: "zhe", aEn: "continuous state particle (attached after a verb)" }
         ]
       },
       {
@@ -1593,10 +1593,10 @@ window.PAPERS = [
         title: "Fix the existential word order",
         instructions: "Pattern: Location + Verb + 着 + Noun phrase (e.g. 门口站着一个人, NOT 一个人站着门口).",
         items: [
-          { q: "一本书放着桌子上。", a: "桌子上放着一本书。 (Location comes first in existential sentences)" },
-          { q: "他现在戴一顶蓝帽子。 (state of wearing)", a: "他现在戴着一顶蓝帽子。" },
-          { q: "门没开着。 (negating a state uses 没 + verb without 着)", a: "门没开。" },
-          { q: "他在看着电视吃饭。 (verb 1 + 着 shows manner of verb 2)", a: "他看着电视吃饭。" }
+          { q: "一本书放着桌子上。", a: "桌子上放着一本书。 (Location comes first in existential sentences)", py: "Yī běn shū fàng zhe zhuōzi shàng.", aPy: "Zhuōzi shàng fàng zhe yī běn shū.", aEn: "There is a book on the table. (Location comes first in existential sentences.)" },
+          { q: "他现在戴一顶蓝帽子。 (state of wearing)", a: "他现在戴着一顶蓝帽子。", py: "Tā xiànzài dài yī dǐng lán màozi.", aPy: "Tā xiànzài dài zhe yī dǐng lán màozi.", aEn: "He is wearing a blue hat right now." },
+          { q: "门没开着。 (negating a state uses 没 + verb without 着)", a: "门没开。", py: "Mén méi kāi zhe. (méi; zhe)", aPy: "Mén méi kāi.", aEn: "The door isn't open." },
+          { q: "他在看着电视吃饭。 (verb 1 + 着 shows manner of verb 2)", a: "他看着电视吃饭。", py: "Tā zài kàn zhe diànshì chīfàn. (zhe)", aPy: "Tā kàn zhe diànshì chīfàn.", aEn: "He eats while watching TV." }
         ]
       },
       {
@@ -1604,10 +1604,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use the aspect particle 着 in each sentence.",
         items: [
-          { q: "The classroom door is open.", a: "教室的门开着。" },
-          { q: "There is a cup of hot tea on the table.", a: "桌子上放着一杯热茶。" },
-          { q: "She is wearing a white dress today.", a: "她今天穿着一条白裙子。" },
-          { q: "He said with a smile: 'Nice to meet you.'", a: "他笑着说：“很高兴认识你。”" }
+          { q: "The classroom door is open.", a: "教室的门开着。", aPy: "Jiàoshì de mén kāi zhe.", aEn: "The classroom door is open." },
+          { q: "There is a cup of hot tea on the table.", a: "桌子上放着一杯热茶。", aPy: "Zhuōzi shàng fàng zhe yī bēi rè chá.", aEn: "There is a cup of hot tea on the table." },
+          { q: "She is wearing a white dress today.", a: "她今天穿着一条白裙子。", aPy: "Tā jīntiān chuān zhe yī tiáo bái qúnzi.", aEn: "She is wearing a white skirt today." },
+          { q: "He said with a smile: 'Nice to meet you.'", a: "他笑着说：“很高兴认识你。”", aPy: "Tā xiào zhe shuō: 'Hěn gāoxìng rènshi nǐ.'", aEn: "He smiled and said, 'Nice to meet you.'" }
         ]
       }
     ]
@@ -1643,11 +1643,11 @@ window.PAPERS = [
         instructions: "Fill each gap from the word bank.",
         bank: ["哪儿", "发烧", "按时", "多喝", "好好"],
         items: [
-          { zh: "医生：你身体___觉得不舒服？", py: "Yīshēng: Nǐ shēntǐ ___ juéde bù shūfu?", a: "哪儿" },
-          { zh: "病人：我头疼，咳嗽，而且还有点儿___。", py: "Bìngrén: Wǒ tóuténg, késou, érqiě hái yǒudiǎnr ___.", a: "发烧" },
-          { zh: "医生：这个感冒药一天吃三次，饭后___吃两片。", py: "Yīshēng: Zhège gǎnmàoyào yì tiān chī sān cì, fànhòu ___ chī liǎng piàn.", a: "按时" },
-          { zh: "医生：回去以后要___温水，别吃辛辣生冷食物。", py: "Yīshēng: Huíqu yǐhòu yào ___ wēnshuǐ, bié chī xīnlà shēnglěng shíwù.", a: "多喝" },
-          { zh: "医生：多卧床，在家里___休息两天。", py: "Yīshēng: Duō wòchuáng, zài jiā li ___ xiūxi liǎng tiān.", a: "好好" }
+          { zh: "医生：你身体___觉得不舒服？", py: "Yīshēng: Nǐ shēntǐ ___ juéde bù shūfu?", a: "哪儿", aPy: "nǎr", aEn: "where" },
+          { zh: "病人：我头疼，咳嗽，而且还有点儿___。", py: "Bìngrén: Wǒ tóuténg, késou, érqiě hái yǒudiǎnr ___.", a: "发烧", aPy: "fāshāo", aEn: "to have a fever" },
+          { zh: "医生：这个感冒药一天吃三次，饭后___吃两片。", py: "Yīshēng: Zhège gǎnmàoyào yì tiān chī sān cì, fànhòu ___ chī liǎng piàn.", a: "按时", aPy: "ànshí", aEn: "on time / on schedule" },
+          { zh: "医生：回去以后要___温水，别吃辛辣生冷食物。", py: "Yīshēng: Huíqu yǐhòu yào ___ wēnshuǐ, bié chī xīnlà shēnglěng shíwù.", a: "多喝", aPy: "duō hē", aEn: "to drink more" },
+          { zh: "医生：多卧床，在家里___休息两天。", py: "Yīshēng: Duō wòchuáng, zài jiā li ___ xiūxi liǎng tiān.", a: "好好", aPy: "hǎohǎo", aEn: "well / properly / thoroughly" }
         ]
       },
       {
@@ -1655,10 +1655,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Translate common health and medical phrases.",
         items: [
-          { q: "I caught a cold and have a headache.", a: "我感冒了，而且头很疼。" },
-          { q: "Take this medicine three times a day, two pills each time.", a: "这个药一天吃三次，一次吃两片。" },
-          { q: "Where does it hurt? — My stomach hurts.", a: "你哪儿疼？ — 我肚子疼。" },
-          { q: "Drink plenty of warm water and rest well.", a: "多喝温水，好好休息。" }
+          { q: "I caught a cold and have a headache.", a: "我感冒了，而且头很疼。", aPy: "Wǒ gǎnmào le, érqiě tóu hěn téng.", aEn: "I have a cold, and my head hurts a lot." },
+          { q: "Take this medicine three times a day, two pills each time.", a: "这个药一天吃三次，一次吃两片。", aPy: "Zhège yào yī tiān chī sān cì, yī cì chī liǎng piàn.", aEn: "Take this medicine three times a day, two tablets each time." },
+          { q: "Where does it hurt? — My stomach hurts.", a: "你哪儿疼？ — 我肚子疼。", aPy: "Nǐ nǎr téng? — Wǒ dùzi téng.", aEn: "Where does it hurt? — My stomach hurts." },
+          { q: "Drink plenty of warm water and rest well.", a: "多喝温水，好好休息。", aPy: "Duō hē wēnshuǐ, hǎohǎo xiūxi.", aEn: "Drink plenty of warm water and get good rest." }
         ]
       }
     ]
@@ -1691,10 +1691,10 @@ window.PAPERS = [
         title: "Restaurant expressions",
         instructions: "Translate these useful dining expressions into Chinese.",
         items: [
-          { q: "Waiter, the menu please!", a: "服务员，请给我们菜单！" },
-          { q: "We would like a pot of hot tea.", a: "我们要一壶热茶。" },
-          { q: "Please don't make it too spicy.", a: "请不要做得太辣。 / 少放点儿辣。" },
-          { q: "Check, please! It's my treat today.", a: "买单！今天我请客。" }
+          { q: "Waiter, the menu please!", a: "服务员，请给我们菜单！", aPy: "Fúwùyuán, qǐng gěi wǒmen càidān!", aEn: "Waiter, please give us the menu!" },
+          { q: "We would like a pot of hot tea.", a: "我们要一壶热茶。", aPy: "Wǒmen yào yī hú rè chá.", aEn: "We would like a pot of hot tea." },
+          { q: "Please don't make it too spicy.", a: "请不要做得太辣。 / 少放点儿辣。", aPy: "Qǐng bùyào zuò de tài là. / Shǎo fàng diǎnr là.", aEn: "Please don't make it too spicy. / Put in less spice." },
+          { q: "Check, please! It's my treat today.", a: "买单！今天我请客。", aPy: "Mǎidān! Jīntiān wǒ qǐngkè.", aEn: "Check, please! Today it's my treat." }
         ]
       }
     ]
@@ -1714,12 +1714,12 @@ window.PAPERS = [
         title: "Match the character to its formation category",
         instructions: "Connect each character or character group with its Six Writings (六书) formation type.",
         items: [
-          { zh: "日、月、山、木", py: "rì, yuè, shān, mù", a: "Pictogram (象形 — drawing of physical object)" },
-          { zh: "上、下、本、刃", py: "shàng, xià, běn, rèn", a: "Simple Ideogram (指事 — abstract indicator stroke)" },
-          { zh: "休、明、林、看", py: "xiū, míng, lín, kàn", a: "Compound Ideogram (会意 — person+tree=rest, sun+moon=bright)" },
-          { zh: "晴、清、情、请", py: "qíng, qīng, qíng, qǐng", a: "Phono-semantic (形声 — radical meaning + sound clue)" },
-          { zh: "老、考", py: "lǎo, kǎo", a: "Derivative Cognates (转注 — shared ancient root)" },
-          { zh: "来、我、北、万", py: "lái, wǒ, běi, wàn", a: "Phonetic Loan (假借 — borrowed existing character for sound)" }
+          { zh: "日、月、山、木", py: "rì, yuè, shān, mù", a: "Pictogram (象形 — drawing of physical object)", aPy: "xiàngxíng", aEn: "Pictogram (drawing of a physical object)" },
+          { zh: "上、下、本、刃", py: "shàng, xià, běn, rèn", a: "Simple Ideogram (指事 — abstract indicator stroke)", aPy: "zhǐshì", aEn: "Simple Ideogram (abstract indicator stroke)" },
+          { zh: "休、明、林、看", py: "xiū, míng, lín, kàn", a: "Compound Ideogram (会意 — person+tree=rest, sun+moon=bright)", aPy: "huìyì", aEn: "Compound Ideogram (person + tree = rest, sun + moon = bright)" },
+          { zh: "晴、清、情、请", py: "qíng, qīng, qíng, qǐng", a: "Phono-semantic (形声 — radical meaning + sound clue)", aPy: "xíngshēng", aEn: "Phono-semantic compound (meaning radical + sound clue)" },
+          { zh: "老、考", py: "lǎo, kǎo", a: "Derivative Cognates (转注 — shared ancient root)", aPy: "zhuǎnzhù", aEn: "Derivative Cognates (characters sharing an ancient root)" },
+          { zh: "来、我、北、万", py: "lái, wǒ, běi, wàn", a: "Phonetic Loan (假借 — borrowed existing character for sound)", aPy: "jiǎjiè", aEn: "Phonetic Loan (existing character borrowed for its sound)" }
         ]
       },
       {
@@ -1728,10 +1728,10 @@ window.PAPERS = [
         instructions: "Over 80% of Chinese characters are phono-semantic. Fill each gap with the meaning radical or sound component from the box.",
         bank: ["日", "氵", "女", "讠", "青", "马"],
         items: [
-          { zh: "晴 (sunny): 意义部分是___ (sun)，声音部分是___ (qīng)。", py: "Qíng (sunny): Yìyì bùfen shì ___ (sun), shēngyīn bùfen shì ___ (qīng).", a: "日 … 青" },
-          { zh: "清 (clear water): 意义部分是___ (water)，声音部分是___ (qīng)。", py: "Qīng (clear water): Yìyì bùfen shì ___ (water), shēngyīn bùfen shì ___ (qīng).", a: "氵 … 青" },
-          { zh: "妈 (mother): 意义部分是___ (female)，声音部分是___ (mǎ)。", py: "Mā (mother): Yìyì bùfen shì ___ (female), shēngyīn bùfen shì ___ (mǎ).", a: "女 … 马" },
-          { zh: "请 (please): 意义部分是___ (speech)，声音部分是___ (qīng)。", py: "Qǐng (please): Yìyì bùfen shì ___ (speech), shēngyīn bùfen shì ___ (qīng).", a: "讠 … 青" }
+          { zh: "晴 (sunny): 意义部分是___ (sun)，声音部分是___ (qīng)。", py: "Qíng (sunny): Yìyì bùfen shì ___ (sun), shēngyīn bùfen shì ___ (qīng).", a: "日 … 青", aPy: "rì ... qīng", aEn: "sun radical (rì) ... qīng phonetic component (forms 晴 qíng, clear/sunny)" },
+          { zh: "清 (clear water): 意义部分是___ (water)，声音部分是___ (qīng)。", py: "Qīng (clear water): Yìyì bùfen shì ___ (water), shēngyīn bùfen shì ___ (qīng).", a: "氵 … 青", aPy: "sāndiǎnshuǐ (shuǐ) ... qīng", aEn: "three-drop water radical ... qīng phonetic component (forms 清 qīng, clear)" },
+          { zh: "妈 (mother): 意义部分是___ (female)，声音部分是___ (mǎ)。", py: "Mā (mother): Yìyì bùfen shì ___ (female), shēngyīn bùfen shì ___ (mǎ).", a: "女 … 马", aPy: "nǚ ... mǎ", aEn: "woman radical ... horse phonetic component (forms 妈 mā, mother)" },
+          { zh: "请 (please): 意义部分是___ (speech)，声音部分是___ (qīng)。", py: "Qǐng (please): Yìyì bùfen shì ___ (speech), shēngyīn bùfen shì ___ (qīng).", a: "讠 … 青", aPy: "yánzìpáng (yán) ... qīng", aEn: "speech radical ... qīng phonetic component (forms 请 qǐng, please)" }
         ]
       },
       {
@@ -1739,11 +1739,11 @@ window.PAPERS = [
         title: "Character logic & stroke order rules",
         instructions: "Explain the visual logic and stroke order of each character.",
         items: [
-          { q: "What visual arithmetic forms 休 (xiū, to rest)?", a: "Person (人) + Tree (木) → a person leaning against a tree to rest." },
-          { q: "What two pictograms combine to form 看 (kàn, to look)?", a: "Hand (手/龵) placed over eye (目), shielding eyes from glare to look." },
-          { q: "What does the bottom horizontal dash in 本 (běn) indicate?", a: "The roots or base of the tree (木), giving the meaning 'root / origin / book'." },
-          { q: "Which stroke is written first in 十 (shí, ten)?", a: "The horizontal stroke 一 (rule: horizontal before vertical 先横后竖)." },
-          { q: "Why is the bottom stroke of 回 (huí) written last?", a: "Because of the rule: enter inside before closing the door (先进入后关门)." }
+          { q: "What visual arithmetic forms 休 (xiū, to rest)?", a: "Person (人) + Tree (木) → a person leaning against a tree to rest.", py: "xiū", aPy: "rén; mù", aEn: "Person (rén) + Tree (mù) -> a person leaning against a tree to rest." },
+          { q: "What two pictograms combine to form 看 (kàn, to look)?", a: "Hand (手/龵) placed over eye (目), shielding eyes from glare to look.", py: "kàn", aPy: "shǒu; mù", aEn: "Hand (shǒu) placed over eye (mù), shielding the eyes from glare to look." },
+          { q: "What does the bottom horizontal dash in 本 (běn) indicate?", a: "The roots or base of the tree (木), giving the meaning 'root / origin / book'.", py: "běn", aPy: "mù", aEn: "The roots or base of the tree (mù), giving the meaning 'root / origin / book'." },
+          { q: "Which stroke is written first in 十 (shí, ten)?", a: "The horizontal stroke 一 (rule: horizontal before vertical 先横后竖).", py: "shí", aPy: "yī; xiān héng hòu shù", aEn: "The horizontal stroke 一 (rule: horizontal before vertical)." },
+          { q: "Why is the bottom stroke of 回 (huí) written last?", a: "Because of the rule: enter inside before closing the door (先进入后关门).", py: "huí", aPy: "xiān jìnrù hòu guānmén", aEn: "Because of the rule: enter inside before closing the enclosure." }
         ]
       },
       {
@@ -1797,12 +1797,12 @@ window.PAPERS = [
         instructions: "Complete each four-character idiom by filling the gap with the missing character from the box.",
         bank: ["兔", "竹", "新", "中", "赴", "琴"],
         items: [
-          { zh: "守株待___ (Waiting passively by the stump for another rabbit)", py: "Shǒu zhū dài ___", a: "兔" },
-          { zh: "胸有成___ (Calm confidence with a completed bamboo in mind)", py: "Xiōng yǒu chéng ___", a: "竹" },
-          { zh: "温故知___ (Reviewing the old to gain fresh insights)", py: "Wēn gù zhī ___", a: "新" },
-          { zh: "百发百___ (Every shot hits dead-center; 100% accuracy)", py: "Bǎi fā bǎi ___", a: "中" },
-          { zh: "全力以___ (Spare no effort / go all out with all strength)", py: "Quán lì yǐ ___", a: "赴" },
-          { zh: "对牛弹___ (Preaching to deaf ears / playing lute to a cow)", py: "Duì niú tán ___", a: "琴" }
+          { zh: "守株待___ (Waiting passively by the stump for another rabbit)", py: "Shǒu zhū dài ___", a: "兔", aPy: "tù", aEn: "rabbit / hare" },
+          { zh: "胸有成___ (Calm confidence with a completed bamboo in mind)", py: "Xiōng yǒu chéng ___", a: "竹", aPy: "zhú", aEn: "bamboo" },
+          { zh: "温故知___ (Reviewing the old to gain fresh insights)", py: "Wēn gù zhī ___", a: "新", aPy: "xīn", aEn: "new" },
+          { zh: "百发百___ (Every shot hits dead-center; 100% accuracy)", py: "Bǎi fā bǎi ___", a: "中", aPy: "zhōng", aEn: "middle / center" },
+          { zh: "全力以___ (Spare no effort / go all out with all strength)", py: "Quán lì yǐ ___", a: "赴", aPy: "fù", aEn: "to go to / to attend" },
+          { zh: "对牛弹___ (Preaching to deaf ears / playing lute to a cow)", py: "Duì niú tán ___", a: "琴", aPy: "qín", aEn: "stringed musical instrument / zither" }
         ]
       },
       {
@@ -1810,12 +1810,12 @@ window.PAPERS = [
         title: "Explain the cultural metaphors & fables",
         instructions: "Explain the story origin and moral reasoning of each idiom.",
         items: [
-          { q: "Why did the man in 画蛇添足 (Draw snake, add feet) lose the jar of wine?", a: "Because he finished first, but arrogantly took time to add feet to his snake; another painter finished while he was doing so and took the wine since snakes have no feet." },
-          { q: "What two weapons gave birth to the modern Chinese word for 'contradiction' (矛盾 máodùn)?", a: "An unbreakable shield (盾 dùn) and an all-piercing spear (矛 máo), sold by the same merchant who claimed each was supreme." },
-          { q: "What animal and mistake are featured in the idiom 守株待兔?", a: "A rabbit (hare) that ran into a stump and died; the mistake is waiting passively for pure luck instead of working diligently." },
-          { q: "In the idiom 井底之蛙, what visitor opened the frog's eyes to the vast world?", a: "A giant sea turtle from the Eastern Sea who described the boundless ocean." },
-          { q: "What does 胸有成竹 literally mean and how does it relate to confidence?", a: "'Having a finished bamboo in one's chest'—painter Wen Tong envisioned the complete bamboo before touching brush to paper, symbolizing thorough preparation." },
-          { q: "Which four-character expression describes someone radiating peak charisma or 'unmatched rizz'?", a: "魅力四射 (mèilì sìshè) — radiating charisma in all directions." }
+          { q: "Why did the man in 画蛇添足 (Draw snake, add feet) lose the jar of wine?", a: "Because he finished first, but arrogantly took time to add feet to his snake; another painter finished while he was doing so and took the wine since snakes have no feet.", py: "huà shé tiān zú" },
+          { q: "What two weapons gave birth to the modern Chinese word for 'contradiction' (矛盾 máodùn)?", a: "An unbreakable shield (盾 dùn) and an all-piercing spear (矛 máo), sold by the same merchant who claimed each was supreme.", py: "máodùn", aPy: "dùn; máo", aEn: "An unbreakable shield (dùn) and an all-piercing spear (máo), sold by the same merchant who claimed each was unbeatable." },
+          { q: "What animal and mistake are featured in the idiom 守株待兔?", a: "A rabbit (hare) that ran into a stump and died; the mistake is waiting passively for pure luck instead of working diligently.", py: "shǒu zhū dài tù" },
+          { q: "In the idiom 井底之蛙, what visitor opened the frog's eyes to the vast world?", a: "A giant sea turtle from the Eastern Sea who described the boundless ocean.", py: "jǐng dǐ zhī wā" },
+          { q: "What does 胸有成竹 literally mean and how does it relate to confidence?", a: "'Having a finished bamboo in one's chest'—painter Wen Tong envisioned the complete bamboo before touching brush to paper, symbolizing thorough preparation.", py: "xiōng yǒu chéng zhú" },
+          { q: "Which four-character expression describes someone radiating peak charisma or 'unmatched rizz'?", a: "魅力四射 (mèilì sìshè) — radiating charisma in all directions.", aPy: "mèilì sìshè", aEn: "Radiating charisma in all directions." }
         ]
       },
       {
@@ -1829,7 +1829,7 @@ window.PAPERS = [
           { q: "What unexpected event happened months after the horse vanished?", a: "The horse returned on its own, bringing back a herd of fine wild horses." },
           { q: "What happened to the son when riding the new horses?", a: "He fell from the horse and broke his leg." },
           { q: "How did the broken leg end up saving the son's life?", a: "When war broke out and all able young men were conscripted and died, his disability kept him safely home with his father." },
-          { q: "What life lesson does '塞翁失马，焉知非福' teach?", a: "Misfortune may prove to be a blessing in disguise; remain humble in success and resilient in hardship." }
+          { q: "What life lesson does '塞翁失马，焉知非福' teach?", a: "Misfortune may prove to be a blessing in disguise; remain humble in success and resilient in hardship.", py: "Sài wēng shī mǎ, yān zhī fēi fú" }
         ]
       }
     ]
@@ -1850,12 +1850,12 @@ window.PAPERS = [
         title: "Match the particle to its grammatical function",
         instructions: "Match each structural particle and pattern with its grammatical role.",
         items: [
-          { zh: "的 (Noun modifier)", py: "de", a: "Placed before nouns: Adjective / Pronoun + 的 + Noun (我的书, 红色的苹果)" },
-          { zh: "得 (Complement of degree/state)", py: "de", a: "Placed after verbs or adjectives to describe outcome/extent: Verb + 得 + 很 / 怎么样 (跑得快, 玩得开心)" },
-          { zh: "地 (Adverbial marker)", py: "de", a: "Placed before verbs to describe manner of action: Adjective + 地 + Verb (慢慢地走, 高兴地说)" },
-          { zh: "得 (Result & capability evaluation)", py: "de", a: "Evaluates how an action was performed: 他考得怎么样？ (How did he do on the exam?)" },
-          { zh: "的 (Omission of modified noun)", py: "de", a: "Replaces an already understood noun: 这本是新的，那本是旧的。(This one is new, that is old)" },
-          { zh: "地 (Mental state before action)", py: "de", a: "Shows speaker attitude or emotion while acting: 认真地听 (listen attentively)" }
+          { zh: "的 (Noun modifier)", py: "de", a: "Placed before nouns: Adjective / Pronoun + 的 + Noun (我的书, 红色的苹果)", aPy: "de; wǒ de shū, hóngsè de píngguǒ", aEn: "Placed before nouns: Adjective / Pronoun + de + Noun (my book, red apple)" },
+          { zh: "得 (Complement of degree/state)", py: "de", a: "Placed after verbs or adjectives to describe outcome/extent: Verb + 得 + 很 / 怎么样 (跑得快, 玩得开心)", aPy: "de; hěn / zěnmeyàng; pǎo de kuài, wán de kāixīn", aEn: "Placed after verbs or adjectives to describe outcome/extent: Verb + de + very / how (run fast, have a great time)" },
+          { zh: "地 (Adverbial marker)", py: "de", a: "Placed before verbs to describe manner of action: Adjective + 地 + Verb (慢慢地走, 高兴地说)", aPy: "de; mànmàn de zǒu, gāoxìng de shuō", aEn: "Placed before verbs to describe manner of action: Adjective + de + Verb (walk slowly, say happily)" },
+          { zh: "得 (Result & capability evaluation)", py: "de", a: "Evaluates how an action was performed: 他考得怎么样？ (How did he do on the exam?)", aPy: "Tā kǎo de zěnmeyàng?", aEn: "Evaluates how an action was performed: How did he do on the exam?" },
+          { zh: "的 (Omission of modified noun)", py: "de", a: "Replaces an already understood noun: 这本是新的，那本是旧的。(This one is new, that is old)", aPy: "Zhè běn shì xīn de, nà běn shì jiù de.", aEn: "Replaces an already understood noun: This one is new, that one is old." },
+          { zh: "地 (Mental state before action)", py: "de", a: "Shows speaker attitude or emotion while acting: 认真地听 (listen attentively)", aPy: "rènzhēn de tīng", aEn: "Shows speaker attitude or emotion while acting: listen attentively" }
         ]
       },
       {
@@ -1864,14 +1864,14 @@ window.PAPERS = [
         instructions: "Choose the correct structural particle (的, 得, or 地) to complete each sentence.",
         bank: ["的", "得", "地"],
         items: [
-          { zh: "这是我___中文老师，她讲课很有意思。", py: "Zhè shì wǒ ___ Zhōngwén lǎoshī, tā jiǎngkè hěn yǒu yìsi.", a: "的" },
-          { zh: "他汉语说___非常流利，就像中国人一样。", py: "Tā Hànyǔ shuō ___ fēicháng liúlì, jiù xiàng Zhōngguórén yíyàng.", a: "得" },
-          { zh: "听到好消息，弟弟高兴___跳了起来。", py: "Tīngdào hǎo xiāoxi, dìdi gāoxìng ___ tiào le qǐlai.", a: "地" },
-          { zh: "今天的天气真___好，我们去公园散步吧。", py: "Jīntiān de tiānqì zhēn ___ hǎo, wǒmen qù gōngyuán sànbù ba.", a: "的" },
-          { zh: "昨天晚上的聚会，大家玩___很开心。", py: "Zuótiān wǎnshang de jùhuì, dàjiā wán ___ hěn kāixīn.", a: "得" },
-          { zh: "外面刚下过雨，请大家慢___走，小心滑倒。", py: "Wàimiàn gāng xià guo yǔ, qǐng dàjiā màn ___ zǒu, xiǎoxīn huádǎo.", a: "地" },
-          { zh: "她唱___歌好听极了，大家都鼓掌欢迎。", py: "Tā chàng ___ gē hǎotīng jí le, dàjiā dōu gǔzhǎng huānyíng.", a: "的" },
-          { zh: "加了一整天班，他累___连晚饭都不想吃了。", py: "Jiā le yì zhěng tiān bān, tā lèi ___ lián wǎnfàn dōu bù xiǎng chī le.", a: "得" }
+          { zh: "这是我___中文老师，她讲课很有意思。", py: "Zhè shì wǒ ___ Zhōngwén lǎoshī, tā jiǎngkè hěn yǒu yìsi.", a: "的", aPy: "de", aEn: "possessive / attributive modifier particle (before nouns)" },
+          { zh: "他汉语说___非常流利，就像中国人一样。", py: "Tā Hànyǔ shuō ___ fēicháng liúlì, jiù xiàng Zhōngguórén yíyàng.", a: "得", aPy: "de", aEn: "degree / result complement particle (after verbs or adjectives)" },
+          { zh: "听到好消息，弟弟高兴___跳了起来。", py: "Tīngdào hǎo xiāoxi, dìdi gāoxìng ___ tiào le qǐlai.", a: "地", aPy: "de", aEn: "adverbial manner particle (before verbs)" },
+          { zh: "今天的天气真___好，我们去公园散步吧。", py: "Jīntiān de tiānqì zhēn ___ hǎo, wǒmen qù gōngyuán sànbù ba.", a: "的", aPy: "de", aEn: "possessive / attributive modifier particle (before nouns)" },
+          { zh: "昨天晚上的聚会，大家玩___很开心。", py: "Zuótiān wǎnshang de jùhuì, dàjiā wán ___ hěn kāixīn.", a: "得", aPy: "de", aEn: "degree / result complement particle (after verbs or adjectives)" },
+          { zh: "外面刚下过雨，请大家慢___走，小心滑倒。", py: "Wàimiàn gāng xià guo yǔ, qǐng dàjiā màn ___ zǒu, xiǎoxīn huádǎo.", a: "地", aPy: "de", aEn: "adverbial manner particle (before verbs)" },
+          { zh: "她唱___歌好听极了，大家都鼓掌欢迎。", py: "Tā chàng ___ gē hǎotīng jí le, dàjiā dōu gǔzhǎng huānyíng.", a: "的", aPy: "de", aEn: "possessive / attributive modifier particle (before nouns)" },
+          { zh: "加了一整天班，他累___连晚饭都不想吃了。", py: "Jiā le yì zhěng tiān bān, tā lèi ___ lián wǎnfàn dōu bù xiǎng chī le.", a: "得", aPy: "de", aEn: "degree / result complement particle (after verbs or adjectives)" }
         ]
       },
       {
@@ -1879,11 +1879,11 @@ window.PAPERS = [
         title: "Spot the mistake: Fix the structural particle",
         instructions: "Identify the incorrect 'de' particle and write the grammatically correct sentence.",
         items: [
-          { q: "我跑的很快。(Mistake: action complement)", a: "我跑得很快。 (Use 得 after verbs to describe the manner or degree of an action)" },
-          { q: "孩子们高兴的跑进了公园。(Mistake: adverbial manner)", a: "孩子们高兴地跑进了公园。 (Use 地 when an adjective describes how an action is performed)" },
-          { q: "他买了一件很漂亮地衣服。(Mistake: noun modifier)", a: "他买了一件很漂亮的衣服。 (Use 的 before nouns)" },
-          { q: "你昨天的考试考的怎么样？(Mistake: complement after verb)", a: "你昨天的考试考得怎么样？ (Use 得 to evaluate verb outcome: 考得怎么样)" },
-          { q: "老师认真得给我们讲解语法。(Mistake: manner before verb)", a: "老师认真地给我们讲解语法。 (Use 地 before the verb 讲解 to show manner)" }
+          { q: "我跑的很快。(Mistake: action complement)", a: "我跑得很快。 (Use 得 after verbs to describe the manner or degree of an action)", py: "Wǒ pǎo de hěn kuài.", aPy: "Wǒ pǎo de hěn kuài. (de)", aEn: "I run very fast. (Use de [得] after verbs to describe the manner or degree of an action.)" },
+          { q: "孩子们高兴的跑进了公园。(Mistake: adverbial manner)", a: "孩子们高兴地跑进了公园。 (Use 地 when an adjective describes how an action is performed)", py: "Háizimen gāoxìng de pǎo jìn le gōngyuán.", aPy: "Háizimen gāoxìng de pǎo jìn le gōngyuán. (de)", aEn: "The children ran happily into the park. (Use de [地] when an adjective describes how an action is performed.)" },
+          { q: "他买了一件很漂亮地衣服。(Mistake: noun modifier)", a: "他买了一件很漂亮的衣服。 (Use 的 before nouns)", py: "Tā mǎi le yī jiàn hěn piàoliang de yīfu.", aPy: "Tā mǎi le yī jiàn hěn piàoliang de yīfu. (de)", aEn: "He bought a very pretty piece of clothing. (Use de [的] before nouns.)" },
+          { q: "你昨天的考试考的怎么样？(Mistake: complement after verb)", a: "你昨天的考试考得怎么样？ (Use 得 to evaluate verb outcome: 考得怎么样)", py: "Nǐ zuótiān de kǎoshì kǎo de zěnmeyàng?", aPy: "Nǐ zuótiān de kǎoshì kǎo de zěnmeyàng? (de; kǎo de zěnmeyàng)", aEn: "How did you do on yesterday's exam? (Use de [得] to evaluate verb outcome.)" },
+          { q: "老师认真得给我们讲解语法。(Mistake: manner before verb)", a: "老师认真地给我们讲解语法。 (Use 地 before the verb 讲解 to show manner)", py: "Lǎoshī rènzhēn de gěi wǒmen jiǎngjiě yǔfǎ.", aPy: "Lǎoshī rènzhēn de gěi wǒmen jiǎngjiě yǔfǎ. (de; jiǎngjiě)", aEn: "The teacher explained grammar to us earnestly. (Use de [地] before the verb to show manner.)" }
         ]
       },
       {
@@ -1891,10 +1891,10 @@ window.PAPERS = [
         title: "Translate into Chinese using the correct 'de'",
         instructions: "Translate each English sentence into Mandarin using the appropriate particle (的, 得, or 地).",
         items: [
-          { q: "He runs very fast.", a: "他跑得很快。 (Tā pǎo de hěn kuài.)" },
-          { q: "She smiled happily and said 'thank you'.", a: "她高兴地笑着说“谢谢”。 (Tā gāoxìng de xiào zhe shuō \"xièxie\".)" },
-          { q: "This is my friend's new bicycle.", a: "这是我朋友的新自行车。 (Zhè shì wǒ péngyou de xīn zìxíngchē.)" },
-          { q: "Did you sleep well yesterday?", a: "你昨天睡得好吗？ (Nǐ zuótiān shuì de hǎo ma?)" }
+          { q: "He runs very fast.", a: "他跑得很快。 (Tā pǎo de hěn kuài.)", aPy: "Tā pǎo de hěn kuài.", aEn: "He runs very fast." },
+          { q: "She smiled happily and said 'thank you'.", a: "她高兴地笑着说“谢谢”。 (Tā gāoxìng de xiào zhe shuō \"xièxie\".)", aPy: "Tā gāoxìng de xiào zhe shuō 'xièxie'.", aEn: "She smiled happily and said, 'Thank you.'" },
+          { q: "This is my friend's new bicycle.", a: "这是我朋友的新自行车。 (Zhè shì wǒ péngyou de xīn zìxíngchē.)", aPy: "Zhè shì wǒ péngyou de xīn zìxíngchē.", aEn: "This is my friend's new bicycle." },
+          { q: "Did you sleep well yesterday?", a: "你昨天睡得好吗？ (Nǐ zuótiān shuì de hǎo ma?)", aPy: "Nǐ zuótiān shuì de hǎo ma?", aEn: "Did you sleep well yesterday?" }
         ]
       }
     ]
@@ -1915,8 +1915,8 @@ window.PAPERS = [
         title: "Match the sentence to its expectation nuance",
         instructions: "Match each sentence with 就 or 才 to the speaker's expectation.",
         items: [
-          { zh: "他早上八点就到了。", py: "Tā zǎoshang bā diǎn jiù dào le.", a: "Arrived earlier than expected (promptness / ease; takes 了)" },
-          { zh: "他晚上八点才到。", py: "Tā wǎnshang bā diǎn cái dào.", a: "Didn't arrive until 8:00 (lateness / delay; never takes 了)" },
+          { zh: "他早上八点就到了。", py: "Tā zǎoshang bā diǎn jiù dào le.", a: "Arrived earlier than expected (promptness / ease; takes 了)", aPy: "le", aEn: "Arrived earlier than expected (promptness / ease; takes le)" },
+          { zh: "他晚上八点才到。", py: "Tā wǎnshang bā diǎn cái dào.", a: "Didn't arrive until 8:00 (lateness / delay; never takes 了)", aPy: "le", aEn: "Didn't arrive until 8:00 (lateness / delay; never takes le)" },
           { zh: "坐高铁半个小时就到了。", py: "Zuò gāotiě bàn ge xiǎoshí jiù dào le.", a: "Fast and convenient transport (takes only 30 minutes)" },
           { zh: "排队排了一个小时才买到票。", py: "Páiduì pái le yí ge xiǎoshí cái mǎidào piào.", a: "Lengthy and tedious effort required before succeeding" },
           { zh: "我十五岁就学会了开车。", py: "Wǒ shíwǔ suì jiù xuéhuì le kāichē.", a: "Learned at an impressively early age" },
@@ -1929,12 +1929,12 @@ window.PAPERS = [
         instructions: "Fill in each blank with 就 (early/quick) or 才 (late/delayed).",
         bank: ["就", "才"],
         items: [
-          { zh: "电影七点半开始，他七点___到了电影院。(Arrived 30 mins early)", py: "Diànyǐng qī diǎn bàn kāishǐ, tā qī diǎn ___ dào le diànyǐngyuàn.", a: "就" },
-          { zh: "你怎么现在___来？大家都等你好久了。(Arriving late)", py: "Nǐ zěnme xiànzài ___ lái? Dàjiā dōu děng nǐ hǎo jiǔ le.", a: "才" },
-          { zh: "今天的作业很少，我半个小时___做完了。(Finished quickly)", py: "Jīntiān de zuòyè hěn shǎo, wǒ bàn ge xiǎoshí ___ zuòwán le.", a: "就" },
-          { zh: "这个问题太复杂了，我想了三天___想明白。(Only understood after 3 days)", py: "Zhège wèntí tài fùzá le, wǒ xiǎng le sān tiān ___ xiǎng míngbai.", a: "才" },
-          { zh: "坐飞机两个小时___能到北京，非常方便。(Quick journey)", py: "Zuò fēijī liǎng ge xiǎoshí ___ néng dào Běijīng, fēicháng fāngbiàn.", a: "就" },
-          { zh: "他生病了，吃了药好好休息几天___能康复。(Takes patience)", py: "Tā shēngbìng le, chī le yào hǎohāo xiūxi jǐ tiān ___ néng kāngfù.", a: "才" }
+          { zh: "电影七点半开始，他七点___到了电影院。(Arrived 30 mins early)", py: "Diànyǐng qī diǎn bàn kāishǐ, tā qī diǎn ___ dào le diànyǐngyuàn.", a: "就", aPy: "jiù", aEn: "as early as / right away (indicates earliness or ease)" },
+          { zh: "你怎么现在___来？大家都等你好久了。(Arriving late)", py: "Nǐ zěnme xiànzài ___ lái? Dàjiā dōu děng nǐ hǎo jiǔ le.", a: "才", aPy: "cái", aEn: "not until / only then (indicates lateness or difficulty)" },
+          { zh: "今天的作业很少，我半个小时___做完了。(Finished quickly)", py: "Jīntiān de zuòyè hěn shǎo, wǒ bàn ge xiǎoshí ___ zuòwán le.", a: "就", aPy: "jiù", aEn: "as early as / right away (indicates earliness or ease)" },
+          { zh: "这个问题太复杂了，我想了三天___想明白。(Only understood after 3 days)", py: "Zhège wèntí tài fùzá le, wǒ xiǎng le sān tiān ___ xiǎng míngbai.", a: "才", aPy: "cái", aEn: "not until / only then (indicates lateness or difficulty)" },
+          { zh: "坐飞机两个小时___能到北京，非常方便。(Quick journey)", py: "Zuò fēijī liǎng ge xiǎoshí ___ néng dào Běijīng, fēicháng fāngbiàn.", a: "就", aPy: "jiù", aEn: "as early as / right away (indicates earliness or ease)" },
+          { zh: "他生病了，吃了药好好休息几天___能康复。(Takes patience)", py: "Tā shēngbìng le, chī le yào hǎohāo xiūxi jǐ tiān ___ néng kāngfù.", a: "才", aPy: "cái", aEn: "not until / only then (indicates lateness or difficulty)" }
         ]
       },
       {
@@ -1942,10 +1942,10 @@ window.PAPERS = [
         title: "Spot the mistake: Grammar rules with 就 and 才",
         instructions: "Correct the grammatical mistake in each sentence.",
         items: [
-          { q: "他昨晚十二点才回家了。(Mistake: 了 with 才)", a: "他昨晚十二点才回家。 (Rule: Sentences with 才 indicating late actions NEVER take 了 at the end)" },
-          { q: "飞机延误了三个小时，我们凌晨两点就降落。(Mistake: delay logic)", a: "飞机延误了三个小时，我们凌晨两点才降落。 (A delay implies lateness, so use 才 instead of 就)" },
-          { q: "他早上五点才起床去跑步，起得非常早。(Mistake: earliness logic)", a: "他早上五点就起床去跑步，起得非常早。 (5:00 AM is early, so use 就 to indicate earliness)" },
-          { q: "我十分钟就看完了这本书。(Verify correctness)", a: "正确：我十分钟就看完了这本书。 (Correct: 就 pairs naturally with 了 to show rapid completion)" }
+          { q: "他昨晚十二点才回家了。(Mistake: 了 with 才)", a: "他昨晚十二点才回家。 (Rule: Sentences with 才 indicating late actions NEVER take 了 at the end)", py: "Tā zuówǎn shí'èr diǎn cái huí jiā le. (le; cái)", aPy: "Tā zuówǎn shí'èr diǎn cái huí jiā. (cái; le)", aEn: "He didn't come home until 12 o'clock last night. (Sentences with cái indicating late actions never take le at the end.)" },
+          { q: "飞机延误了三个小时，我们凌晨两点就降落。(Mistake: delay logic)", a: "飞机延误了三个小时，我们凌晨两点才降落。 (A delay implies lateness, so use 才 instead of 就)", py: "Fēijī yánwù le sān gè xiǎoshí, wǒmen língchén liǎng diǎn jiù jiàngluò.", aPy: "Fēijī yánwù le sān gè xiǎoshí, wǒmen língchén liǎng diǎn cái jiàngluò. (cái; jiù)", aEn: "The flight was delayed for three hours, so we didn't land until 2:00 AM. (A delay implies lateness, so use cái instead of jiù.)" },
+          { q: "他早上五点才起床去跑步，起得非常早。(Mistake: earliness logic)", a: "他早上五点就起床去跑步，起得非常早。 (5:00 AM is early, so use 就 to indicate earliness)", py: "Tā zǎoshang wǔ diǎn cái qǐchuáng qù pǎobù, qǐ de fēicháng zǎo.", aPy: "Tā zǎoshang wǔ diǎn jiù qǐchuáng qù pǎobù, qǐ de fēicháng zǎo. (jiù)", aEn: "He got up at 5:00 AM to go running, waking up very early. (5:00 AM is early, so use jiù to indicate earliness.)" },
+          { q: "我十分钟就看完了这本书。(Verify correctness)", a: "正确：我十分钟就看完了这本书。 (Correct: 就 pairs naturally with 了 to show rapid completion)", py: "Wǒ shí fēnzhōng jiù kàn wán le zhè běn shū.", aPy: "Zhèngquè: Wǒ shí fēnzhōng jiù kàn wán le zhè běn shū. (jiù; le)", aEn: "Correct: I finished reading this book in just ten minutes. (Jiù pairs naturally with le to show rapid completion.)" }
         ]
       },
       {
@@ -1953,10 +1953,10 @@ window.PAPERS = [
         title: "Translate into Chinese using 就 or 才",
         instructions: "Translate each sentence into Chinese using 就 or 才 appropriately.",
         items: [
-          { q: "I woke up as early as 6:00 this morning.", a: "我今天早上六点就起床了。 (Wǒ jīntiān zǎoshang liù diǎn jiù qǐchuáng le.)" },
-          { q: "Why did you only reply to my message now?", a: "你怎么现在才回我的信息？ (Nǐ zěnme xiànzài cái huí wǒ de xìnxī?)" },
-          { q: "It takes only five minutes to walk to the subway.", a: "走路到地铁站五分钟就到了。 (Zǒulù dào dìtiězhàn wǔ fēnzhōng jiù dào le.)" },
-          { q: "He didn't eat lunch until 2:00 in the afternoon.", a: "他下午两点才吃午饭。 (Tā xiàwǔ liǎng diǎn cái chī wǔfàn.)" }
+          { q: "I woke up as early as 6:00 this morning.", a: "我今天早上六点就起床了。 (Wǒ jīntiān zǎoshang liù diǎn jiù qǐchuáng le.)", aPy: "Wǒ jīntiān zǎoshang liù diǎn jiù qǐchuáng le.", aEn: "I got up at 6:00 AM today (early)." },
+          { q: "Why did you only reply to my message now?", a: "你怎么现在才回我的信息？ (Nǐ zěnme xiànzài cái huí wǒ de xìnxī?)", aPy: "Nǐ zěnme xiànzài cái huí wǒ de xìnxī?", aEn: "Why are you only replying to my message now?" },
+          { q: "It takes only five minutes to walk to the subway.", a: "走路到地铁站五分钟就到了。 (Zǒulù dào dìtiězhàn wǔ fēnzhōng jiù dào le.)", aPy: "Zǒulù dào dìtiězhàn wǔ fēnzhōng jiù dào le.", aEn: "Walking to the subway station takes only five minutes." },
+          { q: "He didn't eat lunch until 2:00 in the afternoon.", a: "他下午两点才吃午饭。 (Tā xiàwǔ liǎng diǎn cái chī wǔfàn.)", aPy: "Tā xiàwǔ liǎng diǎn cái chī wǔfàn.", aEn: "He didn't eat lunch until 2:00 PM." }
         ]
       }
     ]
@@ -1977,10 +1977,10 @@ window.PAPERS = [
         title: "Match comparison and progression patterns",
         instructions: "Match each pattern with its English meaning and function.",
         items: [
-          { zh: "A 跟 B 一样 + 形容词", py: "A gēn B yíyàng + Adj", a: "A is as [adjective] as B (e.g. 他跟我一样高 He is as tall as me)" },
-          { zh: "A 和 B 不一样", py: "A hé B bù yíyàng", a: "A and B are different / not identical (e.g. 这两本书不一样)" },
-          { zh: "越来越 + 形容词 / 心理动词", py: "yuè lái yuè + Adj / Verb", a: "More and more... / increasingly... (e.g. 天气越来越热了)" },
-          { zh: "越 A 越 B", py: "yuè A yuè B", a: "The more A, the more B (e.g. 越多越好 the more the better)" },
+          { zh: "A 跟 B 一样 + 形容词", py: "A gēn B yíyàng + Adj", a: "A is as [adjective] as B (e.g. 他跟我一样高 He is as tall as me)", aPy: "Tā gēn wǒ yīyàng gāo", aEn: "A is as [adjective] as B (e.g., He is as tall as me)" },
+          { zh: "A 和 B 不一样", py: "A hé B bù yíyàng", a: "A and B are different / not identical (e.g. 这两本书不一样)", aPy: "Zhè liǎng běn shū bù yīyàng", aEn: "A and B are different / not identical (e.g., These two books are different)" },
+          { zh: "越来越 + 形容词 / 心理动词", py: "yuè lái yuè + Adj / Verb", a: "More and more... / increasingly... (e.g. 天气越来越热了)", aPy: "Tiānqì yuè lái yuè rè le", aEn: "More and more... / increasingly... (e.g., The weather is getting hotter and hotter)" },
+          { zh: "越 A 越 B", py: "yuè A yuè B", a: "The more A, the more B (e.g. 越多越好 the more the better)", aPy: "yuè duō yuè hǎo", aEn: "The more A, the more B (e.g., the more the better)" },
           { zh: "A 没有 B 那么 + 形容词", py: "A méiyǒu B nàme + Adj", a: "A is not as [adjective] as B (inferiority comparison)" },
           { zh: "越学越有意思", py: "yuè xué yuè yǒu yìsi", a: "The more one studies, the more interesting it gets" }
         ]
@@ -1991,12 +1991,12 @@ window.PAPERS = [
         instructions: "Fill the gap with 一样, 越来越, or 越.",
         bank: ["一样", "越来越", "越"],
         items: [
-          { zh: "他的汉语发音跟中国人___标准，听起来很地道。(As standard as)", py: "Tā de Hànyǔ fāyīn gēn Zhōngguórén ___ biāozhǔn, tīng qǐlai hěn dìdao.", a: "一样" },
-          { zh: "春天来了，公园里的花开得___漂亮了。(More and more beautiful)", py: "Chūntiān lái le, gōngyuán lǐ de huā kāi de ___ piàoliang le.", a: "越来越" },
-          { zh: "中文汉字___学___觉得神奇有趣。(The more I learn, the more fascinated I am)", py: "Zhōngwén hànzì ___ xué ___ juéde shénqí yǒu yìsi.", a: "越" },
-          { zh: "这两件衣服的颜色不___，这件深一点儿。(Not the same)", py: "Zhè liǎng jiàn yīfu de yánsè bù ___, zhè jiàn shēn yìdiǎnr.", a: "一样" },
-          { zh: "离期末考试只有三天了，他心里___紧张。(Increasingly nervous)", py: "Lí qīmò kǎoshì zhǐyǒu sān tiān le, tā xīnlǐ ___ jǐnzhāng.", a: "越来越" },
-          { zh: "俗话说，好朋友之间___真诚___好。(The more sincere the better)", py: "Súhuà shuō, hǎo péngyou zhījiān ___ zhēnchéng ___ hǎo.", a: "越" }
+          { zh: "他的汉语发音跟中国人___标准，听起来很地道。(As standard as)", py: "Tā de Hànyǔ fāyīn gēn Zhōngguórén ___ biāozhǔn, tīng qǐlai hěn dìdao.", a: "一样", aPy: "yíyàng", aEn: "the same / alike" },
+          { zh: "春天来了，公园里的花开得___漂亮了。(More and more beautiful)", py: "Chūntiān lái le, gōngyuán lǐ de huā kāi de ___ piàoliang le.", a: "越来越", aPy: "yuè lái yuè", aEn: "more and more" },
+          { zh: "中文汉字___学___觉得神奇有趣。(The more I learn, the more fascinated I am)", py: "Zhōngwén hànzì ___ xué ___ juéde shénqí yǒu yìsi.", a: "越", aPy: "yuè", aEn: "the more..." },
+          { zh: "这两件衣服的颜色不___，这件深一点儿。(Not the same)", py: "Zhè liǎng jiàn yīfu de yánsè bù ___, zhè jiàn shēn yìdiǎnr.", a: "一样", aPy: "yíyàng", aEn: "the same / alike" },
+          { zh: "离期末考试只有三天了，他心里___紧张。(Increasingly nervous)", py: "Lí qīmò kǎoshì zhǐyǒu sān tiān le, tā xīnlǐ ___ jǐnzhāng.", a: "越来越", aPy: "yuè lái yuè", aEn: "more and more" },
+          { zh: "俗话说，好朋友之间___真诚___好。(The more sincere the better)", py: "Súhuà shuō, hǎo péngyou zhījiān ___ zhēnchéng ___ hǎo.", a: "越", aPy: "yuè", aEn: "the more..." }
         ]
       },
       {
@@ -2004,10 +2004,10 @@ window.PAPERS = [
         title: "Spot the mistake: Rules of 越来越 and 一样",
         instructions: "Correct the grammatical mistakes in each sentence.",
         items: [
-          { q: "天气越来越很热了。(Mistake: combining 越来越 with 很)", a: "天气越来越热了。 (Rule: 越来越 already expresses progression, so NEVER combine it with 很, 非常, or 太)" },
-          { q: "我的手机比他的一样新。(Mistake: mixing 比 with 一样)", a: "我的手机跟他的一样新。 (Rule: Use 跟 or 和 for equal comparisons with 一样, never 比)" },
-          { q: "他跑得越来越更快了。(Mistake: combining 越来越 with 更)", a: "他跑得越来越快了。 (Do not insert 更 inside the 越来越 pattern)" },
-          { q: "中国菜和英国菜一样吗？(Verify correctness)", a: "正确：中国菜和英国菜一样吗？ (Correct: A 和 B 一样吗？ asking if two things are the same)" }
+          { q: "天气越来越很热了。(Mistake: combining 越来越 with 很)", a: "天气越来越热了。 (Rule: 越来越 already expresses progression, so NEVER combine it with 很, 非常, or 太)", py: "Tiānqì yuè lái yuè hěn rè le. (yuè lái yuè; hěn)", aPy: "Tiānqì yuè lái yuè rè le. (yuè lái yuè; hěn; fēicháng; tài)", aEn: "The weather is getting hotter and hotter. (Rule: '越来越' already expresses progression, so never combine it with '很', '非常', or '太'.)" },
+          { q: "我的手机比他的一样新。(Mistake: mixing 比 with 一样)", a: "我的手机跟他的一样新。 (Rule: Use 跟 or 和 for equal comparisons with 一样, never 比)", py: "Wǒ de shǒujī bǐ tā de yíyàng xīn. (bǐ; yíyàng)", aPy: "Wǒ de shǒujī gēn tā de yíyàng xīn. (gēn; hé; yíyàng; bǐ)", aEn: "My phone is as new as his. (Rule: Use '跟' or '和' for equal comparisons with '一样', never '比'.)" },
+          { q: "他跑得越来越更快了。(Mistake: combining 越来越 with 更)", a: "他跑得越来越快了。 (Do not insert 更 inside the 越来越 pattern)", py: "Tā pǎo de yuè lái yuè gèng kuài le. (yuè lái yuè; gèng)", aPy: "Tā pǎo de yuè lái yuè kuài le. (gèng; yuè lái yuè)", aEn: "He runs faster and faster. (Do not insert '更' inside the '越来越' pattern.)" },
+          { q: "中国菜和英国菜一样吗？(Verify correctness)", a: "正确：中国菜和英国菜一样吗？ (Correct: A 和 B 一样吗？ asking if two things are the same)", py: "Zhōngguó cài hé Yīngguó cài yíyàng ma?", aPy: "Zhèngquè: Zhōngguó cài hé Yīngguó cài yíyàng ma? (hé; yíyàng ma)", aEn: "Correct: Are Chinese food and British food the same? (Correct pattern: A 和 B 一样吗？ asking if two things are the same.)" }
         ]
       },
       {
@@ -2015,10 +2015,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Translate each sentence into Chinese using 一样 or 越来越.",
         items: [
-          { q: "My older brother is as tall as my father.", a: "我哥哥跟我爸爸一样高。 (Wǒ gēge gēn wǒ bàba yíyàng gāo.)" },
-          { q: "His spoken Chinese is getting better and better.", a: "他的汉语口语越来越好了。 (Tā de Hànyǔ kǒuyǔ yuè lái yuè hǎo le.)" },
-          { q: "The more you practice listening, the easier it becomes.", a: "听力越练越容易。 (Tīnglì yuè liàn yuè róngyì.)" },
-          { q: "Chinese food and Western food are not the same.", a: "中国菜和西餐不一样。 (Zhōngguó cài hé xīcān bù yíyàng.)" }
+          { q: "My older brother is as tall as my father.", a: "我哥哥跟我爸爸一样高。 (Wǒ gēge gēn wǒ bàba yíyàng gāo.)", aPy: "Wǒ gēge gēn wǒ bàba yíyàng gāo.", aEn: "My older brother is as tall as my father." },
+          { q: "His spoken Chinese is getting better and better.", a: "他的汉语口语越来越好了。 (Tā de Hànyǔ kǒuyǔ yuè lái yuè hǎo le.)", aPy: "Tā de Hànyǔ kǒuyǔ yuè lái yuè hǎo le.", aEn: "His spoken Chinese is getting better and better." },
+          { q: "The more you practice listening, the easier it becomes.", a: "听力越练越容易。 (Tīnglì yuè liàn yuè róngyì.)", aPy: "Tīnglì yuè liàn yuè róngyì.", aEn: "The more you practice listening, the easier it gets." },
+          { q: "Chinese food and Western food are not the same.", a: "中国菜和西餐不一样。 (Zhōngguó cài hé xīcān bù yíyàng.)", aPy: "Zhōngguó cài hé xīcān bù yíyàng.", aEn: "Chinese food and Western food are not the same." }
         ]
       }
     ]
@@ -2039,10 +2039,10 @@ window.PAPERS = [
         title: "Match the conjunction pattern to its logical function",
         instructions: "Match each pattern with its grammatical function and meaning.",
         items: [
-          { zh: "除了 A 以外，都……", py: "chúle A yǐwài, dōu...", a: "Exclusion: Except for A, everyone / all... (e.g. 除了他，大家都去了)" },
-          { zh: "除了 A 以外，还 / 也……", py: "chúle A yǐwài, hái / yě...", a: "Inclusion: In addition to A, also / as well... (e.g. 除了苹果，我还买了香蕉)" },
-          { zh: "一……就…… (Immediate sequence)", py: "yī... jiù...", a: "As soon as Action 1 happens, Action 2 follows immediately (e.g. 他一回家就做作业)" },
-          { zh: "一……就…… (Habitual cause & effect)", py: "yī... jiù...", a: "Whenever Condition 1 occurs, Condition 2 always results (e.g. 我一喝咖啡就睡不着)" },
+          { zh: "除了 A 以外，都……", py: "chúle A yǐwài, dōu...", a: "Exclusion: Except for A, everyone / all... (e.g. 除了他，大家都去了)", aPy: "Chúle tā, dàjiā dōu qù le", aEn: "Exclusion: Except for A, everyone / all... (e.g., Except for him, everyone went.)" },
+          { zh: "除了 A 以外，还 / 也……", py: "chúle A yǐwài, hái / yě...", a: "Inclusion: In addition to A, also / as well... (e.g. 除了苹果，我还买了香蕉)", aPy: "Chúle píngguǒ, wǒ hái mǎi le xiāngjiāo", aEn: "Inclusion: In addition to A, also / as well... (e.g., Besides apples, I also bought bananas.)" },
+          { zh: "一……就…… (Immediate sequence)", py: "yī... jiù...", a: "As soon as Action 1 happens, Action 2 follows immediately (e.g. 他一回家就做作业)", aPy: "Tā yì huíjiā jiù zuò zuòyè", aEn: "As soon as Action 1 happens, Action 2 follows immediately (e.g., As soon as he gets home, he does homework.)" },
+          { zh: "一……就…… (Habitual cause & effect)", py: "yī... jiù...", a: "Whenever Condition 1 occurs, Condition 2 always results (e.g. 我一喝咖啡就睡不着)", aPy: "Wǒ yì hē kāfēi jiù shuìbuzháo", aEn: "Whenever Condition 1 occurs, Condition 2 always results (e.g., Whenever I drink coffee, I cannot fall asleep.)" },
           { zh: "一听就懂", py: "yì tīng jiù dǒng", a: "Understand immediately upon hearing (quick comprehension)" },
           { zh: "除了周末以外", py: "chúle zhōumò yǐwài", a: "Except on weekends (routine exclusion)" }
         ]
@@ -2053,12 +2053,12 @@ window.PAPERS = [
         instructions: "Fill in the blank with 都 (exclusion), 还 (inclusion), or 就 (immediate action).",
         bank: ["都", "还", "就"],
         items: [
-          { zh: "除了星期天以外，图书馆每天___开门。(Exclusion: opens every day except Sunday)", py: "Chúle xīngqītiān yǐwài, túshūguǎn měitiān ___ kāimén.", a: "都" },
-          { zh: "除了英语以外，他___会说法语和汉语。(Inclusion: speaks French & Chinese in addition)", py: "Chúle Yīngyǔ yǐwài, tā ___ huì shuō Fǎyǔ hé Hànyǔ.", a: "还" },
-          { zh: "他一看到好吃的中国菜，肚子___咕咕叫了。(Immediate response)", py: "Tā yí kàndào hǎochī de Zhōngguó cài, dùzi ___ gūgū jiào le.", a: "就" },
-          { zh: "今天除了小李请病假以外，其他同事___按时到了。(Exclusion: all others arrived on time)", py: "Jīntiān chúle Xiǎo Lǐ qǐng bìngjià yǐwài, qítā tóngshì ___ ànshí dào le.", a: "都" },
-          { zh: "去超市除了买面包，我___想买一些新鲜牛奶。(Inclusion: also want to buy milk)", py: "Qù chāoshì chúle mǎi miànbāo, wǒ ___ xiǎng mǎi yìxiē xīnxiān niúnǎi.", a: "还" },
-          { zh: "外面的雨一停，孩子们___跑出去踢足球了。(Immediate sequence)", py: "Wàimiàn de yǔ yì tíng, háizimen ___ pǎo chūqu tī zúqiú le.", a: "就" }
+          { zh: "除了星期天以外，图书馆每天___开门。(Exclusion: opens every day except Sunday)", py: "Chúle xīngqītiān yǐwài, túshūguǎn měitiān ___ kāimén.", a: "都", aPy: "dōu", aEn: "all / both" },
+          { zh: "除了英语以外，他___会说法语和汉语。(Inclusion: speaks French & Chinese in addition)", py: "Chúle Yīngyǔ yǐwài, tā ___ huì shuō Fǎyǔ hé Hànyǔ.", a: "还", aPy: "hái", aEn: "also / in addition" },
+          { zh: "他一看到好吃的中国菜，肚子___咕咕叫了。(Immediate response)", py: "Tā yí kàndào hǎochī de Zhōngguó cài, dùzi ___ gūgū jiào le.", a: "就", aPy: "jiù", aEn: "then / right away" },
+          { zh: "今天除了小李请病假以外，其他同事___按时到了。(Exclusion: all others arrived on time)", py: "Jīntiān chúle Xiǎo Lǐ qǐng bìngjià yǐwài, qítā tóngshì ___ ànshí dào le.", a: "都", aPy: "dōu", aEn: "all / both" },
+          { zh: "去超市除了买面包，我___想买一些新鲜牛奶。(Inclusion: also want to buy milk)", py: "Qù chāoshì chúle mǎi miànbāo, wǒ ___ xiǎng mǎi yìxiē xīnxiān niúnǎi.", a: "还", aPy: "hái", aEn: "also / in addition" },
+          { zh: "外面的雨一停，孩子们___跑出去踢足球了。(Immediate sequence)", py: "Wàimiàn de yǔ yì tíng, háizimen ___ pǎo chūqu tī zúqiú le.", a: "就", aPy: "jiù", aEn: "then / right away" }
         ]
       },
       {
@@ -2066,10 +2066,10 @@ window.PAPERS = [
         title: "Spot the mistake: Conjunction rules",
         instructions: "Find and correct the mistake in each sentence.",
         items: [
-          { q: "他一回家，然后做晚饭。(Mistake: pairing with 一)", a: "他一回家就做晚饭。 (Rule: 一 pairs strictly with 就 to show immediate sequence, not 然后)" },
-          { q: "除了大卫，大家都还没做完作业。(Mistake: logic of exclusion)", a: "除了大卫以外，大家都没做完作业。 (Only David finished; except for David, no one finished)" },
-          { q: "除了跑步以外，我也非常喜欢游泳。(Verify correctness)", a: "正确：除了跑步以外，我也非常喜欢游泳。 (Correct: Inclusion structure with 除了...也)" },
-          { q: "我一喝咖啡 就睡不着觉。(Verify correctness)", a: "正确：我一喝咖啡 就睡不着觉。 (Correct: Whenever I drink coffee, I immediately cannot sleep)" }
+          { q: "他一回家，然后做晚饭。(Mistake: pairing with 一)", a: "他一回家就做晚饭。 (Rule: 一 pairs strictly with 就 to show immediate sequence, not 然后)", py: "Tā yì huíjiā, ránhòu zuò wǎnfàn. (yī)", aPy: "Tā yì huíjiā jiù zuò wǎnfàn. (yī; jiù; ránhòu)", aEn: "As soon as he gets home, he makes dinner. (Rule: '一' pairs strictly with '就' to show immediate sequence, not '然后'.)" },
+          { q: "除了大卫，大家都还没做完作业。(Mistake: logic of exclusion)", a: "除了大卫以外，大家都没做完作业。 (Only David finished; except for David, no one finished)", py: "Chúle Dàwèi, dàjiā dōu hái méi zuòwán zuòyè.", aPy: "Chúle Dàwèi yǐwài, dàjiā dōu méi zuòwán zuòyè.", aEn: "Except for David, no one has finished their homework. (Only David finished; except for David, no one finished.)" },
+          { q: "除了跑步以外，我也非常喜欢游泳。(Verify correctness)", a: "正确：除了跑步以外，我也非常喜欢游泳。 (Correct: Inclusion structure with 除了...也)", py: "Chúle pǎobù yǐwài, wǒ yě fēicháng xǐhuan yóuyǒng.", aPy: "Zhèngquè: Chúle pǎobù yǐwài, wǒ yě fēicháng xǐhuan yóuyǒng. (chúle...yě)", aEn: "Correct: Besides running, I also really like swimming. (Correct: Inclusion structure with '除了...也'.)" },
+          { q: "我一喝咖啡 就睡不着觉。(Verify correctness)", a: "正确：我一喝咖啡 就睡不着觉。 (Correct: Whenever I drink coffee, I immediately cannot sleep)", py: "Wǒ yì hē kāfēi jiù shuìbuzháo jiào.", aPy: "Zhèngquè: Wǒ yì hē kāfēi jiù shuìbuzháo jiào.", aEn: "Correct: Whenever I drink coffee, I cannot fall asleep. (Correct: Whenever I drink coffee, I immediately cannot sleep.)" }
         ]
       },
       {
@@ -2077,10 +2077,10 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Translate each sentence into Chinese using 除了……以外 or 一……就…….",
         items: [
-          { q: "Except for Xiao Wang, everyone attended the meeting.", a: "除了小王以外，大家都参加了会议。 (Chúle Xiǎo Wáng yǐwài, dàjiā dōu cānjiā le huìyì.)" },
-          { q: "Besides tea, do you also like drinking coffee?", a: "除了茶以外，你还喜欢喝咖啡 吗？ (Chúle chá yǐwài, nǐ hái xǐhuan hē kāfēi ma?)" },
-          { q: "I will give you a call as soon as I arrive at the airport.", a: "我一到机场就给你打电话。 (Wǒ yí dào jīchǎng jiù gěi nǐ dǎ diànhuà.)" },
-          { q: "He understands as soon as the teacher explains.", a: "老师一讲他就明白了。 (Lǎoshī yì jiǎng tā jiù míngbai le.)" }
+          { q: "Except for Xiao Wang, everyone attended the meeting.", a: "除了小王以外，大家都参加了会议。 (Chúle Xiǎo Wáng yǐwài, dàjiā dōu cānjiā le huìyì.)", aPy: "Chúle Xiǎo Wáng yǐwài, dàjiā dōu cānjiā le huìyì.", aEn: "Except for Xiao Wang, everyone attended the meeting." },
+          { q: "Besides tea, do you also like drinking coffee?", a: "除了茶以外，你还喜欢喝咖啡 吗？ (Chúle chá yǐwài, nǐ hái xǐhuan hē kāfēi ma?)", aPy: "Chúle chá yǐwài, nǐ hái xǐhuan hē kāfēi ma?", aEn: "Besides tea, do you also like drinking coffee?" },
+          { q: "I will give you a call as soon as I arrive at the airport.", a: "我一到机场就给你打电话。 (Wǒ yí dào jīchǎng jiù gěi nǐ dǎ diànhuà.)", aPy: "Wǒ yí dào jīchǎng jiù gěi nǐ dǎ diànhuà.", aEn: "I will call you as soon as I arrive at the airport." },
+          { q: "He understands as soon as the teacher explains.", a: "老师一讲他就明白了。 (Lǎoshī yì jiǎng tā jiù míngbai le.)", aPy: "Lǎoshī yì jiǎng tā jiù míngbai le.", aEn: "As soon as the teacher explained it, he understood." }
         ]
       }
     ]
@@ -2102,10 +2102,10 @@ window.PAPERS = [
         title: "Match each HSK 4 pattern to its rule",
         instructions: "Write the letter of the matching grammar rule.",
         items: [
-          { zh: "他不仅会写，而且说得流利", py: "Tā bùjǐn huì xiě, érqiě shuō de liúlì", a: "Same subject: Subject sits BEFORE 不仅" },
-          { zh: "不仅他去了，而且我也去了", py: "Bùjǐn tā qù le, érqiě wǒ yě qù le", a: "Different subjects: 不仅 sits BEFORE Subject 1" },
-          { zh: "即使下雨，我也去跑步", py: "Jíshǐ xiàyǔ, wǒ yě qù pǎobù", a: "Hypothetical 'even if': 即使 pairs strictly with 也" },
-          { zh: "虽然下雨，但是我还是去了", py: "Suīrán xiàyǔ, dànshì wǒ háishi qù le", a: "Real fact 'although': 虽然 pairs with 但是" }
+          { zh: "他不仅会写，而且说得流利", py: "Tā bùjǐn huì xiě, érqiě shuō de liúlì", a: "Same subject: Subject sits BEFORE 不仅", aPy: "bùjǐn", aEn: "Same subject: Subject sits before '不仅' (not only)." },
+          { zh: "不仅他去了，而且我也去了", py: "Bùjǐn tā qù le, érqiě wǒ yě qù le", a: "Different subjects: 不仅 sits BEFORE Subject 1", aPy: "bùjǐn", aEn: "Different subjects: '不仅' (not only) sits before Subject 1." },
+          { zh: "即使下雨，我也去跑步", py: "Jíshǐ xiàyǔ, wǒ yě qù pǎobù", a: "Hypothetical 'even if': 即使 pairs strictly with 也", aPy: "jíshǐ; yě", aEn: "Hypothetical 'even if': '即使' pairs strictly with '也'." },
+          { zh: "虽然下雨，但是我还是去了", py: "Suīrán xiàyǔ, dànshì wǒ háishi qù le", a: "Real fact 'although': 虽然 pairs with 但是", aPy: "suīrán; dànshì", aEn: "Real fact 'although': '虽然' pairs with '但是'." }
         ]
       },
       {
@@ -2114,10 +2114,10 @@ window.PAPERS = [
         instructions: "Fill in the blank with the right conjunction.",
         bank: ["不仅", "而且", "即使", "也"],
         items: [
-          { zh: "这家餐厅的菜___味道好，___价格非常合理。", py: "Zhè jiā cāntīng de cài ___ wèidào hǎo, ___ jiàgé fēicháng hélǐ.", a: "不仅 / 而且" },
-          { zh: "___工作再忙，她每天___坚持看半小时书。", py: "___ gōngzuò zài máng, tā měitiān ___ jiānchí kàn bàn xiǎoshí shū.", a: "即使 / 也" },
-          { zh: "他___参加了比赛，___获得了第一名。", py: "Tā ___ cānjiā le bǐsài, ___ huòdé le dì-yī míng.", a: "不仅 / 而且" },
-          { zh: "___路很远，我们___要按时到达。", py: "___ lù hěn yuǎn, wǒmen ___ yào ànshí dàodá.", a: "即使 / 也" }
+          { zh: "这家餐厅的菜___味道好，___价格非常合理。", py: "Zhè jiā cāntīng de cài ___ wèidào hǎo, ___ jiàgé fēicháng hélǐ.", a: "不仅 / 而且", aPy: "bùjǐn / érqiě", aEn: "not only / but also" },
+          { zh: "___工作再忙，她每天___坚持看半小时书。", py: "___ gōngzuò zài máng, tā měitiān ___ jiānchí kàn bàn xiǎoshí shū.", a: "即使 / 也", aPy: "jíshǐ / yě", aEn: "even if / still (also)" },
+          { zh: "他___参加了比赛，___获得了第一名。", py: "Tā ___ cānjiā le bǐsài, ___ huòdé le dì-yī míng.", a: "不仅 / 而且", aPy: "bùjǐn / érqiě", aEn: "not only / but also" },
+          { zh: "___路很远，我们___要按时到达。", py: "___ lù hěn yuǎn, wǒmen ___ yào ànshí dàodá.", a: "即使 / 也", aPy: "jíshǐ / yě", aEn: "even if / still (also)" }
         ]
       },
       {
@@ -2125,9 +2125,9 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use 不仅……而且 or 即使……也.",
         items: [
-          { q: "She can not only play the piano, but also sings very well.", a: "她不仅会弹钢琴，而且唱得很好。 (Tā bùjǐn huì tán gāngqín, érqiě chàng de hěn hǎo.)" },
-          { q: "Even if the exam is difficult, I will not give up.", a: "即使考试很难，我也不会放弃。 (Jíshǐ kǎoshì hěn nán, wǒ yě bú huì fàngqì.)" },
-          { q: "This software is not only free, but also very easy to use.", a: "这个软件不仅免费，而且非常好用。 (Zhège ruǎnjiàn bùjǐn miǎnfèi, érqiě fēicháng hǎoyòng.)" }
+          { q: "She can not only play the piano, but also sings very well.", a: "她不仅会弹钢琴，而且唱得很好。 (Tā bùjǐn huì tán gāngqín, érqiě chàng de hěn hǎo.)", aPy: "Tā bùjǐn huì tán gāngqín, érqiě chàng de hěn hǎo.", aEn: "She can not only play the piano, but also sings very well." },
+          { q: "Even if the exam is difficult, I will not give up.", a: "即使考试很难，我也不会放弃。 (Jíshǐ kǎoshì hěn nán, wǒ yě bú huì fàngqì.)", aPy: "Jíshǐ kǎoshì hěn nán, wǒ yě bú huì fàngqì.", aEn: "Even if the exam is very difficult, I will not give up." },
+          { q: "This software is not only free, but also very easy to use.", a: "这个软件不仅免费，而且非常好用。 (Zhège ruǎnjiàn bùjǐn miǎnfèi, érqiě fēicháng hǎoyòng.)", aPy: "Zhège ruǎnjiàn bùjǐn miǎnfèi, érqiě fēicháng hǎoyòng.", aEn: "This software is not only free, but also very easy to use." }
         ]
       }
     ]
@@ -2150,10 +2150,10 @@ window.PAPERS = [
         instructions: "Fill in each blank using 无论, 都, or 连.",
         bank: ["无论", "都", "连"],
         items: [
-          { zh: "___发生什么事，我___会支持你。", py: "___ fāshēng shénme shì, wǒ ___ huì zhīchí nǐ.", a: "无论 / 都" },
-          { zh: "他忙得___午饭___没时间吃。", py: "Tā máng de ___ wǔfàn ___ méi shíjiān chī.", a: "连 / 都" },
-          { zh: "___天气好还是不好，我们___按计划出发。", py: "___ tiānqì hǎo háishi bù hǎo, wǒmen ___ àn jìhuà chūfā.", a: "无论 / 都" },
-          { zh: "小王___这么复杂的语法题___能做对。", py: "Xiǎo Wáng ___ zhème fùzá de yǔfǎtí ___ néng zuò duì.", a: "连 / 都" }
+          { zh: "___发生什么事，我___会支持你。", py: "___ fāshēng shénme shì, wǒ ___ huì zhīchí nǐ.", a: "无论 / 都", aPy: "wúlùn / dōu", aEn: "no matter (what/where/how) / all (always)" },
+          { zh: "他忙得___午饭___没时间吃。", py: "Tā máng de ___ wǔfàn ___ méi shíjiān chī.", a: "连 / 都", aPy: "lián / dōu", aEn: "even / all (emphatic)" },
+          { zh: "___天气好还是不好，我们___按计划出发。", py: "___ tiānqì hǎo háishi bù hǎo, wǒmen ___ àn jìhuà chūfā.", a: "无论 / 都", aPy: "wúlùn / dōu", aEn: "no matter (what/where/how) / all (always)" },
+          { zh: "小王___这么复杂的语法题___能做对。", py: "Xiǎo Wáng ___ zhème fùzá de yǔfǎtí ___ néng zuò duì.", a: "连 / 都", aPy: "lián / dōu", aEn: "even / all (emphatic)" }
         ]
       },
       {
@@ -2161,9 +2161,9 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Use 无论……都 or 连……都/也.",
         items: [
-          { q: "No matter where you go, remember to contact me.", a: "无论你去哪儿，都要记得联系我。 (Wúlùn nǐ qù nǎr, dōu yào jìde liánxì wǒ.)" },
-          { q: "He doesn't even know his own phone number!", a: "他连自己的电话号码都不知道！ (Tā lián zìjǐ de diànhuà hàomǎ dōu bù zhīdào!)" },
-          { q: "No matter how busy I am, I read the news every morning.", a: "无论多忙，我每天早上都看新闻。 (Wúlùn duō máng, wǒ měitiān zǎoshang dōu kàn xīnwén.)" }
+          { q: "No matter where you go, remember to contact me.", a: "无论你去哪儿，都要记得联系我。 (Wúlùn nǐ qù nǎr, dōu yào jìde liánxì wǒ.)", aPy: "Wúlùn nǐ qù nǎr, dōu yào jìde liánxì wǒ.", aEn: "No matter where you go, remember to contact me." },
+          { q: "He doesn't even know his own phone number!", a: "他连自己的电话号码都不知道！ (Tā lián zìjǐ de diànhuà hàomǎ dōu bù zhīdào!)", aPy: "Tā lián zìjǐ de diànhuà hàomǎ dōu bù zhīdào!", aEn: "He doesn't even know his own phone number!" },
+          { q: "No matter how busy I am, I read the news every morning.", a: "无论多忙，我每天早上都看新闻。 (Wúlùn duō máng, wǒ měitiān zǎoshang dōu kàn xīnwén.)", aPy: "Wúlùn duō máng, wǒ měitiān zǎoshang dōu kàn xīnwén.", aEn: "No matter how busy I am, I watch/read the news every morning." }
         ]
       }
     ]
@@ -2197,10 +2197,10 @@ window.PAPERS = [
         instructions: "Fill in the blank with the best HSK 4 connector.",
         bank: ["既然", "就", "否则", "然而"],
         items: [
-          { zh: "___大家都同意这个方案，我们___开始准备吧。", py: "___ dàjiā dōu tóngyì zhège fāng'àn, wǒmen ___ kāishǐ zhǔnbèi ba.", a: "既然 / 就" },
-          { zh: "我们必须提前出发，___路上堵车会迟到。", py: "Wǒmen bìxū tíqián chūfā, ___ lùshang dǔchē huì chídào.", a: "否则" },
-          { zh: "他虽然学历不高，___工作经验非常丰富。", py: "Tā suīrán xuélì bù gāo, ___ gōngzuò jīngyàn fēicháng fēngfù.", a: "然而" },
-          { zh: "___你已经买了票，___不要浪费了。", py: "___ nǐ yǐjīng mǎi le piào, ___ búyào làngfèi le.", a: "既然 / 就" }
+          { zh: "___大家都同意这个方案，我们___开始准备吧。", py: "___ dàjiā dōu tóngyì zhège fāng'àn, wǒmen ___ kāishǐ zhǔnbèi ba.", a: "既然 / 就", aPy: "jìrán / jiù", aEn: "since (now that) / then" },
+          { zh: "我们必须提前出发，___路上堵车会迟到。", py: "Wǒmen bìxū tíqián chūfā, ___ lùshang dǔchē huì chídào.", a: "否则", aPy: "fǒuzé", aEn: "otherwise / or else" },
+          { zh: "他虽然学历不高，___工作经验非常丰富。", py: "Tā suīrán xuélì bù gāo, ___ gōngzuò jīngyàn fēicháng fēngfù.", a: "然而", aPy: "rán'ér", aEn: "however / yet" },
+          { zh: "___你已经买了票，___不要浪费了。", py: "___ nǐ yǐjīng mǎi le piào, ___ búyào làngfèi le.", a: "既然 / 就", aPy: "jìrán / jiù", aEn: "since (now that) / then" }
         ]
       }
     ]
@@ -2223,9 +2223,9 @@ window.PAPERS = [
         passage: "现在很多年轻人的工作和学习压力都很大。然而，每天只知道加班或熬夜，不仅容易感到疲劳，而且学习效率也会下降。其实，无论多忙，我们都应该学会合理安排时间。比如，每天抽出二十分钟去散步或者听听音乐，让心情放松一下。另外，学语言最重要的是每天坚持积累，哪怕只记五个生词，时间长了，效果也会非常明显。",
         passagePy: "Xiànzài hěn duō niánqīngrén de gōngzuò hé xuéxí yālì dōu hěn dà. Rán'ér, měitiān zhǐ zhīdào jiābān huò áoyè, bùjǐn róngyì gǎndào píláo, érqiě xuéxí xiàolǜ yě huì xiàjiàng. Qíshí, wúlùn duō máng, wǒmen dōu yīnggāi xuéhuì hélǐ ānpái shíjiān. Bǐrú, měitiān chōuchū èrshí fēnzhōng qù sànbù huòzhě tīngting yīnyuè, ràng xīnqíng fàngsōng yíxià. Lìngwài, xué yǔyán zuì zhòngyào de shì měitiān jiānchí jīlěi, nǎpà zhǐ jì wǔ ge shēngcí, shíjiān cháng le, xiàoguǒ yě huì fēicháng míngxiǎn.",
         items: [
-          { q: "According to the passage, what happens if you only work overtime or stay up late?", a: "不仅容易感到疲劳，而且学习效率也会下降。 (You easily feel tired and your learning efficiency drops.)" },
-          { q: "What two relaxing activities does the author suggest?", a: "散步或者听音乐。 (Taking a walk or listening to music for 20 minutes a day.)" },
-          { q: "What is the most important thing when learning a language?", a: "每天坚持积累。 (Sticking to daily accumulation, even just 5 new words a day.)" }
+          { q: "According to the passage, what happens if you only work overtime or stay up late?", a: "不仅容易感到疲劳，而且学习效率也会下降。 (You easily feel tired and your learning efficiency drops.)", aPy: "Bùjǐn róngyì gǎndào píláo, érqiě xuéxí xiàolǜ yě huì xiàjiàng.", aEn: "Not only do you easily feel tired, but your learning efficiency also drops." },
+          { q: "What two relaxing activities does the author suggest?", a: "散步或者听音乐。 (Taking a walk or listening to music for 20 minutes a day.)", aPy: "Sànbù huòzhě tīng yīnyuè.", aEn: "Taking a walk or listening to music (for 20 minutes a day)." },
+          { q: "What is the most important thing when learning a language?", a: "每天坚持积累。 (Sticking to daily accumulation, even just 5 new words a day.)", aPy: "Měitiān jiānchí jīlěi.", aEn: "Sticking to daily accumulation (even just 5 new words a day)." }
         ]
       }
     ]
@@ -2262,11 +2262,11 @@ window.PAPERS = [
         instructions: "Fill each blank with the appropriate HSK 5 verb from the bank.",
         bank: ["发挥", "承担", "避免", "改善", "珍惜"],
         items: [
-          { zh: "我们要学会___自己的优势，争取在比赛中取得好成绩。", py: "Wǒmen yào xuéhuì ___ zìjǐ de yōushì, zhēngqǔ zài bǐsài zhōng qǔdé hǎo chéngjì.", a: "发挥" },
-          { zh: "作为团队负责人，他愿意___这次项目失败的责任。", py: "Zuòwéi tuánduì fùzérén, tā yuànyì ___ zhè cì xiàngmù shībài de zérèn.", a: "承担" },
-          { zh: "为了___不必要的误会，最好把规则提前写清楚。", py: "Wèile ___ bú bìyào de wùhuì, zuì hǎo bǎ guīzé tíqián xiě qīngchu.", a: "避免" },
-          { zh: "近年来，这座城市采取了许多措施来___空气质量。", py: "Jìnnián lái, zhè zuò chéngshì cǎiqǔ le xǔduō cuòshī lái ___ kōngqì zhìliàng.", a: "改善" },
-          { zh: "大学时光非常宝贵，大家一定要好好___。", py: "Dàxué shíguāng fēicháng bǎoguì, dàjiā yídìng yào hǎohǎo ___.", a: "珍惜" }
+          { zh: "我们要学会___自己的优势，争取在比赛中取得好成绩。", py: "Wǒmen yào xuéhuì ___ zìjǐ de yōushì, zhēngqǔ zài bǐsài zhōng qǔdé hǎo chéngjì.", a: "发挥", aPy: "fāhuī", aEn: "to give play to / to exert / to demonstrate" },
+          { zh: "作为团队负责人，他愿意___这次项目失败的责任。", py: "Zuòwéi tuánduì fùzérén, tā yuànyì ___ zhè cì xiàngmù shībài de zérèn.", a: "承担", aPy: "chéngdān", aEn: "to bear / to undertake / to shoulder" },
+          { zh: "为了___不必要的误会，最好把规则提前写清楚。", py: "Wèile ___ bú bìyào de wùhuì, zuì hǎo bǎ guīzé tíqián xiě qīngchu.", a: "避免", aPy: "bìmiǎn", aEn: "to avoid / to prevent" },
+          { zh: "近年来，这座城市采取了许多措施来___空气质量。", py: "Jìnnián lái, zhè zuò chéngshì cǎiqǔ le xǔduō cuòshī lái ___ kōngqì zhìliàng.", a: "改善", aPy: "gǎishàn", aEn: "to improve / to make better" },
+          { zh: "大学时光非常宝贵，大家一定要好好___。", py: "Dàxué shíguāng fēicháng bǎoguì, dàjiā yídìng yào hǎohǎo ___.", a: "珍惜", aPy: "zhēnxī", aEn: "to cherish / to treasure" }
         ]
       }
     ]
@@ -2288,11 +2288,11 @@ window.PAPERS = [
         instructions: "Fill each blank with the connector from the bank that best fits the logic.",
         bank: ["即使", "宁可", "与其", "从而", "除非"],
         items: [
-          { zh: "___遇到再大的困难，我们也不能轻易放弃。", py: "___ yùdào zài dà de kùnnan, wǒmen yě bù néng qīngyì fàngqì.", a: "即使" },
-          { zh: "他___自己多跑几趟，也不愿意给别人添麻烦。", py: "Tā ___ zìjǐ duō pǎo jǐ tàng, yě bú yuànyì gěi biérén tiān máfan.", a: "宁可" },
-          { zh: "___抱怨环境不够好，不如踏踏实实提升自己的能力。", py: "___ bàoyuàn huánjìng búgòu hǎo, bùrú tātāshíshí tíshēng zìjǐ de nénglì.", a: "与其" },
-          { zh: "公司优化了生产流程，___大大降低了成本。", py: "Gōngsī yōuhuà le shēngchǎn liúchéng, ___ dàdà jiàngdī le chéngběn.", a: "从而" },
-          { zh: "___天气突然恶化，否则明天的户外活动照常进行。", py: "___ tiānqì tūrán èhuà, fǒuzé míngtiān de hùwài huódòng zhàocháng jìnxíng.", a: "除非" }
+          { zh: "___遇到再大的困难，我们也不能轻易放弃。", py: "___ yùdào zài dà de kùnnan, wǒmen yě bù néng qīngyì fàngqì.", a: "即使", aPy: "jíshǐ", aEn: "even if" },
+          { zh: "他___自己多跑几趟，也不愿意给别人添麻烦。", py: "Tā ___ zìjǐ duō pǎo jǐ tàng, yě bú yuànyì gěi biérén tiān máfan.", a: "宁可", aPy: "nìngkě", aEn: "would rather / prefer to" },
+          { zh: "___抱怨环境不够好，不如踏踏实实提升自己的能力。", py: "___ bàoyuàn huánjìng búgòu hǎo, bùrú tātāshíshí tíshēng zìjǐ de nénglì.", a: "与其", aPy: "yǔqí", aEn: "rather than" },
+          { zh: "公司优化了生产流程，___大大降低了成本。", py: "Gōngsī yōuhuà le shēngchǎn liúchéng, ___ dàdà jiàngdī le chéngběn.", a: "从而", aPy: "cóng'ér", aEn: "thus / thereby" },
+          { zh: "___天气突然恶化，否则明天的户外活动照常进行。", py: "___ tiānqì tūrán èhuà, fǒuzé míngtiān de hùwài huódòng zhàocháng jìnxíng.", a: "除非", aPy: "chúfēi", aEn: "unless / only if" }
         ]
       },
       {
@@ -2300,10 +2300,10 @@ window.PAPERS = [
         title: "Translate into Chinese using HSK 5 connectors",
         instructions: "Write your answer in characters and include pinyin if helpful.",
         items: [
-          { q: "Even if the task is very challenging, we must complete it on time.", a: "即使任务很有挑战性，我们也必须按时完成。 (Jíshǐ rènwu hěn yǒu tiǎozhànxìng, wǒmen yě bìxū ànshí wánchéng.)" },
-          { q: "Rather than waiting passively for opportunities, it is better to create them yourself.", a: "与其被动地等待机会，不如自己去创造机会。 (Yǔqí bèidòng de děngdài jīhuì, bùrú zìjǐ qù chuàngzào jīhuì.)" },
-          { q: "He would rather walk for half an hour than take a crowded subway.", a: "他宁可走半个小时，也不愿意坐拥挤的地铁。 (Tā nìngkě zǒu bàn ge xiǎoshí, yě bú yuànyì zuò yōngjǐ de dìtiě.)" },
-          { q: "Unless you sign up in advance, you cannot enter the lecture hall.", a: "除非你提前报名，否则不能进入报告厅。 (Chúfēi nǐ tíqián bàomíng, fǒuzé bù néng jìnrù bàogàotīng.)" }
+          { q: "Even if the task is very challenging, we must complete it on time.", a: "即使任务很有挑战性，我们也必须按时完成。 (Jíshǐ rènwu hěn yǒu tiǎozhànxìng, wǒmen yě bìxū ànshí wánchéng.)", aPy: "Jíshǐ rènwu hěn yǒu tiǎozhànxìng, wǒmen yě bìxū ànshí wánchéng.", aEn: "Even if the task is very challenging, we must complete it on time." },
+          { q: "Rather than waiting passively for opportunities, it is better to create them yourself.", a: "与其被动地等待机会，不如自己去创造机会。 (Yǔqí bèidòng de děngdài jīhuì, bùrú zìjǐ qù chuàngzào jīhuì.)", aPy: "Yǔqí bèidòng de děngdài jīhuì, bùrú zìjǐ qù chuàngzào jīhuì.", aEn: "Rather than passively waiting for opportunities, it is better to create opportunities yourself." },
+          { q: "He would rather walk for half an hour than take a crowded subway.", a: "他宁可走半个小时，也不愿意坐拥挤的地铁。 (Tā nìngkě zǒu bàn ge xiǎoshí, yě bú yuànyì zuò yōngjǐ de dìtiě.)", aPy: "Tā nìngkě zǒu bàn ge xiǎoshí, yě bú yuànyì zuò yōngjǐ de dìtiě.", aEn: "He would rather walk for half an hour than take the crowded subway." },
+          { q: "Unless you sign up in advance, you cannot enter the lecture hall.", a: "除非你提前报名，否则不能进入报告厅。 (Chúfēi nǐ tíqián bàomíng, fǒuzé bù néng jìnrù bàogàotīng.)", aPy: "Chúfēi nǐ tíqián bàomíng, fǒuzé bù néng jìnrù bàogàotīng.", aEn: "Unless you register in advance, you cannot enter the lecture hall." }
         ]
       }
     ]
@@ -2340,10 +2340,10 @@ window.PAPERS = [
         instructions: "Fill each blank with one word from the bank.",
         bank: ["待遇", "创新", "普及", "隐私"],
         items: [
-          { zh: "随着智能手机的___，越来越多的人习惯在网上购物和学习。", py: "Suízhe zhìnéng shǒujī de ___, yuèláiyuè duō de rén xíguàn zài wǎngshàng gòuwù hé xuéxí.", a: "普及" },
-          { zh: "这家科技公司不仅___优厚，而且非常重视员工的个人成长。", py: "Zhè jiā kējì gōngsī bùjǐn ___ yōuhòu, érqiě fēicháng zhòngshì yuángōng de gèrén chéngzhǎng.", a: "待遇" },
-          { zh: "在数字化时代，如何保护用户的个人___成了一个重要话题。", py: "Zài shùzìhuà shídài, rúhé bǎohù yònghù de gèrén ___ chéng le yí ge zhòngyào huàtí.", a: "隐私" },
-          { zh: "要想在激烈的市场中保持优势，企业就必须不断进行技术___。", py: "Yào xiǎng zài jīliè de shìchǎng zhōng bǎochí yōushì, qǐyè jiù bìxū búduàn jìnxíng jìshù ___.", a: "创新" }
+          { zh: "随着智能手机的___，越来越多的人习惯在网上购物和学习。", py: "Suízhe zhìnéng shǒujī de ___, yuèláiyuè duō de rén xíguàn zài wǎngshàng gòuwù hé xuéxí.", a: "普及", aPy: "pǔjí", aEn: "to popularize / widespread" },
+          { zh: "这家科技公司不仅___优厚，而且非常重视员工的个人成长。", py: "Zhè jiā kējì gōngsī bùjǐn ___ yōuhòu, érqiě fēicháng zhòngshì yuángōng de gèrén chéngzhǎng.", a: "待遇", aPy: "dàiyù", aEn: "pay and benefits / treatment" },
+          { zh: "在数字化时代，如何保护用户的个人___成了一个重要话题。", py: "Zài shùzìhuà shídài, rúhé bǎohù yònghù de gèrén ___ chéng le yí ge zhòngyào huàtí.", a: "隐私", aPy: "yǐnsī", aEn: "privacy" },
+          { zh: "要想在激烈的市场中保持优势，企业就必须不断进行技术___。", py: "Yào xiǎng zài jīliè de shìchǎng zhōng bǎochí yōushì, qǐyè jiù bìxū búduàn jìnxíng jìshù ___.", a: "创新", aPy: "chuàngxīn", aEn: "innovation / to innovate" }
         ]
       },
       {
@@ -2351,9 +2351,9 @@ window.PAPERS = [
         title: "Translate into natural Chinese",
         instructions: "Use the HSK 5 vocabulary practiced above.",
         items: [
-          { q: "Before attending the interview, remember to update your résumé.", a: "参加面试之前，记得更新你的简历。 (Cānjiā miànshì zhīqián, jìde gēngxīn nǐ de jiǎnlì.)" },
-          { q: "Remote work has become a very common social phenomenon in recent years.", a: "远程办公近年来成了一种很普遍的社会现象。 (Yuǎnchéng bàngōng jìnnián lái chéng le yì zhǒng hěn pǔbiàn de shèhuì xiànxiàng.)" },
-          { q: "Although competition in this industry is intense, it also brings new opportunities.", a: "虽然这个行业的竞争很激烈，但也带来了新的机会。 (Suīrán zhège hángyè de jìngzhēng hěn jīliè, dàn yě dàilái le xīn de jīhuì.)" }
+          { q: "Before attending the interview, remember to update your résumé.", a: "参加面试之前，记得更新你的简历。 (Cānjiā miànshì zhīqián, jìde gēngxīn nǐ de jiǎnlì.)", aPy: "Cānjiā miànshì zhīqián, jìde gēngxīn nǐ de jiǎnlì.", aEn: "Before attending the interview, remember to update your resume." },
+          { q: "Remote work has become a very common social phenomenon in recent years.", a: "远程办公近年来成了一种很普遍的社会现象。 (Yuǎnchéng bàngōng jìnnián lái chéng le yì zhǒng hěn pǔbiàn de shèhuì xiànxiàng.)", aPy: "Yuǎnchéng bàngōng jìnnián lái chéng le yì zhǒng hěn pǔbiàn de shèhuì xiànxiàng.", aEn: "Remote work has become a very common social phenomenon in recent years." },
+          { q: "Although competition in this industry is intense, it also brings new opportunities.", a: "虽然这个行业的竞争很激烈，但也带来了新的机会。 (Suīrán zhège hángyè de jìngzhēng hěn jīliè, dàn yě dàilái le xīn de jīhuì.)", aPy: "Suīrán zhège hángyè de jìngzhēng hěn jīliè, dàn yě dàilái le xīn de jīhuì.", aEn: "Although competition in this industry is fierce, it has also brought new opportunities." }
         ]
       }
     ]
@@ -2375,9 +2375,9 @@ window.PAPERS = [
         passage: "近年来，随着城市人口不断增加，交通拥堵和环境污染成了许多大城市面临的共同难题。为了解决这些问题，不少城市开始利用智能交通系统来提高道路效率。例如，一些路口安装了能够根据车流量自动调节时间的红绿灯，从而缩短了司机等待的时间。同时，政府也大力推广新能源汽车和共享单车，鼓励市民选择更加环保的出行方式。事实证明，科技创新不仅改变了人们的出行习惯，也让城市生活变得更加便利和舒适。",
         passagePy: "Jìnnián lái, suízhe chéngshì rénkǒu búduàn zēngjiā, jiāotōng yōngdǔ hé huánjìng wūrǎn chéng le xǔduō dà chéngshì miànlín de gòngtóng nántí. Wèile jiějué zhèxiē wèntí, bùshǎo chéngshì kāishǐ lìyòng zhìnéng jiāotōng xìtǒng lái tígāo dàolù xiàolǜ. Lìrú, yìxiē lùkǒu ānzhuāng le nénggòu gēnjù chēliúliàng zìdòng tiáojié shíjiān de hónglǜdēng, cóng'ér suōduǎn le sījī děngdài de shíjiān. Tóngshí, zhèngfǔ yě dàlì tuīguǎng xīn néngyuán qìchē hé gòngxiǎng dānchē, gǔlì shìmín xuǎnzé gèngjiā huánbǎo de chūxíng fāngshì. Shìshí zhèngmíng, kējì chuàngxīn bùjǐn gǎibiàn le rénmen de chūxíng xíguàn, yě ràng chéngshì shēnghuó biànde gèngjiā biànlì hé shūshì.",
         items: [
-          { q: "What two common problems do many large cities face as their populations grow?", a: "交通拥堵和环境污染。 (Traffic congestion and environmental pollution.)" },
-          { q: "How do the smart traffic lights mentioned in the passage help reduce waiting time?", a: "它们能够根据车流量自动调节时间。 (They can automatically adjust their timing based on traffic flow.)" },
-          { q: "What eco-friendly travel options is the government promoting?", a: "新能源汽车和共享单车。 (New-energy vehicles and shared bicycles.)" }
+          { q: "What two common problems do many large cities face as their populations grow?", a: "交通拥堵和环境污染。 (Traffic congestion and environmental pollution.)", aPy: "Jiāotōng yōngdǔ hé huánjìng wūrǎn.", aEn: "Traffic congestion and environmental pollution." },
+          { q: "How do the smart traffic lights mentioned in the passage help reduce waiting time?", a: "它们能够根据车流量自动调节时间。 (They can automatically adjust their timing based on traffic flow.)", aPy: "Tāmen nénggòu gēnjù chēliúliàng zìdòng tiáojié shíjiān.", aEn: "They can automatically adjust their timing based on traffic flow." },
+          { q: "What eco-friendly travel options is the government promoting?", a: "新能源汽车和共享单车。 (New-energy vehicles and shared bicycles.)", aPy: "Xīn néngyuán qìchē hé gòngxiǎng dānchē.", aEn: "New-energy vehicles and shared bicycles." }
         ]
       },
       {
@@ -2386,10 +2386,10 @@ window.PAPERS = [
         instructions: "Fill each blank with a word from the passage.",
         bank: ["面临", "效率", "缩短", "推广"],
         items: [
-          { zh: "新系统上线后，团队处理订单的___提高了将近一倍。", py: "Xīn xìtǒng shàngxiàn hòu, tuánduì chǔlǐ dìngdān de ___ tígāo le jiāngjìn yí bèi.", a: "效率" },
-          { zh: "开通直达高铁以后，两座城市之间的旅行时间大大___了。", py: "Kāitōng zhídá gāotiě yǐhòu, liǎng zuò chéngshì zhījiān de lǚxíng shíjiān dàdà ___ le.", a: "缩短" },
-          { zh: "这家传统书店目前正___着客流量减少的挑战。", py: "Zhè jiā chuántǒng shūdiàn mùqián zhèng ___ zhe kèliúliàng jiǎnshǎo de tiǎozhàn.", a: "面临" },
-          { zh: "环保部门正在全国范围内___垃圾分类的理念。", py: "Huánbǎo bùmén zhèngzài quánguó fànwéi nèi ___ lājī fēnlèi de lǐniàn.", a: "推广" }
+          { zh: "新系统上线后，团队处理订单的___提高了将近一倍。", py: "Xīn xìtǒng shàngxiàn hòu, tuánduì chǔlǐ dìngdān de ___ tígāo le jiāngjìn yí bèi.", a: "效率", aPy: "xiàolǜ", aEn: "efficiency" },
+          { zh: "开通直达高铁以后，两座城市之间的旅行时间大大___了。", py: "Kāitōng zhídá gāotiě yǐhòu, liǎng zuò chéngshì zhījiān de lǚxíng shíjiān dàdà ___ le.", a: "缩短", aPy: "suōduǎn", aEn: "to shorten / to curtail" },
+          { zh: "这家传统书店目前正___着客流量减少的挑战。", py: "Zhè jiā chuántǒng shūdiàn mùqián zhèng ___ zhe kèliúliàng jiǎnshǎo de tiǎozhàn.", a: "面临", aPy: "miànlín", aEn: "to face / to confront" },
+          { zh: "环保部门正在全国范围内___垃圾分类的理念。", py: "Huánbǎo bùmén zhèngzài quánguó fànwéi nèi ___ lājī fēnlèi de lǐniàn.", a: "推广", aPy: "tuīguǎng", aEn: "to promote / to popularize" }
         ]
       }
     ]
@@ -2426,11 +2426,11 @@ window.PAPERS = [
         instructions: "Fill each blank with the word from the bank that fits the formal register.",
         bank: ["遏制", "弥补", "妥协", "共识", "瓶颈"],
         items: [
-          { zh: "经过多轮协商，双方终于在核心条款上达成了___。", py: "Jīngguò duō lún xiéshāng, shuāngfāng zhōngyú zài héxīn tiáokuǎn shàng dáchéng le ___.", a: "共识" },
-          { zh: "监管部门出台了一系列新规，旨在___市场上的恶性竞争。", py: "Jiānguǎn bùmén chūtái le yí xìliè xīnguī, zhǐzài ___ shìchǎng shàng de èxìng jìngzhēng.", a: "遏制" },
-          { zh: "科研团队突破了技术___，使芯片性能实现了质的飞跃。", py: "Kēyán tuánduì tūpò le jìshù ___, shǐ xīnpiàn xìngnéng shíxiàn le zhì de fēiyuè.", a: "瓶颈" },
-          { zh: "单纯依靠加班，往往很难___前期规划不足带来的损失。", py: "Dānchún yīkào jiābān, wǎngwǎng hěn nán ___ qiánqī guīhuà bùzú dàilái de sǔnshī.", a: "弥补" },
-          { zh: "在原则性问题上绝不能轻易___，否则后果不堪设想。", py: "Zài yuánzéxìng wèntí shàng jué bù néng qīngyì ___, fǒuzé hòuguǒ bùkān shèxiǎng.", a: "妥协" }
+          { zh: "经过多轮协商，双方终于在核心条款上达成了___。", py: "Jīngguò duō lún xiéshāng, shuāngfāng zhōngyú zài héxīn tiáokuǎn shàng dáchéng le ___.", a: "共识", aPy: "gòngshí", aEn: "consensus" },
+          { zh: "监管部门出台了一系列新规，旨在___市场上的恶性竞争。", py: "Jiānguǎn bùmén chūtái le yí xìliè xīnguī, zhǐzài ___ shìchǎng shàng de èxìng jìngzhēng.", a: "遏制", aPy: "èzhì", aEn: "to curb / to contain / to restrain" },
+          { zh: "科研团队突破了技术___，使芯片性能实现了质的飞跃。", py: "Kēyán tuánduì tūpò le jìshù ___, shǐ xīnpiàn xìngnéng shíxiàn le zhì de fēiyuè.", a: "瓶颈", aPy: "píngjǐng", aEn: "bottleneck" },
+          { zh: "单纯依靠加班，往往很难___前期规划不足带来的损失。", py: "Dānchún yīkào jiābān, wǎngwǎng hěn nán ___ qiánqī guīhuà bùzú dàilái de sǔnshī.", a: "弥补", aPy: "míbǔ", aEn: "to make up for / to remedy" },
+          { zh: "在原则性问题上绝不能轻易___，否则后果不堪设想。", py: "Zài yuánzéxìng wèntí shàng jué bù néng qīngyì ___, fǒuzé hòuguǒ bùkān shèxiǎng.", a: "妥协", aPy: "tuǒxié", aEn: "to compromise / compromise" }
         ]
       }
     ]
@@ -2452,11 +2452,11 @@ window.PAPERS = [
         instructions: "Fill each blank with the HSK 6 formal marker that fits the rhetorical nuance.",
         bank: ["固然", "倘若", "尚且", "莫过于", "无非"],
         items: [
-          { zh: "这项方案的短期收益___可观，但从长远来看仍存在隐患。", py: "Zhè xiàng fāng'àn de duǎnqī shōuyì ___ kěguān, dàn cóng chángyuǎn lái kàn réng cúnzài yǐnhuàn.", a: "固然" },
-          { zh: "___缺乏必要的监督机制，再好的制度也难以落到实处。", py: "___ quēfá bìyào de jiāndū jīzhì, zài hǎo de zhìdù yě nányǐ luò dào shíchù.", a: "倘若" },
-          { zh: "成年人面对突发变故___需要时间调整，更何况一个孩子？", py: "Chéngniánrén miànduì tūfā biàngù ___ xūyào shíjiān tiáozhěng, gèng hékuàng yí ge háizi?", a: "尚且" },
-          { zh: "人生最宝贵的财富，___健康的身体与志同道合的朋友。", py: "Rénshēng zuì bǎoguì de cáifù, ___ jiànkāng de shēntǐ yǔ zhìtóngdàohé de péngyou.", a: "莫过于" },
-          { zh: "他之所以提出反对意见，___是担心项目预算超支罢了。", py: "Tā zhīsuǒyǐ tíchū fǎnduì yìjiàn, ___ shì dānxīn xiàngmù yùsuàn chāozhī bàle.", a: "无非" }
+          { zh: "这项方案的短期收益___可观，但从长远来看仍存在隐患。", py: "Zhè xiàng fāng'àn de duǎnqī shōuyì ___ kěguān, dàn cóng chángyuǎn lái kàn réng cúnzài yǐnhuàn.", a: "固然", aPy: "gùrán", aEn: "admittedly / it is true that" },
+          { zh: "___缺乏必要的监督机制，再好的制度也难以落到实处。", py: "___ quēfá bìyào de jiāndū jīzhì, zài hǎo de zhìdù yě nányǐ luò dào shíchù.", a: "倘若", aPy: "tǎngruò", aEn: "if / supposing" },
+          { zh: "成年人面对突发变故___需要时间调整，更何况一个孩子？", py: "Chéngniánrén miànduì tūfā biàngù ___ xūyào shíjiān tiáozhěng, gèng hékuàng yí ge háizi?", a: "尚且", aPy: "shàngqiě", aEn: "even / still (used with '更何况')" },
+          { zh: "人生最宝贵的财富，___健康的身体与志同道合的朋友。", py: "Rénshēng zuì bǎoguì de cáifù, ___ jiànkāng de shēntǐ yǔ zhìtóngdàohé de péngyou.", a: "莫过于", aPy: "mòguòyú", aEn: "nothing is more... than" },
+          { zh: "他之所以提出反对意见，___是担心项目预算超支罢了。", py: "Tā zhīsuǒyǐ tíchū fǎnduì yìjiàn, ___ shì dānxīn xiàngmù yùsuàn chāozhī bàle.", a: "无非", aPy: "wúfēi", aEn: "nothing more than / merely" }
         ]
       },
       {
@@ -2464,10 +2464,10 @@ window.PAPERS = [
         title: "Translate into formal written Chinese",
         instructions: "Use HSK 6 formal structures such as 固然, 倘若, 尚且……更何况, and 莫过于.",
         items: [
-          { q: "Good intentions are admittedly important, yet practical results matter even more.", a: "良好的初衷固然重要，然而实际成效更为关键。 (Liánghǎo de chūzhōng gùrán zhòngyào, rán'ér shíjì chéngxiào gèng wéi guānjiàn.)" },
-          { q: "If an enterprise ignores user feedback, it will eventually lose market trust.", a: "倘若企业忽视用户反馈，最终必将失去市场信任。 (Tǎngruò qǐyè hūshì yònghù fǎnkuì, zuìzhōng bìjiāng shīqù shìchǎng xìnrèn.)" },
-          { q: "Even seasoned experts find it hard to avoid mistakes, let alone beginners.", a: "经验丰富的专家尚且难免出错，更何况初学者呢？ (Jīngyàn fēngfù de zhuānjiā shàngqiě nánmiǎn chūcuò, gèng hékuàng chūxuézhě ne?)" },
-          { q: "What worries educators most is nothing other than students losing their curiosity.", a: "最令教育者担忧的，莫过于学生失去好奇心。 (Zuì lìng jiàoyùzhě dānyōu de, mòguòyú xuésheng shīqù hàoqíxīn.)" }
+          { q: "Good intentions are admittedly important, yet practical results matter even more.", a: "良好的初衷固然重要，然而实际成效更为关键。 (Liánghǎo de chūzhōng gùrán zhòngyào, rán'ér shíjì chéngxiào gèng wéi guānjiàn.)", aPy: "Liánghǎo de chūzhōng gùrán zhòngyào, rán'ér shíjì chéngxiào gèng wéi guānjiàn.", aEn: "Good intentions are admittedly important, yet actual results are even more crucial." },
+          { q: "If an enterprise ignores user feedback, it will eventually lose market trust.", a: "倘若企业忽视用户反馈，最终必将失去市场信任。 (Tǎngruò qǐyè hūshì yònghù fǎnkuì, zuìzhōng bìjiāng shīqù shìchǎng xìnrèn.)", aPy: "Tǎngruò qǐyè hūshì yònghù fǎnkuì, zuìzhōng bìjiāng shīqù shìchǎng xìnrèn.", aEn: "If an enterprise ignores user feedback, it will ultimately lose market trust." },
+          { q: "Even seasoned experts find it hard to avoid mistakes, let alone beginners.", a: "经验丰富的专家尚且难免出错，更何况初学者呢？ (Jīngyàn fēngfù de zhuānjiā shàngqiě nánmiǎn chūcuò, gèng hékuàng chūxuézhě ne?)", aPy: "Jīngyàn fēngfù de zhuānjiā shàngqiě nánmiǎn chūcuò, gèng hékuàng chūxuézhě ne?", aEn: "Even experienced experts can hardly avoid making mistakes, let alone beginners." },
+          { q: "What worries educators most is nothing other than students losing their curiosity.", a: "最令教育者担忧的，莫过于学生失去好奇心。 (Zuì lìng jiàoyùzhě dānyōu de, mòguòyú xuésheng shīqù hàoqíxīn.)", aPy: "Zuì lìng jiàoyùzhě dānyōu de, mòguòyú xuésheng shīqù hàoqíxīn.", aEn: "What worries educators the most is nothing less than students losing their curiosity." }
         ]
       }
     ]
@@ -2504,11 +2504,11 @@ window.PAPERS = [
         instructions: "Fill each blank with the most appropriate idiom from the box.",
         bank: ["循序渐进", "潜移默化", "不言而喻", "脱颖而出", "一举两得"],
         items: [
-          { zh: "学习任何一门外语都必须___，不能急于求成。", py: "Xuéxí rènhé yì mén wàiyǔ dōu bìxū ___, bù néng jíyú qiúchéng.", a: "循序渐进" },
-          { zh: "父母的言行举止对孩子有着___的影响。", py: "Fùmǔ de yánxíng jǔzhǐ duì háizi yǒuzhe ___ de yǐngxiǎng.", a: "潜移默化" },
-          { zh: "团队合作对完成这项复杂任务的重要性___。", py: "Tuánduì hézuò duì wánchéng zhè xiàng fùzá rènwu de zhòngyàoxìng ___.", a: "不言而喻" },
-          { zh: "凭借扎实的专业能力，她在数百名应聘者中___。", py: "Píngjiè zhāshí de zhuānyè nénglì, tā zài shùbǎi míng yìngpìnzhě zhōng ___.", a: "脱颖而出" },
-          { zh: "骑自行车上班既能锻炼身体，又能减少碳排放，真可谓___。", py: "Qí zìxíngchē shàngbān jì néng duànliàn shēntǐ, yòu néng jiǎnshǎo tàn páifàng, zhēn kěwèi ___.", a: "一举两得" }
+          { zh: "学习任何一门外语都必须___，不能急于求成。", py: "Xuéxí rènhé yì mén wàiyǔ dōu bìxū ___, bù néng jíyú qiúchéng.", a: "循序渐进", aPy: "xúnxù-jiànjìn", aEn: "to proceed step by step in an orderly way" },
+          { zh: "父母的言行举止对孩子有着___的影响。", py: "Fùmǔ de yánxíng jǔzhǐ duì háizi yǒuzhe ___ de yǐngxiǎng.", a: "潜移默化", aPy: "qiányí-mòhuà", aEn: "to exert a subtle, imperceptible influence" },
+          { zh: "团队合作对完成这项复杂任务的重要性___。", py: "Tuánduì hézuò duì wánchéng zhè xiàng fùzá rènwu de zhòngyàoxìng ___.", a: "不言而喻", aPy: "bùyán-éryù", aEn: "self-evident / goes without saying" },
+          { zh: "凭借扎实的专业能力，她在数百名应聘者中___。", py: "Píngjiè zhāshí de zhuānyè nénglì, tā zài shùbǎi míng yìngpìnzhě zhōng ___.", a: "脱颖而出", aPy: "tuōyǐng-érchū", aEn: "to stand out from the crowd" },
+          { zh: "骑自行车上班既能锻炼身体，又能减少碳排放，真可谓___。", py: "Qí zìxíngchē shàngbān jì néng duànliàn shēntǐ, yòu néng jiǎnshǎo tàn páifàng, zhēn kěwèi ___.", a: "一举两得", aPy: "yìjǔ-liǎngdé", aEn: "to kill two birds with one stone" }
         ]
       }
     ]
@@ -2531,9 +2531,9 @@ window.PAPERS = [
         passage: "随着工业化和城市化进程的不断加快，生态环境正面临前所未有的挑战。过去，人们往往只注重经济增长的速度，却忽视了资源的有限性以及环境污染带来的长远代价。近年来，越来越多的企业意识到，追求经济效益与承担社会责任并不是互相矛盾的，而是相辅相成的。一方面，通过改进生产工艺、淘汰高耗能设备，企业不仅降低了运营成本，还树立了良好的社会形象；另一方面，普通消费者的环保意识也在逐渐增强，大家开始主动减少一次性塑料制品的使用，优先选择绿色低碳的产品。保护环境并非一朝一夕之功，它需要政府、企业与每一位公民长期共同努力，才能真正实现人与自然的和谐共生。",
         passagePy: "Suízhe gōngyèhuà hé chéngshìhuà jìnchéng de búduàn jiākuài, shēngtàihuánjìng zhèng miànlín qiánsuǒwèiyǒu de tiǎozhàn. Guòqù, rénmen wǎngwǎng zhǐ zhùzhòng jīngjì zēngzhǎng de sùdù, què hūshì le zīyuán de yǒuxiànxìng yǐjí huánjìng wūrǎn dàilái de chángyuǎn dàijià. Jìnniánlái, yuèláiyuè duō de qǐyè yìshí dào, zhuīqiú jīngjì xiàoyì yǔ chéngdān shèhuì zérèn bìng bú shì hùxiāng máodùn de, ér shì xiāngfǔxiāngchéng de. Yì fāngmiàn, tōngguò gǎijìn shēngchǎn gōngyì, táotài gāo hàonéng shèbèi, qǐyè bùjǐn jiàngdī le yùnyíng chéngběn, hái shùlì le liánghǎo de shèhuì xíngxiàng; lìng yì fāngmiàn, pǔtōng xiāofèizhě de huánbǎo yìshí yě zài zhújiàn zēngqiáng, dàjiā kāishǐ zhǔdòng jiǎnshǎo yícìxìng sùliào zhìpǐn de shǐyòng, yōuxiān xuǎnzé lǜsè dītàn de chǎnpǐn. Bǎohù huánjìng bìng fēi yìzhāo yìxī zhī gōng, tā xūyào zhèngfǔ, qǐyè yǔ měi yí wèi gōngmín chángqī gòngtóng nǔlì, cái néng zhēnzhèng shíxiàn rén yǔ zìrán de héxié gòngshēng.",
         items: [
-          { q: "What mistake did people often make in the past regarding economic growth?", a: "只注重经济增长的速度，却忽视了资源的有限性和环境污染的长远代价。 (Focusing only on growth speed while ignoring resource limits and the long-term cost of pollution.)" },
-          { q: "How do businesses benefit from upgrading production processes and phasing out high-energy equipment?", a: "不仅降低了运营成本，还树立了良好的社会形象。 (They lower operating costs and build a positive public image.)" },
-          { q: "What concrete actions are ordinary consumers taking according to the passage?", a: "主动减少一次性塑料制品的使用，优先选择绿色低碳的产品。 (Proactively cutting back on single-use plastics and prioritizing green, low-carbon products.)" }
+          { q: "What mistake did people often make in the past regarding economic growth?", a: "只注重经济增长的速度，却忽视了资源的有限性和环境污染的长远代价。 (Focusing only on growth speed while ignoring resource limits and the long-term cost of pollution.)", aPy: "Zhǐ zhùzhòng jīngjì zēngzhǎng de sùdù, què hūshì le zīyuán de yǒuxiànxìng hé huánjìng wūrǎn de chángyuǎn dàijià.", aEn: "Focusing only on the speed of economic growth while ignoring resource limits and the long-term cost of environmental pollution." },
+          { q: "How do businesses benefit from upgrading production processes and phasing out high-energy equipment?", a: "不仅降低了运营成本，还树立了良好的社会形象。 (They lower operating costs and build a positive public image.)", aPy: "Bùjǐn jiàngdī le yùnyíng chéngběn, hái shùlì le liánghǎo de shèhuì xíngxiàng.", aEn: "Not only did they lower operating costs, they also built a positive social image." },
+          { q: "What concrete actions are ordinary consumers taking according to the passage?", a: "主动减少一次性塑料制品的使用，优先选择绿色低碳的产品。 (Proactively cutting back on single-use plastics and prioritizing green, low-carbon products.)", aPy: "Zhǔdòng jiǎnshǎo yícìxìng sùliào zhìpǐn de shǐyòng, yōuxiān xuǎnzé lǜsè dītàn de chǎnpǐn.", aEn: "Proactively reducing the use of single-use plastic products and prioritizing green, low-carbon products." }
         ]
       },
       {
@@ -2541,9 +2541,9 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Translate each sentence into formal HSK 6 Chinese using key expressions from the reading.",
         items: [
-          { q: "Economic efficiency and social responsibility are not contradictory; rather, they complement each other.", a: "经济效益与社会责任并不矛盾，而是相辅相成。" },
-          { q: "Protecting the environment cannot be accomplished overnight.", a: "保护环境并非一朝一夕之功。" },
-          { q: "Only through long-term joint efforts can we achieve harmonious coexistence between humanity and nature.", a: "只有通过长期共同努力，才能实现人与自然的和谐共生。" }
+          { q: "Economic efficiency and social responsibility are not contradictory; rather, they complement each other.", a: "经济效益与社会责任并不矛盾，而是相辅相成。", aPy: "Jīngjì xiàoyì yǔ shèhuì zérèn bìng bù máodùn, érshì xiāngfǔ-xiāngchéng.", aEn: "Economic benefits and social responsibility are not contradictory; rather, they complement each other." },
+          { q: "Protecting the environment cannot be accomplished overnight.", a: "保护环境并非一朝一夕之功。", aPy: "Bǎohù huánjìng bìngfēi yìzhāo-yìxī zhī gōng.", aEn: "Protecting the environment cannot be achieved overnight." },
+          { q: "Only through long-term joint efforts can we achieve harmonious coexistence between humanity and nature.", a: "只有通过长期共同努力，才能实现人与自然的和谐共生。", aPy: "Zhǐyǒu tōngguò chángqī gòngtóng nǔlì, cáinéng shíxiàn rén yǔ zìrán de héxié gòngshēng.", aEn: "Only through long-term joint efforts can harmonious coexistence between humanity and nature be achieved." }
         ]
       }
     ]
@@ -2580,11 +2580,11 @@ window.PAPERS = [
         instructions: "Fill each blank with the best HSK 7–9 term from the box.",
         bank: ["权衡利弊", "标本兼治", "滞后性", "前瞻性", "瓶颈"],
         items: [
-          { zh: "在制定重大公共政策之前，决策者必须充分___。", py: "Zài zhìdìng zhòngdà gōnggòng zhèngcè zhīqián, juécèzhě bìxū chōngfèn ___.", a: "权衡利弊" },
-          { zh: "治理交通拥堵需要___，既要疏导路口，也要完善公共交通体系。", py: "Zhìlǐ jiāotōng yōngdǔ xūyào ___, jì yào shūdǎo lùkǒu, yě yào wánshàn gōnggòng jiāotōng tǐxì.", a: "标本兼治" },
-          { zh: "由于宏观调控存在一定的___，政策效果往往要半年后才显现。", py: "Yóuyú hóngguān tiáokòng cúnzài yídìng de ___, zhèngcè xiàoguǒ wǎngwǎng yào bàn nián hòu cái xiǎnxiàn.", a: "滞后性" },
-          { zh: "这份五年规划极具___，提前布局了新能源与人工智能基础设施。", py: "Zhè fèn wǔ nián guīhuà jí jù ___, tíqián bùjú le xīn néngyuán yǔ réngōng zhìnéng jīchǔ shèshī.", a: "前瞻性" },
-          { zh: "核心芯片制造技术长期以来一直是制约该产业升级的___。", py: "Héxīn xīnpiàn zhìzào jìshù chángqī yǐlái yìzhí shì zhìyuē gāi chǎnyè shēngjí de ___.", a: "瓶颈" }
+          { zh: "在制定重大公共政策之前，决策者必须充分___。", py: "Zài zhìdìng zhòngdà gōnggòng zhèngcè zhīqián, juécèzhě bìxū chōngfèn ___.", a: "权衡利弊", aPy: "quánhéng-lìbì", aEn: "to weigh the pros and cons" },
+          { zh: "治理交通拥堵需要___，既要疏导路口，也要完善公共交通体系。", py: "Zhìlǐ jiāotōng yōngdǔ xūyào ___, jì yào shūdǎo lùkǒu, yě yào wánshàn gōnggòng jiāotōng tǐxì.", a: "标本兼治", aPy: "biāoběn-jiānzhì", aEn: "to address both the symptoms and the root cause" },
+          { zh: "由于宏观调控存在一定的___，政策效果往往要半年后才显现。", py: "Yóuyú hóngguān tiáokòng cúnzài yídìng de ___, zhèngcè xiàoguǒ wǎngwǎng yào bàn nián hòu cái xiǎnxiàn.", a: "滞后性", aPy: "zhìhòuxìng", aEn: "lag / time-lag effect" },
+          { zh: "这份五年规划极具___，提前布局了新能源与人工智能基础设施。", py: "Zhè fèn wǔ nián guīhuà jí jù ___, tíqián bùjú le xīn néngyuán yǔ réngōng zhìnéng jīchǔ shèshī.", a: "前瞻性", aPy: "qiánzhānxìng", aEn: "foresight / forward-looking" },
+          { zh: "核心芯片制造技术长期以来一直是制约该产业升级的___。", py: "Héxīn xīnpiàn zhìzào jìshù chángqī yǐlái yìzhí shì zhìyuē gāi chǎnyè shēngjí de ___.", a: "瓶颈", aPy: "píngjǐng", aEn: "bottleneck" }
         ]
       }
     ]
@@ -2606,11 +2606,11 @@ window.PAPERS = [
         instructions: "Select the appropriate classical particle or formal connector from the box for each sentence.",
         bank: ["之", "其", "而", "以", "乃"],
         items: [
-          { zh: "学问___大者，往往谦逊温和，不露锋芒。", py: "Xuéwèn ___ dàzhě, wǎngwǎng qiānxùn wēnhé, bú lù fēngmáng.", a: "之" },
-          { zh: "对待传统工艺，既要保留___精髓，又当赋予现代审美。", py: "Duìdài chuántǒng gōngyì, jì yào bǎoliú ___ jīngsuǐ, yòu dāng fùyǔ xiàndài shěnměi.", a: "其" },
-          { zh: "治学当博观___约取，不可浅尝辄止。", py: "Zhìxué dāng bóguān ___ yuēqǔ, bù kě qiǎncháng zhézhǐ.", a: "而" },
-          { zh: "我们应___长远眼光审视技术变革，切忌短视。", py: "Wǒmen yīng ___ chángyuǎn yǎnguāng shěnshì jìshù biàngé, qièjì duǎnshì.", a: "以" },
-          { zh: "诚信___立身之本，亦是企业长久发展的基石。", py: "Chéngxìn ___ lìshēn zhī běn, yì shì qǐyè chángjiǔ fāzhǎn de jīshí.", a: "乃" }
+          { zh: "学问___大者，往往谦逊温和，不露锋芒。", py: "Xuéwèn ___ dàzhě, wǎngwǎng qiānxùn wēnhé, bú lù fēngmáng.", a: "之", aPy: "zhī", aEn: "of / it (literary possessive or pronoun particle)" },
+          { zh: "对待传统工艺，既要保留___精髓，又当赋予现代审美。", py: "Duìdài chuántǒng gōngyì, jì yào bǎoliú ___ jīngsuǐ, yòu dāng fùyǔ xiàndài shěnměi.", a: "其", aPy: "qí", aEn: "its / their / that (literary pronoun)" },
+          { zh: "治学当博观___约取，不可浅尝辄止。", py: "Zhìxué dāng bóguān ___ yuēqǔ, bù kě qiǎncháng zhézhǐ.", a: "而", aPy: "ér", aEn: "and / yet / while (literary conjunction)" },
+          { zh: "我们应___长远眼光审视技术变革，切忌短视。", py: "Wǒmen yīng ___ chángyuǎn yǎnguāng shěnshì jìshù biàngé, qièjì duǎnshì.", a: "以", aPy: "yǐ", aEn: "in order to / by means of / with" },
+          { zh: "诚信___立身之本，亦是企业长久发展的基石。", py: "Chéngxìn ___ lìshēn zhī běn, yì shì qǐyè chángjiǔ fāzhǎn de jīshí.", a: "乃", aPy: "nǎi", aEn: "to be / thus / indeed (literary copula/adverb)" }
         ]
       },
       {
@@ -2618,10 +2618,10 @@ window.PAPERS = [
         title: "Translate into formal Chinese",
         instructions: "Render each English sentence into concise formal Chinese using classical particles (之, 其, 乃, 鉴于, 与其……不如).",
         items: [
-          { q: "Sincerity is the foundation of establishing oneself in society.", a: "诚信乃立身之本。" },
-          { q: "In view of the rapid changes in the market, we must adjust our strategy in a timely manner.", a: "鉴于市场变化迅速，我们须及时调整策略。" },
-          { q: "Rather than complaining about difficulties, it is better to seek feasible solutions.", a: "与其抱怨困难，不如寻求可行之策。" },
-          { q: "Preserve its essence while discarding its dregs.", a: "取其精华，去其糟粕。" }
+          { q: "Sincerity is the foundation of establishing oneself in society.", a: "诚信乃立身之本。", aPy: "Chéngxìn nǎi lìshēn zhī běn.", aEn: "Integrity is the foundation of personal conduct." },
+          { q: "In view of the rapid changes in the market, we must adjust our strategy in a timely manner.", a: "鉴于市场变化迅速，我们须及时调整策略。", aPy: "Jiànyú shìchǎng biànhuà xùnsù, wǒmen xū jíshí tiáozhěng cèlüè.", aEn: "Given the rapid market changes, we must adjust our strategy in a timely manner." },
+          { q: "Rather than complaining about difficulties, it is better to seek feasible solutions.", a: "与其抱怨困难，不如寻求可行之策。", aPy: "Yǔqí bàoyuàn kùnnan, bùrú xúnqiú kěxíng zhī cè.", aEn: "Rather than complaining about difficulties, it is better to seek a feasible solution." },
+          { q: "Preserve its essence while discarding its dregs.", a: "取其精华，去其糟粕。", aPy: "Qǔ qí jīnghuá, qù qí zāopò.", aEn: "Absorb the essence and discard the dross." }
         ]
       }
     ]
@@ -2658,11 +2658,11 @@ window.PAPERS = [
         instructions: "Fill each blank with the most fitting literary idiom from the box.",
         bank: ["高屋建瓴", "鞭辟入里", "未雨绸缪", "相得益彰", "集思广益"],
         items: [
-          { zh: "教授的讲座___，从宏观历史脉络梳理了现代科学思想的演变。", py: "Jiàoshòu de jiǎngzuò ___, cóng hóngguān lìshǐ màiluò shūlǐ le xiàndài kēxué sīxiǎng de yǎnbiàn.", a: "高屋建瓴" },
-          { zh: "这篇书评对当代城市孤独感的剖析可谓___，令读者深感共鸣。", py: "Zhè piān shūpíng duì dāngdài chéngshì gūdúgǎn de pōuxī kěwèi ___, lìng dúzhě shēngǎn gòngmíng.", a: "鞭辟入里" },
-          { zh: "面对气候变化可能引发的粮食危机，各国必须___，提前建立储备机制。", py: "Miànduì qìhòu biànhuà kěnéng yǐnfā de liángshi wēijī, gèguó bìxū ___, tíqián jiànlì chǔbèi jīzhì.", a: "未雨绸缪" },
-          { zh: "古典园林的留白意境与现代极简建筑设计结合，往往能达到___的效果。", py: "Gǔdiǎn yuánlín de liúbái yìjìng yǔ xiàndài jíjiǎn jiànzhù shèjì jiéhé, wǎngwǎng néng dádào ___ de xiàoguǒ.", a: "相得益彰" },
-          { zh: "重大课题攻关不能仅靠个人单打独斗，唯有___方能突破难关。", py: "Zhòngdà kètí gōngguān bù néng jǐn kào gèrén dāndǎ dúdòu, wéiyǒu ___ fāng néng tūpò nánguān.", a: "集思广益" }
+          { zh: "教授的讲座___，从宏观历史脉络梳理了现代科学思想的演变。", py: "Jiàoshòu de jiǎngzuò ___, cóng hóngguān lìshǐ màiluò shūlǐ le xiàndài kēxué sīxiǎng de yǎnbiàn.", a: "高屋建瓴", aPy: "gāowū-jiànlíng", aEn: "to have a commanding, strategic view from above" },
+          { zh: "这篇书评对当代城市孤独感的剖析可谓___，令读者深感共鸣。", py: "Zhè piān shūpíng duì dāngdài chéngshì gūdúgǎn de pōuxī kěwèi ___, lìng dúzhě shēngǎn gòngmíng.", a: "鞭辟入里", aPy: "biānpì-rùlǐ", aEn: "incisive and penetrating (of analysis)" },
+          { zh: "面对气候变化可能引发的粮食危机，各国必须___，提前建立储备机制。", py: "Miànduì qìhòu biànhuà kěnéng yǐnfā de liángshi wēijī, gèguó bìxū ___, tíqián jiànlì chǔbèi jīzhì.", a: "未雨绸缪", aPy: "wèiyǔ-chóumóu", aEn: "to prepare ahead of time for a rainy day" },
+          { zh: "古典园林的留白意境与现代极简建筑设计结合，往往能达到___的效果。", py: "Gǔdiǎn yuánlín de liúbái yìjìng yǔ xiàndài jíjiǎn jiànzhù shèjì jiéhé, wǎngwǎng néng dádào ___ de xiàoguǒ.", a: "相得益彰", aPy: "xiāngdé-yìzhāng", aEn: "to complement each other and shine together" },
+          { zh: "重大课题攻关不能仅靠个人单打独斗，唯有___方能突破难关。", py: "Zhòngdà kètí gōngguān bù néng jǐn kào gèrén dāndǎ dúdòu, wéiyǒu ___ fāng néng tūpò nánguān.", a: "集思广益", aPy: "jísī-guǎngyì", aEn: "to pool collective wisdom" }
         ]
       }
     ]
@@ -2685,9 +2685,9 @@ window.PAPERS = [
         passage: "生成式人工智能的迅猛发展，正在深刻重塑人类获取知识与创作表达的方式。在文化遗产保护领域，算法与高清数字建模不仅让濒临损毁的古籍善本与石窟壁画得以永久留存，还使跨语种文献检索与比对变得前所未有地高效。然而，技术赋能的背后亦潜藏着不容忽视的伦理隐忧。倘若过度依赖算法生成所谓‘复原’图像或标准化叙事，原本承载着地域记忆与工匠温度的文化细节便可能被悄然抹平，甚至引发真伪难辨的认知偏差。更值得深思的是，算法训练往往偏向主流语料，若缺乏审慎的伦理规范与学术把关，弱势群体的口述历史与非物质文化遗产极易在数字浪潮中被边缘化。因此，真正的智慧在于让技术始终服务于人文价值——在拥抱创新工具的同时，坚守真实性、透明度与文化多样性，方能使千年文脉在数字时代焕发持久生机。",
         passagePy: "Shēngchéngshì réngōng zhìnéng de xùnměng fāzhǎn, zhèngzài shēnkè chóngsù rénlèi huòqǔ zhīshi yǔ chuàngzuò biǎodá de fāngshì. Zài wénhuà yíchǎn bǎohù lǐngyù, suànfǎ yǔ gāoqīng shùzì jiànmó bùjǐn ràng bīnlín sǔnhuǐ de gǔjí shànběn yǔ shíkū bìhuà déyǐ yǒngjiǔ liúcún, hái shǐ kuà yǔzhǒng wénxiàn jiǎnsuǒ yǔ bǐduì biànde qiánsuǒwèiyǒu de gāoxiào. Rán'ér, jìshù fùnéng de bèihòu yì qiáncáng zhe bù róng hūshì de lúnlǐ yǐnyōu. Tǎngruò guòdù yīlài suànfǎ shēngchéng suǒwèi 'fùyuán' túxiàng huò biāozhǔnhuà xùshì, yuánběn chéngzài zhe dìyù jìyì yǔ gōngjiàng wēndù de wénhuà xìjié biàn kěnéng bèi qiǎorán mǒpíng, shènzhì yǐnfā zhēnwěi nánbiàn de rènzhī piānchā. Gèng zhídé shēnsī de shì, suànfǎ xùnliàn wǎngwǎng piānxiàng zhǔliú yǔliào, ruò quēfá shěnshèn de lúnlǐ guīfàn yǔ xuéshù bǎguān, ruòshì qúntǐ de kǒushù lìshǐ yǔ fēiwùzhì wénhuà yíchǎn jíyì zài shùzì làngcháo zhōng bèi biānyuánhuà. Yīncǐ, zhēnzhèng de zhìhuì zàiyú ràng jìshù shǐzhōng fúwù yú rénwén jiàzhí — zài yōngbào chuàngxīn gōngjù de tóngshí, jiānshǒu zhēnshíxìng, tòumíngdù yǔ wénhuà duōyàngxìng, fāng néng shǐ qiānnián wénmài zài shùzì shídài huànfā chíjiǔ shēngjī.",
         items: [
-          { q: "What two major benefits do algorithms and digital modeling bring to cultural heritage preservation?", a: "使濒临损毁的古籍善本与石窟壁画得以永久留存，并让跨语种文献检索与比对更加高效。 (They permanently preserve endangered rare books and grotto murals, and make cross-lingual document retrieval and comparison far more efficient.)" },
-          { q: "Why does the author warn against over-reliance on AI-generated 'restoration' images and standardized narratives?", a: "承载地域记忆与工匠温度的文化细节可能被抹平，甚至引发真伪难辨的认知偏差。 (Cultural details carrying local memory and artisan warmth may be erased, potentially causing cognitive bias where authenticity is hard to discern.)" },
-          { q: "Why are minority oral histories and intangible cultural heritage at risk of marginalization, and what principles must guide AI use?", a: "因为算法训练偏向主流语料；必须在拥抱技术的同时坚守真实性、透明度与文化多样性，让技术服务于人文价值。 (Because algorithm training favors mainstream corpora; we must uphold authenticity, transparency, and cultural diversity so technology serves humanistic values.)" }
+          { q: "What two major benefits do algorithms and digital modeling bring to cultural heritage preservation?", a: "使濒临损毁的古籍善本与石窟壁画得以永久留存，并让跨语种文献检索与比对更加高效。 (They permanently preserve endangered rare books and grotto murals, and make cross-lingual document retrieval and comparison far more efficient.)", aPy: "Shǐ bīnlín sǔnhuǐ de gǔjí shànběn yǔ shíkū bìhuà déyǐ yǒngjiǔ liúcún, bìng ràng kuà yǔzhǒng wénxiàn jiǎnsuǒ yǔ bǐduì gèngjiā gāoxiào.", aEn: "They permanently preserve endangered rare books and grotto murals, and make cross-lingual document retrieval and comparison far more efficient." },
+          { q: "Why does the author warn against over-reliance on AI-generated 'restoration' images and standardized narratives?", a: "承载地域记忆与工匠温度的文化细节可能被抹平，甚至引发真伪难辨的认知偏差。 (Cultural details carrying local memory and artisan warmth may be erased, potentially causing cognitive bias where authenticity is hard to discern.)", aPy: "Chéngzài dìyù jìyì yǔ gōngjiàng wēndù de wénhuà xìjié kěnéng bèi mǒpíng, shènzhì yǐnfā zhēnwěi nánbiàn de rènzhī piānchā.", aEn: "Cultural details carrying local memory and artisan warmth may be erased, potentially causing cognitive bias where authenticity is hard to discern." },
+          { q: "Why are minority oral histories and intangible cultural heritage at risk of marginalization, and what principles must guide AI use?", a: "因为算法训练偏向主流语料；必须在拥抱技术的同时坚守真实性、透明度与文化多样性，让技术服务于人文价值。 (Because algorithm training favors mainstream corpora; we must uphold authenticity, transparency, and cultural diversity so technology serves humanistic values.)", aPy: "Yīnwèi suànfǎ xùnliàn piānxiàng zhǔliú yǔliào; bìxū zài yōngbào jìshù de tóngshí jiānshǒu zhēnshíxìng, tòumíngdù yǔ wénhuà duōyàngxìng, ràng jìshù fúwù yú rénwén jiàzhí.", aEn: "Because algorithm training favors mainstream corpora; while embracing technology, we must uphold authenticity, transparency, and cultural diversity so that technology serves humanistic values." }
         ]
       },
       {
@@ -2695,9 +2695,9 @@ window.PAPERS = [
         title: "Translate into Chinese",
         instructions: "Translate each sentence into academic HSK 7–9 Chinese.",
         items: [
-          { q: "Behind technological empowerment lie ethical concerns that cannot be ignored.", a: "技术赋能的背后潜藏着不容忽视的伦理隐忧。" },
-          { q: "Without prudent ethical standards, minority cultures risk being marginalized in the digital wave.", a: "若缺乏审慎的伦理规范，弱势文化极易在数字浪潮中被边缘化。" },
-          { q: "True wisdom lies in ensuring that technology always serves humanistic values.", a: "真正的智慧在于让技术始终服务于人文价值。" }
+          { q: "Behind technological empowerment lie ethical concerns that cannot be ignored.", a: "技术赋能的背后潜藏着不容忽视的伦理隐忧。", aPy: "Jìshù fùnéng de bèihòu qiáncáng zhe bùróng hūshì de lúnlǐ yǐnyōu.", aEn: "Behind technological empowerment lurk ethical concerns that cannot be ignored." },
+          { q: "Without prudent ethical standards, minority cultures risk being marginalized in the digital wave.", a: "若缺乏审慎的伦理规范，弱势文化极易在数字浪潮中被边缘化。", aPy: "Ruò quēfá shěnshèn de lúnlǐ guīfàn, ruòshì wénhuà jíyì zài shùzì làngcháo zhōng bèi biānyuánhuà.", aEn: "Without prudent ethical standards, vulnerable cultures can easily be marginalized in the digital wave." },
+          { q: "True wisdom lies in ensuring that technology always serves humanistic values.", a: "真正的智慧在于让技术始终服务于人文价值。", aPy: "Zhēnzhèng de zhìhuì zàiyú ràng jìshù shǐzhōng fúwù yú rénwén jiàzhí.", aEn: "True wisdom lies in ensuring that technology always serves humanistic values." }
         ]
       }
     ]

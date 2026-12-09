@@ -1625,6 +1625,20 @@
     return `<p class="zh passage-zh passage-ruby" lang="zh-Hans">${rubyTextHtml(passage, pyStr)}</p>`;
   }
 
+  function gapRubyHtml(zhStr, pyStr) {
+    if (!pyStr) return gapZh(zhStr);
+    const zParts = zhStr.split("___");
+    const pParts = pyStr.split("___");
+    if (zParts.length === pParts.length) {
+      return zParts.map((zp, idx) => rubyTextHtml(zp, pParts[idx])).join('<span class="gap" aria-label="blank"></span>');
+    }
+    return `${gapZh(zhStr)} <span class="py">${gap(pyStr)}</span>`;
+  }
+  const bankItem = (w) => {
+    const found = WORDS.find((x) => x.zh === w);
+    if (found && found.py) return `<span class="bank-word"><span class="zh ruby-inline" lang="zh-Hans">${rubyTextHtml(w, found.py)}</span><span class="py py-only">${esc(found.py)}</span></span>`;
+    return zh(w);
+  };
   const promptOf = (it) => {
     if (hasZh(it.q) && it.py) return `<span class="prompt zh ruby-inline" lang="zh-Hans">${rubyTextHtml(it.q, it.py)}</span><span class="prompt py py-only">${esc(it.py)}</span>`;
     return `<span class="prompt">${hasZh(it.q) ? zh(it.q) : esc(it.q)}${it.py ? ` <span class="py">${esc(it.py)}</span>` : ""}</span>`;
@@ -1640,8 +1654,8 @@
         <ul class="options">${opts.map((o, k) => `<li><b>${LETTERS[k]}</b> ${esc(o)}</li>`).join("")}</ul>
       </div>`;
     },
-    fill: (s) => `${s.bank ? `<div class="bank" aria-label="Word box">${s.bank.map(zh).join("")}</div>` : ""}
-      <ol class="items items-fill">${s.items.map((it) => `<li><span class="prompt"><span class="zh" lang="zh-Hans">${gapZh(it.zh)}</span> <span class="py">${gap(it.py)}</span></span>${ans(it.a)}</li>`).join("")}</ol>`,
+    fill: (s) => `${s.bank ? `<div class="bank" aria-label="Word box">${s.bank.map(bankItem).join("")}</div>` : ""}
+      <ol class="items items-fill">${s.items.map((it) => `<li><span class="prompt zh ruby-inline" lang="zh-Hans">${gapRubyHtml(it.zh, it.py)}</span><span class="prompt py py-only">${gap(it.py)}</span>${ans(it.a, it)}</li>`).join("")}</ol>`,
     grid: (s) => `<div class="grid-sheet">${s.items.map((it) => `
       <div class="grid-row">
         <div class="grid-info"><span class="zh">${esc(it.zh)}</span><span class="py">${esc(it.py)}</span><span class="en">${esc(it.en)}${it.strokes ? ` · ${it.strokes} strokes` : ""}</span></div>
@@ -2654,7 +2668,7 @@
     const sections = gen.secs.map((key) => {
       if (key === "py") return { type: "tone", title: "Write the pinyin", instructions: "Write the pinyin for each word, with tone marks.", items: take(gen.n).map((w) => ({ q: w.zh, a: w.py })) };
       if (key === "en") return { type: "translate", title: "What does it mean?", instructions: "Write the English meaning of each word.", items: take(gen.n, (w) => !!w.en).map((w) => ({ q: w.zh, py: w.py, a: w.en })) };
-      if (key === "zh") return { type: "translate", title: "Write the characters", instructions: "Write each word in Chinese characters. The pinyin is there to help.", items: take(gen.n, (w) => !!w.en).map((w) => ({ q: shortEn(w.en), py: w.py, a: w.zh })) };
+      if (key === "zh") return { type: "translate", title: "Write the characters", instructions: "Write each word in Chinese characters. The pinyin is there to help.", items: take(gen.n, (w) => !!w.en).map((w) => ({ q: shortEn(w.en), py: w.py, a: w.zh, aPy: w.py, aEn: shortEn(w.en) })) };
       if (key === "match") {
         const seen = new Set();
         const ws = take(8, (w) => { const e = shortEn(w.en); if (!e || seen.has(e) || e.length > 28) return false; seen.add(e); return true; });
