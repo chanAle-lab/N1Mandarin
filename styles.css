@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
   --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
   --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
@@ -30,6 +31,7 @@
 }
 
 [data-theme="dark"] {
+  color-scheme: dark;
   /* Inkstone charcoal + warm dark surface + glowing vermilion accent */
   --color-bg: oklch(0.18 0.012 60);
   --color-surface: oklch(0.23 0.014 60);
@@ -1400,6 +1402,7 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
   transition: border-color .15s ease;
 }
 .daily-level-select:hover, .daily-level-select:focus-visible { border-color: var(--color-accent); outline: none; }
+select option, .daily-level-select option { background-color: var(--color-surface); color: var(--color-ink); }
 
 /* Progress Dashboard & Backup */
 .progress-box { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius); padding: var(--space-5); margin-top: var(--space-6); display: grid; gap: var(--space-4); }
