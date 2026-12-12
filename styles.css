@@ -1577,6 +1577,53 @@ select option, .daily-level-select option { background-color: var(--color-surfac
 .slide-en { font-size: var(--text-sm); color: var(--color-muted); }
 .slide-stage.hide-py .slide-py { display: none; }
 .slide-stage.hide-en .slide-en { display: none; }
+.slide-toolbar-group .btn.is-active {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+.slide-quiz-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  margin-bottom: var(--space-3);
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+}
+.slide-quiz-opts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.is-quiz-hidden-en .slide-en,
+.is-quiz-hidden-py .slide-py,
+.is-quiz-hidden-zh .slide-item-zh,
+.is-quiz-hidden-zh .slide-reading-zh {
+  opacity: 0;
+  filter: blur(4px);
+  user-select: none;
+  transition: opacity .18s ease, filter .18s ease;
+}
+.is-quiz-revealed .slide-en,
+.is-quiz-revealed .slide-py,
+.is-quiz-revealed .slide-item-zh,
+.is-quiz-revealed .slide-reading-zh {
+  transition: opacity .18s ease, filter .18s ease;
+}
+.slide-kbd-hint {
+  text-align: center;
+  margin-top: var(--space-2);
+  margin-bottom: 0;
+}
+.slide-kbd-hint kbd {
+  display: inline-block;
+  padding: 1px 5px;
+  border: 1px solid var(--color-line);
+  border-radius: 4px;
+  background: var(--color-surface);
+  font-family: var(--font-mono);
+  font-size: 0.75em;
+}
 .slide-reading-list, .slide-dialogue-list { display: grid; gap: var(--space-3); }
 .slide-reading-row, .slide-dialogue-row {
   display: grid;

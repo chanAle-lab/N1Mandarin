@@ -2745,7 +2745,78 @@
     { id: "grammar", label: "Grammar" },
     { id: "extra", label: "Extras" }
   ];
-  const slideState = { level: "hsk1", deckIdx: 0, slideIdx: 0, py: true, en: true, teacher: true, presenter: false, warmup: null };
+  const SLIDE_RESUME_KEY = "n1m_slide_resume_v1";
+  const slideState = {
+    level: "hsk1",
+    deckIdx: 0,
+    slideIdx: 0,
+    py: true,
+    en: true,
+    teacher: true,
+    presenter: false,
+    warmup: null,
+    quiz: false,
+    quizHide: "en",
+    quizOrder: null,
+    quizKey: "",
+    quizRevealed: []
+  };
+  function resetSlideQuiz() {
+    slideState.quizOrder = null;
+    slideState.quizKey = "";
+    slideState.quizRevealed = [];
+  }
+  function saveSlideResume(forcedLevel) {
+    try {
+      const activeLevel = forcedLevel || slideState.level;
+      const decks = getDecksForLevel(activeLevel);
+      if (!decks.length) return;
+      const dIdx = ((slideState.deckIdx % decks.length) + decks.length) % decks.length;
+      const deck = decks[dIdx];
+      const sIdx = ((slideState.slideIdx % deck.slides.length) + deck.slides.length) % deck.slides.length;
+      const key = forcedLevel ? `${SLIDE_RESUME_KEY}_${forcedLevel}` : SLIDE_RESUME_KEY;
+      localStorage.setItem(key, JSON.stringify({ level: activeLevel, deckId: deck.id, deckIdx: dIdx, slideIdx: sIdx }));
+    } catch {}
+  }
+  function loadSlideResume(forcedLevel) {
+    try {
+      const key = forcedLevel ? `${SLIDE_RESUME_KEY}_${forcedLevel}` : SLIDE_RESUME_KEY;
+      const raw = localStorage.getItem(key);
+      if (!raw) return;
+      const saved = JSON.parse(raw);
+      if (!saved || typeof saved !== "object") return;
+      if (!forcedLevel && saved.level && SLIDE_LEVELS.some((l) => l.id === saved.level)) {
+        slideState.level = saved.level;
+      }
+      const decks = getDecksForLevel(forcedLevel || slideState.level);
+      if (!decks.length) { slideState.deckIdx = 0; slideState.slideIdx = 0; return; }
+      let dIdx = typeof saved.deckIdx === "number" ? saved.deckIdx : 0;
+      if (saved.deckId) {
+        const found = decks.findIndex((d) => d.id === saved.deckId);
+        if (found >= 0) dIdx = found;
+      }
+      dIdx = Math.max(0, Math.min(dIdx, decks.length - 1));
+      const deck = decks[dIdx];
+      const sIdx = Math.max(0, Math.min(typeof saved.slideIdx === "number" ? saved.slideIdx : 0, deck.slides.length - 1));
+      slideState.deckIdx = dIdx;
+      slideState.slideIdx = sIdx;
+    } catch {}
+  }
+  function getQuizItems(slide, slideKey) {
+    const items = slide.items || [];
+    if (!slideState.quiz || !items.length) return items.map((item, origIdx) => ({ item, origIdx }));
+    if (slideState.quizKey !== slideKey || !Array.isArray(slideState.quizOrder) || slideState.quizOrder.length !== items.length) {
+      const order = items.map((_, i) => i);
+      for (let i = order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [order[i], order[j]] = [order[j], order[i]];
+      }
+      slideState.quizOrder = order;
+      slideState.quizKey = slideKey;
+      slideState.quizRevealed = [];
+    }
+    return slideState.quizOrder.map((origIdx) => ({ item: items[origIdx], origIdx }));
+  }
   function getDecksForLevel(lvl) {
     return (window.TEACHER_DECKS || []).filter((d) => (d.level || "hsk1") === lvl);
   }
@@ -2756,7 +2827,7 @@
     dialogue: "Conversation Practice"
   };
 
-  function renderSlideBody(slide) {
+  function renderSlideBody(slide, slideKey) {
     const kind = slide.kind || "vocab";
     if (kind === "intro") {
       return `
@@ -2765,11 +2836,16 @@
           <p class="slide-intro-goal">${latin(esc(slide.tip || ""))}</p>
         </div>`;
     }
+    const quizCls = (origIdx) => {
+      if (!slideState.quiz) return "";
+      return slideState.quizRevealed.includes(origIdx) ? " is-quiz-revealed" : ` is-quiz-hidden-${slideState.quizHide}`;
+    };
+    const entries = getQuizItems(slide, slideKey);
     if (kind === "fluency") {
       return `
         <div class="slide-reading-list">
-          ${slide.items.map(([itemZh, itemPy, itemEn]) => `
-            <button type="button" class="slide-reading-row" data-say="${esc(itemZh)}" title="Listen">
+          ${entries.map(({ item: [itemZh, itemPy, itemEn], origIdx }) => `
+            <button type="button" class="slide-reading-row${quizCls(origIdx)}" data-say="${esc(itemZh)}" data-quiz-idx="${origIdx}" title="Listen">
               <span class="slide-reading-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
               <span class="slide-py lat">${esc(itemPy)}</span>
               <span class="slide-en">${esc(itemEn)}</span>
@@ -2780,8 +2856,8 @@
       const p = slide.prompt;
       return `
         <div class="slide-dialogue-list">
-          ${slide.items.map(([itemZh, itemPy, itemEn, speaker], idx) => `
-            <button type="button" class="slide-dialogue-row" data-say="${esc(itemZh)}" title="Listen">
+          ${entries.map(({ item: [itemZh, itemPy, itemEn, speaker], origIdx }, idx) => `
+            <button type="button" class="slide-dialogue-row${quizCls(origIdx)}" data-say="${esc(itemZh)}" data-quiz-idx="${origIdx}" title="Listen">
               <span class="slide-speaker">${esc(speaker || (idx % 2 === 0 ? "A" : "B"))}</span>
               <span class="slide-dialogue-text">
                 <span class="slide-reading-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
@@ -2800,10 +2876,10 @@
     }
     return `
       <div class="slide-items-grid${slide.items.length === 4 ? " is-2x2" : ""}">
-        ${slide.items.map(([itemZh, itemPy, itemEn]) => {
+        ${entries.map(({ item: [itemZh, itemPy, itemEn], origIdx }) => {
           const sayText = itemZh.includes(" | ") && /[A-Za-z]/.test(itemZh.split(" | ")[0]) ? itemZh.split(" | ").slice(1).join(" | ") : itemZh;
           return `
-          <button type="button" class="slide-item-btn" data-say="${esc(sayText)}" title="Listen">
+          <button type="button" class="slide-item-btn${quizCls(origIdx)}" data-say="${esc(sayText)}" data-quiz-idx="${origIdx}" title="Listen">
             <span class="slide-item-zh zh" lang="zh-Hans">${esc(itemZh)}</span>
             <span class="slide-py lat">${esc(itemPy)}</span>
             <span class="slide-en">${esc(itemEn)}</span>
@@ -2860,13 +2936,25 @@
             <button type="button" class="btn small ghost" data-deck-next title="Next lesson" aria-label="Next lesson">›</button>
           </div>
           <div class="slide-toolbar-group">
-            <button type="button" class="btn small ghost" data-slide-py aria-pressed="${slideState.py}">${slideState.py ? "Pinyin: On" : "Pinyin: Off"}</button>
-            <button type="button" class="btn small ghost" data-slide-en aria-pressed="${slideState.en}">${slideState.en ? "English: On" : "English: Off"}</button>
+            <button type="button" class="btn small ghost" data-slide-py aria-pressed="${slideState.py}" title="Toggle Pinyin (P)">${slideState.py ? "Pinyin: On" : "Pinyin: Off"}</button>
+            <button type="button" class="btn small ghost" data-slide-en aria-pressed="${slideState.en}" title="Toggle English (E)">${slideState.en ? "English: On" : "English: Off"}</button>
             <button type="button" class="btn small ghost" data-slide-teacher aria-pressed="${slideState.teacher}">${slideState.teacher ? "Teacher Cue: On" : "Teacher Cue: Off"}</button>
+            <button type="button" class="btn small ghost${slideState.quiz ? " is-active" : ""}" data-slide-quiz aria-pressed="${slideState.quiz}" title="Quiz This Slide (Q)">${slideState.quiz ? "Quiz: On" : "Quiz Slide"}</button>
             <button type="button" class="btn small ghost" data-slide-warmup>Warm-Up</button>
-            <button type="button" class="btn small" data-slide-presenter>${slideState.presenter ? "Exit Presenter" : "Presenter Mode"}</button>
+            <button type="button" class="btn small" data-slide-presenter title="Fullscreen Presenter Mode (F)">${slideState.presenter ? "Exit Presenter" : "Presenter Mode"}</button>
           </div>
         </div>
+        ${slideState.quiz && kind !== "intro" ? `
+          <div class="slide-quiz-bar">
+            <span class="mono small">QUIZ MODE · Tap any card to reveal &amp; listen</span>
+            <div class="slide-quiz-opts">
+              <button type="button" class="chip small" data-quiz-hide="en" aria-pressed="${slideState.quizHide === "en"}">Hide English</button>
+              <button type="button" class="chip small" data-quiz-hide="py" aria-pressed="${slideState.quizHide === "py"}">Hide Pinyin</button>
+              <button type="button" class="chip small" data-quiz-hide="zh" aria-pressed="${slideState.quizHide === "zh"}">Hide Characters</button>
+              <button type="button" class="btn small ghost" data-quiz-shuffle>Shuffle</button>
+              <button type="button" class="btn small ghost" data-quiz-reveal-all>Reveal All</button>
+            </div>
+          </div>` : ""}
         ${slideState.warmup ? `
           <div class="slide-warmup">
             <div class="slide-warmup-main">
@@ -2887,17 +2975,18 @@
             <span class="mono small muted">${esc(deck.no)} · ${sIdx + 1} / ${deck.slides.length}</span>
           </div>
           ${kind !== "intro" && slide.tip ? `<p class="slide-tip">${latin(esc(slide.tip))}</p>` : ""}
-          ${renderSlideBody(slide)}
+          ${renderSlideBody(slide, `${deck.id}:${sIdx}`)}
           ${slideState.teacher && slide.teacher ? `<p class="slide-teacher-cue"><strong>Teacher cue:</strong> ${latin(esc(slide.teacher))}</p>` : ""}
           ${sIdx === deck.slides.length - 1 && hwLinks.length ? `<p class="further" style="margin-top:var(--space-2);"><span>Assign homework</span>${hwLinks.join("")}</p>` : ""}
         </div>
         <div class="slide-nav-bar">
-          <button type="button" class="btn small ghost" data-slide-prev>← Prev</button>
+          <button type="button" class="btn small ghost" data-slide-prev title="Previous slide (←)">← Prev</button>
           <div class="slide-dots" role="tablist" aria-label="Slides in deck">
             ${deck.slides.map((sl, i) => `<button type="button" class="slide-dot${i === sIdx ? " is-active" : ""}" data-slide-jump="${i}" aria-label="Slide ${i + 1}: ${esc(sl.title)}" title="${esc(sl.title)}"></button>`).join("")}
           </div>
-          <button type="button" class="btn small" data-slide-next>Next →</button>
+          <button type="button" class="btn small" data-slide-next title="Next slide (→)">Next →</button>
         </div>
+        <p class="slide-kbd-hint muted small no-print">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate · <kbd>P</kbd> Pinyin · <kbd>E</kbd> English · <kbd>Q</kbd> Quiz · <kbd>F</kbd> Presenter</p>
       </section>`;
   }
 
@@ -2918,6 +3007,8 @@
       slideState.deckIdx = 0;
       slideState.slideIdx = 0;
       slideState.warmup = null;
+      resetSlideQuiz();
+      saveSlideResume(forcedLevel);
       redraw();
     }));
     if (!decks.length) return;
@@ -2927,6 +3018,8 @@
         slideState.deckIdx = +deckPick.value;
         slideState.slideIdx = 0;
         slideState.warmup = null;
+        resetSlideQuiz();
+        saveSlideResume(forcedLevel);
         redraw();
       });
     }
@@ -2935,6 +3028,8 @@
       slideState.deckIdx = (slideState.deckIdx - 1 + decks.length) % decks.length;
       slideState.slideIdx = 0;
       slideState.warmup = null;
+      resetSlideQuiz();
+      saveSlideResume(forcedLevel);
       redraw();
     });
     const dn = studio.querySelector("[data-deck-next]");
@@ -2942,20 +3037,28 @@
       slideState.deckIdx = (slideState.deckIdx + 1) % decks.length;
       slideState.slideIdx = 0;
       slideState.warmup = null;
+      resetSlideQuiz();
+      saveSlideResume(forcedLevel);
       redraw();
     });
     studio.querySelectorAll("[data-slide-jump]").forEach((b) => b.addEventListener("click", () => {
       slideState.slideIdx = +b.dataset.slideJump;
+      resetSlideQuiz();
+      saveSlideResume(forcedLevel);
       redraw();
     }));
     studio.querySelector("[data-slide-prev]").addEventListener("click", () => {
       const deck = decks[slideState.deckIdx % decks.length];
       slideState.slideIdx = (slideState.slideIdx - 1 + deck.slides.length) % deck.slides.length;
+      resetSlideQuiz();
+      saveSlideResume(forcedLevel);
       redraw();
     });
     studio.querySelector("[data-slide-next]").addEventListener("click", () => {
       const deck = decks[slideState.deckIdx % decks.length];
       slideState.slideIdx = (slideState.slideIdx + 1) % deck.slides.length;
+      resetSlideQuiz();
+      saveSlideResume(forcedLevel);
       redraw();
     });
     studio.querySelector("[data-slide-py]").addEventListener("click", () => {
@@ -2970,6 +3073,41 @@
       slideState.teacher = !slideState.teacher;
       redraw();
     });
+    studio.querySelector("[data-slide-quiz]").addEventListener("click", () => {
+      slideState.quiz = !slideState.quiz;
+      resetSlideQuiz();
+      redraw();
+    });
+    studio.querySelectorAll("[data-quiz-hide]").forEach((b) => b.addEventListener("click", () => {
+      slideState.quizHide = b.dataset.quizHide;
+      slideState.quizRevealed = [];
+      redraw();
+    }));
+    const qs = studio.querySelector("[data-quiz-shuffle]");
+    if (qs) qs.addEventListener("click", () => {
+      resetSlideQuiz();
+      redraw();
+    });
+    const qr = studio.querySelector("[data-quiz-reveal-all]");
+    if (qr) qr.addEventListener("click", () => {
+      const deck = decks[slideState.deckIdx % decks.length];
+      const sIdx = ((slideState.slideIdx % deck.slides.length) + deck.slides.length) % deck.slides.length;
+      const items = (deck.slides[sIdx] && deck.slides[sIdx].items) || [];
+      slideState.quizRevealed = items.map((_, i) => i);
+      redraw();
+    });
+    if (slideState.quiz) {
+      studio.querySelectorAll("[data-quiz-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const origIdx = +btn.dataset.quizIdx;
+          if (!slideState.quizRevealed.includes(origIdx)) {
+            slideState.quizRevealed.push(origIdx);
+            btn.classList.remove("is-quiz-hidden-en", "is-quiz-hidden-py", "is-quiz-hidden-zh");
+            btn.classList.add("is-quiz-revealed");
+          }
+        });
+      });
+    }
     studio.querySelector("[data-slide-presenter]").addEventListener("click", () => {
       slideState.presenter = !slideState.presenter;
       redraw();
@@ -2990,21 +3128,39 @@
   document.addEventListener("keydown", (e) => {
     const isSlides = location.hash === "#/slides";
     const isElf = location.hash === "#/enjoy-life-forever";
-    if ((!isSlides && !isElf) || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    if ((!isSlides && !isElf) || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
     const forcedLevel = isElf ? "elf" : undefined;
     const decks = getDecksForLevel(forcedLevel || slideState.level);
     if (!decks.length) return;
     const deck = decks[slideState.deckIdx % decks.length];
     const container = main.querySelector("[data-slides-wrap]");
     if (!container) return;
+    const k = e.key.toLowerCase();
+    let handled = true;
     if (e.key === "ArrowRight") {
       slideState.slideIdx = (slideState.slideIdx + 1) % deck.slides.length;
-      container.innerHTML = renderSlidesStudio(forcedLevel); wireSpeak(container); wireSlidesStudio(forcedLevel);
+      resetSlideQuiz();
+      saveSlideResume(forcedLevel);
     } else if (e.key === "ArrowLeft") {
       slideState.slideIdx = (slideState.slideIdx - 1 + deck.slides.length) % deck.slides.length;
-      container.innerHTML = renderSlidesStudio(forcedLevel); wireSpeak(container); wireSlidesStudio(forcedLevel);
+      resetSlideQuiz();
+      saveSlideResume(forcedLevel);
+    } else if (k === "p") {
+      slideState.py = !slideState.py;
+    } else if (k === "e") {
+      slideState.en = !slideState.en;
+    } else if (k === "q") {
+      slideState.quiz = !slideState.quiz;
+      resetSlideQuiz();
+    } else if (k === "f") {
+      slideState.presenter = !slideState.presenter;
     } else if (e.key === "Escape" && slideState.presenter) {
       slideState.presenter = false;
+    } else {
+      handled = false;
+    }
+    if (handled) {
+      e.preventDefault();
       container.innerHTML = renderSlidesStudio(forcedLevel); wireSpeak(container); wireSlidesStudio(forcedLevel);
     }
   });
@@ -3015,6 +3171,8 @@
     slideState.deckIdx = 0;
     slideState.slideIdx = 0;
     slideState.warmup = null;
+    resetSlideQuiz();
+    loadSlideResume();
     main.innerHTML = `
       <div class="toolbar no-print">
         <a class="back" href="#/about">← Back to For teachers</a>
@@ -3132,6 +3290,8 @@
     slideState.deckIdx = 0;
     slideState.slideIdx = 0;
     slideState.warmup = null;
+    resetSlideQuiz();
+    loadSlideResume("elf");
     const allVocab = getElfVocabList();
     const cats = ["All", "Names & Scripture", "Qualities & Concepts", "Worship & Ministry", "Bible Books"];
     main.innerHTML = `

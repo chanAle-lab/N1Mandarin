@@ -19661,5 +19661,446 @@ window.TEACHER_DECKS = [
         ]
       }
     ]
+  },
+  {
+    id: "extra-12",
+    level: "extra",
+    no: "12",
+    title: "Festivals & Cultural Traditions",
+    zh: "节日与传统",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Festivals & Cultural Traditions",
+        zh: "中国传统节日与习俗",
+        tip: "Traditional Chinese festivals follow the lunar calendar and center on family reunions, seasonal foods, and lucky wishes.",
+        teacher: "Share the cultural story behind each festival and have students practice the lucky greetings out loud.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Lunar New Year Traditions",
+        zh: "春节与除夕习俗",
+        tip: "除夕 (Chúxī) is New Year's Eve, when families gather for 团圆饭 (reunion dinner) and elders give 红包 (red envelopes).",
+        teacher: "Ask students what foods or traditions their own families share during major holidays.",
+        items: [
+          ["春节", "Chūnjié", "Spring Festival / Lunar New Year"],
+          ["除夕", "Chúxī", "Lunar New Year's Eve"],
+          ["团圆饭", "tuányuánfàn", "family reunion dinner"],
+          ["红包", "hóngbāo", "red envelope (with lucky money)"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Lucky New Year Greetings",
+        zh: "吉祥祝福语",
+        tip: "恭喜发财 is classic Cantonese-influenced Mandarin—often paired playfully with 红包拿来 ('bring out the red envelope')!",
+        teacher: "Have students stand and greet each other with two wishes using both hands cupped (拱手).",
+        items: [
+          ["新年快乐", "Xīnnián kuàilè", "Happy New Year"],
+          ["恭喜发财", "Gōngxǐ fācái", "Wishing you prosperity and wealth"],
+          ["身体健康", "shēntǐ jiànkāng", "Wishing you good health"],
+          ["万事如意", "wànshì rúyì", "May everything go as you wish"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Mid-Autumn & Lantern Festival",
+        zh: "中秋节与元宵节",
+        tip: "Round foods like 月饼 (mooncakes) and 汤圆 (glutinous rice balls) symbolize 团圆 (family completeness).",
+        teacher: "Compare the Mid-Autumn full moon in autumn with the Lantern Festival's first full moon of the lunar year.",
+        items: [
+          ["中秋节", "Zhōngqiūjié", "Mid-Autumn Festival"],
+          ["月饼", "yuèbǐng", "mooncake"],
+          ["赏月", "shǎng yuè", "to admire the full moon"],
+          ["汤圆 / 灯笼", "tāngyuán / dēnglong", "sweet rice balls / lanterns"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Dragon Boat & Qingming",
+        zh: "端午节与清明节",
+        tip: "粽子 are sticky-rice dumplings wrapped in bamboo leaves, eaten during Dragon Boat Festival to remember the poet Qu Yuan.",
+        teacher: "Ask students if they prefer sweet (甜粽) or savory (咸粽) zongzi.",
+        items: [
+          ["端午节", "Duānwǔjié", "Dragon Boat Festival"],
+          ["粽子", "zòngzi", "sticky rice dumpling"],
+          ["划龙舟", "huá lóngzhōu", "to row a dragon boat"],
+          ["清明节", "Qīngmíngjié", "Tomb-Sweeping Day"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Read each sentence smoothly, pausing naturally after time phrases like 除夕夜 and 中秋节那天.",
+        teacher: "Have students read one sentence aloud and then replace the festival or food with their favorite.",
+        items: [
+          ["除夕夜，全家人聚在一起吃团圆饭，长辈还会给孩子们发红包。", "Chúxīyè, quánjiārén jù zài yìqǐ chī tuányuánfàn, zhǎngbèi hái huì gěi háizimen fā hóngbāo.", "On Lunar New Year's Eve, the whole family gathers for a reunion dinner, and elders give red envelopes to the children."],
+          ["中秋节那天，我们一边吃月饼，一边在院子里赏月聊天。", "Zhōngqiūjié nàtiān, wǒmen yìbiān chī yuèbǐng, yìbiān zài yuànzi lǐ shǎng yuè liáotiān.", "On Mid-Autumn Festival, we eat mooncakes while admiring the moon and chatting in the courtyard."],
+          ["端午节的时候，很多地方都会举行热闹的划龙舟比赛。", "Duānwǔjié de shíhou, hěn duō dìfang dōu huì jǔxíng rènào de huá lóngzhōu bǐsài.", "During the Dragon Boat Festival, many places hold lively dragon boat races."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: New Year Visits",
+        zh: "情景对话：春节拜年",
+        tip: "Stack two or three lucky wishes together when greeting elders or friends during Spring Festival!",
+        teacher: "Have pairs role-play visiting a friend's home for Lunar New Year.",
+        prompt: ["Your Turn", "新年快乐！祝你……", "Xīnnián kuàilè! Zhù nǐ...", "Happy New Year! Wishing you..."],
+        items: [
+          ["新年快乐！祝你身体健康，万事如意！", "Xīnnián kuàilè! Zhù nǐ shēntǐ jiànkāng, wànshì rúyì!", "Happy New Year! Wishing you good health and all the best!", "A"],
+          ["谢谢，也祝你恭喜发财！快请进，晚饭马上就好。", "Xièxie, yě zhù nǐ gōngxǐ fācái! Kuài qǐng jìn, wǎnfàn mǎshàng jiù hǎo.", "Thank you, and wishing you prosperity too! Come on in, dinner is almost ready.", "B"],
+          ["好香啊！今天的团圆饭真丰盛。", "Hǎo xiāng a! Jīntiān de tuányuánfàn zhēn fēngshèng.", "It smells amazing! Today's reunion dinner is so generous.", "A"],
+          ["来，这是给你的新年红包，祝你新的一年顺顺利利！", "Lái, zhè shì gěi nǐ de xīnnián hóngbāo, zhù nǐ xīn de yì nián shùnshùnlìlì!", "Here, this is a New Year red envelope for you—wishing you a smooth year ahead!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "extra-13",
+    level: "extra",
+    no: "13",
+    title: "Travel & Emergencies Survival",
+    zh: "旅行与应急",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Travel & Emergencies Survival",
+        zh: "出行实用与应急中文",
+        tip: "Essential survival Chinese for airports, high-speed trains, hotels, mobile payments, and unexpected situations.",
+        teacher: "Focus on clear pronunciation of key nouns so students can recognize signs and ask for help fast.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Airports & High-Speed Rail",
+        zh: "机场与高铁出行",
+        tip: "高铁 (high-speed rail) requires your passport or ID at the ticket gate, just like 登机牌 at the airport.",
+        teacher: "Practice asking 请问去高铁站怎么走？ (Excuse me, how do I get to the high-speed rail station?).",
+        items: [
+          ["登机牌", "dēngjīpái", "boarding pass"],
+          ["安检", "ānjiǎn", "security check"],
+          ["高铁", "gāotiě", "high-speed rail"],
+          ["地铁站", "dìtiězhàn", "subway / metro station"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Hotels & Asking Directions",
+        zh: "酒店住宿与问路",
+        tip: "Pair 往 (toward) with 左拐 (turn left), 右拐 (turn right), or 一直走 (go straight) to follow directions.",
+        teacher: "Draw a quick street grid on the board and have students direct each other to a hotel.",
+        items: [
+          ["预订房间", "yùdìng fángjiān", "to book a room"],
+          ["退房", "tuìfáng", "to check out (of a hotel)"],
+          ["怎么走", "zěnme zǒu", "how to get there"],
+          ["往左拐 / 一直走", "wǎng zuǒ guǎi / yìzhí zǒu", "turn left / go straight"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Mobile Payments & Connectivity",
+        zh: "移动支付与网络",
+        tip: "In China, almost every shop uses 支付宝 (Alipay) or 微信支付 (WeChat Pay) by scanning a QR code (扫二维码).",
+        teacher: "Practice asking 可以用支付宝吗？ (Can I use Alipay?) and 无线网络密码是多少？ (What's the Wi-Fi password?).",
+        items: [
+          ["支付宝", "Zhīfùbǎo", "Alipay"],
+          ["微信支付", "Wēixìn Zhīfù", "WeChat Pay"],
+          ["扫二维码", "sǎo èrwéimǎ", "to scan a QR code"],
+          ["无线网络", "wúxiàn wǎngluò", "Wi-Fi / wireless network"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Pharmacy & Emergencies",
+        zh: "药店看病与紧急求助",
+        tip: "In China, 110 is police, 120 is ambulance, and 119 is fire. 挂号 means registering to see a doctor at a hospital.",
+        teacher: "Drill 我不舒服 and 请帮我报警 so students can say them calmly and clearly under stress.",
+        items: [
+          ["药店", "yàodiàn", "pharmacy"],
+          ["挂号", "guàhào", "to register (at a hospital/clinic)"],
+          ["我不舒服", "wǒ bù shūfu", "I don't feel well"],
+          ["请帮我报警", "qǐng bāng wǒ bàojǐng", "please help me call the police"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Read these practical travel sentences at a steady, natural pace.",
+        teacher: "Have students swap out 护照, 高铁站, or 药店 with other travel items.",
+        items: [
+          ["请问，最近的地铁站在哪里？往左拐一直走就到了吗？", "Qǐngwèn, zuìjìn de dìtiězhàn zài nǎli? Wǎng zuǒ guǎi yìzhí zǒu jiù dào le ma?", "Excuse me, where is the nearest subway station? Turn left and go straight to get there?"],
+          ["我已经预订了房间，请问可以用支付宝或者微信支付吗？", "Wǒ yǐjīng yùdìng le fángjiān, qǐngwèn kěyǐ yòng Zhīfùbǎo huòzhě Wēixìn Zhīfù ma?", "I've already booked a room; may I pay with Alipay or WeChat Pay?"],
+          ["我有点儿不舒服，想去附近的药店买点儿感冒药。", "Wǒ yǒudiǎnr bù shūfu, xiǎng qù fùjìn de yàodiàn mǎi diǎnr gǎnmàoyào.", "I'm not feeling well; I'd like to go to a nearby pharmacy to buy some cold medicine."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Hotel Check-In",
+        zh: "情景对话：酒店办理入住",
+        tip: "Keep polite starters like 你好 and 请问 handy when checking in or asking for help.",
+        teacher: "Role-play a traveler checking in and asking how to get to the train station.",
+        prompt: ["Your Turn", "你好，我预订了房间……", "Nǐhǎo, wǒ yùdìng le fángjiān...", "Hello, I booked a room..."],
+        items: [
+          ["你好，我预订了今天晚上的房间，这是我的护照。", "Nǐhǎo, wǒ yùdìng le jīntiān wǎnshang de fángjiān, zhè shì wǒ de hùzhào.", "Hello, I booked a room for tonight; here is my passport.", "A"],
+          ["好的，请扫这个二维码付押金，支付宝和微信支付都可以。", "Hǎo de, qǐng sǎo zhège èrwéimǎ fù yājīn, Zhīfùbǎo hé Wēixìn Zhīfù dōu kěyǐ.", "Sure, please scan this QR code to pay the deposit; both Alipay and WeChat Pay work.", "B"],
+          ["没问题，付好了。请问去高铁站怎么走？", "Méi wèntí, fù hǎo le. Qǐngwèn qù gāotiězhàn zěnme zǒu?", "No problem, paid. Excuse me, how do I get to the high-speed rail station?", "A"],
+          ["出门往左拐，一直走到地铁站，坐三站就到了。", "Chūmén wǎng zuǒ guǎi, yìzhí zǒu dào dìtiězhàn, zuò sān zhàn jiù dào le.", "Turn left outside, walk straight to the subway station, and take it three stops.", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "extra-14",
+    level: "extra",
+    no: "14",
+    title: "Tongue Twisters & Tone Drills",
+    zh: "绕口令与声调练习",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Tongue Twisters & Tone Drills",
+        zh: "声调辨析与绕口令",
+        tip: "Sharpen your four tones, retroflexes (zh/ch/sh), and nasal endings (-n/-ng) with classic Mandarin drills!",
+        teacher: "Start slow and crisp—accuracy beats speed, then gradually speed up together.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Classic Tone Pairs",
+        zh: "四声与声调对比",
+        tip: "Notice how changing only the tone completely changes the meaning: 买 (mǎi, buy) vs. 卖 (mài, sell).",
+        teacher: "Say one word from a pair and have students hold up fingers 1–4 for the tone they hear.",
+        items: [
+          ["妈 / 麻 / 马 / 骂", "mā / má / mǎ / mà", "mom / hemp / horse / scold"],
+          ["买 / 卖", "mǎi / mài", "to buy / to sell"],
+          ["问 / 吻", "wèn / wěn", "to ask / to kiss"],
+          ["兔子 / 肚子", "tùzi / dùzi", "rabbit / belly"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Retroflex & Nasal Contrasts",
+        zh: "平翘舌与前后鼻音",
+        tip: "For z/c/s, keep the tongue flat behind the teeth; for zh/ch/sh, curl the tongue tip slightly back.",
+        teacher: "Contrast 四 (sì) and 十 (shí) carefully, then test numbers like 14 (十四) and 40 (四十).",
+        items: [
+          ["四 / 十", "sì / shí", "four / ten"],
+          ["早 / 找", "zǎo / zhǎo", "early / to look for"],
+          ["词 / 吃", "cí / chī", "word / to eat"],
+          ["人民 / 人名", "rénmín / rénmíng", "the people / a person's name"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Famous Tongue Twisters",
+        zh: "经典绕口令片段",
+        tip: "In 葡萄 (pútao), the second syllable is neutral tone—only 葡 (pú) carries a full rising tone!",
+        teacher: "Break each tongue twister into two-beat chunks before connecting the full line.",
+        items: [
+          ["四是四，十是十", "Sì shì sì, shí shì shí", "Four is four, ten is ten"],
+          ["十四是十四，四十是四十", "Shísì shì shísì, sìshí shì sìshí", "Fourteen is fourteen, forty is forty"],
+          ["妈妈骑马，马慢", "Māma qí mǎ, mǎ màn", "Mom rides a horse; the horse is slow"],
+          ["吃葡萄不吐葡萄皮", "Chī pútao bù tǔ pútaopí", "Eat grapes without spitting out the grape skins"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Tongue Twister Challenge",
+        zh: "绕口令连读挑战",
+        tip: "Try each full twister slowly once for crystal-clear tones, then twice at natural speed!",
+        teacher: "Time each student or do a fun call-and-response round as a class.",
+        items: [
+          ["四是四，十是十，十四是十四，四十是四十。", "Sì shì sì, shí shì shí, shísì shì shísì, sìshí shì sìshí.", "Four is four, ten is ten, fourteen is fourteen, forty is forty."],
+          ["妈妈骑马，马慢，妈妈骂马。", "Māma qí mǎ, mǎ màn, māma mà mǎ.", "Mom rides a horse; the horse is slow, so mom scolds the horse."],
+          ["吃葡萄不吐葡萄皮，不吃葡萄倒吐葡萄皮。", "Chī pútao bù tǔ pútaopí, bù chī pútao dào tǔ pútaopí.", "Eat grapes without spitting out the skin; don't eat grapes yet spit out the skin!"]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Tongue Twister Duel",
+        zh: "情景对话：绕口令挑战",
+        tip: "Laughing when you slip up is half the fun—keep the rhythm steady!",
+        teacher: "Have pairs challenge each other with 四和十 or 吃葡萄.",
+        prompt: ["Your Turn", "你敢挑战这个绕口令吗？", "Nǐ gǎn tiǎozhàn zhège ràokǒulìng ma?", "Dare to try this tongue twister?"],
+        items: [
+          ["我们来比一比绕口令吧！你先说“四是四，十是十”。", "Wǒmen lái bǐ yi bǐ ràokǒulìng ba! Nǐ xiān shuō 'Sì shì sì, shí shì shí'.", "Let's have a tongue twister contest! You go first with 'Four is four, ten is ten.'", "A"],
+          ["好！四是四，十是十，十四是十四，四十是四十！", "Hǎo! Sì shì sì, shí shì shí, shísì shì shísì, sìshí shì sìshí!", "Okay! Four is four, ten is ten, fourteen is fourteen, forty is forty!", "B"],
+          ["厉害！那“妈妈骑马，马慢，妈妈骂马”呢？", "Lìhai! Nà 'Māma qí mǎ, mǎ màn, māma mà mǎ' ne?", "Impressive! What about 'Mom rides a horse, the horse is slow, mom scolds the horse'?", "A"],
+          ["哈哈，我说太快了，差点儿把“买”说成“卖”了！", "Hāhā, wǒ shuō tài kuài le, chàdiǎnr bǎ 'mǎi' shuō chéng 'mài' le!", "Haha, I spoke too fast—I almost said 'sell' instead of 'buy'!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "extra-15",
+    level: "extra",
+    no: "15",
+    title: "Polite Etiquette & Workplace Softeners",
+    zh: "礼貌用语与职场",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Polite Etiquette & Workplace Softeners",
+        zh: "职场礼仪与委婉表达",
+        tip: "In Chinese, softening a request with 不好意思, 麻烦你, or 方便吗 makes you sound warm, respectful, and professional.",
+        teacher: "Compare a direct command with a softened request so students feel the difference in tone.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Asking Favors & Softening Requests",
+        zh: "客气请求与打扰",
+        tip: "不好意思 literally means 'embarrassed', and works like 'excuse me / sorry to bother you' before a request.",
+        teacher: "Have students practice opening a question with 不好意思，请问……",
+        items: [
+          ["请问", "qǐngwèn", "excuse me / may I ask"],
+          ["不好意思", "bù hǎoyìsi", "excuse me / sorry to bother you"],
+          ["麻烦你", "máfan nǐ", "sorry to trouble you / could you please"],
+          ["现在方便吗？", "xiànzài fāngbiàn ma?", "is now a good time?"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Appreciation & Humble Replies",
+        zh: "感谢与谦虚回应",
+        tip: "辛苦了 ('you've worked hard') is one of the warmest everyday phrases in Chinese workplaces—use it after meetings or deliveries!",
+        teacher: "Practice replying to 谢谢你 or 你真厉害 with 哪里哪里 or 应该的.",
+        items: [
+          ["辛苦了", "xīnkǔ le", "thank you for your hard work"],
+          ["多亏了你", "duōkuī le nǐ", "thanks to you / couldn't have done it without you"],
+          ["哪里哪里", "nǎli nǎli", "not at all / you're too kind"],
+          ["不客气 / 应该的", "bú kèqi / yīnggāi de", "you're welcome / it's the least I could do"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Workplace Essentials",
+        zh: "职场高频用语",
+        tip: "收到 ('received / copy that') is the universal reply in Chinese work chats like WeCom or DingTalk.",
+        teacher: "Ask students how they acknowledge a message in their own workplace chat.",
+        items: [
+          ["请多指教", "qǐng duō zhǐjiào", "please guide me / looking forward to learning from you"],
+          ["收到", "shōudào", "received / got it / copy that"],
+          ["没问题", "méi wèntí", "no problem"],
+          ["稍等一下", "shāoděng yíxià", "just a moment please"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Keep your voice warm and unhurried—polite softeners work best with a friendly tone.",
+        teacher: "Have students read each sentence aloud and identify the softener used.",
+        items: [
+          ["不好意思，打扰一下，请问您现在方便看一眼这份文件吗？", "Bù hǎoyìsi, dǎrǎo yíxià, qǐngwèn nín xiànzài fāngbiàn kàn yì yǎn zhè fèn wénjiàn ma?", "Excuse me, sorry to interrupt—would it be convenient for you to take a quick look at this document now?"],
+          ["今天大家开会辛苦了，这次项目能够按时完成，多亏了你的帮忙！", "Jīntiān dàjiā kāihuì xīnkǔ le, zhè cì xiàngmù nénggòu ànshí wánchéng, duōkuī le nǐ de bāngmáng!", "Thank you all for your hard work in today's meeting—completing this project on time is all thanks to your help!"],
+          ["我是新来的同事，以后在工作中还请大家多多指教！", "Wǒ shì xīnlái de tóngshì, yǐhòu zài gōngzuò zhōng hái qǐng dàjiā duōduō zhǐjiào!", "I'm the new colleague; please feel free to guide me in our future work together!"]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Asking a Colleague",
+        zh: "情景对话：请同事帮忙",
+        tip: "Always check 方便吗 before jumping into a favor at someone's desk!",
+        teacher: "Have pairs role-play a polite workplace request and warm follow-up.",
+        prompt: ["Your Turn", "不好意思，现在方便吗？", "Bù hǎoyìsi, xiànzài fāngbiàn ma?", "Excuse me, is now a good time?"],
+        items: [
+          ["不好意思，现在方便吗？麻烦你帮我看一下这个表格。", "Bù hǎoyìsi, xiànzài fāngbiàn ma? Máfan nǐ bāng wǒ kàn yíxià zhège biǎogé.", "Excuse me, is now a good time? Could you please help me check this spreadsheet?", "A"],
+          ["没问题，请稍等一下，我马上发给你修改意见。", "Méi wèntí, qǐng shāoděng yíxià, wǒ mǎshàng fā gěi nǐ xiūgǎi yìjiàn.", "No problem, just a moment—I'll send you my edits right away.", "B"],
+          ["收到！太感谢了，这次真的多亏了你，辛苦了！", "Shōudào! Tài gǎnxiè le, zhè cì zhēn de duōkuī le nǐ, xīnkǔ le!", "Got it! Thank you so much—I really couldn't have done it without you, thanks for the hard work!", "A"],
+          ["哪里哪里，应该的，以后有需要随时找我！", "Nǎli nǎli, yīnggāi de, yǐhòu yǒu xūyào suíshí zhǎo wǒ!", "Not at all, it's what I should do—feel free to reach out anytime you need anything!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "extra-16",
+    level: "extra",
+    no: "16",
+    title: "Street Food, Tea & Ordering Like a Local",
+    zh: "街头美食与点餐",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Street Food, Tea & Ordering Like a Local",
+        zh: "夜市小吃与地道点餐",
+        tip: "From crispy morning jianbing to late-night skewers and custom boba orders, learn how locals order fast and naturally!",
+        teacher: "Ask students which Chinese street food or milk tea topping they want to try first.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Night Market & Street Eats",
+        zh: "经典街头小吃",
+        tip: "煎饼果子 is China's beloved savory breakfast crepe; 羊肉串 are smoky cumin-spiced lamb skewers at night markets.",
+        teacher: "Have students rate each dish from 1 to 5 on how eager they are to try it.",
+        items: [
+          ["煎饼果子", "jiānbǐng guǒzi", "crispy savory breakfast crepe"],
+          ["小笼包", "xiǎolóngbāo", "steamed soup dumplings"],
+          ["羊肉串", "yángròuchuàn", "grilled lamb skewers"],
+          ["臭豆腐", "chòudòufu", "stinky tofu"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Tea & Flavor Customizations",
+        zh: "奶茶与口味定制",
+        tip: "In bubble tea shops, you'll always be asked sweetness (甜度) and ice level (冰度)!",
+        teacher: "Have students build their dream boba order using 珍珠奶茶 + sweetness + ice level.",
+        items: [
+          ["珍珠奶茶", "zhēnzhū nǎichá", "pearl milk tea / boba"],
+          ["少糖 / 半糖", "shǎo táng / bàn táng", "less sugar / half sugar"],
+          ["去冰 / 少冰", "qù bīng / shǎo bīng", "no ice / less ice"],
+          ["微辣 / 不要香菜", "wēi là / búyào xiāngcài", "mildly spicy / no cilantro"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Ordering & Paying",
+        zh: "点餐与结账用语",
+        tip: "Many restaurants have a QR code sticker on the table for 扫码点餐 (scan to order). Say 打包 to take leftovers to go!",
+        teacher: "Practice calling out 老板，买单！ ('Boss, check please!') or 打包 ('to go').",
+        items: [
+          ["扫码点餐", "sǎomǎ diǎncān", "scan QR code to order"],
+          ["打包", "dǎbāo", "to pack up / takeout"],
+          ["再来一份", "zài lái yí fèn", "one more order of this"],
+          ["买单", "mǎidān", "to pay the bill / check please"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "阅读流利度练习",
+        tip: "Practice stringing together food items and customizations smoothly without pausing.",
+        teacher: "Have students customize sentence 2 with their own preferred sugar, ice, and spice levels.",
+        items: [
+          ["这家夜市的小笼包和羊肉串特别香，我们每次来都要再点一份。", "Zhè jiā yèshì de xiǎolóngbāo hé yángròuchuàn tèbié xiāng, wǒmen měi cì lái dōu yào zài diǎn yí fèn.", "The soup dumplings and lamb skewers at this night market are so delicious; every time we come we order another round."],
+          ["麻烦来一杯珍珠奶茶，少糖去冰；另外煎饼果子微辣，不要香菜。", "Máfan lái yì bēi zhēnzhū nǎichá, shǎo táng qù bīng; lìngwài jiānbǐng guǒzi wēi là, búyào xiāngcài.", "One pearl milk tea please, less sugar and no ice; also a savory crepe, mildly spicy and no cilantro."],
+          ["老板，我们吃好了，买单！剩下的小笼包请帮我们打包。", "Lǎobǎn, wǒmen chī hǎo le, mǎidān! Shèngxia de xiǎolóngbāo qǐng bāng wǒmen dǎbāo.", "Boss, we're finished eating—check please! Please pack up the leftover soup dumplings for us."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Night Market Order",
+        zh: "情景对话：夜市点餐",
+        tip: "Use 来一份 / 来一杯 ('give me an order/cup of...') to sound just like a local!",
+        teacher: "Have pairs role-play a street-food vendor and a hungry customer.",
+        prompt: ["Your Turn", "老板，来一份……", "Lǎobǎn, lái yí fèn...", "Boss, one order of..."],
+        items: [
+          ["你好！请问可以扫码点餐吗？我想来一份煎饼果子和五串羊肉串。", "Nǐhǎo! Qǐngwèn kěyǐ sǎomǎ diǎncān ma? Wǒ xiǎng lái yí fèn jiānbǐng guǒzi hé wǔ chuàn yángròuchuàn.", "Hi! Can I scan to order? I'd like one savory crepe and five lamb skewers.", "A"],
+          ["可以直接点！羊肉串要微辣还是不辣？香菜都要吗？", "Kěyǐ zhíjiē diǎn! Yángròuchuàn yào wēi là háishi bú là? Xiāngcài dōu yào ma?", "You can order right here! Mildly spicy or non-spicy for the skewers? Do you want cilantro?", "B"],
+          ["微辣，不要香菜。再来一杯珍珠奶茶，半糖少冰，打包带走。", "Wēi là, búyào xiāngcài. Zài lái yì bēi zhēnzhū nǎichá, bàn táng shǎo bīng, dǎbāo dàizǒu.", "Mildly spicy, no cilantro. Also one pearl milk tea, half sugar and less ice, to go.", "A"],
+          ["好嘞，一共四十五块，微信或者支付宝买单都行！", "Hǎolei, yígòng sìshíwǔ kuài, Wēixìn huòzhě Zhīfùbǎo mǎidān dōu xíng!", "Got it, 45 yuan total—you can pay with WeChat or Alipay!", "B"]
+        ]
+      }
+    ]
   }
 ];
