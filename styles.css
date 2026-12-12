@@ -1339,6 +1339,7 @@ details.learn-sec[open] .sec-toggle-indicator .chevron-icon {
   display: grid;
   gap: var(--space-4);
   max-width: 38rem;
+  margin-inline: auto;
 }
 .listen-top { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
 .listen-play-row { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
