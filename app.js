@@ -3389,23 +3389,17 @@
     main.innerHTML = `<section class="narrow about">
       <h1>For teachers: how to use N1Mandarin</h1>
       <h2>The learning path</h2>
-      <p>The <a href="#/">Learn</a> page is written for English-speaking students. Work through it in order: 01 everyday phrase cards, 02 how written Chinese works (六书 & stroke order), 03 where the grammar differs, 04 sounds English doesn't have, 05 common English-speaker mistakes, 06 essential Chinese idioms (成语), then 07 the quiz. Each section is formatted as a collapsible drop-down tab that can be expanded or closed at any time. Grammar, mistakes, idiom, and quiz sections all offer interactive pinyin toggles to practice reading with or without pinyin. Each section links to the worksheets that practise it, so you can set the matching paper as homework. The content lives in <code>learn.js</code>.</p>
-      <h2>Worksheets in class</h2>
-      <p>Open a paper, switch off <b>Pinyin</b> for stronger students, and choose <b>Print / Save PDF</b>. The site header and buttons are hidden when printing, so you get a clean A4 worksheet with name, date and score boxes.</p>
-      <h2>Marking</h2>
-      <p>Switch on <b>Answer key</b> and print a second copy for yourself, or show it on the board. Matching letters are fixed, so the student copy and the key always line up.</p>
-      <h2>HSK word list and flashcards</h2>
-      <p>The <a href="#/words">word list</a> has all 300 New HSK 3.0 Level 1 words, 200 Level 2 words, 500 Level 3 words, 1,000 Level 4 words, 1,600 Level 5 words, 1,800 Level 6 words and 5,600 Level 7–9 words. Use the Level buttons to switch between HSK 1–9 or all levels. Hide pinyin or meanings to quiz yourself, press the speaker to hear a word, and tick words you know. <a href="#/flashcards">Flashcards</a> use the same "known" ticks, so you can focus on the words you're still learning.</p>
-      <h2>Pinyin sounds</h2>
-      <p>The <a href="#/pinyin">pinyin page</a> splits any syllable into its initial, final and tone, and explains spelling rules like y/w and the dropped dots on ü. Tap a sound in the charts to hear it and see HSK words that use it, or print the chart for the classroom wall.</p>
-      <h2>Generating papers</h2>
-      <p>The <a href="#/generate">generator</a> picks words at random from HSK 1–9, or all levels. Every paper has a code: type the same code with the same settings to rebuild the identical paper, or copy the page link to share it.</p>
-      <h2>Adding worksheets</h2>
-      <p>Worksheet content lives in <code>papers.js</code> and the vocabulary in <code>hsk1.js</code>–<code>hsk6.js</code> and <code>hsk79.js</code>. Copy an existing paper object, give it a new <code>id</code>, and use the section types <code>tone</code>, <code>match</code>, <code>fill</code>, <code>translate</code>, <code>grid</code> or <code>reading</code>.</p>
+      <p>The <a href="#/">Learn</a> page is written for English-speaking students. Work through the collapsible sections in order—everyday phrases, characters, grammar, sounds, common mistakes, idioms, and the quiz—toggling Pinyin on or off as needed, and assign matching worksheets as homework.</p>
+      <h2>Worksheets &amp; marking</h2>
+      <p>Open any paper on <a href="#/papers">Worksheets</a>, toggle <b>Pinyin</b>, <b>Characters</b>, or <b>Answer key</b> (in Chinese or English), and click <b>Print / Save PDF</b> for a clean A4 handout with name, date, and score boxes.</p>
+      <h2>HSK word list &amp; flashcards</h2>
+      <p>The <a href="#/words">word list</a> covers all 11,000 HSK 1–9 words. Hide Pinyin or meanings to quiz yourself, tap any word to hear it, and tick words you know—<a href="#/flashcards">Flashcards</a> sync with the same progress.</p>
+      <h2>Pinyin &amp; paper generator</h2>
+      <p>Use the <a href="#/pinyin">Pinyin page</a> for syllable splitting, sound charts, and tone ear training, or the <a href="#/generate">paper generator</a> to build custom printable quizzes with a shareable paper code.</p>
       <h2>Classroom slide decks</h2>
-      <p>Use the interactive <b>Classroom Slide Decks</b> (Lessons 01–06) during live lessons. Every phrase has tap-to-hear audio, a live Pinyin Show/Hide toggle to test students on the projector, a Random Warm-Up spinner, and fullscreen Presenter Mode.</p>
+      <p>Use the interactive <a href="#/slides">Classroom Slide Decks</a> (HSK 1–9 and Grammar) during live lessons with tap-to-hear audio, live Pinyin &amp; English toggles, a Warm-Up spinner, and fullscreen Presenter Mode.</p>
       <h2>Contact</h2>
-      <p>Have questions, feedback, or suggestions? Feel free to reach out via email: <a href="mailto:chang8alex8@gmail.com">chang8alex8@gmail.com</a>.</p>
+      <p>Questions, feedback, or suggestions? Reach out via email: <a href="mailto:chang8alex8@gmail.com">chang8alex8@gmail.com</a>.</p>
       <p style="display:flex;gap:var(--space-3);flex-wrap:wrap;"><a class="btn" href="#/papers">See the worksheets</a><a class="btn" href="#/slides">Go to Classroom Slide Decks →</a></p>
     </section>`;
   }
