@@ -2024,8 +2024,8 @@
         <div class="char-exp-actions">
           <a class="btn small ghost" href="#/write?char=${encodeURIComponent(ch)}">✍ Practice writing</a>
           <button type="button" class="btn small ghost" data-filter-char="${esc(ch)}">Filter table to "${esc(ch)}"</button>
-          <button type="button" class="icon-btn" data-close-explorer aria-label="Close character explorer" title="Close">✕</button>
         </div>
+        <button type="button" class="icon-btn char-exp-close" data-close-explorer aria-label="Close character explorer" title="Close">✕</button>
       </div>
       <div class="char-exp-grid">
         ${matches.map((w) => `
