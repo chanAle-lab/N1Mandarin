@@ -1462,15 +1462,44 @@ select option, .daily-level-select option { background-color: var(--color-surfac
 }
 .slide-toolbar-group { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
 .slide-warmup {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+}
+.slide-warmup-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+.slide-warmup-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+.slide-warmup-sep {
+  width: 1px;
+  height: 1rem;
+  background: var(--color-line);
+  margin: 0 var(--space-1);
+}
+.slide-warmup-body {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
   flex-wrap: wrap;
-  padding: var(--space-3) var(--space-4);
-  background: var(--color-accent-soft);
-  border: 1px solid var(--color-accent);
-  border-radius: var(--radius);
+}
+.slide-warmup-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
 }
 .slide-warmup-main { display: flex; align-items: baseline; gap: var(--space-3); flex-wrap: wrap; }
 .slide-warmup-zh { font-size: var(--text-xl); color: var(--color-accent); }

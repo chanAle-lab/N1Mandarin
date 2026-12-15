@@ -77,11 +77,11 @@
 
   const canSpeak = "speechSynthesis" in window;
   let speechRate = 0.85; // Slow / Normal switch on the learning page
-  function speak(text, triggerEl) {
+  function speak(text, triggerEl, rate) {
     if (!canSpeak || !text) return;
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = "zh-CN"; u.rate = speechRate;
+    u.lang = "zh-CN"; u.rate = rate ?? speechRate;
     const v = speechSynthesis.getVoices().find((x) => /^zh(-|_)CN/i.test(x.lang)) || speechSynthesis.getVoices().find((x) => /^zh/i.test(x.lang));
     if (v) u.voice = v;
     if (triggerEl) {
@@ -2755,6 +2755,9 @@
     teacher: true,
     presenter: false,
     warmup: null,
+    warmupMode: "burst",
+    warmupScope: "deck",
+    warmupSlow: false,
     quiz: false,
     quizHide: "en",
     quizOrder: null,
@@ -2817,7 +2820,64 @@
     }
     return slideState.quizOrder.map((origIdx) => ({ item: items[origIdx], origIdx }));
   }
-  function getDecksForLevel(lvl) {
+  function cleanWarmupSay(text) {
+    return text && text.includes(" | ") && /[A-Za-z]/.test(text.split(" | ")[0]) ? text.split(" | ").slice(1).join(" | ") : text;
+  }
+  function speakWarmupItem(item, triggerEl) {
+    if (!item || !item[0]) return;
+    speak(cleanWarmupSay(item[0]), triggerEl, slideState.warmupSlow ? 0.62 : 0.92);
+  }
+  function getWarmupPool(decks, dIdx, scope, mode) {
+    if (!decks.length) return [];
+    let targetDecks = [decks[dIdx]];
+    if (scope === "prev" && decks.length > 1) {
+      targetDecks = [decks[(dIdx - 1 + decks.length) % decks.length]];
+    } else if (scope === "level") {
+      targetDecks = decks;
+    }
+    const raw = [];
+    const seen = new Set();
+    const pushItem = (it) => {
+      if (!it || !it[0] || seen.has(it[0])) return;
+      seen.add(it[0]);
+      raw.push([it[0], it[1] || "", it[2] || ""]);
+    };
+    targetDecks.forEach((dk) => {
+      (dk.slides || []).forEach((s) => {
+        if (mode === "prompt") {
+          if (s.prompt && s.prompt[1]) pushItem([s.prompt[1], s.prompt[2] || "", s.prompt[3] || ""]);
+          if (s.kind === "dialogue") (s.items || []).forEach(pushItem);
+        } else {
+          (s.items || []).forEach(pushItem);
+        }
+      });
+    });
+    if (!raw.length && mode === "prompt") {
+      targetDecks.forEach((dk) => (dk.slides || []).forEach((s) => (s.items || []).forEach(pushItem)));
+    }
+    for (let i = raw.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [raw[i], raw[j]] = [raw[j], raw[i]];
+    }
+    return raw.slice(0, 5);
+  }
+  function startWarmup(decks, dIdx) {
+    const pool = getWarmupPool(decks, dIdx, slideState.warmupScope, slideState.warmupMode);
+    if (!pool.length) { slideState.warmup = null; return; }
+    slideState.warmup = { items: pool, idx: 0, revealed: slideState.warmupMode !== "listen" };
+    speakWarmupItem(pool[0]);
+  }
+  function advanceWarmup(decks, dIdx) {
+    const w = slideState.warmup;
+    if (!w || !w.items || !w.items.length) { startWarmup(decks, dIdx); return; }
+    if (w.idx + 1 < w.items.length) {
+      w.idx += 1;
+      w.revealed = slideState.warmupMode !== "listen";
+      speakWarmupItem(w.items[w.idx]);
+    } else {
+      startWarmup(decks, dIdx);
+    }
+  }
     return (window.TEACHER_DECKS || []).filter((d) => (d.level || "hsk1") === lvl);
   }
   const SLIDE_KIND_LABELS = {
@@ -2940,7 +3000,7 @@
             <button type="button" class="btn small ghost" data-slide-en aria-pressed="${slideState.en}" title="Toggle English (E)">${slideState.en ? "English: On" : "English: Off"}</button>
             <button type="button" class="btn small ghost" data-slide-teacher aria-pressed="${slideState.teacher}">${slideState.teacher ? "Teacher Cue: On" : "Teacher Cue: Off"}</button>
             <button type="button" class="btn small ghost${slideState.quiz ? " is-active" : ""}" data-slide-quiz aria-pressed="${slideState.quiz}" title="Quiz This Slide (Q)">${slideState.quiz ? "Quiz: On" : "Quiz Slide"}</button>
-            <button type="button" class="btn small ghost" data-slide-warmup>Warm-Up</button>
+            <button type="button" class="btn small ghost${slideState.warmup ? " is-active" : ""}" data-slide-warmup aria-pressed="${Boolean(slideState.warmup)}" title="Warm-Up (W)">Warm-Up</button>
             <button type="button" class="btn small" data-slide-presenter title="Fullscreen Presenter Mode (F)">${slideState.presenter ? "Exit Presenter" : "Presenter Mode"}</button>
           </div>
         </div>
@@ -2955,16 +3015,44 @@
               <button type="button" class="btn small ghost" data-quiz-reveal-all>Reveal All</button>
             </div>
           </div>` : ""}
-        ${slideState.warmup ? `
+        ${slideState.warmup && slideState.warmup.items && slideState.warmup.items.length ? (() => {
+          const w = slideState.warmup;
+          const cur = w.items[w.idx] || w.items[0];
+          const multiDeck = decks.length > 1;
+          return `
           <div class="slide-warmup">
-            <div class="slide-warmup-main">
-              <span class="mono small">WARM-UP:</span>
-              <button type="button" class="say-line slide-warmup-zh" data-say="${esc(slideState.warmup[0])}" title="Listen">${zh(slideState.warmup[0])}</button>
-              ${slideState.py ? `<span class="py lat">${esc(slideState.warmup[1])}</span>` : ""}
-              ${slideState.en ? `<span class="muted small">— ${esc(slideState.warmup[2])}</span>` : ""}
+            <div class="slide-warmup-head">
+              <span class="mono small">WARM-UP · ${w.idx + 1} / ${w.items.length}</span>
+              <div class="slide-warmup-controls">
+                <button type="button" class="chip small" data-warmup-mode="burst" aria-pressed="${slideState.warmupMode === "burst"}">Burst</button>
+                <button type="button" class="chip small" data-warmup-mode="listen" aria-pressed="${slideState.warmupMode === "listen"}">Listen &amp; Guess</button>
+                <button type="button" class="chip small" data-warmup-mode="prompt" aria-pressed="${slideState.warmupMode === "prompt"}">Speaking</button>
+                <span class="slide-warmup-sep" aria-hidden="true"></span>
+                <button type="button" class="chip small" data-warmup-scope="deck" aria-pressed="${slideState.warmupScope === "deck"}">This Deck</button>
+                ${multiDeck ? `<button type="button" class="chip small" data-warmup-scope="prev" aria-pressed="${slideState.warmupScope === "prev"}">Prev Deck</button>` : ""}
+                ${multiDeck ? `<button type="button" class="chip small" data-warmup-scope="level" aria-pressed="${slideState.warmupScope === "level"}">Whole Level</button>` : ""}
+              </div>
+              <button type="button" class="icon-btn" data-warmup-close aria-label="Close warm-up">✕</button>
             </div>
-            <button type="button" class="icon-btn" data-warmup-close aria-label="Close warm-up">✕</button>
-          </div>` : ""}
+            <div class="slide-warmup-body">
+              <div class="slide-warmup-main">
+                ${w.revealed ? `
+                  <button type="button" class="say-line slide-warmup-zh" data-warmup-say title="Listen">${zh(cur[0])}</button>
+                  ${slideState.py && cur[1] ? `<span class="py lat">${esc(cur[1])}</span>` : ""}
+                  ${slideState.en && cur[2] ? `<span class="muted small">— ${esc(cur[2])}</span>` : ""}
+                ` : `
+                  <span class="muted small">Listen carefully — guess the meaning &amp; characters!</span>
+                  <button type="button" class="btn small" data-warmup-reveal>Reveal</button>
+                `}
+              </div>
+              <div class="slide-warmup-actions">
+                <button type="button" class="btn small ghost" data-warmup-speed aria-pressed="${slideState.warmupSlow}" title="Toggle playback speed">${slideState.warmupSlow ? "Speed: Slow" : "Speed: Normal"}</button>
+                <button type="button" class="btn small ghost" data-warmup-replay>Replay</button>
+                <button type="button" class="btn small" data-warmup-next title="Next warm-up (W)">Next →</button>
+              </div>
+            </div>
+          </div>`;
+        })() : ""}
         <div class="${stageCls}">
           <div class="slide-progress-bar" aria-hidden="true"><span style="width:${pct}%"></span></div>
           <div class="slide-title-row">
@@ -2986,7 +3074,7 @@
           </div>
           <button type="button" class="btn small" data-slide-next title="Next slide (→)">Next →</button>
         </div>
-        <p class="slide-kbd-hint muted small no-print">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate · <kbd>P</kbd> Pinyin · <kbd>E</kbd> English · <kbd>Q</kbd> Quiz · <kbd>F</kbd> Presenter</p>
+        <p class="slide-kbd-hint muted small no-print">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate · <kbd>P</kbd> Pinyin · <kbd>E</kbd> English · <kbd>Q</kbd> Quiz · <kbd>W</kbd> Warm-Up · <kbd>F</kbd> Presenter</p>
       </section>`;
   }
 
@@ -3113,13 +3201,55 @@
       redraw();
     });
     studio.querySelector("[data-slide-warmup]").addEventListener("click", () => {
-      const deck = decks[slideState.deckIdx % decks.length];
-      const allItems = deck.slides.flatMap((s) => s.items || []);
-      if (allItems.length) {
-        slideState.warmup = allItems[Math.floor(Math.random() * allItems.length)];
-        speak(slideState.warmup[0]);
+      const dIdx = ((slideState.deckIdx % decks.length) + decks.length) % decks.length;
+      if (slideState.warmup) {
+        advanceWarmup(decks, dIdx);
+      } else {
+        startWarmup(decks, dIdx);
+      }
+      redraw();
+    });
+    studio.querySelectorAll("[data-warmup-mode]").forEach((b) => b.addEventListener("click", () => {
+      slideState.warmupMode = b.dataset.warmupMode;
+      const dIdx = ((slideState.deckIdx % decks.length) + decks.length) % decks.length;
+      startWarmup(decks, dIdx);
+      redraw();
+    }));
+    studio.querySelectorAll("[data-warmup-scope]").forEach((b) => b.addEventListener("click", () => {
+      slideState.warmupScope = b.dataset.warmupScope;
+      const dIdx = ((slideState.deckIdx % decks.length) + decks.length) % decks.length;
+      startWarmup(decks, dIdx);
+      redraw();
+    }));
+    const wr = studio.querySelector("[data-warmup-reveal]");
+    if (wr) wr.addEventListener("click", () => {
+      if (slideState.warmup) {
+        slideState.warmup.revealed = true;
         redraw();
       }
+    });
+    const ws = studio.querySelector("[data-warmup-say]");
+    if (ws) ws.addEventListener("click", () => {
+      const w = slideState.warmup;
+      if (w && w.items && w.items[w.idx]) speakWarmupItem(w.items[w.idx], ws);
+    });
+    const wsp = studio.querySelector("[data-warmup-speed]");
+    if (wsp) wsp.addEventListener("click", () => {
+      slideState.warmupSlow = !slideState.warmupSlow;
+      const w = slideState.warmup;
+      if (w && w.items && w.items[w.idx]) speakWarmupItem(w.items[w.idx]);
+      redraw();
+    });
+    const wrp = studio.querySelector("[data-warmup-replay]");
+    if (wrp) wrp.addEventListener("click", () => {
+      const w = slideState.warmup;
+      if (w && w.items && w.items[w.idx]) speakWarmupItem(w.items[w.idx], wrp);
+    });
+    const wn = studio.querySelector("[data-warmup-next]");
+    if (wn) wn.addEventListener("click", () => {
+      const dIdx = ((slideState.deckIdx % decks.length) + decks.length) % decks.length;
+      advanceWarmup(decks, dIdx);
+      redraw();
     });
     const wc = studio.querySelector("[data-warmup-close]");
     if (wc) wc.addEventListener("click", () => { slideState.warmup = null; redraw(); });
@@ -3152,6 +3282,10 @@
     } else if (k === "q") {
       slideState.quiz = !slideState.quiz;
       resetSlideQuiz();
+    } else if (k === "w") {
+      const dIdx = ((slideState.deckIdx % decks.length) + decks.length) % decks.length;
+      if (slideState.warmup) advanceWarmup(decks, dIdx);
+      else startWarmup(decks, dIdx);
     } else if (k === "f") {
       slideState.presenter = !slideState.presenter;
     } else if (e.key === "Escape" && slideState.presenter) {
